@@ -1,8 +1,10 @@
-# Formal Cardy maximum and the remaining torus estimate
+# Formal Cardy maximum and torus phase exclusion
 
 The scalar Cardy action has a unique global maximum in its whole central phase cell at sufficiently small symmetric radii. This maximum persists under all four independent radius variations and agrees locally with the geometric canonical pressure. The existing positive Haar bound already excludes every phase outside two fixed small neighborhoods of the dominant Cardy choices. What remains is a cancellation-sensitive upper bound inside those neighborhoods. Analyticity and angular exchange symmetry alone do not provide that bound.
 
 The scalar action is the branch defined in [cardy-phase-localization.md](cardy-phase-localization.md). Statements below concerning this rational function are proved statements about that function; they are not substitutions for an estimate of the exact index.
+
+Subsequent completion: the sharp signed bound inside both phase neighborhoods is now proved in [squashed-closure.md](squashed-closure.md). The fixed-domain coverage and exact local coefficient theorem are in [canonical-neighborhood.md](canonical-neighborhood.md). The counterexamples to weaker analytic implications below remain relevant; the new proof uses a rank-independent normalized bound for the full index.
 
 ## Central cell
 

@@ -469,4 +469,3 @@ $$
 Together with the exact contact and affine-trace scalar in (4)–(5) of squashed-factorization.md, this is the light-specific allowance required by squashed-global.md. The terms involving \(q=|M-n|=O(h)\) fit the lower-order sparse budget. Independent chiral walls only alter the list of masses and the count \(f\); they do not change the finite-section argument.
 
 To use (27) through period coalescence, establish the small separate modular coefficient norm on a suitable parameter boundary and apply holomorphy to the grouped actual compact integral, as in the central source argument. The light estimate itself is uniform through coalescing periods and masses. No Diophantine hypothesis is imposed on its pole-clearing polynomial or triangular identity.
-

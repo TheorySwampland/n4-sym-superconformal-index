@@ -234,4 +234,3 @@ on a compact segment \(|r|\le R\). This local function is not the full-annulus f
 Nor can a rank-independent annular norm be rescued by approximation with a fixed finite cofactor. Normal-family compactness would produce an annular holomorphic limit agreeing with the gamma block on an arc, and analytic continuation would recover the forbidden representation. Moving reciprocal factors or cuts require their own operator estimate.
 
 The established results here are the exact integer-level reduction (4), its correct flavor-counted cost (5), and the valid linear insertion interface (6)–(7). The full-annulus route is obstructed by (8)–(17). The fixed saddle-domain proof in [squashed-geronimus.md](squashed-geronimus.md) supplements polynomial pole clearing with an exact triangular matrix identity and an analytic moment-symbol estimate; it permits the surplus zeros instead of dividing by their polynomial.
-

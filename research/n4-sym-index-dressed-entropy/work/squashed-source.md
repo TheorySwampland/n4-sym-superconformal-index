@@ -559,8 +559,8 @@ Balancing keeps the Gaussian level equal to \(N\). The exact scalar becomes \(-\
 
 on this local four-complex-parameter central domain. This extends the central compact bound, not the estimate for the complementary holonomy region.
 
-## Remaining global question
+## Global extension
 
 The proof covers the actual central compact chart and its trace, its complete modular source, and all endpoint curtains used in Fourier projection. It does not cover a conditional core with physical external light flavors or the complete original gauge contour. The equal-period global proof uses selected-root wall estimates that have not been extended here to unequal periods.
 
-Applying maximum modulus directly to the whole index would require a whole-index bound on the parameter circle; (42) supplies only the central compact one. The remaining task is therefore an unequal-period estimate for sparse external sectors, with the original light-flavor count in the quadratic mass allowance, followed by the exact global holonomy decomposition. Until that is proved, (8) cannot be substituted for a matching whole-torus upper bound in the four-charge extraction problem.
+Applying maximum modulus directly to the whole index requires a whole-index bound on the parameter circle; (42) supplies only the central compact one. That additional bound is now proved by the actual light-core theorem in [squashed-geronimus.md](squashed-geronimus.md), its physical application in [squashed-light-interface.md](squashed-light-interface.md), and the exact summation in [squashed-closure.md](squashed-closure.md). They retain the original light-flavor count in the quadratic mass allowance. The matching whole-torus and four-charge conclusions use those additional results, rather than the central estimate (8) alone.

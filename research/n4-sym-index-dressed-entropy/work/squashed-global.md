@@ -4,6 +4,8 @@ A sharp central compact bound does not by itself control the full holonomy integ
 
 This note proves the robust leading-action statements, gives an exact generic-period moment recurrence with its compact boundary forcing, and records the precise conditional bound that would complete the global upper estimate. It does not assume that an uninserted central determinant bound also bounds arbitrary insertions or smaller-rank minors.
 
+Subsequent completion: [squashed-light-interface.md](squashed-light-interface.md) proves the physical conditional bound (23) using the direct compact light theorem. [squashed-closure.md](squashed-closure.md) performs the exact global summation and obtains the full-index bound. The reduction and the obstructions to weaker estimates below remain valid.
+
 ## Central input and parameter order
 
 Assume that the actual central compact squashed integral, with its exact Cardy scalar and trace normalization, has upper bound
@@ -277,4 +279,4 @@ These cannot both hold as \(\beta\downarrow0\). Even a light-only norm \(fD^2/\b
 
 The finite analytic-field theorem in [squashed-contour.md](squashed-contour.md) does provide exterior-power control useful for source-free or heavy analytic minors. Light hyperbolic gamma factors have an infinite two-period divisor and need not be analytic on the full annuli required there. Their compact recurrence (20), with its source deformation (22), specifies a concrete additional operator problem. Generic-period hyperbolic electric–magnetic duality is another possible route to this same conditional estimate, but its low magnetic rank, mass contacts, pole crossings, and compact endpoints must all be controlled with the count in (23).
 
-The current conclusion is therefore a reduction: the macroscopic region and the leading external action are stable off the equal-period slice; the remaining input is the weighted actual sparse-core bound (23). The assumed central compact theorem does not establish that input.
+The conclusion of this reduction is that the macroscopic region and leading external action are stable off the equal-period slice, while the central theorem alone does not establish (23). That additional input is now proved in squashed-light-interface.md, with the original light-flavor count and every physical scalar and measure factor retained. The full-index consequence is in squashed-closure.md.
