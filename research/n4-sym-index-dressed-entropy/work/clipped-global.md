@@ -2,7 +2,7 @@
 
 Date: 2026-10-17. This note gives the action and geometric interface for a proposed clipped-root estimate. The proposed analytic estimate is not proved here. Its essential new feature would be a quadratic mass cost proportional to the number \(w\) of physical light-wall labels, rather than the total external or released rank. Under that explicit hypothesis, the exact external action has enough suppression to cover all wall displacements in one fixed geometric chart. No empty-band selection is required.
 
-The weighted action inequality and the contour-chain identities below are derived independently of that analytic hypothesis. The current common complement-factor estimate in [clipped-complement.md](clipped-complement.md) does not yet provide the full inserted compact estimate, the needed FI range, or all completion boundaries.
+The weighted action inequality and the contour-chain identities below are derived independently of that analytic hypothesis. The common complement-factor estimate in [clipped-complement.md](clipped-complement.md) alone does not provide the full inserted compact estimate, the needed FI range, or all completion boundaries. Those inputs are now established in [wall-chamber.md](wall-chamber.md) and [clipped-boundary.md](clipped-boundary.md), and assembled with this interface in [cardy-global.md](cardy-global.md). Thus the hypothesis is discharged for the fixed equal-angular Cardy ray considered there; this note preserves the conditional formulation of the interface.
 
 ## Fixed physical chart
 

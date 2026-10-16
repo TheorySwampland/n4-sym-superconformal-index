@@ -561,4 +561,3 @@ The unresolved global issue is coverage. The geometric decomposition supplies fu
 The restored scalar identities (18), (20), (24)–(28), (31), and (33) are exact, and their physical coefficient expansions were checked symbolically. The action inequality (43) keeps the sharper nonnegative-rank magnetic baseline. The actual compact corollary (53) uses the completed mixed-boundary theorem and therefore also includes \(H<0\), asymmetric endpoints, the full semilinear insertion, and all completion boundaries, subject to the explicit strict endpoint and Fourier hypotheses.
 
 This note proves no complete-index lower bound, no coefficient lower bound, and no nonvanishing of a signed conditional integral. Its role is to retain the correct physical normalization and show that the mixed cell has enough leading action gap for the compact estimates.
-

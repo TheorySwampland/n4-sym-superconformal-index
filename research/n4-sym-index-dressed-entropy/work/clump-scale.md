@@ -2,7 +2,7 @@
 
 Date: 2026-10-17. A finite family of cutoffs, all in a fixed interval independent of rank, can force the number of ambiguous wall offsets below a fixed fraction of their total number. A shifted-geometric family makes this statement robust under conditional-mean recentering. The fractional bound is sharp in the relative-margin model: with arbitrarily many offsets, no cutoff in the entire allowed interval need have zero ambiguity.
 
-The existing light/heavy analytic estimate requires zero ambiguity. Thus the selection result supplies a conditional interface and a clean sector when the number of offsets is smaller than the number of separated scales. It does not establish a compact estimate for configurations with a nonempty ambiguous set.
+The light/heavy analytic estimate used in this note requires zero ambiguity. Thus the selection result supplies a conditional interface and a clean sector when the number of offsets is smaller than the number of separated scales. It does not establish a compact estimate for configurations with a nonempty ambiguous set. The later fixed-chart proof in [cardy-global.md](cardy-global.md) controls those configurations and the signed remainder retained below; it does not require the empty-band condition.
 
 ## Relative-margin theorem
 
