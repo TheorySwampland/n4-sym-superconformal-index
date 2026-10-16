@@ -2,7 +2,7 @@
 
 Date: 2026-10-17. Status: **unresolved; exploration remains active**.
 
-The universal equality in [Physics Atlas #81](../input/81-n4-sym-index-dressed-entropy.md) has neither been proved nor refuted. The strongest coefficient result remains an upper bound matching the gravitational entropy to leading order along every fixed interior large-charge ray. The exactly evaluated Chern–Simons branch is connected to an actual compact central-clump region, and the macroscopic diffuse complement is exponentially suppressed. The latest wall analysis bounds the actual compact core with its full finite-\(\tau\) correction on a specified one-sided common-mass domain. It also proves uniform suppression of completed contributions with a small positive fraction of mixed wall outliers, retaining the full correction and exact external interactions. Connecting these continued models to the compact integral throughout the physical wall region remains open. The independent Macdonald route now has a bound for arbitrarily many signed currents and an exact all-mode stationary Ward identity, but still lacks the physical Gaussian contraction estimate needed for an interior counterexample. No positive local coefficient lower bound at a fixed interior point has been established. The derivations are recorded in full and await separate independent review.
+The universal equality in [Physics Atlas #81](../input/81-n4-sym-index-dressed-entropy.md) has neither been proved nor refuted. The strongest coefficient result remains an upper bound matching the gravitational entropy to leading order along every fixed interior large-charge ray. The actual compact central sector, heavy chambers, and mixed light/heavy chambers with strict endpoint margins now have estimates retaining their full finite-\(\tau\) correction and every completion boundary. An exact global decomposition keeps all \(N\) center copies and reduces the remaining canonical problem to a specified signed remainder whose wall distances occupy every one of finitely many separated cutoff bands. This remainder is not yet bounded. The independent Macdonald route now expresses the full Gaussian Ward correction as an exact modified-Macdonald operator trace and proves cancellation of all parameter-resonance denominators. Its required uniform coefficient bound, and extension to a positive second Macdonald parameter, remain open. No positive local coefficient lower bound at a fixed interior point has been established. The derivations are recorded in full and await separate independent review.
 
 ## Strongest benchmark
 
@@ -216,7 +216,50 @@ The admissible alphabet radius is independent of the number of currents and of \
 =\prod_{m\ge1}\left(1+b_m\frac{1-\xi}{1-\xi q^m}\right)^{-1}.
 \]
 
-This closes the earlier stationary finite-order pattern. It is an endpoint identity after summing the thermal coefficients; it does not bound their separate absolute values on an independent \(u\) disk. Nor has the physical modewise Gaussian been realized by alphabets with the required uniform product norm. These remaining passages, and extension to a positive second Macdonald parameter, are explicit in [ward-transfer.md](../work/ward-transfer.md).
+This closes the earlier stationary finite-order pattern. It is an endpoint identity after summing the thermal coefficients; it does not bound their separate absolute values on an independent \(u\) disk. The bounded-alphabet estimate also cannot perform the Gaussian contraction directly: the required moments grow factorially, excluding a finite-variation representation supported in a bounded alphabet-product ball. The current theorem and its scope are in [ward-transfer.md](../work/ward-transfer.md).
+
+The full Gaussian correction now has a separate exact representation, proved in the original \(|q|,|u|<1\) constant-term chamber:
+
+\[
+\boxed{
+\overline{\mathcal C}(\xi;\mathbf b;q,u)
+=\operatorname{Tr}_{\Lambda}\!\left(
+\Psi_{-\mathbf b}\,\boldsymbol\Delta_\xi
+\boldsymbol\Delta_{qu\xi}^{-1}\right).
+}
+\]
+
+Here \(\Psi_{-\mathbf b}p_m=-b_mp_m\), and the ratio \(\mathsf R_\xi=\boldsymbol\Delta_\xi\boldsymbol\Delta_{qu\xi}^{-1}\) has modified-Macdonald eigenvalue
+
+\[
+R_\lambda(\xi;q,u)
+=\prod_{(i,j)\in\lambda}
+\frac{1-\xi q^{j-1}u^{i-1}}{1-\xi q^ju^i}.
+\]
+
+The proof combines the exact Gaussian oscillator trace with the third Feigin–Odesskii shuffle operator; it does not infer an insertion identity from a scalar fixed-point partition function. In every degree \(d\), all transition-matrix resonance factors \(q^a-u^b\) cancel. Multiplication by
+
+\[
+\mathcal D_d(\xi;q,u)
+=\prod_{\substack{a,b\ge1\\ab\le d}}(1-\xi q^au^b)
+\]
+
+makes the operator matrix polynomial in \(q,u,\xi\). For fixed \(Q,U<1\), the inverse denominator has a joint coefficient norm bounded independently of \(d\). The remaining issue is exponential growth in degree of the power-sum diagonal numerator, with an exponential base independent of \(Q,U\uparrow1\). The separate eigenvalue bound does not prove this, because the two operators in the trace are diagonal in different bases. The complete identity, regularity proof, and failed fixed-point shortcut are in [ward-gaussian.md](../work/ward-gaussian.md).
+
+There are also explicit norm results on restricted sectors. A polynomial two-space partial trace gives the entire first grand-rank coefficient, whose activity norm is uniform on the closed \(q,u\) bidisc. At \(u=0\), every single power-sum cycle obeys
+
+\[
+[p_m]\mathsf R_\xi p_m
+=1-\frac1m\sum_{k=1}^{m}\xi^k(q;q)_{k-1}
+\begin{bmatrix}m\\k\end{bmatrix}_q,
+\qquad
+\|[p_m]\mathsf R_\xi p_m\|_{\rho,1}
+\le1+\frac{(1+2\rho)^m-1}{2m}.
+\]
+
+These results preserve the cancellations at all cycle lengths, but do not bound arbitrary repeated cycles at two independent closing parameters. They are derived in [ward-partial-trace.md](../work/ward-partial-trace.md). This entire shuffle analysis remains at zero second Macdonald parameter; neither its exact identity nor its restricted norm bounds establish the physical interior zero-pressure statement.
+
+For an arbitrary cycle type of degree \(d\), the first grand-rank coefficient has the stronger bound \(2d\exp(4\pi\sqrt{d/6})\). Its exact diagonal is a product of Laguerre polynomials. At fixed complex parameters strictly inside the bidisc, repeated first-mode cycles also exhibit \(d^{-1/4}e^{c\sqrt d}\) growth. Thus degree-linear bounds for the logarithmic generator in norms controlling power-sum diagonals are false, although the desired exponential bound for the complete ratio remains possible. This separates an actual obstruction from a merely loose estimate; see [ward-diagonal-bound.md](../work/ward-diagonal-bound.md).
 
 There is now a quantitative target for such a bound. For fixed \(a,b>0\) and \(k>-1\),
 
@@ -385,6 +428,25 @@ U_{\mathcal C}(Tu)
 
 This is a matching leading upper bound for the exact coefficient envelope in an additional large-charge limit, taken after the prescribed large-rank local rate. It gives no lower bound and no equality at fixed \(\alpha\). A counterexample certificate from this route would require controlled finite-potential corrections; none has been obtained. The derivations are in [cardy-bound.md](../work/cardy-bound.md) and [cardy-phase.md](../work/cardy-phase.md).
 
+## Local phase and coefficient window
+
+Even a full complex-neighborhood asymptotic with a positive definite logarithmic Hessian does not by itself imply a coefficient-window lower bound. An explicit signed-integer countermodel is
+
+\[
+P(w)=5w^2-5w^3+2w^4,\qquad
+f_N(z)=1+\left[\prod_{j=1}^4P(2z_j)\right]^{N^2}.
+\]
+
+Near \(z_*=(1/2)^4\), it has the uniform asymptotic \(f_N=e^{N^2F}(1+O(e^{-cN^2}))\), where \(F=\sum_j\log P(2z_j)\). Its logarithmic gradient is \((3/2)^4\), its Hessian is \((5/4)I\), and its local formal entropy is \(10\log2\). Yet every nonvacuum exponent has all four components at least \(2N^2\), so every sufficiently small target window is empty. The complementary phase integral cancels the nonzero local Gaussian contribution. The vacuum, physical support cone, integer coefficients, and coarse exponential global bounds all hold. This countermodel concerns an inference principle, not the exact superconformal index. A separate polynomial construction reproduces any prescribed local holomorphic phase at a nonreal point of the unit polydisc while retaining these structural properties and an empty window.
+
+There is a sharper sufficient condition than convergence of the full canonical pressure. Let \(G(t)\) be a differentiable upper bound for the rank-normalized logarithm of the entire fugacity-torus maximum at radii \(e^{-\beta+t}\), and suppose one actual phase has lower rate \(G(0)=L\). Then eight coordinate Chernoff estimates concentrate the absolute coefficient norm near \(\alpha=\nabla G(0)\) and prove
+
+\[
+s_-(\alpha)=s_+(\alpha)=L+\beta\cdot\alpha.
+\]
+
+If a local holomorphic phase is known, touching forces its real logarithmic gradient to equal this \(\alpha\). A fixed window needs only eight strict tilted-radius comparisons, with no pressure limit away from the original radius. Independent tilts in all four charge directions are essential: the equal-angular slice sees only \(2a_i+a_4\) and leaves one direction unresolved. The proofs, explicit phase cancellation, and Gaussian localization obstruction are in [local-wkb-window.md](../work/local-wkb-window.md) and [local-wkb-construction.md](../work/local-wkb-construction.md).
+
 ## Local Chern–Simons branch
 
 For equal angular fugacities, the exact modular decomposition gives a Chern–Simons integral with a periodic correction and a correction linear in the eigenvalues. At rank equal to the absolute level, the normalized Chern–Simons functional on a symmetric periodic insertion equals evaluation at the principal root set. A small periodic change of coordinates removes the linear correction exactly. On a bent vertical contour the resulting integral is ordinarily convergent, so this gives an analytic identity rather than only a termwise Gaussian expansion.
@@ -546,7 +608,67 @@ Independent mass derivatives then regularize each light divisor through a triang
 \frac13-\rho\le|t_e|\le\frac12-\rho.
 \]
 
-This includes the full finite-\(\tau\) insertion, mixed orientations, exact external interactions, and label and measure normalization. It bounds the specified analytically continued completed model. The actual compact-to-completed identification and its exterior chain remain separate requirements; see [wall-mass-system.md](../work/wall-mass-system.md). There is still no complete-index canonical lower bound, and an eventual equal-angular result would still leave independent four-charge extraction.
+This includes the full finite-\(\tau\) insertion, mixed orientations, exact external interactions, and label and measure normalization. It bounds the specified analytically continued completed model; see [wall-mass-system.md](../work/wall-mass-system.md). The subsequent compact results below establish the required exterior estimates on specified local chambers, without identifying a compact integral with that completion by assumption.
+
+## Compact chamber and global remainder
+
+The actual one-wall compact estimate now reaches the physical negative-real mass path
+
+\[
+\mu(a)=-a+i(2/3+a/\sqrt3),\qquad
+0\le a\le(1-\eta)A_{\rm cut},
+\]
+
+for every fixed \(\eta>0\). Translating the magnetic contour retains the exact factor \(\exp[\pi(N-3/2)(a-a^2/\sqrt3)]\). Each further released coordinate has the competing quadratic cost proportional to \(a^2-A_{\rm cut}^2\), leaving strict endpoint decay in this range. The full finite-\(\tau\) transport introduces no additional quadratic mass cost. See [wall-overlap.md](../work/wall-overlap.md).
+
+When the whole enlarged core lies in a heavy chamber, the exact level is \(K=N-3h_{\rm far}\). A completed rank exceeding \(K\) vanishes even with the full semilinear insertion: a periodic near-identity change of variables reduces it to the finite quadrature. In a mixed chiral model the analogous zero holds above the degree \(M=K+(p+q)/2\) of its shift polynomial. A polynomial annihilator first proves the periodic zero; a homogeneous mass-Ward induction proves every semilinear Taylor coefficient vanishes, and the strict contour majorant passes to the complete exponential. These results, including their contour assumptions, are in [overfilled-core.md](../work/overfilled-core.md) and [chiral-overfilled.md](../work/chiral-overfilled.md). They do not set a compact integral to zero.
+
+Expanding the compact product before trace projection now bounds every heavy-cell boundary. The same construction works on asymmetric core intervals with a fixed minimum width and bounded endpoint ratio. In the mixed case a common magnetic bridge, independent mass transport, the overfilled zero, finite high-frequency rectangles, and a dense exterior estimate complete the actual compact bound. If \(h\) is the total external count, \(\gamma\) bounds the light-wall displacement, and \(\delta_{\max}\) is the maximum physical core halfwidth, its sufficient form is
+
+\[
+|\mathcal L_n\mathcal J_{\rm compact}|
+\le\exp\left[
+\frac{CNh\gamma^2+Ch^2\delta_{\max}^2}{\beta^2}
++\frac{CN(h+1)}{\beta}+CNh\epsilon_{\rm eff}
+\right].
+\]
+
+The light-extraction scalar \(\mathcal L_n\) is already included. The estimate requires every light displacement to stay below a fixed fraction of the smaller endpoint and every heavy factor to retain its spare branch and Fourier margin. It allows either sign of the initial rank excess. The heavy and mixed proofs are in [far-wall-compact.md](../work/far-wall-compact.md) and [wall-mixed-boundary.md](../work/wall-mixed-boundary.md).
+
+The physical scalar has a uniform gap before this compact bound is applied. With \(d_e\) denoting external displacement from the conditional core mean, \(|d_e|\le5/9\), and \(h\le N/10\), the heavy polynomial satisfies
+
+\[
+N\sum_ed_e^2-\left(\sum_ed_e\right)^2
+-3(N-h)\sum_e(|d_e|-1/3)_+^2
+\ge\frac25N\sum_ed_e^2.
+\]
+
+The mixed light extraction and dual contact cancel every mass coefficient proportional to the large rank. Exact external–external pairs cost only \(O(h^2/\beta^2)\). If all external particles obey \(|d_e|\ge d_0>0\), choose \(\gamma\ll d_0\), then a sufficiently small external fraction, then sufficiently small fixed \(\beta\). The actual conditional density, after its exact Weyl and trace conversion, obeys
+
+\[
+\boxed{
+|\rho_h(t)|\le\frac{|\tau|^{-h}}{h!}
+e^{-cNh d_0^2/\beta^2}.
+}
+\]
+
+The action and normalization are derived in [chamber-action.md](../work/chamber-action.md) and [mixed-action.md](../work/mixed-action.md). This is a local upper bound on the actual signed compact integral, including all its completion boundaries.
+
+An exact finite-grid decomposition now supplies the needed full conditional cubes. Conditioning each proposed majority arc on its mean makes all occupancy and mean flags depend only on the external variables after resolving the SU trace. The common core has a fixed interior margin, and every declared external particle is separated from its conditional mean. The normalized coefficient mass is \(C^h/h!\), apart from polynomial trace factors. The zero-external sector retains exactly \(N\) center-related copies, all with the same phase. Switching to a narrower core explicitly counts its annular particles; a dense annular remainder has a macroscopic variance gap. See [clump-cover.md](../work/clump-cover.md) and [clump-decomposition.md](../work/clump-decomposition.md).
+
+The remaining coverage issue is now precise. Choose any fixed finite number \(L\) of sufficiently separated core widths. A term admits the local estimates whenever one corresponding wall-distance band is empty. Exact external-only selection and recentering preserve this condition, and newly released annular particles create no new near-wall band. In particular, every term with fewer than \(L\) relevant original wall particles is covered. Summing all covered terms yields
+
+\[
+\boxed{
+I_{SU(N)}
+=N I_{N,\mathrm{an}}^{(1)}[1+O(e^{-c'N})]
++R_{\mathrm{blocked}}.
+}
+\]
+
+Here \(R_{\mathrm{blocked}}\) is the retained signed collection of chart terms whose external wall distances occupy all \(L\) disjoint bands. The constants and temperature range may depend on fixed \(L\). A sharp scale-selection obstruction shows that geometry alone cannot ensure an empty band for arbitrary growing wall count, even if the cutoff is chosen continuously in a fixed range. No estimate for this remaining signed collection has been proved. The exact reduction and obstruction are in [clump-scale.md](../work/clump-scale.md). Thus neither a complete-index canonical lower bound nor the independent four-charge local lower bound follows yet.
+
+A different conditional interface avoids empty-band selection. The original external action assigns a fixed \(N/\beta^2\) suppression to each wall label, while ordinary escaped labels have the smaller width-dependent suppression. Thus a compact analytic cost proportional to the number of original light flavors, rather than every released hole, would be absorbable on one fixed wide chart. Exact contour-chain recursion permits the auxiliary clip to be chosen after the current external coordinates and FI parameter are fixed; its total history coefficient grows only exponentially in the release count. The weighted scalar inequality and recursion are proved in [clipped-global.md](../work/clipped-global.md). The full inserted clipped-core norm, dense auxiliary remainder, and frequency estimates required by that interface remain assumptions. The current common-factor calculation in [clipped-complement.md](../work/clipped-complement.md) does not by itself establish them.
 
 ## Bethe pressure obstruction
 
@@ -582,14 +704,14 @@ No proof or counterexample of the specified window statement was located. That s
 
 The highest-value missing result is a lower estimate preserving the signed coefficient at a fixed interior point. The benchmark has two exact nonreal-root descriptions that retain macroscopic information: the complete Hall–Littlewood root jets and the five-channel Fredholm defect. The latter isolates Gaussian fields of size \(N\) as the possible exponential mechanism. The explicit Haar-energy gap shows quantitatively why their phase matters. The full-mode boundary connection formula and one-mode Toda system are now available; the next useful estimate must be uniform in growing rank and preserve the Gaussian phase. The formal positive-polynomial cumulant representation cannot provide that estimate through a common positivity cone. The full mode tail and independent charge localization remain additional requirements.
 
-The canonical upper model is sharp at leading large charge. Finite-potential control could still yield a counterexample certificate, but the exact agreement of the standard-root action with the geometric canonical branch rules out obtaining one merely from an omitted root prefactor. For a positive lower estimate, the modular correction, its actual compact central region, and the macroscopic diffuse complement are controlled. The new fixed-Fourier-parameter method also bounds the actual compact wall core on a one-sided common-mass domain. The completed one-outlier continuation and mixed multiwall bound now retain the full finite-\(\tau\) insertion. The missing connection is the compact contribution across the remaining physical wall configurations, together with a global decomposition joining these regions. A direct absolute magnetic extension loses \(Nr a_{\rm phys}^2\) and fails when the physical mass scale exceeds the compact cutoff. One possible alternative is a chamber-specific compact comparison away from the light wall: treating that factor as heavy gives level \(N-3\), with the first two completed periodic sectors overfilled. This does not yet prove the required estimate for their semilinear insertion or exterior minors. The direct compact Ward hierarchy supplies another exact formulation but still lacks its initial functional bound. Four-variable localization would follow only afterward. The Bethe pressure example shows why root existence and generic phase arguments are insufficient.
+The canonical upper model is sharp at leading large charge. Finite-potential control could still yield a counterexample certificate, but the exact agreement of the standard-root action with the geometric canonical branch rules out obtaining one merely from an omitted root prefactor. For a positive lower estimate, the actual central sector, heavy-cell compact comparison, mixed light/heavy compact comparison with strict margins, and exact global mean-conditioned decomposition are now available. The remaining canonical task is to bound the signed collection whose wall distances occupy every fixed cutoff band. A direct absolute magnetic extension can charge every released hole by the largest mass displacement and loses the required endpoint decay. The next useful mechanism must instead charge the dangerous displacement to the original wall flavors, or control the corresponding clipped-contour residue functional without that repeated cost. Geometry alone cannot guarantee an empty band for growing wall count. After a complete-index phase lower estimate, four-charge localization still needs additional information: a matching whole-torus upper bound under independent radius tilts would suffice, whereas local complex analyticity and a nondegenerate Hessian do not. The Bethe pressure example and the new exact polynomial countermodels identify distinct failures of an inference from one local phase.
 
 For a different possible failure mechanism, solve the scalar complex-gap equation with its outer matching constant and matter-pole endpoint behavior. Increasing the ordinary Fourier cutoff does not provide a controlled continuation of the observed branch. Even a full solution would still need contour participation and independent four-charge stationarity before it could challenge the proposed local rate.
 
-The Macdonald convergence theorem closes the previous repeated-cycle estimate. Thermal resummation removes the singular explicit activities, and a commuting semigroup represents the entire correction. The first and second orders have polynomial rank cost at a transverse radius independent of the closing tangential gaps. The new finite auxiliary transfer and current norm control arbitrarily many signed currents, with repeated column returns, at a uniform alphabet-product radius. The exact all-mode stationary product provides a second useful target. What remains is to transfer these results to the physical modewise Gaussian and to the separate absolute thermal coefficients, then extend to a positive second Macdonald parameter. Neither bounded coherent alphabets nor a value at the stationary endpoint establishes those steps. Beyond existence of a fixed radius, the corner criterion gives its required size for an actual counterexample: the resulting angular radii would have to satisfy \(\beta_p\beta_q<\pi^2\). No qualifying zero-pressure bound or linear facet upper bound has yet been established.
+The Macdonald route now has an exact full Gaussian operator trace, rather than an unperformed contraction of bounded currents. All internal parameter-resonance poles cancel, so a uniform exponential bound for its power-sum diagonal is a concrete remaining target. The first grand-rank coefficient and all single cycles on a one-parameter boundary satisfy useful uniform bounds, while the naive fixed-point insertion and bounded-alphabet Gaussian representation have explicit obstructions. The required estimate must preserve cancellations between the two operator bases and control independent absolute parameter coefficients; an eigenvalue bound is insufficient. Extension to a positive second Macdonald parameter remains separate. Beyond existence of a fixed radius, the corner criterion gives its required size for an actual counterexample: the resulting angular radii would have to satisfy \(\beta_p\beta_q<\pi^2\). No qualifying zero-pressure bound or linear facet upper bound has yet been established.
 
 ## Completion assessment
 
-The root entry has been read in full and the research question fixed according to its authoritative input. The geometric side has exact local benchmarks, sharp grading and facet bounds, and small- and large-charge asymptotics. The coefficient side has a matching leading upper bound along every interior large-charge ray, a rank-independent convergence region near each facet, and exact nonreal-root descriptions retaining macroscopic rank. The latest batch proves an actual compact upper bound with the full finite-\(\tau\) insertion on a one-sided wall domain, a completed mixed-multiwall suppression theorem, a uniform many-current bound, and an all-mode stationary Ward identity. The compact connection over the remaining physical wall region, complete-contour lower bound, and physical all-order zero-pressure estimate remain unresolved.
+The root entry has been read in full and the research question fixed according to its authoritative input. The geometric side has exact local benchmarks, sharp grading and facet bounds, and small- and large-charge asymptotics. The coefficient side has a matching leading upper bound along every interior large-charge ray, a rank-independent convergence region near each facet, and exact nonreal-root descriptions retaining macroscopic rank. The latest batch proves actual asymmetric compact bounds in heavy and mixed chambers, exact inserted overfilled zeros, and a global decomposition retaining all center and annular terms. It localizes the remaining canonical uncertainty to the signed collection occupying every selected wall-scale band. Independently, the full Gaussian Ward correction has an exact operator trace with all resonance denominators removed. The remaining signed-contour estimate, uniform physical zero-pressure bound, and interior coefficient lower bound are still unresolved.
 
 The essential completion requirement remains missing: upper and lower large-rank bounds for the exact signed coefficients throughout the interior, with the specified order of limits, or a controlled failure at one fixed interior point. No conclusion about the truth of the boxed proposition is claimed. The goal remains active.

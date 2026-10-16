@@ -6,6 +6,8 @@ The useful progress is that a fixed core center and the rank-one quadratic term 
 
 The later [clump-contour.md](clump-contour.md) completes the central trace-free compact chart using its exact relative geometry. It proves a relative error exponentially small in rank for that chart, without controlling the complete torus complement. The separate [wall-residue.md](wall-residue.md) derives fusion, packet-capacity, and local ladder-resummation identities for the chiral-wall terms.
 
+The subsequent [overfilled-core.md](overfilled-core.md) extends the zero above the pure Chern–Simons level to the full semilinear insertion. [far-wall-compact.md](far-wall-compact.md) then completes the actual heavy-cell compact estimate, including asymmetric endpoints, sparse and dense exterior terms, and finite high-FI rectangles. The exact mean-conditioned global geometry is in [clump-decomposition.md](clump-decomposition.md); [clump-scale.md](clump-scale.md) retains the specific mixed-wall collection still outside the strict local margins. These later results resolve parts of the original scope statement below, without claiming a complete-index lower bound.
+
 ## Convention
 
 Use the equal-angular slice

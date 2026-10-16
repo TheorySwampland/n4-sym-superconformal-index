@@ -4,6 +4,8 @@ Date: 2026-10-16. This note constructs a contour completion of the **central com
 
 The compact contribution agrees with that analytic sector with an error exponentially small in rank, at a fixed sufficiently small chemical potential. This is an actual compact piece of the original gauge contour. It is **not** a lower bound for the whole index: cancellation with the rest of the original torus remains uncontrolled. This new argument has not undergone an independent review.
 
+The later [clump-decomposition.md](clump-decomposition.md) applies the compact comparison uniformly to the asymmetric central cubes of an exact mean-conditioned cover and restores all \(N\) center copies with the same phase. The selected-scale reduction in [clump-scale.md](clump-scale.md) bounds the covered sparse terms and explicitly retains the remaining signed multiwall collection. Thus the local theorem here is now part of a global identity, but that remaining collection still prevents a complete-index lower estimate.
+
 ## Statement and order of choice
 
 Fix

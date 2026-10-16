@@ -2,6 +2,8 @@
 
 Date: 2026-10-17. This note proves an upper bound for the actual compact wall core with its exact finite-\(\tau\) insertion. The large-FI part is bounded by finite rectangles with every endpoint curtain retained. The small-FI part has an exact product-contour expansion: its sparse terms use the fixed-FI transport bound of [wall-affine.md](wall-affine.md), and its dense terms retain a direct Gaussian loss. The final estimate keeps the explicit hyperbolic contact normalization.
 
+The physical mass extension below a strict endpoint fraction is proved in [wall-overlap.md](wall-overlap.md). The later [wall-mixed-boundary.md](wall-mixed-boundary.md) supplies the complete compact argument for mixed light/heavy sources, asymmetric endpoints, and either sign of the initial rank excess; [mixed-action.md](mixed-action.md) restores its physical scalar and density normalization. These extensions retain their stated endpoint and Fourier margins.
+
 The relevant completed minor is [wall-minor.md](wall-minor.md), and the semilinear remainder is described in [wall-transport.md](wall-transport.md). The pure compact theorem in [wall-contour.md](wall-contour.md) does not by itself control arbitrary analytic periodic tests; the fixed-FI argument supplies the separate finite-\(\tau\) estimate needed here. No nonvanishing, relative approximation, or compact lower bound is asserted. The trace-face measure at the end of the geometric argument is an independent byproduct.
 
 ## Compact Fourier representation
