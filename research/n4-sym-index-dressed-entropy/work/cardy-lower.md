@@ -2,6 +2,8 @@
 
 Date: 2026-10-16. This note derives an exact, rank-uniform evaluation of a particular analytic Chern–Simons sector of the elliptic index. It does **not** prove that this sector dominates, or even reconstructs a specified piece of, the original compact gauge contour. Consequently no actual-index canonical lower bound is claimed.
 
+Subsequent development: [clump-contour.md](clump-contour.md) identifies this analytic sector with an actual compact central-clump region, up to an exponentially small relative error at fixed sufficiently small chemical potential. That later argument is separate from the evaluation here. Cancellation with the remainder of the original torus is still uncontrolled.
+
 The new ingredient is a periodic change of integration variables. At supersymmetric level of magnitude equal to the rank, the normalized Chern–Simons functional is evaluation at the principal root configuration on symmetric Laurent functions. The change of variables extends this evaluation to the linear-eigenvalue terms in the modular elliptic-gamma remainder. The resulting finite-rank determinant has a nonzero limit with exponentially small relative rank error. A separate finite Gauss quadrature gives a contraction estimate when the rank is smaller than the level; it is a possible tool for controlling escaped eigenvalues without taking the modulus of the whole original integrand.
 
 ## Convention

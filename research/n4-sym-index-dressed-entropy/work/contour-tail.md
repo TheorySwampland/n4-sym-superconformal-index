@@ -4,6 +4,8 @@ Date: 2026-10-16. This note investigates the step between the analytic sector in
 
 The useful progress is that a fixed core center and the rank-one quadratic term left by fixing one eigenvalue can both be treated without taking absolute values of all \(O(N^2)\) Gaussian pair interactions. The remaining difficulty is geometric and meromorphic: a partition into a large clump must retain relative separation when completing its boundary, and a chiral wall requires residue terms.
 
+The later [clump-contour.md](clump-contour.md) completes the central trace-free compact chart using its exact relative geometry. It proves a relative error exponentially small in rank for that chart, without controlling the complete torus complement. The separate [wall-residue.md](wall-residue.md) derives fusion, packet-capacity, and local ladder-resummation identities for the chiral-wall terms.
+
 ## Convention
 
 Use the equal-angular slice
