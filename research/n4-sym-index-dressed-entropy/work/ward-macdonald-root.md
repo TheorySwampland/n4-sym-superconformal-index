@@ -258,18 +258,18 @@ Thus the modulus of the corresponding normalized matrix entry, defined by \(|T_{
 
 This estimate includes all roots of unity by continuity. Finite column locality fails, but this family has summable geometric tails even after normalization.
 
-## Remaining extension
+## All-mode extension
 
-For \(\mu\subset\lambda\), let \(d_j=\lambda'_j-\mu'_j\), and let \(g(\lambda/\mu)\) be the number of zero \(d_j\) strictly between the first and last positive \(d_j\). A proposed replacement for Hall–Littlewood connected support is
+For \(\mu\subset\lambda\), let \(d_j=\lambda'_j-\mu'_j\), and let \(g(\lambda/\mu)\) be the number of zero \(d_j\) strictly between the first and last positive \(d_j\). The companion [connected-heap proof](ward-macdonald-gap.md) now establishes the replacement for Hall–Littlewood connected support:
 
 \[
 \operatorname{ord}_{q=0}M^{(m)}_{\lambda\mu}
 \ge g(\lambda/\mu).
 \]
 
-This statement is not proved in this note. Exact rational calculations using the elementary Pieri rule and the Newton identities for \(p_2,p_3\) found no counterexample among the 59 nonzero gapped transitions with \(m=2,3\) and \(|\mu|\le5\). The explicit family above attains equality.
+The proof includes inactive helper rows and intermediate points outside the partition chamber. It also shows that a nonzero coefficient of \(q^a\) has added-column hull width at most \(m+a\). The explicit family above attains equality in the valuation bound.
 
-The connected row expansion in [the Macdonald cycle estimate](macdonald-cycle.md) suggests a proof: its pair correction contains the factor
+The proof uses the connected row expansion in [the Macdonald cycle estimate](macdonald-cycle.md), whose pair correction contains the factor
 
 \[
 F(\delta,d)-1
@@ -277,6 +277,6 @@ F(\delta,d)-1
 {(1-q^\delta t^d)(1-q^{\delta-1}t^d)}.
 \]
 
-A connected contribution spanning an empty column interval should pay the corresponding \(q\)-valuation. Establishing that statement through all intermediate shifts, and pairing the remaining pure-\(t\) denominators before taking absolute values, are separate required steps.
+A connected contribution must cross every empty-column cut, and the sum of its interaction valuations pays for all such columns. Pairing and estimating the remaining factors before taking absolute values is a separate analytic task.
 
-Even a completed valuation estimate would not by itself prove \(\|T_m\|\le C(Q)^m\sqrt{n+m}\). The remaining analytic tasks are a uniform normalized skew bound, summable estimates for the separated support components, and a rational replacement for the local polynomial derivative estimate. The nonzero-arm denominators \(1-q^a t^b\) stay nonzero on the unit circle, but their poles can approach it as \(b\) grows, so their derivative cost must be controlled using local occupations. The root selection theorem removes one possible obstruction; it does not supply these norm estimates.
+The valuation estimate alone does not prove \(\|T_m\|\le C(Q)^m\sqrt{n+m}\). The companion [normalized skew estimate](ward-macdonald-skew.md) supplies the missing coefficient bound, and [ward-macdonald-allmode.md](ward-macdonald-allmode.md) completes the operator estimate by expanding in \(q\) before root division. Each Taylor coefficient has polynomial degree controlled by local occupations. This handles the nonzero-arm denominators whose poles can approach the unit circle as their leg exponents grow. The resulting all-cycle joint coefficient bound holds at every fixed strict pair of parameter radii; its exponential base is not uniform as both radii approach one.
