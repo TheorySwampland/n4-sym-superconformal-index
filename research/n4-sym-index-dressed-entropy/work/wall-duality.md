@@ -2,7 +2,9 @@
 
 Date: 2026-10-17. The light determinant at the first chiral wall is exactly a round-sphere hyperbolic gamma function times an explicit modular remainder. Its quadratic factor changes the conditional core level from \(N\) to \(N-3/2\). The resulting three-flavor hyperbolic model has a rank-one chiral dual for \(n=N-1\ge3\). The trace constraint can also be retained, and a separate contour-shift identity gives a finite quadrature with one unoccupied root.
 
-These statements concern a specified completed hyperbolic integral. They do not identify the full elliptic wall contribution with that integral, control its finite-\(\tau\) defect uniformly in rank, or establish an actual-index lower bound. The unresolved compact-contour problem in [clump-contour.md](clump-contour.md) and the pole ladder in [wall-residue.md](wall-residue.md) remain separate.
+These statements concern a specified completed hyperbolic integral. They alone do not identify the full elliptic wall contribution with that integral, control its finite-\(\tau\) defect uniformly in rank, or establish an actual-index lower bound.
+
+Subsequent results prove the complete Laurent insertion map and a bounded magnetic functional in [wall-insertion.md](wall-insertion.md), all-mode periodic control in [wall-symbol.md](wall-symbol.md), and a full semilinear upper bound on the specified completed contour in [wall-transport.md](wall-transport.md). The pure hyperbolic compact comparison is proved in [wall-contour.md](wall-contour.md), using [wall-minor.md](wall-minor.md). The compact elliptic boundary estimate remains open. The scope statements below describe what the present initial reduction proves on its own.
 
 ## Wall coordinate
 
