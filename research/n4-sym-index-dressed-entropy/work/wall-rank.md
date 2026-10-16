@@ -4,6 +4,8 @@ Date: 2026-10-17. A completed core with \(h\) light wall outliers has a rank-\(h
 
 This is a theorem about the specified hyperbolic completion. It does not transfer the finite-\(\tau\) heavy insertion, identify an original compact elliptic cycle with this completion, or bound the external elliptic interaction between different wall outliers. Those distinctions remain necessary when using this result in the original index.
 
+The later [wall-multiple-action.md](wall-multiple-action.md) combines this structure with the external scalar and exact external interactions. [wall-mass-system.md](wall-mass-system.md) then includes the full heavy insertion and proves uniform suppression of the completed model on an interior physical wall domain. The actual compact connection remains open; the scope statements below concern the initial estimate proved here.
+
 ## Physical coordinate
 
 Use the ray and equal flavor of [wall-duality.md](wall-duality.md),
@@ -322,4 +324,4 @@ There are \(pq\le9h^2/4\) mesons, each uniformly bounded on (18). Their product 
 
 This estimate is uniform in the chirality split, including the all-positive and all-negative limits, and does not require a lower bound on the completed electric integral. In particular, its signed integral can vanish without invalidating the estimate.
 
-The next required step is an insertion-preserving version for the exact heavy modular defect on an admissible contour. The polynomial insertion problem is being developed in [wall-insertion.md](wall-insertion.md). Even such an insertion theorem would still have to be combined with the external action and an actual compact-cycle identification before (28) could control a contribution to the original superconformal index.
+The insertion and external-action steps are now developed in [wall-multiple-action.md](wall-multiple-action.md) and [wall-mass-system.md](wall-mass-system.md). An actual compact-cycle identification is still required before these completed estimates control the corresponding contribution to the original superconformal index.

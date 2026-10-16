@@ -2,6 +2,8 @@
 
 This note develops a finite-particle representation of the dual $s=0$ Macdonald kernel. It gives exact creation and annihilation currents, a local Markov generator with an $\exp(O(N))$ coefficient bound, and an all-order bound for one thermally contracted pair of currents. The latter estimate follows an exact occupation sum; it does not take absolute values of individual forward and return histories. These results do not yet identify or bound the full modewise Gaussian contraction in [ward-kernel.md](ward-kernel.md). In particular, they do not establish a fixed transverse radius for the physical index at positive $s$.
 
+The subsequent [ward-transfer.md](ward-transfer.md) gives the signed multi-current transfer, a uniform many-current bound, and the all-mode stationary identity suggested by the finite-order formulas below. It retains repeated returns. The full Gaussian contraction on independent parameter disks and the positive-$s$ extension remain open.
+
 ## Particle convention
 
 Use dual Macdonald parameters $(q,s)$ and set $s=0$. Write

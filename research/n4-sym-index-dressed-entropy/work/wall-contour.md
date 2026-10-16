@@ -4,6 +4,8 @@ Date: 2026-10-17. This note constructs a bounded-strip completion of the actual 
 
 The construction also gives an absolutely convergent exact finite-\(\tau\) completion when the modular remainder contains a sufficiently small linear-times-periodic term. A separate determinant expansion, combined with the inserted minor duality of [wall-minor.md](wall-minor.md), proves a rank-uniform compact-core connection for the **pure hyperbolic wall model**. For the full finite-\(\tau\) insertion, a relative compact-core approximation remains unproved. The geometry explains why the original face recursion cannot simply be reused.
 
+A later argument in [wall-boundary.md](wall-boundary.md) proves an upper bound for the actual compact integral with the full insertion on the one-sided common-mass domain. It uses a finite FI split and product completion, rather than a sparse decomposition of the balanced graph below. The unproved relative approximation and the limitations of this graph remain distinct from that new upper bound. The direct compact Ward hierarchy proposed at the end is derived in [wall-boundary-transport.md](wall-boundary-transport.md), with its remaining functional-norm gap stated there.
+
 ## Wall domain
 
 Use the notation of [wall-duality.md](wall-duality.md). There is one external holonomy \(t=1/3+s\), a core of rank \(n=N-1\), its conditional center \(c=-t/n\), and
