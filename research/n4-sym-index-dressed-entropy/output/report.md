@@ -1,6 +1,6 @@
 # Research report
 
-Date: 2026-10-16. Status: **unresolved; exploration remains active**.
+Date: 2026-10-17. Status: **unresolved; exploration remains active**.
 
 The universal equality in [Physics Atlas #81](../input/81-n4-sym-index-dressed-entropy.md) has neither been proved nor refuted. The strongest coefficient result remains a rigorous upper bound matching the gravitational entropy to leading order along every fixed interior large-charge ray. A new contour construction connects the exactly evaluated Chern–Simons branch to an actual compact central-clump region of the original integral, with exponentially small relative error at fixed sufficiently small angular potential, uniformly in rank. An absolute estimate also suppresses the macroscopic diffuse region. Configurations with a large clump and a small exceptional set remain uncontrolled globally. Further results give exact wall and Fredholm connection formulas, an all-order paired Macdonald kernel, second-order bounds, and a sharp criterion that a sufficiently large zero-pressure region would turn into an interior counterexample. No positive local coefficient lower bound at a fixed interior point has been established. The new derivations are recorded in full but have not undergone a separate independent review.
 
@@ -453,6 +453,16 @@ C_k\beta^{-1}\sqrt N\,
 
 This proves suppression for the analytic completed packet. It does not identify every term in the actual compact-core deformation, control growing packets, or authorize the limit \(s\downarrow0\). The calculation also identifies an invalid common-center completion whose saddle crosses the chiral wall. See [wall-action.md](../work/wall-action.md). There is still no complete-index canonical lower bound, and an eventual equal-angular result would still leave independent four-charge extraction.
 
+The light wall itself now has a precise hyperbolic description. Its three determinants are exact hyperbolic Gamma factors times an explicit finite-\(\tau\) remainder; extracting their quadratic terms changes the bare Gaussian level to \(N-3/2\). A known chiral duality maps the completed rank-\(N-1\) hyperbolic model to rank one. The Fourier projection imposing the trace constraint can also be performed on justified tilted contours. In a specified compact mass domain, the resulting normalized trace-free hyperbolic core is eventually nonzero and has logarithmic modulus \(O(N)\).
+
+A separate pole-free contour shift gives an exact finite quadrature for Laurent insertions. Its polynomial is
+
+\[
+Q_L(z)=z^{N-3}\prod_{a=1}^3(z-a_a)-C_N^{-1}.
+\]
+
+The rank-\(N-1\) core occupies all but one of its \(N\) roots, and Newton identities control its low Fourier modes. This does not yet bound the complex weights. At equal masses, roots can merge on the real Fourier-projection line for infinitely many ranks, so individual simple-root weights cannot simply be assumed uniformly bounded. The precise duality, trace normalization, quadrature, and collision condition are in [wall-duality.md](../work/wall-duality.md). The remaining requirements are the original compact-contour connection and a uniform estimate with the full finite-\(\tau\) insertion; the uninserted hyperbolic model alone does not provide them.
+
 ## Bethe pressure obstruction
 
 A standard Bethe-root expression cannot supply a full-index lower bound solely because its real action is positive. There is an explicit open region illustrating the failure. At
@@ -487,7 +497,7 @@ No proof or counterexample of the specified window statement was located. That s
 
 The highest-value missing result is a lower estimate preserving the signed coefficient at a fixed interior point. The benchmark has two exact nonreal-root descriptions that retain macroscopic information: the complete Hall–Littlewood root jets and the five-channel Fredholm defect. The latter isolates Gaussian fields of size \(N\) as the possible exponential mechanism. The explicit Haar-energy gap shows quantitatively why their phase matters. The full-mode boundary connection formula and one-mode Toda system are now available; the next useful estimate must be uniform in growing rank and preserve the Gaussian phase. The formal positive-polynomial cumulant representation cannot provide that estimate through a common positivity cone. The full mode tail and independent charge localization remain additional requirements.
 
-The canonical upper model is sharp at leading large charge. Finite-potential control could still yield a counterexample certificate, but the exact agreement of the standard-root action with the geometric canonical branch rules out obtaining one merely from an omitted root prefactor. For a positive lower estimate, the modular correction and its actual compact central region are now controlled. The next requirement is the complete torus complement, using a decomposition that tracks the large clump and retains chiral-wall residues. The exact fusion and local Bethe resummation suggest treating a whole residue ladder together. Any suppression estimate must retain the external polynomial action; the Gaussian at the residue alone gives none. Four-variable localization would follow only afterward. The Bethe pressure example shows why root existence and generic phase arguments are insufficient.
+The canonical upper model is sharp at leading large charge. Finite-potential control could still yield a counterexample certificate, but the exact agreement of the standard-root action with the geometric canonical branch rules out obtaining one merely from an omitted root prefactor. For a positive lower estimate, the modular correction, its actual compact central region, and the macroscopic diffuse complement are now controlled. The remaining configurations have a large clump and exceptional particles. Fixed finite packets away from a wall have a controlled analytic ladder sum. At the light wall, the rank-one hyperbolic dual and the quadrature with one missing root supply a new route: derive a controlled insertion identity or grouped-root weight estimate, retain the Fourier projection, and connect it to the original compact contour. Growing packets still need separate control. Four-variable localization would follow only afterward. The Bethe pressure example shows why root existence and generic phase arguments are insufficient.
 
 For a different possible failure mechanism, solve the scalar complex-gap equation with its outer matching constant and matter-pole endpoint behavior. Increasing the ordinary Fourier cutoff does not provide a controlled continuation of the observed branch. Even a full solution would still need contour participation and independent four-charge stationarity before it could challenge the proposed local rate.
 
