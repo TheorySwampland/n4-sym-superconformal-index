@@ -811,6 +811,16 @@ The same finite-matrix mechanism now controls a nearly saturated pure core. At i
 
 The unequal-period diffuse region is already suppressed on the original torus. For sparse charts, the required remaining estimate has been reduced to an explicit inequality with a quadratic allowance \(CNf\Gamma^2/\beta^2\), where \(f\) counts the original light flavors and \(\Gamma=O(D)\). Counting all rank-deficit directions instead loses the necessary small chart-width factor. Likewise, inserting a crude field norm \(O(h/\beta^2)\) into a quadratic source bound gives \(h^2/\beta^4\), incompatible with the diffuse-region parameter hierarchy. The exact moment recurrence, action gap, and sufficient bound are recorded in [squashed-global.md](../work/squashed-global.md). These identify the outstanding global obligation without assuming an inserted duality formula.
 
+The required flavor count has now been proved for the uninserted completed hyperbolic core. Its generic-period duality has an exact contact polynomial that cancels every rank-enhanced quadratic mass term. In the continued magnetic integral, a rectangular pole grid has rank one per flavor. Factoring the full crossing mask by its two axis labels lets Cauchy–Binet retain that rank bound even when several residues come from the same flavor. A single Cartan product bounds all selected denominator lists, and Gaussian matching keeps the added-mask poles in their decaying sector. With \(A=1+a_{\max}\), the resulting logarithmic bound is
+
+\[
+CK\min(f,H)a_{\max}^2+CM(f+H)A+C(f+H)^2A^2,
+\]
+
+uniformly on a complex squashing disk of radius comparable to \(A^{-1}\). This has exactly the light-flavor quadratic allowance needed by the sparse assembly. The full derivation and the uninserted overfilled vanishing identity are in [squashed-wall.md](../work/squashed-wall.md). The bound concerns the specified completion; electric source transport and actual compact endpoint terms remain necessary.
+
+Finite source transport makes the remaining distinction precise. A homogeneous order-\(M\) moment recurrence gives an inserted determinant \(\det(U_g B V_k^T)\); at rank \(M-H\), it depends on a complementary compound of \(B^{-1}\). Scalar duality does not bound that compound. Separated sources do preserve each rectangular residue packet's rank, but their norm must be compared with its absolute factorized vectors. In addition, a completed Gaussian exponential source can have zero convergence radius even in rank one, while its actual compact counterpart is entire. The exact finite identities, sufficient exterior estimate, and obstruction are in [squashed-insertion.md](../work/squashed-insertion.md).
+
 ## Bethe pressure obstruction
 
 A standard Bethe-root expression cannot supply a full-index lower bound solely because its real action is positive. There is an explicit open region illustrating the failure. At
