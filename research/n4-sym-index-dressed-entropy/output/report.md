@@ -2,7 +2,7 @@
 
 Date: 2026-10-16. Status: **unresolved; exploration remains active**.
 
-The universal equality in [Physics Atlas #81](../input/81-n4-sym-index-dressed-entropy.md) has neither been proved nor refuted. The strongest new coefficient result is a rigorous upper bound that matches the gravitational entropy to leading order along every fixed interior large-charge ray. A separate Macdonald argument gives a rank-independent absolute convergence region near each support facet, with exponential convergence to the stable index. Neither result supplies a positive local lower bound at a fixed interior point. The new derivations are recorded in full but have not undergone a separate independent review.
+The universal equality in [Physics Atlas #81](../input/81-n4-sym-index-dressed-entropy.md) has neither been proved nor refuted. The strongest coefficient result remains a rigorous upper bound matching the gravitational entropy to leading order along every fixed interior large-charge ray. The latest investigation exactly evaluates the modular correction on a convergent local Chern–Simons analytic branch, uniformly in rank, but does not identify that branch with the complete original contour. At the dressed benchmark, an explicit positive comparison model also proves that taking the absolute value inside the integral loses a strictly positive exponential amount if the expected action is correct. No positive local coefficient lower bound at a fixed interior point has been established. The new derivations are recorded in full but have not undergone a separate independent review.
 
 ## Strongest benchmark
 
@@ -171,6 +171,26 @@ The remaining loss has an exact algebraic description. The finite-rank departure
 
 The trace is always coefficientwise formal; its absolute convergence is proved separately on a smaller region. These identities isolate the cancellation that the positive insertion bound discards, but do not bound it at \(N^2\) charge. See [macdonald-ward.md](../work/macdonald-ward.md).
 
+A second exact resummation expresses the correction through nested commutators with the finite-rank norm operator. Its scalar activities reduce to
+
+\[
+b_m=\frac{z^m[1-(tu/v)^m]}{1-z^m}.
+\]
+
+Both the thermal denominator and the singular Macdonald adjoint factor cancel before taking norms. The first commutator has a rank- and degree-independent bound \(A(T,V)mC(V,T)^m\), with \(C\) bounded as \(T\uparrow1\) at fixed \(V<1\). An extension of the diagonal norm ratio to all integer row compositions also controls every mixed coordinate difference with only one global prefactor.
+
+The complementary derivative estimate now holds for every mode. In the dual Macdonald basis, restricted to partitions of width at most \(N\),
+
+\[
+\max(\text{row norm},\text{column norm})
+\bigl(\partial_{p_m}\bigr)
+\leq \frac{N C(V)^m}{m^2}.
+\]
+
+Here the norm takes absolute coefficients at the other Macdonald radius equal to one, so it is stronger than a bound along a positive real approach. The proof marks the parameter derivative inside the connected Pieri expansion, then divides out \(1-q^m\) using regularity at every \(m\)th root of unity. Pairing this with the first commutator bounds every first-order closed-trace term by \(M(T,U,V)(N+m)C_*(V)^m\). Thus all first-order terms sum with an \(O(N)\) cost at a fixed positive transverse radius independent of \(T,U\uparrow1\).
+
+The unresolved step is at higher order: overlapping Pieri operators must retain their joint row marks in the full closed trace. Summing the diagonal differences and derivative factors separately still produces a divergent geometric series at fixed transverse radius. The present \(2\epsilon\log(1/\epsilon)+O(\epsilon)\) entropy upper bound has therefore not been improved to a linear bound. The exact resummation, all-mode derivative theorem, and remaining counting problem are in [ward-bound.md](../work/ward-bound.md).
+
 ## Scalar boundary crossover and phase obstruction
 
 The scalar rank expansion has an exact Gaussian–Fredholm form. Its analytic expectation domain is stated separately from its formal validity; sample trace class alone does not justify the infinite rank sum. A determinantal estimate improves uniform real-scalar boundary convergence from the earlier sufficient condition \(N^2(1-t)\to0\) to \(N(1-t)\to0\), even with complex transverse fugacities in any fixed compact analytic subchamber. See [gaussian-fredholm.md](../work/gaussian-fredholm.md).
@@ -215,7 +235,32 @@ Q_N(\zeta)=\mathbb E\,[s^N]
 \det\!\left(1+s(1+sD_\zeta)^{-1}E_\zeta\right).
 \]
 
-All five Fourier channels remain infinite-dimensional. Fixed Gaussian fields, and uniformly fields of amplitude \(o(N)\), have zero \(N^2\) rank growth; positive growth can only come from fields on the scale of \(N\) or larger. An explicit full-mode upper bound on the absolute Gaussian expectation is approximately \(4.388662009\), which remains far above the formal canonical action \(3\pi/(2\sqrt{15})\simeq1.21673360\). It is a bound on normalized rank coefficients, not on the requested local entropy. The exact determinant, integrability statement, and remaining phase problem are in [fermion-root.md](../work/fermion-root.md).
+All five Fourier channels remain infinite-dimensional. Fixed Gaussian fields, and uniformly fields of amplitude \(o(N)\), have zero \(N^2\) rank growth; positive growth can only come from fields on the scale of \(N\) or larger. The exact determinant, integrability statement, and an initial upper bound of \(4.388662009\) are in [fermion-root.md](../work/fermion-root.md). A new estimate retains the real parts of the nonresonant residual couplings:
+
+\[
+|Q_N(\zeta;\gamma)|
+\leq [CN^5(1+G)^2]^N
+\exp\!\left[N^2\sum_{m\geq1}\frac{(\operatorname{Re}\gamma_m)_+}{m}\right],
+\qquad G=\sum_m|\gamma_m|e^{2a_0m}<\infty.
+\]
+
+It applies at the fifth root with the resonant couplings absent. At the benchmark it improves the upper growth bound to \(3.531896315\), still above the formal canonical action \(3\pi/(2\sqrt{15})\simeq1.21673360\). It also proves zero upper \(N^2\) growth throughout the closed left half-plane of such couplings, without a small-coupling assumption. These are bounds on normalized rank coefficients, not on the requested local entropy. A uniform additive mode-truncation estimate explains why a lower bound for one or finitely many modes would not automatically survive the full physical tail. The proof and the one-mode Gaussian contour calculation are in [root-gaussian-entropy.md](../work/root-gaussian-entropy.md).
+
+There is a quantitative obstruction to a matching positive-majorant argument at these fugacities. The probability density
+
+\[
+\rho(\theta)=\frac{(1+\cos\theta)^3}{5\pi}
+\]
+
+has moments \(\rho_1=3/4,\ \rho_2=3/10,\ \rho_3=1/20\), with every higher moment zero. Its Haar comparison energy at the benchmark obeys
+
+\[
+1.42657067370515
+<\sum_{m=1}^3\frac{\operatorname{Re}f_m-1}{m}|\rho_m|^2
+<1.42657067370517.
+\]
+
+The gap above the formal action exceeds \(0.20983707091306\). This strict inequality persists along an admissible radial approach to the scalar root. If the actual complex canonical pressure on that path tends to the formal action, its average phase must therefore have an exponential cost of at least this gap. The statement is conditional on that pressure and gives no lower bound for the complex index. It rules out a sharp absolute-integrand estimate at the specified radii, without excluding other choices of radii. The finite-rank lower construction and interval certificate are in [root-entropy.md](../work/root-entropy.md) and [root_energy.py](../work/root_energy.py).
 
 ## Numerator support and exponential mass
 
@@ -283,6 +328,50 @@ U_{\mathcal C}(Tu)
 
 This is a matching leading upper bound for the exact coefficient envelope in an additional large-charge limit, taken after the prescribed large-rank local rate. It gives no lower bound and no equality at fixed \(\alpha\). A counterexample certificate from this route would require controlled finite-potential corrections; none has been obtained. The derivations are in [cardy-bound.md](../work/cardy-bound.md) and [cardy-phase.md](../work/cardy-phase.md).
 
+## Local Chern–Simons branch
+
+For equal angular fugacities, the exact modular decomposition gives a Chern–Simons integral with a periodic correction and a correction linear in the eigenvalues. At rank equal to the absolute level, the normalized Chern–Simons functional on a symmetric periodic insertion equals evaluation at the principal root set. A small periodic change of coordinates removes the linear correction exactly. On a bent vertical contour the resulting integral is ordinarily convergent, so this gives an analytic identity rather than only a termwise Gaussian expansion.
+
+Writing the modular correction as \(\sum_m[a_m(P_m-1)+b_mL_m]\), with \(C_m=mb_m\) and sign \(\eta=\pm1\), its exact correction factor on this branch is
+
+\[
+F_N=
+\frac{\exp\{\sum_{m\geq1}a_m(N^2\mathbf1_{N\mid m}-1)\}}
+{\prod_{s=1}^{N-1}J_{N,s}},
+\quad
+J_{N,s}=1+2\eta\sum_{k\geq1}C_{kN}
+-\eta\sum_{m\geq1}
+(\mathbf1_{m\equiv s\ (N)}+\mathbf1_{m\equiv-s\ (N)})C_m.
+\]
+
+Balancing factorizes the limiting channels as
+
+\[
+1-\eta C_m=\frac{\prod_{a=1}^3(1-w_a^m)}{1-h^m},
+\qquad \prod_a w_a=h,
+\]
+
+which is nonzero in the transformed fugacity chamber. Under the stated analytic smallness condition, the full expression has a nonzero limit \(F_\infty\) and
+
+\[
+F_N=F_\infty[1+O(N\rho^N)],\qquad
+F_N=1+O(|\tau|^{-1}e^{-c/|\tau|})
+\]
+
+in the small-Cardy regime; the second estimate is uniform over all \(N\geq2\). This removes an exponential cancellation uncertainty within this particular analytic branch. It does not prove that the branch participates in the original index with a nonzero coefficient.
+
+A finite Gauss quadrature extends the insertion control to \(U(n)\) at integer absolute level \(K\). For \(n\leq K\), its unnormalized weights have total variation exactly one; for \(n>K\), every periodic analytic insertion vanishes. This makes conditional bulk integration substantially better controlled than an absolute Gaussian estimate, whose variation can itself grow like \(e^{cN^2}\). The complete derivation, convergence hypotheses, and modular coefficients are in [cardy-lower.md](../work/cardy-lower.md).
+
+The conditional-core calculation extends this to a fixed center: the traceless \(SU(n)\) quadrature has unnormalized variation \(\sqrt n\), while a two-stage quadrature controls the rank-one Gaussian produced by fixing one eigenvalue with a polynomial bound \(K\). There is also an exact completion of a compact interval by two vertical rays, with endpoint suppression \(\exp[-cK\delta^2/\beta^2]\) inside a pole-free modular cell.
+
+Two concrete obstructions prevent assembling these formulas into a full-contour lower bound. First, after the remaining center is integrated, \(k\) coherently displaced coordinates have quadratic cost proportional to \(Nk/(k+1)\), rather than \(Nk\). The boundary decomposition must track the actual large clump. Second, at equal chiral phases an external particle beyond the wall changes the signed core level to
+
+\[
+K_{\rm signed}=N-3h_{\rm far}.
+\]
+
+This can make the completed periodic branch vanish. At the wall itself an explicit ladder of elliptic-gamma poles reaches the root-evaluation axis; the first is already a triple pole and requires a nonzero residue term for generic remaining coordinates. The compact-contour connection must include these terms. The quadratures, interval chain, level calculation, and pole formula are in [contour-tail.md](../work/contour-tail.md). No actual-index canonical lower bound follows yet, and an eventual equal-angular result would still leave independent four-charge extraction.
+
 ## Bethe pressure obstruction
 
 A standard Bethe-root expression cannot supply a full-index lower bound solely because its real action is positive. There is an explicit open region illustrating the failure. At
@@ -315,16 +404,16 @@ No proof or counterexample of the specified window statement was located. That s
 
 ## Next investigation
 
-The highest-value missing result is a lower estimate preserving the signed coefficient at a fixed interior point. The benchmark now has two exact nonreal-root descriptions that retain macroscopic information: the complete Hall–Littlewood root jets and the five-channel Fredholm defect. The latter isolates Gaussian fields of size \(N\) as the possible exponential mechanism. A useful next step is to control their complex average together with the scalar rank convolution and charge localization. An upper bound on their absolute mass alone does not answer that question.
+The highest-value missing result is a lower estimate preserving the signed coefficient at a fixed interior point. The benchmark has two exact nonreal-root descriptions that retain macroscopic information: the complete Hall–Littlewood root jets and the five-channel Fredholm defect. The latter isolates Gaussian fields of size \(N\) as the possible exponential mechanism. The explicit Haar-energy gap now shows quantitatively why their phase matters. A useful next step is to control the complex average together with the scalar rank convolution, the full mode tail, and charge localization. An upper bound on absolute mass alone does not answer that question.
 
-The canonical upper model is now sharp at leading large charge. Finite-potential control could still yield a counterexample certificate, but the exact agreement of the standard-root action with the geometric canonical branch rules out obtaining one merely from an omitted root prefactor. A positive canonical lower estimate would instead require a complete contributing expansion with a controlled remainder, followed by four-variable localization; the new Bethe pressure example shows why root existence and generic phase arguments are insufficient.
+The canonical upper model is sharp at leading large charge. Finite-potential control could still yield a counterexample certificate, but the exact agreement of the standard-root action with the geometric canonical branch rules out obtaining one merely from an omitted root prefactor. For a positive lower estimate, the modular correction within a convergent Chern–Simons branch is now controlled. The next requirement is the compact-contour connection and its complement, including conditional level changes; four-variable localization would follow only afterward. The Bethe pressure example shows why root existence and generic phase arguments are insufficient.
 
 For a different possible failure mechanism, solve the scalar complex-gap equation with its outer matching constant and matter-pole endpoint behavior. Increasing the ordinary Fourier cutoff does not provide a controlled continuation of the observed branch. Even a full solution would still need contour participation and independent four-charge stationarity before it could challenge the proposed local rate.
 
-The Macdonald convergence theorem closes the previous repeated-cycle estimate. Its next unresolved object is the explicit finite-rank boundary commutator, or equivalently the diagonal occupation weights after normal ordering. Bounding the cancellation there could improve the \(O(\epsilon\log(1/\epsilon))\) upper estimate toward the linear geometric facet law. The present absolute convergence region gives neither that improvement nor a positive interior lower bound.
+The Macdonald convergence theorem closes the previous repeated-cycle estimate. Thermal resummation now removes the singular explicit activities, while the first boundary commutator, all diagonal coordinate differences, and every bare derivative mode are controlled. The first-order correction has only linear rank cost at a fixed transverse radius. The higher-order expansion must keep boundary and derivative row marks together through overlapping Pieri moves. Such an estimate could improve the \(O(\epsilon\log(1/\epsilon))\) upper bound toward the linear geometric facet law. The current bounds give neither that improvement nor a positive interior lower bound.
 
 ## Completion assessment
 
-The root entry has been read in full and the research question fixed according to its authoritative input. The geometric side has exact local benchmarks, sharp grading and facet bounds, and small- and large-charge asymptotics. The coefficient side now has a matching leading upper bound along every interior large-charge ray, a rank-independent convergence region near each facet, exact nonreal-root descriptions retaining macroscopic rank, and precise obstacles to inferring a lower bound from a single formal or Bethe contribution.
+The root entry has been read in full and the research question fixed according to its authoritative input. The geometric side has exact local benchmarks, sharp grading and facet bounds, and small- and large-charge asymptotics. The coefficient side has a matching leading upper bound along every interior large-charge ray, a rank-independent convergence region near each facet, and exact nonreal-root descriptions retaining macroscopic rank. The latest batch controls a convergent local Chern–Simons branch and quantifies a strictly positive phase-cancellation cost conditional on the expected benchmark action. Neither result supplies the missing complete-contour or local signed-coefficient lower bound.
 
 The essential completion requirement remains missing: upper and lower large-rank bounds for the exact signed coefficients throughout the interior, with the specified order of limits, or a controlled failure at one fixed interior point. No conclusion about the truth of the boxed proposition is claimed. The goal remains active.

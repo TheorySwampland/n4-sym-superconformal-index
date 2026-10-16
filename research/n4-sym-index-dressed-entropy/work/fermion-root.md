@@ -2,6 +2,8 @@
 
 This note derives an exact relative Fredholm determinant at the scalar fifth root selected by the dressed benchmark. The operator retains every nonnegative Fourier level, including the levels that can support a macroscopic residual core. At the benchmark its Gaussian expectation exists separately at every rank, even though an expectation of the entire grand-rank determinant need not exist. A deterministic estimate isolates Gaussian fields of amplitude proportional to rank as the only possible source of positive $N^2$ growth in this representation. None of these statements controls their complex phase or gives a microcanonical lower bound.
 
+The later [phase-sensitive root bound](root-gaussian-entropy.md) improves this note's benchmark upper estimate from $4.388662009$ to $3.531896315$ and supplies a uniform additive mode-truncation estimate. The explicit comparison model in [root-entropy.md](root-entropy.md) quantifies why a matching bound cannot follow by discarding all gauge-integrand phases at these fugacities.
+
 The starting representation is [gaussian-fredholm.md](gaussian-fredholm.md). The use of a product of Hankel operators as the trace-class remainder is related to the operator method of [Basor and Widom, arXiv:math/9909010](https://arxiv.org/abs/math/9909010); the particular weighted-rotation similarity below is derived directly.
 
 ## Setup
