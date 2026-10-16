@@ -301,6 +301,8 @@ The earlier signed collection \(R_{\rm blocked}\) in [clump-scale.md](clump-scal
 
 ## Coefficient scope
 
+The angle-uniform extension and exact optimized phase value are now proved in [cardy-optimized.md](cardy-optimized.md), using [optimized-boundary.md](optimized-boundary.md). An elementary nonlocal coefficient consequence is recorded in [canonical-coefficient.md](canonical-coefficient.md).
+
 The result supplies a full-index canonical lower bound, not a local microcanonical lower bound. It uses the equal-angular slice and a specified fugacity phase. It does not establish a whole-torus maximum or a differentiable pressure bound under four independent radius tilts. Moreover a complex-neighborhood phase asymptotic, even if subsequently obtained, would not by itself close that gap, as [local-wkb-window.md](local-wkb-window.md) proves by explicit signed-integer countermodels.
 
 One sufficient next input is a differentiable whole-torus upper bound meeting an actual phase value under independent radius tilts; eight Chernoff bounds would then localize the exact absolute coefficient norm. The present proof supplies neither that matching upper bound nor the genuinely dressed four-charge window asymptotic required by the original proposition.

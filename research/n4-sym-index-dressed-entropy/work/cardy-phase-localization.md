@@ -2,6 +2,8 @@
 
 The fixed Cardy ray used to establish the central compact contribution is not a real-charge saddle at finite temperature. Optimizing its phase at fixed radii gives an explicit nearby branch with a real projected charge. Its Legendre value is exactly the ordinary equal-charge, equal-spin black-hole entropy, and its pressure is the small-temperature global geometric canonical pressure. These are statements about the scalar branch and the specified comparison geometry. They do not establish dominance of the full signed index or the coefficient-window conclusion.
 
+The subsequent full-index theorem at this optimized phase is proved in [cardy-optimized.md](cardy-optimized.md). The global formal phase maximum and its identification with the geometric pressure under four independent radius variations are proved in [cardy-torus-variational.md](cardy-torus-variational.md). A matching signed torus upper bound and the coefficient-window conclusion remain open.
+
 ## Convention
 
 Use additive fugacities
