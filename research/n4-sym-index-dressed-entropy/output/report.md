@@ -134,7 +134,7 @@ For every finite \(L\), the consequence for the exact signed coefficients is
 |c_N(a)|\right)=0.
 \]
 
-The coefficient symmetries give the same result at every other facet. Nonnegativity gives the corresponding lower rate zero. This agrees with the continuous zero-boundary extension of the comparison entropy. The original proposition excludes this boundary; positive interior rates are still unproved. The complete derivation, including its constants and order of limits, is in [macdonald-cycle.md](../work/macdonald-cycle.md). Its original \(O_L(\epsilon^{1/4})\) upper modulus is improved below. An attempted ordinary quantum-Lax trace shortcut fails already in rank two, as recorded in [macdonald-lax.md](../work/macdonald-lax.md).
+The coefficient symmetries give the same result at every other facet. Nonnegativity gives the corresponding lower rate zero. This agrees with the continuous zero-boundary extension of the comparison entropy. The original proposition excludes this boundary; the separate interior theorem is stated at the start of this report. The complete boundary derivation, including its constants and order of limits, is in [macdonald-cycle.md](../work/macdonald-cycle.md). Its original \(O_L(\epsilon^{1/4})\) upper modulus is improved below. An attempted ordinary quantum-Lax trace shortcut fails already in rank two, as recorded in [macdonald-lax.md](../work/macdonald-lax.md).
 
 ## Absolute convergence near a facet
 
@@ -269,7 +269,7 @@ There are also explicit norm results on restricted sectors. A polynomial two-spa
 \le1+\frac{(1+2\rho)^m-1}{2m}.
 \]
 
-These results preserve the cancellations at all cycle lengths, but do not bound arbitrary repeated cycles at two independent closing parameters. They are derived in [ward-partial-trace.md](../work/ward-partial-trace.md). This entire shuffle analysis remains at zero second Macdonald parameter; neither its exact identity nor its restricted norm bounds establish the physical interior zero-pressure statement.
+These results preserve the cancellations at all cycle lengths, but do not bound arbitrary repeated cycles at two independent closing parameters. They are derived in [ward-partial-trace.md](../work/ward-partial-trace.md). The arbitrary-activity identity already includes the full physical letter through the activity choice given below; its restricted norm bounds do not establish the physical interior zero-pressure statement.
 
 For an arbitrary cycle type of degree \(d\), the first grand-rank coefficient has the stronger bound \(2d\exp(4\pi\sqrt{d/6})\). Its exact diagonal is a product of Laguerre polynomials. At fixed complex parameters strictly inside the bidisc, repeated first-mode cycles also exhibit \(d^{-1/4}e^{c\sqrt d}\) growth. Thus degree-linear bounds for the logarithmic generator in norms controlling power-sum diagonals are false, although the desired exponential bound for the complete ratio remains possible. This separates an actual obstruction from a merely loose estimate; see [ward-diagonal-bound.md](../work/ward-diagonal-bound.md).
 
@@ -295,6 +295,10 @@ The boundary estimate now covers every cycle type. For every Hall–Littlewood m
 
 The proof is in [ward-hall-allmode.md](../work/ward-hall-allmode.md). Exact parameter-exchange symmetry gives the same theorem on the other axis. The complementary Jing divided-power description proves polynomiality and identifies the endpoint automorphism \(h_n\mapsto(1-\xi)h_n\); see [ward-axis-resolvent.md](../work/ward-axis-resolvent.md). These are full axis theorems, with the second parameter equal to zero.
 
+At every fixed pair of primitive roots of the same order \(L\), the complete diagonal now has an exponential bound for every cycle type. A finite product of row-boundary operators has a regular Hall–Littlewood normal form; only partitions with row multiplicities below \(L\) survive. The resulting numerator and denominator in \(\xi\) both have degree \(O_L(\sqrt h)\), where \(h\) is the external degree. This includes a particularly simple cubic-root formula. The proofs are in [ward-root-joint.md](../work/ward-root-joint.md) and [ward-root-cubic.md](../work/ward-root-cubic.md). For arbitrary root pairs and a bounded number of cycles, a super-Macdonald specialization gives the selection rule \(\operatorname{Durfee}(\lambda)\le\operatorname{ord}(qu)\ell(\nu)\); a shrinking contour then proves an exponential bound. Its constants depend on both root order and cycle count; see [ward-root-singlecycle.md](../work/ward-root-singlecycle.md).
+
+A stronger bound is independent of root order on each fixed curve \(u=q^{-k}\), \(|q|=1\). The exact boundary diagonal is a binomial transform of ordinary Hall–Littlewood projector diagonals. A diagonal change of Hilbert metric controls every boundary argument in the same norm, so the finite identity \(\widehat{\mathsf R}_\xi=\prod_{a=1}^{k-1}E_{\xi/q^a}\) has degree-exponential growth with a constant depending on \(k\), but not on the root order. These statements are proved in [ward-boundary-binomial.md](../work/ward-boundary-binomial.md) and [ward-boundary-operator.md](../work/ward-boundary-operator.md). At an equal root pair, a cyclotomic identity reduces the long product to two inverse boundary factors. A uniform inverse estimate remains missing; neither the finite-product bound nor sampling these curves controls independent parameters.
+
 For nonzero second parameter, every repeated-first-mode diagonal now has an exponential joint coefficient bound at arbitrary fixed strict radii. Its explicit base involves \(\mathcal B(Q)^4\), where \(\mathcal B(Q)=\prod_{a\ge1}(1+Q^a)/(1-Q^a)\) and \(\log\mathcal B(Q)\le\pi^2/[4\log(Q^{-1})]\). Thus the bound does not remain uniform as both radii approach one. The one-box proof is in [ward-macdonald-onebox.md](../work/ward-macdonald-onebox.md). For higher modes, the root selection rule extends exactly to every \(|q|<1\), but connected column support is replaced by distant nonzero transitions. An explicit family has geometrically decaying normalized coefficients. These ingredients are recorded in [ward-macdonald-root.md](../work/ward-macdonald-root.md); the full extension is stated next.
 
 The extension now covers every mode and every cycle type at all fixed strict complex radii. Duality moves the compact parameter to the row-decaying direction; restricting the active rows to prescribed endpoints gives a normalized coefficient bound independent of the background partition. A connected heap must pay one power of \(q\) for every empty column in the added-column hull. At each Taylor order, only a finite neighborhood of that hull contributes, and its polynomial degree is controlled by the occupations there. Root division and capped occupation sums therefore prove
@@ -310,6 +314,8 @@ with an explicit \(\log K_Q=O((1-Q)^{-3})\). It follows that every complete Ward
 The full ratio also has an exact representation as one virtual-alphabet translation conjugated by the Garsia–Haiman–Tesler transform. Its natural domain is the transform's coherent image, so it preserves numerator–denominator cancellation without asserting boundedness of the individual conjugating factors. A degree-two calculation rules out replacing it by a single normally ordered free-boson vertex. These identities narrow the remaining operator estimate but do not prove it; see [ward-resolvent.md](../work/ward-resolvent.md).
 
 A finite marked-space Lax operator is polynomial in both parameters and has exactly the addable-corner spectrum. Its recursive Schur complement supplies the full row-boundary resolvent. At \(q=u=0\), the complete ratio reduces to \((1-\xi)(1-\xi D_0)^{-1}\); a Bernstein-operator conjugation makes \(D_0\) a signed partial permutation of the Schur basis. Thus every power-sum diagonal has \(\xi\)-Wiener norm at most \((1+\rho)/(1-\rho)\), independently of degree. The finite construction, its parameter conventions, and the remaining nonnormal-resolvent issue are in [ward-baxter-finite.md](../work/ward-baxter-finite.md).
+
+Contracting that marked operator before estimating gives explicit first- and second-time traces with bounds \(C_\alpha e^{C\sqrt h}\) on the independent closed parameter bidisc. At \(q=u=-1\), its external vacuum has an exact all-time expression with only linear time growth. The formulas retain the auxiliary occupation sum, but do not bound arbitrary products of the contracted resolvents needed for the complete ratio. They are recorded in [ward-marked-trace.md](../work/ward-marked-trace.md).
 
 There is now a complete joint coefficient estimate on the restricted two-parameter domain \(Q^2+U^2<1\). Factoring the exact shuffle kernel into Haar measure cancels its scalar rank dependence. Haar power-sum moments then bound its normal vertex uniformly in grand rank; the full \(\xi\) series converges for every \(\rho<1\). The resulting diagonal norm is at most \(A K^d\) in homogeneous degree \(d\), with explicit constants on every smaller polydisc. Its exponent diverges as \(Q^2+U^2\uparrow1\), so this does not approach the independent limit \(Q,U\uparrow1\). The direct diagonal proof is in [ward-finite-time.md](../work/ward-finite-time.md). The stronger operator averaging argument and an exact finite-to-stable Hall–Littlewood norm contraction are in [ward-elementary-norm.md](../work/ward-elementary-norm.md).
 
@@ -335,6 +341,37 @@ R>V\exp\!\left[-\frac{\pi^2}{\log(1/V)}\right].\quad}
 \]
 
 The criterion concerns a fixed small positive \(\epsilon\), independent of rank. Its hypothesis has not been proved at a qualifying radius. In particular, a fixed radius by itself need not be large enough, and the present \(2\epsilon\log(1/\epsilon)+O(\epsilon)\) upper bound remains the established result. The core construction and criterion are in [corner-threshold.md](../work/corner-threshold.md).
+
+## Physical Ward activity
+
+The same exact operator represents the full physical index. With \((q,u,z)=(x_1,x_2,x_3)\), angular fugacities \((s,h)\), and \(sh=quz\), set
+
+\[
+A_m=\frac{s^m+h^m-(sh)^m-z^m}{1-z^m},\qquad
+F=\frac{(z;z)_\infty}{(s;s)_\infty(h;h)_\infty}.
+\]
+
+Then the arbitrary-activity theorem gives exactly
+
+\[
+\sum_{N\ge0}\xi^N I_N^U
+=\frac{G(\xi;q,u)}F\operatorname{Tr}(\Psi_A\mathsf R_\xi(q,u)).
+\]
+
+There is no additional positive-angular-parameter identity to prove. Permuting the three electric fugacities gives an exact trace relation with explicit Pochhammer factors. After exchanging \(u\) and \(z\), the normalized oscillator covariance is \((s^m+h^m-(sh)^m-u^m)/[(1-s^m)(1-h^m)]\), bounded as \(|u|\to1\) at fixed strict angular radii. The exchange prefactor must still remain inside the estimate: already the first grand coefficient of the normalized swapped trace diverges as \(u/(1-u)\), and the Pochhammer coefficient cancels it exactly. The derivation and this obstruction to a separated estimate are in [ward-physical-trace.md](../work/ward-physical-trace.md).
+
+At \(s=z=0\), the activity is the scalar \(h^D\), so the trace is a sum of eigenvalues. It converges at every fixed \(|h|<1\), with no degree-dependent loss from closing tangential radii. The complete first transverse order now also has a joint coefficient bound: for every \(H<1\), one may take \(\rho\le(1-H)/4\), independently of \(Q,U<1\), and both \([s]T\) and \([z]T\) have finite \((\xi,q,u,h)\) Wiener norm. Their equal and opposite values reduce by a thermal recurrence to diagonal Pieri commutators with an explicit corner product. The prefactor may diverge as \(Q,U\uparrow1\); the admissible grand radius does not. This all-grand-rank one-mark theorem is proved in [ward-physical-firstmark.md](../work/ward-physical-firstmark.md). It does not sum arbitrary transverse orders.
+
+The exact physical character expansion isolates a sharper missing estimate. Define \(X_\mu=\sum_{\nu\vdash d}\chi^\mu(\nu)d_\nu\), write \(\mu=(d-k,\tau)\), and set \(\kappa_*(\tau)=\sum_{(i,j)\in\tau}\min(i,j)\). Low degree in \((s,z)\) sees only small tails \(\tau\). A bound of the form
+
+\[
+\|X_\mu\|_{\rho,Q,U}
+\le A(\rho,Q,U)\,p(d)\,B(\rho)^{\kappa_*(\tau)}\dim\mu
+\]
+
+would control the full physical trace whenever \(H+B^2(1+H)S+2B^2Z<1\), uniformly in the two tangential gaps. The first-row case is proved; the general character bound is unproved. Weighted tableau estimates show that it would be strong enough to cross \(\beta_p\beta_q<\pi^2\) and refute the universal proposition. Thus this is a precise conditional route, not a new zero-pressure theorem. The complete reduction is in [ward-physical-character.md](../work/ward-physical-character.md).
+
+Two slice results explain why scalar positivity alone does not settle that estimate. On \(u=\overline q\), the physical Haar letter is real and below one, proving zero scalar rank pressure at arbitrary fixed admissible angular radii. The general negative-activity Ward trace also satisfies an exact damping inequality there, but its coefficient kernel already has a negative degree-two principal minor. On real \(-1<q<1\), \(0<u<1\), a unitary two-oscillator factorization gives \(\|d_\nu\|_\rho\le A(\rho,u)u^{-|\nu|/2}\), and hence a common physical transverse radius as \(u\uparrow1\). Neither slice estimate controls independent complex tangential coefficients. The proofs and explicit normality and interpolation obstructions are in [ward-conjugate-ray.md](../work/ward-conjugate-ray.md) and [ward-thermal-slice.md](../work/ward-thermal-slice.md).
 
 ## Scalar boundary crossover and phase obstruction
 
@@ -419,6 +456,8 @@ has moments \(\rho_1=3/4,\ \rho_2=3/10,\ \rho_3=1/20\), with every higher moment
 \]
 
 The gap above the formal action exceeds \(0.20983707091306\). This strict inequality persists along an admissible radial approach to the scalar root. If the actual complex canonical pressure on that path tends to the formal action, its average phase must therefore have an exponential cost of at least this gap. The statement is conditional on that pressure and gives no lower bound for the complex index. It rules out a sharp absolute-integrand estimate at the specified radii, without excluding other choices of radii. The finite-rank lower construction and interval certificate are in [root-entropy.md](../work/root-entropy.md) and [root_energy.py](../work/root_energy.py).
+
+The exact five-cycle contraction now has a subexponential forward insertion bound while retaining the rank-\(N-5\) core: through transverse degree \(O(N^2)\), the full remainder coefficient norm is \(\exp[O(N^{5/3})]\). The same mechanism works for cycle length \(o(N)\). A uniform inverse nevertheless fails for an actual-source specialization, whose contraction has zeros at distance \(O(1/N)\) from the origin. A scalar cancellation can also delay a dressed contribution by \(O(N^2)\) despite the small forward norm. At the benchmark, the unfused interaction retains an elliptic-gamma quotient with growing divisor multiplicities, and the first root jet generates a quartic spectator interaction. These results rule out several short transport arguments without deciding the plateau; see [scalar-cycle-insertion.md](../work/scalar-cycle-insertion.md).
 
 ## Numerator support and exponential mass
 
@@ -885,13 +924,13 @@ No proof or counterexample of the specified window statement was located. That s
 
 ## Next investigation
 
-The highest-value missing result is a lower estimate preserving the signed coefficient at a fixed interior point. The benchmark has two exact nonreal-root descriptions that retain macroscopic information: the complete Hall–Littlewood root jets and the five-channel Fredholm defect. The latter isolates Gaussian fields of size \(N\) as the possible exponential mechanism. The explicit Haar-energy gap shows quantitatively why their phase matters. The full-mode boundary connection formula and one-mode Toda system are now available; the next useful estimate must be uniform in growing rank and preserve the Gaussian phase. The formal positive-polynomial cumulant representation cannot provide that estimate through a common positivity cone. The full mode tail and independent charge localization remain additional requirements.
+A central missing result is a lower estimate preserving the signed coefficient at a genuinely dressed interior point. The benchmark has two exact nonreal-root descriptions that retain macroscopic information: the complete Hall–Littlewood root jets and the five-channel Fredholm defect. The latter isolates Gaussian fields of size \(N\) as the possible exponential mechanism. The explicit Haar-energy gap shows quantitatively why their phase matters. The full-mode boundary connection formula and one-mode Toda system are now available; the next useful estimate must be uniform in growing rank and preserve the Gaussian phase. The formal positive-polynomial cumulant representation cannot provide that estimate through a common positivity cone. The full mode tail and independent charge localization remain additional requirements.
 
 The large-charge ordinary-black-hole neighborhood now has the exact four-charge window entropy. Extending that result toward a dressed phase requires new canonical control when a scalar modulus reaches one, or a different local coefficient mechanism. The fifth-root scalar contraction at the dressed benchmark is a concrete target: the leading pole alone removes too much rank, so the lower Laurent terms and analytic remainder must retain their signs and macroscopic rank. Finite-potential upper control could alternatively give a counterexample certificate. The exact agreement of the standard cubic action with the geometric canonical branch rules out obtaining one merely from an omitted standard-root prefactor.
 
 For a different possible failure mechanism, solve the scalar complex-gap equation with its outer matching constant and matter-pole endpoint behavior. Increasing the ordinary Fourier cutoff does not provide a controlled continuation of the observed branch. Even a full solution would still need contour participation and independent four-charge stationarity before it could challenge the proposed local rate.
 
-The Macdonald route now has an exact full Gaussian operator trace and a complete joint coefficient estimate for every cycle type at every fixed strict pair of parameter radii. Root selection, dual fixed-endpoint heaps, gap valuation, and local Taylor degree control close the mixed-mode norm estimate. The remaining problem is quantitative: its exponential base grows as the radii approach one, whereas the physical zero-pressure proposal needs a common transverse radius while both parameters close. The finite marked resolvent and contracted Procesi character remain alternative formulations for retaining further cancellation. Beyond existence of a fixed radius, the corner criterion gives its required size for an actual counterexample: the resulting angular radii would have to satisfy \(\beta_p\beta_q<\pi^2\). No qualifying zero-pressure bound or linear facet upper bound has yet been established.
+The Macdonald route now has the exact full physical activity trace and a complete joint coefficient estimate for every cycle type at every fixed strict pair of parameter radii. The physical scalar sector and its first transverse order have a common grand radius while both tangential radii close. The next concrete targets are correlated marked-current estimates, the dimension-normalized near-row character bound, and a cancellation-preserving estimate for the swapped trace together with its Pochhammer factor. The fixed-exponent torus curves supply further uniform tests, but their constants still grow with the exponent. A qualifying full physical radius would have to cross \(\beta_p\beta_q<\pi^2\); the stated character estimate would do so. No such all-order bound or linear facet upper bound has yet been established.
 
 ## Completion assessment
 
