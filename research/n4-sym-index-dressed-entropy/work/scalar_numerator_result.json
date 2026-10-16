@@ -1,0 +1,27 @@
+{
+  "purpose": "Exact exploratory check of the scalar numerator for transverse beta=(b,b,0); no large-rank entropy inference",
+  "command": [
+    "uv run python research/n4-sym-index-dressed-entropy/work/scalar_numerator.py --rank 2 --bound 5",
+    "uv run python research/n4-sym-index-dressed-entropy/work/scalar_numerator.py --rank 3 --bound 3"
+  ],
+  "definition": "P_N_beta(x) = product_(r=2)^N(1-x^r) * sum_(k>=0) c_N(k,b,b,0) x^k",
+  "degree_table": [
+    {"N": 2, "b": 0, "degree": 0, "leading_coefficient": 1},
+    {"N": 2, "b": 1, "degree": 5, "leading_coefficient": 1},
+    {"N": 2, "b": 2, "degree": 10, "leading_coefficient": 1},
+    {"N": 2, "b": 3, "degree": 15, "leading_coefficient": 1},
+    {"N": 2, "b": 4, "degree": 20, "leading_coefficient": 1},
+    {"N": 2, "b": 5, "degree": 25, "leading_coefficient": 1},
+    {"N": 3, "b": 0, "degree": 0, "leading_coefficient": 1},
+    {"N": 3, "b": 1, "degree": 7, "leading_coefficient": 1},
+    {"N": 3, "b": 2, "degree": 14, "leading_coefficient": 1},
+    {"N": 3, "b": 3, "degree": 21, "leading_coefficient": 1}
+  ],
+  "sample_polynomial": {
+    "N2_b1": {"0": 1, "1": -1, "2": -1, "5": 1},
+    "N2_b2": {"0": 1, "1": 1, "2": -9, "3": 19, "4": -14, "5": 1, "6": -3, "7": 1, "8": 2, "10": 1},
+    "N3_b1": {"0": 1, "2": -1, "4": -2, "5": -1, "6": 2, "7": 1},
+    "N3_b2": {"0": 1, "1": 1, "2": -11, "3": 5, "4": 12, "5": -1, "6": 7, "7": -6, "8": -15, "9": -3, "10": 2, "11": 2, "12": 3, "13": 2, "14": 1}
+  },
+  "mechanism": "The all-rank degree (2N+1)b is attained uniquely by the highest irrep 2b*theta inside Sym^b(adj) tensor Sym^b(adj), from the xp and xq letters at independent p=q=b. Its harmonic polynomial has top term x^(2b(N-1)), coefficient one. The degree does not measure exponential-size support."
+}

@@ -223,4 +223,11 @@ J_N(x,u;0)
 
 After multiplication by \((x;x)_N\), each coefficient in \(u\) has degree at most \(N(N+1)/2\), independent of that coefficient's \(u\)-degree. Removing the abelian factor gives, at \(u\)-degree \(b\), an SU(N) numerator bound \(N(N+1)/2+b\). This is \(O(N^2)\) when \(b=O(N^2)\). The formula is [Hatsuda, arXiv:2503.03952v1, equation (35)](https://arxiv.org/html/2503.03952v1#S2.SS2).
 
-No comparable bound has been established here with both other scalar charges nonzero and the full derivative alphabet retained. Obtaining a bound of the form \(O(N^2)+O(H)\), together with cancellation control for the signed numerator, is the remaining structural obstacle.
+The subsequent calculation in [scalar-degree.md](scalar-degree.md) rules out a general bound of the form \(O(N^2)+O(H)\). In fact,
+
+\[
+\deg P_{N,(b,b,0)}=(2N+1)b,
+\qquad [x^{(2N+1)b}]P_{N,(b,b,0)}=1.
+\]
+
+This remains \(\Theta(N^3)\) on the benchmark's transverse scaling. The same record bounds the coefficient mass in a growing strip next to this maximum degree by a subexponential quantity. Thus literal support is too large, but its extreme end carries no \(N^2\) entropy. The relevant remaining problem is the distribution of exponential coefficient mass and its cancellation under the scalar denominator convolution, rather than a general reduction of polynomial degree.

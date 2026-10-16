@@ -22,6 +22,8 @@ For \(a>4\), the excess \(a-4\) is first-electric-charge dressing. These points 
 
 At the concrete fixed point \(\alpha=(5,3,3,0)\), the proposition therefore asks whether both prescribed local signed-coefficient rates equal \(\pi\sqrt{15}/2\). Neither rate has yet been established there. This is a precise next benchmark, not a replacement for the universal target.
 
+The core's formal complex chemical potentials select the scalar phase \(x_1=e^{-2\pi i/5}\), while the other four elementary fugacities have modulus \(e^{-\pi/\sqrt{15}}\). This gives a direct algebraic connection to the exact length-five scalar cycle contraction, which retains rank \(N-5\). The formal action and the cycle identity do not establish a saddle contribution or prevent coefficient cancellation. The calculation and its branch choice are in [plateau-potential.md](../work/plateau-potential.md).
+
 ## Geometric result
 
 The dressing vector and index-line parameter can be eliminated. A core is feasible exactly when
@@ -50,11 +52,37 @@ In particular the entropy is not concave, even at points strictly inside the dom
 ## Exact index result
 
 * The coefficient support cone is exactly the semigroup cone defined by \(a_i\geq0\) and \(a_i+a_4\geq0\). This agrees with the closure of the geometric domain; it does not say that every permitted coefficient is nonzero.
-* On any of its six facets, an exact Macdonald formula implies a rank-uniform absolute coefficient bound \(\exp[O(J^{2/3})]\) through charge grading \(J\). Thus coefficients constrained to a facet have zero \(N^2\) rate at \(J=O(N^2)\). These facets are excluded from the target, and this estimate does not control windows extending into the interior.
+* On any of its six facets, an exact Macdonald formula implies a rank-uniform absolute coefficient bound \(\exp[O(J^{2/3})]\) through charge grading \(J\). The new Macdonald insertion estimate extends zero \(N^2\) rate to strips of width \(K_N=o(N^2/\log N)\), with the remaining charges of order \(N^2\). More quantitatively, \(\log(1+S_N(J,K))=O(J^{2/3}+\sqrt{KJ}+K\log(K+2))\) for the cumulative strip defined in [slab.md](../work/slab.md). The prescribed fixed windows have thickness \(O(\epsilon N^2)\), so this result still does not control them.
 * The symmetric-character expansion agrees with the formal infinite-rank index through grading \(j\leq2N+1\). That infinite-rank expression has only \(\exp[O(j^{2/3})]\) absolute coefficient growth. Positive entropy in the target must therefore come from nonuniform finite-rank corrections. These statements are proved in [coefficient.md](../work/coefficient.md).
 * The exact abelian factor and its inverse have subexponential coefficient mass. This transfers leading rates between \(U(N)\) and \(SU(N)\) on cumulative cone lower sets and in canonical absolute norms, but does not transfer local rates. A counterexample to that inference is given in [literature.md](../work/literature.md).
-* Separating one scalar proves a uniform estimate near \(x_1=1\), including the fixed-rank pole \((1-x_1)^{N-1}\mathcal I_{SU(N)}\to1/N!\). A Cauchy-determinant cycle expansion gives exact leading residues at every scalar root of unity. At fixed root order, the leading residue has bounded residual rank and cannot by itself supply a macroscopic core. Lower Laurent coefficients and root orders growing with \(N\) remain uncontrolled. See [scalar-boundary.md](../work/scalar-boundary.md).
-* At fixed transverse charge \(\beta=(a_2,a_3,a_4)\), the exact scalar generating function is \(P_{N,\beta}(x_1)/\prod_{k=2}^N(1-x_1^k)\), with an integral polynomial numerator of degree at most \((N+1)(a_2+a_3+a_4)\). For \(\beta\ne0\), the numerator is divisible by \(1-x_1^{N-1}\). The resulting recurrence and cyclotomic constraints are proved in [scalar-module.md](../work/scalar-module.md). The general degree bound is \(O(N^3)\) at the target transverse scale, so eventual fixed-rank quasipolynomial behavior does not establish the dressed plateau at \(O(N^2)\).
+* Separating one scalar proves a uniform estimate near \(x_1=1\), including the fixed-rank pole \((1-x_1)^{N-1}\mathcal I_{SU(N)}\to1/N!\). A Cauchy-determinant cycle expansion gives exact leading residues at every scalar root of unity. At fixed root order, the leading residue has bounded residual rank and cannot by itself supply a macroscopic core. See [scalar-boundary.md](../work/scalar-boundary.md).
+* The new exact single-cycle contraction retains arbitrary remaining rank and all Laurent corrections. Summing the cycles gives a polynomial rank expansion: every fixed-transverse coefficient of
+    \[
+    \frac{\sum_{N\geq0}s^N t^{N(N-1)/2}\mathcal I_{U(N)}(t)}{\prod_{j\geq0}(1+st^j)}
+    \]
+    is polynomial in \(t=x_1\) at each rank. A connected-cycle argument cancels the interacting scalar-root poles. The resulting signed rank convolution has a uniform \(\exp[O(N^2)]\) coefficient-norm bound at transverse grading \(O(N^2)\), but it supplies no local lower bound. Full formulas are in [scalar-cycle.md](../work/scalar-cycle.md).
+* At fixed transverse charge \(\beta=(a_2,a_3,a_4)\), the exact scalar generating function is \(P_{N,\beta}(x_1)/\prod_{k=2}^N(1-x_1^k)\). The integral numerator, its recurrence, and the factor \(1-x_1^{N-1}\) for \(\beta\ne0\) are derived in [scalar-module.md](../work/scalar-module.md). The sharper degree law and its consequences are stated below.
+
+## Numerator support and exponential mass
+
+The hoped-for numerator degree bound \(O(N^2)+O(H)\) is false for the full index. For balanced transverse charge \(\beta=(b,b,d)\), put \(K=2b+d\). The exact law is
+
+\[
+M:=\deg P_{N,(b,b,d)}=NK+b,
+\qquad [x_1^M]P_{N,(b,b,d)}=1.
+\]
+
+At \((b,b,d)=(3N^2,3N^2,0)\), this is \(6N^3+3N^2\). The proof identifies the unique maximal adjoint weight and its top harmonic contribution; a retained exact rank-two and rank-three computation exposed the mechanism. The polynomial rank expansion has the same obstruction: its benchmark coefficient \(Q_{N,(3N^2,3N^2,0)}\) has exact degree \(6N^3+3N^2-N\), with leading coefficient \((-1)^N\).
+
+Large degree alone does not mean large entropy. The same derivation gives
+
+\[
+\log\left(1+\sum_{j\geq M-D}|[x_1^j]P_{N,(b,b,d)}|\right)
+=O\!\left(N\log N+\log(K+1)+\sqrt{ND}\right),
+\quad 0\leq D\leq N^3.
+\]
+
+Thus, when \(K=O(N^2)\), a tail of width \(D=o(N^3)\) next to the largest degree has zero \(N^2\) exponential rate. This does not reach the scalar extraction scale \(O(N^2)\), which is far from that endpoint. A natural derivative tower factor and its inverse also have uniformly subexponential mass, but they can transport scalar charge by \(O(N^2)\); dividing by this factor does not preserve local rates automatically. Proofs, exact edge formulas, and the computation are in [scalar-degree.md](../work/scalar-degree.md).
 
 ## Reformulation retaining the required cancellation
 
@@ -75,14 +103,14 @@ The primary-source search added exact Macdonald and elliptic-Macdonald represent
 
 ## Next investigation
 
-The most concrete coefficient route is to combine the exact scalar-variable algebra with the root-of-unity decomposition, retaining the subleading pole sectors capable of leaving a macroscopic core. The target is a uniform estimate at transverse charge of order \(N^2\), starting with the exact dressed benchmark above. Fixed-rank leading poles alone are insufficient.
+The most concrete coefficient route is now an estimate on the distribution and phase of exponential coefficient mass in the scalar numerator or polynomial rank expansion. The exact cycle contraction already retains the subleading sectors capable of leaving a macroscopic core, and the benchmark identifies a relevant fifth-root phase. Neither literal degree reduction nor fixed-rank leading residues can settle the target. The next needed estimate is uniform at transverse charge of order \(N^2\) and scalar extraction charge of order \(N^2\), beginning with the dressed benchmark above.
 
 A genuinely different route is to develop the full, untruncated instanton or multicut mechanism suggested by Holden and test whether it changes a localized four-charge rate. A one-variable equal-potential saddle or a smaller-rank block does not establish a counterexample: both additional saddle conditions and cancellation control remain necessary.
 
-The facet theorem suggests a third route through uniform Macdonald insertion bounds in a slab of thickness \(O(\epsilon N^2)\). Fixed perturbative order does not reach that scaling. Further finite-rank tables without a uniform error estimate would not address the central obstruction.
+The growing-strip theorem suggests a third route: preserve the repeated-cycle structure of Macdonald insertions strongly enough to replace the present factorial bound by \(MC^{|\lambda|}z_\lambda\), where \(z_\lambda=\prod_m m^{n_m}n_m!\). A single power-sum insertion already satisfies an exponential bound, but repeated insertions are not controlled at this strength. This is the explicit obstacle to summing a fixed \(\epsilon N^2\) slab. Further finite-rank tables without a uniform error estimate would not address it.
 
 ## Completion assessment
 
-The root entry has been read in full and the research question fixed according to its authoritative input. The geometric side now has exact reductions, continuity, asymptotic control near the origin, and an explicit open dressed-phase benchmark. The coefficient side has exact structural and boundary results.
+The root entry has been read in full and the research question fixed according to its authoritative input. The geometric side has exact reductions, continuity, asymptotic control near the origin, and an explicit open dressed-phase benchmark. The coefficient side now includes growing-strip control, an exact cycle resummation, and a distinction between large polynomial support and exponential coefficient mass.
 
 The essential completion requirement remains missing: upper and lower large-rank bounds for the exact signed coefficients throughout the interior, with the specified order of limits, or a controlled failure at one fixed interior point. No conclusion about the truth of the boxed proposition is claimed. The goal remains active.
