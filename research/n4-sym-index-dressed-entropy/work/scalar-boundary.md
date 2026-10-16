@@ -2,6 +2,8 @@
 
 The results below concern the exact index on a scalar-fugacity boundary. They are consequences of its integral representation, independent of a gravitational saddle conjecture. They do not establish the interior coefficient-envelope proposition.
 
+The elementary radial estimate here is retained as the first step. [gaussian-fredholm.md](gaussian-fredholm.md) improves its sufficient uniform-convergence condition to \(N(1-t)\to0\) on compact transverse analytic chambers, and [hl-bound.md](hl-bound.md) gives the full \(N(1-t)\to c\) crossover under a stated trace-class majorant. The scalar-root residue statements below remain separate from these real-radial refinements.
+
 Fix $x_2=z$, $x_3=w$, $y=p$, with
 
 $$

@@ -1,0 +1,42 @@
+{
+  "working_decimal_digits": 60,
+  "I_quadrature": "1.7484229109586731369725432720118791",
+  "triangle_potential_coefficient": "-0.70860911538285801005997488775752309",
+  "triangle_action_coefficient": "0.40528473456935108577551785283891056",
+  "arc_constant_analytic_lower_bound": "0.13287136376256110003063543651462953",
+  "c_equals_eight_sign_margin_lower_bound": "0.049759073677111085806288860019759821",
+  "full_kernel_samples": [
+    {
+      "beta": "0.2",
+      "cutoff": 300,
+      "potential_pi_over_beta_squared": "-0.7085512783730229686668276",
+      "potential_normalized_tail_bound": "0.000112579092936",
+      "action_over_beta_cubed": "0.333327202180493483291609",
+      "action_normalized_tail_bound": "6.33702608314e-10"
+    },
+    {
+      "beta": "0.1",
+      "cutoff": 600,
+      "potential_pi_over_beta_squared": "-0.7085528259925340445288472",
+      "potential_normalized_tail_bound": "0.000112579092936",
+      "action_over_beta_cubed": "0.3693059365239297927102068",
+      "action_normalized_tail_bound": "3.16851304157e-10"
+    },
+    {
+      "beta": "0.05",
+      "cutoff": 1200,
+      "potential_pi_over_beta_squared": "-0.7085528258754799441163482",
+      "potential_normalized_tail_bound": "0.000112579092936",
+      "action_over_beta_cubed": "0.3872953355466377877204336",
+      "action_normalized_tail_bound": "1.58425652078e-10"
+    },
+    {
+      "beta": "0.02",
+      "cutoff": 3000,
+      "potential_pi_over_beta_squared": "-0.7085528258426444370618823",
+      "potential_normalized_tail_bound": "0.000112579092936",
+      "action_over_beta_cubed": "0.3980889749602657049437515",
+      "action_normalized_tail_bound": "6.33702608314e-11"
+    }
+  ]
+}

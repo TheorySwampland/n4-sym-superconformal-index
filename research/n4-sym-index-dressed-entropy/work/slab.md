@@ -2,6 +2,8 @@
 
 This record extends the exact-facet estimate in [coefficient.md](coefficient.md) to a strip whose width grows with rank. The result does not determine the prescribed four-dimensional local envelope: its fixed positive windows have width proportional to \(N^2\), whereas the strip proved here has width \(o(N^2/\log N)\). The derivation is new exploration and has not undergone a separate independent review.
 
+The subsequent all-mode theorem in [macdonald-cycle.md](macdonald-cycle.md) removes this width restriction for the boundary limit: it proves zero absolute four-charge coefficient entropy when \(N\to\infty\) is taken first at fixed relative strip width and that width then tends to zero. The explicit finite-grading estimate below remains useful independently of that stronger limiting statement.
+
 ## Result
 
 Put \(t=x_1\), \(u=x_2\), \(z=x_3\), and \(v=y\). For fixed \(k\geq0\), define the Laurent coefficient norm
