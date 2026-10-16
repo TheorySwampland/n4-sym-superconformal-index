@@ -2,6 +2,8 @@
 
 This exploration follows the growing-strip estimate in [slab.md](slab.md). The final result is an all-mode finite-rank Macdonald multiplication bound and, consequently, zero absolute four-charge coefficient entropy in a shrinking relative window at every support facet. The proof uses the logarithmic derivative of the elementary Pieri generating operator and a convergent expansion in connected row interactions. This is a new derivation awaiting independent review. The earlier real-parameter comparison and two-mode calculation are retained because they explain the mechanism and distinguish the stronger final estimate from partially resummed observables.
 
+The subsequent [corner estimate](corner-insertion.md) strengthens this result to a rank-independent full coefficient-norm convergence region and exponential convergence to the stable index. The [normalized edge estimate](normalized-pieri.md) sharpens the boundary modulus. The all-mode construction below remains the input to both improvements.
+
 ## Real-parameter comparison
 
 Use the notation of [slab.md](slab.md), with \(t=x_1\), \(u=x_2\), \(z=x_3\), and \(v=y\). Fix \(0<T,V<1\), and evaluate \(t=T\), \(v=V\). For a partition \(\lambda=(1^{n_1}2^{n_2}\cdots)\), put

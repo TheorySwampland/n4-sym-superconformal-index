@@ -4,6 +4,8 @@ This record extends the exact-facet estimate in [coefficient.md](coefficient.md)
 
 The subsequent all-mode theorem in [macdonald-cycle.md](macdonald-cycle.md) removes this width restriction for the boundary limit: it proves zero absolute four-charge coefficient entropy when \(N\to\infty\) is taken first at fixed relative strip width and that width then tends to zero. The explicit finite-grading estimate below remains useful independently of that stronger limiting statement.
 
+The later [corner estimate](corner-insertion.md) also proves the cycle-preserving insertion bound identified below as missing, giving a rank-independent absolute convergence region. The [normalized edge estimate](normalized-pieri.md) improves its quantitative facet bounds. The loss described in this earlier record is therefore a limitation of its factorial proof, rather than the current best estimate.
+
 ## Result
 
 Put \(t=x_1\), \(u=x_2\), \(z=x_3\), and \(v=y\). For fixed \(k\geq0\), define the Laurent coefficient norm
