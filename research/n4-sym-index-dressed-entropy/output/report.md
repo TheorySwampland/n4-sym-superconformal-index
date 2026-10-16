@@ -831,6 +831,16 @@ uniformly on a complex squashing disk of radius comparable to \(A^{-1}\). This h
 
 Finite source transport makes the remaining distinction precise. A homogeneous order-\(M\) moment recurrence gives an inserted determinant \(\det(U_g B V_k^T)\); at rank \(M-H\), it depends on a complementary compound of \(B^{-1}\). Scalar duality does not bound that compound. Separated sources do preserve each rectangular residue packet's rank, but their norm must be compared with its absolute factorized vectors. In addition, a completed Gaussian exponential source can have zero convergence radius even in rank one, while its actual compact counterpart is entire. The exact finite identities, sufficient exterior estimate, and obstruction are in [squashed-insertion.md](../work/squashed-insertion.md).
 
+The light core now admits a direct compact estimate with the required flavor count. Multiplying its moment matrix by two triangular matrices of determinant one clears a fixed number of gamma pole layers per flavor. The resulting error occupies only \(O(f)\) boundary rows. On a fixed saddle domain the cleared gamma product is an analytic symbol bounded by \(\exp[C\sum_e(1+a_e^2)]\). Exterior-power estimates use its singular values without inverting this symbol; the analytic source still costs only \(C(F^2+G^2)+Cf(F+G)\). The theorem includes either sign of the rank deficit, the actual affine trace, and every high-FI endpoint curtain. After Gaussian source integration, its logarithmic allowance is
+
+\[
+CM\sum_e(1+a_e^2)+C\delta_bM|n-M|+C|n-M|+C(1+f^2\epsilon).
+\]
+
+This gives the desired \(CNf\Gamma^2/\beta^2\) scale for physical light masses. An additional bounded analytic numerator costs exactly its logarithmic bound times the core rank. The exact scalar reduction and the obstruction to a full-annulus factorization are in [squashed-factorization.md](../work/squashed-factorization.md); the positive compact theorem is in [squashed-geronimus.md](../work/squashed-geronimus.md). Matching every factor of the physical conditional density to this theorem, with the constants uniform as the cover width decreases, remains the global assembly step.
+
+The completed route supplies separate finite identities that may be useful beyond this assembly. Adding canceling flavor pairs derives finite loop transport directly from scalar duality, including its inherited cycles. A companion determinant removes source-root collision denominators; stable mixed powers have a nonzero same-alphabet contraction at unequal periods, and every finite separately symmetric Laurent insertion vanishes in the overfilled completed case. These statements and their finite-degree scope are proved in [squashed-loop.md](../work/squashed-loop.md). The physical-line completion, fixed-flavor release recursion, affine trace, both endpoint bounds, and an independent cutoff threshold are proved in [squashed-boundary.md](../work/squashed-boundary.md). That alternative route still requires a signed norm for its inserted completed minors; the direct compact theorem does not assume such a norm.
+
 ## Bethe pressure obstruction
 
 A standard Bethe-root expression cannot supply a full-index lower bound solely because its real action is positive. There is an explicit open region illustrating the failure. At
