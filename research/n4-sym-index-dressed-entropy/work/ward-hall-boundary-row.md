@@ -95,6 +95,48 @@ $$
 
 The empty sum convention covers $d=1$. There is no $u$ dependence in this row, so adding an absolute Taylor coefficient norm in $u$ costs nothing.
 
+## A large spectral projector
+
+For $0<|u|<1$, let $D_u$ be the conjugated Hall zero mode with eigenvalue $u^k$ on the spectral subspace labeled by $\ell(\lambda)=k$. Equivalently,
+
+$$
+\widetilde{\mathsf R}_\xi
+=\sum_{k=1}^d(\xi;u)_k\Pi_k,
+$$
+
+where $\Pi_k$ is its spectral projector. The subspace for $k=1$ is the one-dimensional span of $e_d=s_{(1^d)}$. Since the displayed identity is a polynomial in $\xi$, it may be evaluated at $\xi=u^{-1}$ even though this lies outside the radius used in the norm estimate. All terms with $k\ge2$ vanish. Applying (3) to $h_d=s_{(d)}$ therefore gives
+
+$$
+\boxed{\qquad
+\Pi_1h_d=(-u^{-1})^{d-1}e_d,
+\qquad \|\Pi_1\|\ge |u|^{1-d}.
+\qquad}
+\tag{8}
+$$
+
+Thus separate spectral projectors already have exponential norm. This does not give an exponential lower bound for the complete Ward operator: the bounded row (3) cancels these large contributions exactly.
+
+The same row exhibits the delay that makes such cancellation possible. From the Hall Baxter identity
+
+$$
+\widetilde{\mathsf R}_\xi
+=(\xi;u)_\infty\sum_{n\ge0}
+\frac{\xi^nD_u^n}{(u;u)_n},
+$$
+
+and the ordinary $u$-binomial series, one obtains
+
+$$
+[e_d]D_u^nh_d=
+\begin{cases}
+0,&n<d-1,\\[1mm]
+(-1)^{d-1}u^{n-d+1}\dfrac{(u;u)_n}{(u;u)_{n-d+1}},&n\ge d-1.
+\end{cases}
+\tag{9}
+$$
+
+This matrix element is uniformly bounded in $d,n$ for fixed $|u|<1$, despite the exponentially large projector in (8). Neither statement settles the norm of the full power or the full Ward operator.
+
 ## Limitation of a metric comparison
 
 A positive Hall–Littlewood change of basis has an exponentially large inverse norm on degree $d$, even at a fixed strict real parameter $0<U<1$. This is a limitation of that comparison method, not a lower bound for the complete Ward operator.
@@ -110,7 +152,7 @@ The Hall unit vector $v_d=p_1^d/\sqrt{d!}$ satisfies
 
 $$
 \|v_d\|_U=(1-U)^{-d/2}.
-\tag{8}
+\tag{10}
 $$
 
 Consequently, if $A_{U,d}$ maps an orthonormal coordinate basis to a Hall–Littlewood orthonormal basis, with its output measured in the Hall norm, then
@@ -119,7 +161,7 @@ $$
 \boxed{\qquad
 \|A_{U,d}^{-1}\|\ge(1-U)^{-d/2}.
 \qquad}
-\tag{9}
+\tag{11}
 $$
 
 The same exponential obstruction survives removal of the normalization. Indeed,
@@ -136,15 +178,15 @@ $$
 b_\lambda(U)^{-1}\le C_U^{\sqrt{2d}}.
 $$
 
-Writing $T_{U,d}$ for the transition whose columns are the unnormalized $P_\lambda(U)$, orthogonality and (8) imply
+Writing $T_{U,d}$ for the transition whose columns are the unnormalized $P_\lambda(U)$, orthogonality and (10) imply
 
 $$
 \|T_{U,d}^{-1}\|
 \ge (1-U)^{-d/2}C_U^{-\sqrt{2d}/2}.
-\tag{10}
+\tag{12}
 $$
 
-Thus a bound obtained by separately estimating a positive Hall–Littlewood transition and its inverse already loses an exponential factor in $d$. Equation (10) concerns the favorable positive-parameter comparison; it does not identify that basis with the inverse-parameter spectral basis of the Ward operator.
+Thus a bound obtained by separately estimating a positive Hall–Littlewood transition and its inverse already loses an exponential factor in $d$. Equation (12) concerns the favorable positive-parameter comparison; it does not identify that basis with the inverse-parameter spectral basis of the Ward operator.
 
 ## Remaining scope
 

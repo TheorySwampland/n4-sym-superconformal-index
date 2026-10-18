@@ -369,7 +369,7 @@ The same restriction applies to a full power-sum column bound. Already at \(q=u=
 
 Even a degree-uniform Hall Hilbert-space bound is too strong at \(q=0\). For every fixed \(u\ne0,1\), the Hall zero mode has norm growing at least as \(|u(1-u)|d^{1/4}\) on an explicit staircase sequence. Its divergent entries have intersection deficit of order \(\sqrt d\), whereas a character with tail \(k\) can couple only shapes with intersection at least \(d-k\). This protects the small-tail character target from that particular obstruction. The exact coefficients, selection rule, and one-step finite-defect formula are in [ward-hall-operator-obstruction.md](../work/ward-hall-operator-obstruction.md).
 
-One complete Schur boundary row of the full Hall Ward operator nevertheless has a geometric-series formula independent of \(u\), with degree-uniform Hilbert and coefficient norms. A positive Hall–Littlewood metric comparison cannot directly extend it: the inverse basis transition already has exponential norm in degree. Both statements and their separate scopes are in [ward-hall-boundary-row.md](../work/ward-hall-boundary-row.md).
+One complete Schur boundary row of the full Hall Ward operator nevertheless has a geometric-series formula independent of \(u\), with degree-uniform Hilbert and coefficient norms. A positive Hall–Littlewood metric comparison cannot directly extend it: the inverse basis transition already has exponential norm in degree. The width-one spectral projector also grows exponentially, while its extreme entry cancels through the first \(d-2\) powers and stays bounded in every later power. Separate projector bounds therefore lose cancellations retained by the full operator. These formulas and their scopes are in [ward-hall-boundary-row.md](../work/ward-hall-boundary-row.md).
 
 Two further exact realizations remove specific apparent singularities without closing the physical radius estimate. Dividing the \(r\)th boundary logarithm coefficient by \(1-q^r\) is polynomial and costs at most a degree factor in a common coefficient norm; the full Ward logarithm therefore has no closing-\(q\) denominator at that order. An inverse Noumi–Sano series also gives the complete ratio, and on \(q=u\) a nested-torus bound is uniform in root order. Conversion of that norm to the required Hall norm loses too much. The derivations are in [ward-boundary-log.md](../work/ward-boundary-log.md) and [ward-inverse-noumi.md](../work/ward-inverse-noumi.md).
 
@@ -433,6 +433,18 @@ The complete generic one-box character now satisfies \(\|X_{(d-1,1)}\|\le A\sqrt
 \]
 
 The proof retains the sum of corner contents: large Durfee squares suppress the current, while small Durfee squares occur in exponentially fewer partitions. The current correction is \(o(p(d))\); the scalar partition convolution supplies the displayed leading term. See [ward-firstmark-degree.md](../work/ward-firstmark-degree.md).
+
+The second first-mode factorial moment now has the corresponding sharp degree bound at every fixed strict joint radius:
+
+\[
+\left\|\operatorname{Tr}_{\Lambda_d}
+(p_1^2\partial_{p_1}^2\mathsf R_\xi)\right\|
+\le C d\,p(d),\qquad
+\frac{\operatorname{Tr}_{\Lambda_d}(p_1^2\partial_{p_1}^2\mathsf R_\xi)}{d\,p(d)}
+\longrightarrow\frac{12}{\pi^2}(\xi;q)_\infty(\xi u;u)_\infty.
+\]
+
+The complete two-cell thermal inverse is used only above a Durfee cutoff, where all added contents are small. One-cell Cartan currents reduce its commutator; a decorated finite-word estimate bounds every cutoff boundary before the regular full trace is recombined for Cauchy extraction. This avoids continuing the separately meromorphic two-cell inverse. The proof is [ward-secondmark-degree.md](../work/ward-secondmark-degree.md), using the extended finite-word estimate in [ward-fixed-mark.md](../work/ward-fixed-mark.md). The second-mode occupation and uniform summation over all marks remain open.
 
 At the Hall boundary \(q=0\), the full character trace is now controlled for every fixed tail size \(k\), with one radius-dependent prefactor and tail constant \(C_k=\exp[O(k^2\log(k+1))]\). Strict decrease of first-row length limits the contracted path to at most \(k\) transitions, and divided differences sum all diagonal dwell times with one common prefactor. This proves fixed-tail control but its tail growth does not meet the required \(B^{\kappa_*(\tau)}\) bound. The reduction and estimate are in [ward-hall-width.md](../work/ward-hall-width.md) and [ward-hall-finite-tail.md](../work/ward-hall-finite-tail.md). Separately, every matrix entry in the full two-column invariant sector obeys \(A(\rho,U)(1+16\rho)^{j-i}\) for \(\rho\le1/4\), uniformly in degree and \(Q\le1\); this sector does not exhaust the character trace. Its collision-free functional-calculus proof is in [ward-two-column-block.md](../work/ward-two-column-block.md).
 

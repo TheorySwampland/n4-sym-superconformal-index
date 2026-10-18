@@ -370,3 +370,97 @@ $$
 $$
 
 Thus their marked contribution can also be bounded using finitely many derivatives of this rational thermal series. Equation (20) may be useful when separating small-Durfee exceptional shapes from a sector where newly added contents are small. No all-mark estimate for that separation is asserted here.
+
+## Decorated finite word
+
+The same estimate applies to finite words with bounded scalar decorations on their Pieri edges. This is useful for a thermal identity with a spectral cutoff.
+
+Fix a word of multiplication and differentiation operators $p_m,\partial_{p_m}$, having total degree change zero, and let $B$ bound the sum of its positive degree changes. Only finitely many modes and letters are allowed; $B$ is fixed. Multiply each nonzero matrix coefficient by an arbitrary scalar edge function whose absolute value on the chosen parameter torus is at most $M\ge1$. Diagonal scalar insertions with the same bound are allowed. Let $J$ be the number of scalar insertions.
+
+Take an external partition $\lambda$ of degree $d$ and Durfee side at most $L$. Every partition on a contributing path has degree at most $d+B$ and Durfee side at most $L+B$. The paired estimate (15), with a single-mode multi-index, also bounds each normalized multiplication or differentiation coefficient. More explicitly, in the modified Macdonald scalar product,
+
+$$
+p_m^*=c_m\partial_{p_m},\qquad
+c_m=(-1)^{m-1}m(1-q^m)(1-u^m).
+$$
+
+The normalized multiplication coefficient has magnitude $\sqrt{|c_m\beta^{(m)}|}$; the reverse differentiation coefficient has magnitude $\sqrt{|\beta^{(m)}/c_m|}$. The constants $c_m$ are nonzero and bounded above and below on the fixed torus. Equivalently, all partition norm factors telescope around a closed path. No absolute estimate of a complete background hook quotient is needed.
+
+There are at most a fixed power of $d+B+1$ possible paths. Therefore a constant $C_B$ depending on the fixed word and torus, but not on $d,L,M$, gives
+
+$$
+\sum_{\substack{\text{closed paths}\\\text{starting at }\lambda}}
+|\text{decorated path weight}|
+\le M^J[C_B(d+B+1)]^{C_B(L+B+1)}.
+\tag{22}
+$$
+
+This assertion does not require the decorations to be identical on different paths, or to preserve an exact multiplication operator. Absolute values of spectral-cutoff indicators and their commutator differences are at most one and can be inserted for free. The same bound applies to a strip $L-c\le\operatorname{Dur}(\lambda)\le L+c$, with any fixed $c$, by enlarging the upper cutoff.
+
+Put $H=e^{-\varepsilon}$ with $0<\varepsilon\le1$, and assume $1\le L\le\varepsilon^{-1}$. Include $\mathsf R_\xi$ in the trace and use its uniform bound (16). The absolute thermal contribution of the sector $\operatorname{Dur}(\lambda)\le L$ then obeys
+
+$$
+\boxed{
+\sum_{\operatorname{Dur}(\lambda)\le L}
+H^{|\lambda|}|R_\lambda|
+\sum_{\text{closed paths at }\lambda}
+|\text{decorated path weight}|
+\le
+K_BM^J
+\exp\!\left[
+K_B(L+B+1)\log\frac{L+B+2}{\varepsilon}
+\right].
+}
+\tag{23}
+$$
+
+To see this directly, let $a=C_B(L+B+1)$. Absorb the degree polynomial by splitting the thermal weight:
+
+$$
+(d+B+1)^ae^{-\varepsilon d}
+\le e^{\varepsilon(B+1)/2}
+\left(\frac{2a}{e\varepsilon}\right)^a
+e^{-\varepsilon d/2}.
+$$
+
+For $\varepsilon L\le1$, the Durfee generating formula (21) gives
+
+$$
+\sum_{\operatorname{Dur}(\lambda)\le L}e^{-\varepsilon|\lambda|/2}
+\le
+(L+1)\frac{(4/\varepsilon)^{2L}}{(L!)^2}
+\le
+(L+1)\left(\frac{4e}{\varepsilon L}\right)^{2L}.
+\tag{24}
+$$
+
+Equations (22)–(24) imply (23). A fixed enlargement of the cutoff only changes its constants. A further factor $e^{\eta\varepsilon d}$ is also allowed for any fixed $\eta<1$, by replacing $\varepsilon$ with $(1-\eta)\varepsilon$.
+
+In particular, if $M$ is polynomial in $\varepsilon^{-1}$ and
+
+$$
+L=\lceil\varepsilon^{-1/2}\rceil,
+$$
+
+then (23) is
+
+$$
+\exp\!\left[O_B\!\left(\varepsilon^{-1/2}
+\log\varepsilon^{-1}\right)\right]
+=\exp(o(\varepsilon^{-1})).
+\tag{25}
+$$
+
+The full partition function satisfies $\log Z(e^{-\varepsilon})\ge c/\varepsilon$ for some $c>0$: retain the factors with $1\le m\le\varepsilon^{-1}$ in its product. Thus the absolute cutoff contribution in (25), divided by $Z(e^{-\varepsilon})$, tends to zero exponentially on the $1/\varepsilon$ scale.
+
+For an additional summation index $n$, (23) still applies after summing scalar majorants of the form
+
+$$
+\varepsilon^{-A}(n+1)^A
+e^{c n\varepsilon}H^{2n},
+\qquad c<2,
+$$
+
+because their sum is polynomial in $\varepsilon^{-1}$. This covers a fixed number of edges dressed by a thermal geometric series whenever its residual exponential rate has the displayed strict margin.
+
+The cutoff assertion is pointwise, uniformly in the phases on the selected larger torus. A spectral Durfee projector can itself have Macdonald resonance poles inside that torus. Cauchy's formula may therefore be applied only after the cutoff terms have been recombined into an operator or trace for which resonance regularity has been established. Equation (23) alone is not a joint coefficient bound for the separated cutoff trace.
