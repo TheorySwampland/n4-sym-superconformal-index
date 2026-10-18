@@ -36,6 +36,15 @@ B=\frac{s^3-s}{2},\qquad a_* =\frac{s^3}{2},\qquad
 
 the onset is \(\alpha_0=(a_*,B,B,0)\) for sufficiently large \(s\), and \(s_-(\alpha_0)=s_+(\alpha_0)=S_0=\widehat s_{\rm dress}(\alpha_0)\). For every \(a\ge0\), the outward ray satisfies \(s_+(\alpha_0+a e_1)\le S_0=\widehat s_{\rm dress}(\alpha_0+a e_1)\). No matching lower bound for \(a>0\), or inclusion of the finite benchmark \(B=3\), follows from this theorem.
 
+There is now a quantitative individual-coefficient version throughout this ordinary-core family, including the onset. At every sufficiently large rank, one of the nearest lattice point to \((N^2-1)\alpha\) and its shift by \(e_1\) obeys
+
+\[
+|c_N(a_N)|\ge c_\beta N^{-3}
+e^{(N^2-1)\widehat s_{\rm dress}(\alpha)}.
+\]
+
+An auxiliary complex source strength upgrades the compact norm bound to a normalized amplitude \(1+O(e^{-\gamma/\beta})+O_\beta(e^{-c_\beta N})\). Direct four-dimensional Gaussian extraction then controls the two conjugate saddles, and the unit charge shift prevents their cosine cancellation. Clipping the first decay at \(\beta/N^2\) makes this argument uniform through the onset without evaluating the index at a scalar pole. The proofs are in [source-amplitude.md](../work/source-amplitude.md) and [quantitative-core-coefficient.md](../work/quantitative-core-coefficient.md). This stronger witness still supplies no dressed-ray lower bound.
+
 The grouping is essential. The separate conditional estimate has loss \(Cff_0\log(C/\eta)\), and a completely margin-independent version is false: two opposite light poles give a nonzero \(\eta^{-1}\) residue, reducing both rank and Gaussian level by one. The exact border expansion handles this singularity before taking conditional norms. The earlier estimate and counterexample remain in [vanishing-light-strip.md](../work/vanishing-light-strip.md) and [light-pinch-obstruction.md](../work/light-pinch-obstruction.md).
 
 ## Strongest benchmark
@@ -557,6 +566,8 @@ There is now a precise positive-majorant mechanism for a smaller typical degree:
 An exact scalar transport estimate isolates another possible boundary mechanism. For \(b=(1-t^N)c\), the absolute coefficient norm in a source interval of length \(N\) is bounded by the norm in any translated target interval plus the norm of \(b\) on the intervening corridor. The coefficient is one, independent of transport distance. For a band product \(\prod_{j=M+1}^N(1-t^j)\), the corresponding inverse conditioning is subexponential at scalar shifts of order \(N^2\). This does not prove transport of entropy: the defect can itself have the full exponential rate, and multiplying by any subset of these scalar factors preserves the already-proved ordinary-core entropy. A relative defect gap, or the equivalent squared-norm phase-alignment estimate, is the missing input. The exact statements and countervailing observation are in [scalar-transport.md](../work/scalar-transport.md).
 
 The complete scalar-normalized numerator has a sharp exterior domain in a joint coefficient norm: \(\rho|t|^{N+1}<1\), with an explicit \(e^{O(N^2)}\) bound. Exact top monomials prove that this Taylor radius cannot be enlarged in that norm. The half-index specialization exhibits actual poles a distance \(O(1/N)\) outside the unit circle. Such a radial extension gives only \(O(N)\) Cauchy suppression across scalar distances \(O(N^2)\), so it does not supply the required defect entropy gap. These bounds and an analytic counterexample to that inference are in [scalar-exterior-bound.md](../work/scalar-exterior-bound.md) and [scalar-moving-pole.md](../work/scalar-moving-pole.md).
+
+On the exterior radius \(|t|=e^{c/N}\), the complete scalar cycle-weight sum costs only \(e^{O(N)}\), and every collection of cycles resonant at one fixed root changes the regular action by \(O_\beta(N)\). The analytic cycle remainder is the unresolved part: an exact Fourier multiplier can cost \(e^{cH}\) at Fourier degree \(H\), so an unshifted norm does not retain the sharp pressure. Applying the compact cover to that continuation also requires recombining neighboring cell boundaries before using closed-circle identities. These estimates and the precise remaining interface are in [scalar-cycle-exterior.md](../work/scalar-cycle-exterior.md).
 
 Termwise giant expansion does not repair this limitation. Its continued rank sum diverges outside the scalar disk already in the half-BPS sector, and a rank-one Schur brane factor has genuine poles accumulating at every point of the scalar unit circle. The full finite-rank normalized numerator in that same example extends across the circle. The cancellation must therefore precede continuation and absolute estimates; see [scalar-continuation-source.md](../work/scalar-continuation-source.md).
 
