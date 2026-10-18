@@ -405,3 +405,111 @@ Increase the fixed \(\Lambda\), if necessary, so that \(\Lambda>(B_*+\kappa_*)/c
 \]
 
 The temperature threshold in this implication is independent of the scalar gaps if the hypotheses in (30) are. This condition separates local accuracy from global analytic growth, and never divides by a possibly vanishing model source. A nonzero limiting value of the normalized model integral would then transfer through (32). Ordinary Taylor control on a smaller compact saddle box does not establish (30): its central annular region includes every configuration with small collective \(Q_N\), including sparse external particles, and the model must have a global holomorphic extension with the stated growth. These are explicit remaining hypotheses, not consequences of the local light-interface theorem.
+
+## Quadratic annulus cost
+
+The preceding estimates can be sharpened for the actual collective statistic. The improvement concerns the cutoff itself; it does not supply the missing holomorphic model in (30). Write
+
+\[
+z_j=e^{x_j+i\theta_j},\qquad |x_j|\le a,\qquad
+p(z)=1-Q_N(z),\qquad p_0=p(z^0)\in[0,1].
+\]
+
+Then the following rank-independent inequalities hold:
+
+\[
+\boxed{
+|p(z)|+|1-p(z)|\le\cosh(2a),\qquad
+|p(z)|\le p_0+E(a),\qquad
+|1-p(z)|\le1-p_0+E(a),
+\quad E(a)=2\sinh^2a.
+}
+\tag{33}
+\]
+
+For the first inequality, put \(e=N^{-1/2}(1,\ldots,1)^T\), \(D=\operatorname{diag}(e^{x_j})\), and \(w=N^{-1/2}(e^{-i\theta_j})_j\). The rank-one operator
+
+\[
+P=(De)(D^{-1}e)^*,\qquad P^2=P,
+\qquad w^*Pw=p(z)
+\]
+
+is an idempotent with norm \(\kappa=\|De\|\|D^{-1}e\|\). Its numerical range is contained in the ellipse with foci zero and one and major-axis length \(\kappa\). To see this directly, on the span of its two defining vectors its matrix in a suitable orthonormal basis is \(\left(\begin{smallmatrix}1&s\\0&0\end{smallmatrix}\right)\), with \(s^2=\kappa^2-1\). The larger eigenvalue of its Hermitian part in direction \(e^{i\phi}\) is
+
+\[
+\frac{\cos\phi+\sqrt{\cos^2\phi+s^2}}2,
+\]
+
+which is precisely the support function of that ellipse. The orthogonal complement only adds the value zero. Thus \(|p|+|1-p|\le\kappa\). The limiting orthogonal case is the interval \([0,1]\).
+
+For completeness, the elementary Kantorovich bound gives \(\kappa\le\cosh(2a)\). If \(r_j=e^{2x_j}\in[m,M]\), then \(r_j+mM/r_j\le m+M\). Average this inequality and apply the arithmetic–geometric mean inequality to obtain
+
+\[
+\left(\frac1N\sum_jr_j\right)
+\left(\frac1N\sum_jr_j^{-1}\right)
+\le\frac{(m+M)^2}{4mM}
+\le\cosh^2(2a).
+\tag{34}
+\]
+
+In fact the same proof replaces \(2a\) by the actual logarithmic radial span \(\max_jx_j-\min_jx_j\), because common rescaling leaves \(p\) unchanged.
+
+The two plateau inequalities in (33) follow from an orthogonal-projection estimate. For any orthogonal projection \(P_0\) and any unit vector \(w\), Cauchy–Schwarz and the arithmetic–geometric mean inequality imply
+
+\[
+|w^*DP_0D^{-1}w|
+\le\frac{\|P_0Dw\|^2+\|P_0D^{-1}w\|^2}{2}
+=w^*(CP_0C+SP_0S)w,
+\]
+
+where \(C=\operatorname{diag}(\cosh x_j)\) and \(S=\operatorname{diag}(\sinh x_j)\). Moreover,
+
+\[
+\|CP_0C-P_0\|
+\le(\cosh a-1)(\cosh a+1)=\sinh^2a,
+\qquad \|SP_0S\|\le\sinh^2a.
+\tag{35}
+\]
+
+Apply this estimate first to \(P_0=ee^*\), then to \(I-ee^*\). Their real-torus expectations are \(p_0\) and \(1-p_0\), respectively, proving (33). This argument is uniform even at \(p_0=0\) or one. The complex difference \(p(z)-p_0\) can still be of order \(a\); the improvement is specifically for the moduli used in the binomial estimate.
+
+Consequently the actual filters satisfy
+
+\[
+\boxed{
+\begin{aligned}
+|C_K(Q_N(z))|,\ |D_K(Q_N(z))|
+&\le\cosh(2a)^K\le e^{2Ka^2},\\
+|D_K(Q_N(z))|&\le e^{-c_0K+A_0E(a)K}
+&&\text{if }Q_N(z^0)\le q_0,\\
+|C_K(Q_N(z))|&\le e^{-c_1K+A_1E(a)K}
+&&\text{if }Q_N(z^0)\ge q_1.
+\end{aligned}
+}
+\tag{36}
+\]
+
+The first line follows by summing the full binomial absolute majorant. For the other lines, the proof of (10) uses only the separate upper bounds on \(|Q_N|\) and \(|1-Q_N|\), so (33) replaces \(\varepsilon(a)\) by \(E(a)\) in that proof. The constants \(c_j,A_j\) are unchanged. This also sharpens (31) to
+
+\[
+\frac{\|C_K(Q_N)H_N\|_{\mathcal A_a}}{|M_N|}
+\le\max\left\{
+e^{-\kappa_*L+K\log\cosh(2a)},
+e^{B_*L-[c_1-A_1E(a)]K}
+\right\}.
+\tag{37}
+\]
+
+With the original choice \(K=O(N^2/\beta^2)\) and \(a=O(\beta)\), the cutoff's own logarithmic cost is now only \(O(N^2)\). The regular source displacement in (12) still costs \(O(N^2/\beta)\), so the already proved diffuse conclusion (18) is unchanged.
+
+There is also a one-angle version useful for an external block. Put \(p(\theta)=\cos^2(\theta/2)\) and form the binomial threshold polynomial \(\chi_M\) with any threshold strictly between the values of \(p\) on two fixed separated arcs. On the real circle, \(0\le\chi_M\le1\), with error \(e^{-cM}\) on its two plateaus. For complex \(\theta\),
+
+\[
+|p(\theta)|+|1-p(\theta)|=\cosh(\operatorname{Im}\theta),
+\qquad
+|\chi_M(\theta)|,\ |1-\chi_M(\theta)|
+\le e^{M(\operatorname{Im}\theta)^2/2}.
+\tag{38}
+\]
+
+Products of \(\chi_M\) and \(1-\chi_M\) give an exact analytic partition. For \(h\) external variables, degree \(M=O(N/\beta^2)\) per variable and a strip of width \(O(\beta)\) cost only \(O(Nh)\) in the logarithmic norm. Applying that partition to a signed reference functional still requires a whole closed cycle and a holomorphic packet source on the strip. Neither requirement follows from this cutoff construction.

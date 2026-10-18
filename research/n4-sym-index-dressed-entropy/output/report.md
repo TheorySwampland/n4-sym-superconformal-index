@@ -197,6 +197,8 @@ A signed analytic-functional bound now bypasses that obstruction for holomorphic
 
 A binomial polynomial in \(Q_N=1-p_1p_{-1}/N^2\), of degree \(O(N^2/\beta^2)\), further gives an exact closed central–diffuse decomposition. Its complex-annulus growth costs only \(O(N^2/\beta)\), so the same signed functional proves a quadratic-rank gap for the analytic diffuse term, uniformly in both scalar decays. The central remainder retains all four chemical phases and every original scalar pole. The filter is exponentially close to one on a sufficiently narrow compact complex clump, but identifying the full central cycle with that clump still requires control of sparse configurations and residues. This precise reduction, without a hard gauge restriction, is [double-scalar-analytic-localization.md](../work/double-scalar-analytic-localization.md).
 
+The filter's own annulus cost is now sharper. Writing \(p_1p_{-1}/N^2\) as the numerical-range value of a rank-one idempotent gives \(|Q_N|+|1-Q_N|\le\cosh(2a)\) on a gauge polyannulus of width \(a\). Separate projection estimates also preserve both localization plateaus with an \(O(a^2K)\) loss. Thus the degree-\(K\) cutoff costs only \(2Ka^2\), or \(O(N^2)\) at the original Cardy scaling. The source displacement still has its earlier \(O(N^2/\beta)\) cost. The same note proves a one-angle analytic partition for an external block with logarithmic cost \(O(Nh)\); using it still requires a closed cycle and a holomorphic packet source.
+
 Two additional source estimates retain the signed reference directly: an arbitrary first-mode coupling costs \(e^{N^2|\gamma|}\), and a full Ward trace applies when the Cayley-transformed source has a positive exponential reserve. The exact physical diagonal satisfies that domain condition for every mode, but its maximal reserve is \(\Theta(\beta^3)\); the resulting \(O(N^2/\beta^3)\) cost is too large for the Cardy gap. These formulas and the nearby angular-ratio extension are in [signed-reference-source.md](../work/signed-reference-source.md).
 
 An exact corner product shows that purely positive descendant residues grow Young diagrams. The complete kernel also has reverse poles, including a nonzero residue at an already occupied content for shape \((3,2)\). The local formula and the bounds available for Young clusters with real centers are in [double-scalar-corner.md](../work/double-scalar-corner.md).
@@ -579,6 +581,15 @@ A stronger full-source result now holds whenever \((1-q^m)(1-u^m)>0\) for every 
 \]
 
 and proves absolute \((\xi,h,z)\) coefficient convergence on that entire source domain. Patching with the generic small-tail theorem removes the polynomial loss in favor of any universal tail base \(B>1\). Only this last improvement uses the raw Macdonald endpoint lemma; the polynomial bound and natural-domain convergence do not. The proof is [ward-positive-parameter-hook.md](../work/ward-positive-parameter-hook.md). The tangential parameters remain evaluated points, so this does not give their independent joint coefficient norm.
+
+On the same positive-mode parameter family, a complete supersymmetric source now controls every irreducible character. An exact extraction in \(2k\) variables, where \(k\) is the Durfee side, cancels all lower-Durfee contributions in every strict contour-radius ordering. Comparing its optimized coefficient bound with the Frobenius dimension formula yields
+
+\[
+\|X_\mu\|_\rho
+\le C K_\rho(q,u)(d+1)^3p(d)\dim\mu\,B_0^{d-\mu_1},
+\]
+
+with a universal finite \(B_0\). The proof is [ward-positive-parameter-character.md](../work/ward-positive-parameter-character.md). The polynomial version is unconditional; the existing small-tail theorem removes that polynomial at the cost of a slightly larger universal tail base, retaining its stated raw-Macdonald dependency. This covers every partition at real or conjugate tangential parameters, but still does not bound their independent complex coefficient norm.
 
 On the Hall axis there is complementary complex-parameter control. For real \(h\), the full \((\xi,u,z)\) coefficient norm is bounded by a constant times the partition function on a hook radius proportional to \((1-U)(1-h)\). The combined activity obeys \(\operatorname{Re}a_m\le U^m\), allowing a rank-uniform Haar Cauchy comparison before Parseval extraction. This includes a genuine complex \(u\) disk, but excludes degree extraction in \(h\). Its exact domain and stronger negative-activity subdomain are [ward-hall-hook-contraction.md](../work/ward-hall-hook-contraction.md).
 
