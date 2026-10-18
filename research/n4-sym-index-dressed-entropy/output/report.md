@@ -99,6 +99,8 @@ Consequently
 
 The feasible core set is compact, its maximum is attained, and the comparison entropy is positive and continuous throughout \(\mathscr D\). Continuity follows from an explicit deformation of each positive core that contracts its projected charge and creates strict constraint slack. Thus an interior phase-interface discontinuity cannot by itself invalidate the window prescription. Proofs are in [geometry.md](../work/geometry.md).
 
+The complete canonical geometry with two scalar decays zero is also solved. At \((b_1,b_2,b_3,b_p,b_q)=(0,0,a+b,a,b)\), there is a unique positive maximizing core exactly when \(ab<\pi^2\); the pressure is zero otherwise. Its two zero-decay scalar phases coincide, including at unequal \(a,b\). Near every diagonal point \(0<a=b<\pi\), the full formal phase Hessian is negative definite and the two-radius pressure Hessian is positive definite. Independent positive dressing in the first two electric directions therefore fills a genuinely open four-dimensional geometric phase. One exact benchmark is \(\widehat s_{\rm dress}(U_1,U_2,9/2,0)=2\pi\sqrt2\) for \(U_1,U_2\ge6\), with common scalar phase \(i\). The global reduction, explicit core, Hessians, and high-density limit are in [double-scalar-geometry.md](../work/double-scalar-geometry.md). This is a geometric result; no double-scalar index equality is claimed.
+
 An exact identity on the black-hole sheet gives the additional global bound
 
 \[
@@ -161,6 +163,8 @@ The optimized boson-and-fermion Fock upper bound for the exact coefficient rate 
     \]
     is polynomial in \(t=x_1\) at each rank. A connected-cycle argument cancels the interacting scalar-root poles. The resulting signed rank convolution has a uniform \(\exp[O(N^2)]\) coefficient-norm bound at transverse grading \(O(N^2)\), but it supplies no local lower bound. Full formulas are in [scalar-cycle.md](../work/scalar-cycle.md).
 * At fixed transverse charge \(\beta=(a_2,a_3,a_4)\), the exact scalar generating function is \(P_{N,\beta}(x_1)/\prod_{k=2}^N(1-x_1^k)\). The integral numerator, its recurrence, and the factor \(1-x_1^{N-1}\) for \(\beta\ne0\) are derived in [scalar-module.md](../work/scalar-module.md). The sharper degree law and its consequences are stated below.
+
+For two scalar variables, the exact Ward grand function gives a joint rational form whose pure-axis pole orders obey the shared rank constraint \(d_1j+d_2k\le N\). At a common root of order \(d\ge4\), the one-cycle-each term retains interaction rank \(N-2d\); its coefficient is a jointly normalized grand-rank polynomial, distinct from the one-scalar normalization. Algebraic nonvanishing is proved in a small charge sector, and its degree is \(O(N^3)\) at macroscopic remaining charges. A double inward pressure estimate would permit endpoint transfer, but has not yet been established. Continuation also introduces a new issue: mixed chains cancel locally, while a two-color fork survives, so independent string expansions do not apply. The exact residue and inverse-rank formulas, abelian normalization, and fork calculation are in [double-scalar-pole.md](../work/double-scalar-pole.md).
 
 The all-mode Macdonald multiplication estimate is
 
