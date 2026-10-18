@@ -445,4 +445,4 @@ $$
 \tag{37}
 $$
 
-The geometric dressed entropy on this ray is exactly $S_0$: adding nonnegative first-scalar dressing to the maximizing core achieves it, while the zero-first-radius canonical bound (20) gives the reverse inequality. Thus (37) is the sharp geometric upper bound throughout this high-density dressed ray. A matching coefficient lower bound for $a>0$ still requires a signed transport or pole-remainder estimate. Neither the scalar denominator nor the onset window argument supplies that missing step.
+The geometric dressed entropy on this ray is exactly $S_0$: adding nonnegative first-scalar dressing to the maximizing core achieves it, while the zero-first-radius canonical bound (20) gives the reverse inequality. Thus (37) is the sharp geometric upper bound throughout this high-density dressed ray. Neither the scalar denominator nor the onset window argument alone supplies its matching lower bound. The subsequent retained-residue, filter, and global-continuation argument now establishes that lower bound for every $a>0$ and an open four-dimensional neighborhood; see [scalar-dressed-region.md](scalar-dressed-region.md).
