@@ -557,6 +557,8 @@ The factor three has a sharp rank-one pressure interpretation. For \(h=e^{-CT}\)
 
 prevents that excess for every hook phase, with a strict uniform margin on smaller tangential disks. It also gives a global rank-one vacuum bound for real \(h\) on \(h(1+3|z|)\le1\), allowing complex \(q,u,z\). The proof and actual full-norm lower bound below three are [ward-hook-rank-one-pressure.md](../work/ward-hook-rank-one-pressure.md). This threshold concerns a vacuum majorant on that source domain; it neither proves grand-series divergence nor excludes a character bound with a finite tail base. For every \(C>1\), a smooth first-Fourier-mode density separately proves \(e^{cN^2}\) growth of the absolute unitary integral at suitable strict complex parameters. Thus absolute integration cannot lift the rank-one estimate to all ranks. This obstruction, including its distinction from the signed trace, is [ward-hook-absolute-rank.md](../work/ward-hook-absolute-rank.md).
 
+The phase of the degree fugacity is consequential even at rank one. Taking \(h=e^{-(C+iv)T}\) and optimizing a small fixed \(v\) near equal tangential phases gives actual excess over the positive vacuum for every \(1<C<C_*\), where \(C_*=1+(1/2-6\log^2 2/\pi^2)^{-1}=5.80955\ldots\). Thus the real-degree slope-three estimate cannot extend to the complete degree coefficient norm on the same domain. The strict-radius witness and norm implication are [ward-hook-complex-thermal-pressure.md](../work/ward-hook-complex-thermal-pressure.md). No matching upper threshold or all-rank divergence is asserted.
+
 For the first grand coefficient, a joint complex-parameter estimate is available. Isolating the Laguerre mode-one factor gives
 
 \[
