@@ -246,4 +246,3 @@ $$
 Here $s$ is still one fixed sufficiently large even integer. The result has not been extended to the finite fifth-root benchmark.
 
 The scalar radius is $r=(1-x)^{1/d}$, so $-\log r=x/d+O(N^{-4})$. Hence every fixed natural-scale radial interval is covered after changing $a,b$. The scalar factors $r^L$ differ by only $e^{O(1)}$ across such intervals when $L=O(N^2)$. This fact does not prove that the mass in (15) is carried by scalar charges of that size: the scalar charge has not been localized. No coefficient-window lower bound, positive dressing increment, fixed-regulator lower bound, or finite fifth-root conclusion follows from (15) alone.
-
