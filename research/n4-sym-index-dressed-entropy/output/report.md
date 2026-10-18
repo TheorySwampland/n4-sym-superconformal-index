@@ -544,6 +544,15 @@ For thin tails, the positive quadratic source majorant is asymptotically dominat
 
 The complete hook generator also has a native finite Macdonald factorization with an infinite virtual Cauchy bath. On real \(h,q,u\in[0,1)\), the positive native metric bounds the full grand-fugacity norm on the complex hook disk \(h(1+3|z|)\le1\), with a prefactor depending only on the fixed tangential and grand radii. This retains every grand rank, but gives no coefficient norm in \(h,q,u\). The factorization, fixed-rank convergence, real-slice bound, and precise failures of a single scalar bath comparison are [ward-hook-native-reference.md](../work/ward-hook-native-reference.md) and [ward-virtual-thermal-obstruction.md](../work/ward-virtual-thermal-obstruction.md). Exact degree-two coefficients exclude independent parameter sign changes, even with arbitrary signs by grand degree, as a way to make the whole generator positive; see [ward-hook-sign-obstruction.md](../work/ward-hook-sign-obstruction.md).
 
+The factor three has a sharp rank-one pressure interpretation. For \(h=e^{-CT}\), \(|z|=T\downarrow0\), the exact first grand coefficient exceeds the hook-vacuum pressure at fixed strict complex tangential parameters whenever \(1<C<3\). For \(C\ge3\), the bidisk inequality
+
+\[
+\operatorname{Re}\!\left[\frac{\pi^2}{6}-\operatorname{Li}_2(q)-\operatorname{Li}_2(u)+\operatorname{Li}_2(qu)\right]
+\ge\frac12|(1-q)(1-u)|
+\]
+
+prevents that excess for every hook phase, with a strict uniform margin on smaller tangential disks. It also gives a global rank-one vacuum bound for real \(h\) on \(h(1+3|z|)\le1\), allowing complex \(q,u,z\). The proof and actual full-norm lower bound below three are [ward-hook-rank-one-pressure.md](../work/ward-hook-rank-one-pressure.md). This threshold concerns a vacuum majorant on that source domain; it neither proves grand-series divergence nor excludes a character bound with a finite tail base. For every \(C>1\), a smooth first-Fourier-mode density separately proves \(e^{cN^2}\) growth of the absolute unitary integral at suitable strict complex parameters. Thus absolute integration cannot lift the rank-one estimate to all ranks. This obstruction, including its distinction from the signed trace, is [ward-hook-absolute-rank.md](../work/ward-hook-absolute-rank.md).
+
 For the first grand coefficient, a joint complex-parameter estimate is available. Isolating the Laguerre mode-one factor gives
 
 \[
