@@ -91,6 +91,8 @@ Exploratory critical points of the ordered density at ranks eight and sixteen ha
 
 One singular conditional group is controlled exactly. Five complete scalar-root spectators reduce to a positive nome-\(p^5\) kernel whose integral tends to one, while its fifteen conditional Bethe terms have cubic Jacobian degeneration that cancels in their grouped sum. Actual radial five-strings also have a controlled cross kernel. For \(M\sim N/5\) complete strings with radial ratio \(e^{-\beta_*/N^2}\), their signed center interaction tends to \(e^{9\beta_*/20}\) with a vanishing relative error. The derivation and diagonal normalization are in [finite-beta-grouped-root.md](../work/finite-beta-grouped-root.md). Internal string residues, Weyl weights, and pinches involving arbitrary remaining spectators still prevent identifying this center factor with a contribution to the full index.
 
+The background integration now also permits arbitrary retained unit-circle spectators, including a number proportional to rank. Its canonical determinant expansion gives a complex mean raised to the number of strings, with a uniform relative error and only polynomial loss; the full physical regular source remains a relative small perturbation at the chosen benchmark scale. This nonzero signed background multiplier is proved in [finite-beta-dilute-center.md](../work/finite-beta-dilute-center.md). It still depends on the retained positions, whose signed integral and mutual poles remain uncontrolled. The radial estimate supplies no complex-disk bound for summing all growing root jets.
+
 ## Geometric result
 
 The dressing vector and index-line parameter can be eliminated. A core is feasible exactly when
