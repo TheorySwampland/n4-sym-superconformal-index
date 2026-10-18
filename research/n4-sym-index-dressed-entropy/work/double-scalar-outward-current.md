@@ -195,3 +195,45 @@ For roots on a common circle, every exterior scalar point admits a local choice 
 This proves the cancellation of mixed-sign center poles in the complete fixed-$D$ group. For Laurent polynomial sources, any bounded mixed-sign divisor $v_i/v_j=t^a u^b$ meets such a common-radius exterior domain on a nonempty open part of that divisor; its rational principal-part coefficient consequently vanishes identically. Holomorphic sources are already covered locally by the parameter-family argument above.
 
 No classification of every reverse residue flag is needed for this conclusion. The direct outward construction has positive Young support, and the full deformation identity proves that different representations at a mixed collision combine within the same $D$. A positive root merger is different: a relation $v_j=t^a u^b v_i$ with $a,b\ge0$, $a+b>0$, is excluded by (3). Extending the root contour through such a divisor requires its merger residue and may increase the deficit. Neither that merger theorem nor a fixed-width norm for the current follows from (9).
+
+## Scalar pole order
+
+The holomorphy theorem removes every mixed scalar hook divisor in the complete fixed-$D$ density. Indeed, every irreducible factor of $t^a-u^b$, with $a,b>0$, has a nonempty open part in $|t|,|u|>1$, including factors $t^{a/g}-\zeta u^{b/g}$ when $g=\gcd(a,b)$. Choose generic roots in a common thin annulus there. For a Laurent polynomial source, the theorem makes the rational principal part vanish on that open part, hence identically along the irreducible divisor. Normal Laurent approximation on the required source annulus gives the same cancellation for jointly holomorphic source families. Source singularities themselves are outside this assertion.
+
+The remaining activity poles have a sharper bound than the number of boxes. Let $\lambda_1\ge\lambda_2\ge\cdots$ be the row lengths, $w=\lambda_1$, and put missing row lengths equal to zero. At a primitive $k$-th root of $t$, with $u$ generic, the arm-leg activity formula gives
+
+$$
+\operatorname{poleord}_t A_\lambda
+=\sum_{j\ge1}\left\lfloor\frac{\lambda_j-\lambda_{j+1}}k\right\rfloor
+-\left\lfloor\frac{w-1}k\right\rfloor
+\le1.
+\tag{10}
+$$
+
+Here a negative value denotes a zero. The denominator count comes from the leg-zero boxes: row $j$ contributes pure factors $1-t^m$ for $1\le m\le\lambda_j-\lambda_{j+1}$. In the numerator, only the nonroot boxes in row zero contribute, giving the second floor. All other factors are nonzero for generic $u$.
+
+The first sum is at most $\lfloor w/k\rfloor$. A positive order in (10) occurs exactly when every difference $\lambda_j-\lambda_{j+1}$ is divisible by $k$, equivalently when every row length is divisible by $k$; its order is then exactly one. For $k\ge2$ this requires $|\lambda|\ge k$, and hence deficit $|\lambda|-1\ge k-1$. Thus, for generic centers away from center-merger denominators,
+
+$$
+\boxed{
+\operatorname{poleord}_{\Phi_k(t)}\mathcal G_{N,r}
+\le\left\lfloor\frac{D}{k-1}\right\rfloor
+\quad(2\le k\le D+1),
+\qquad
+\operatorname{poleord}_{t=1}\mathcal G_{N,r}\le r=N-D.
+}
+\tag{11}
+$$
+
+There is no pure $t$ activity pole at a root of unity of order $k>D+1$. The column-height argument gives the identical statements for $u$. For $k=1$, each individual activity has a simple pole, which explains the bound $r$.
+
+Writing $\Phi_k$ for the cyclotomic polynomial, the product
+
+$$
+(1-t)^r(1-u)^r
+\prod_{k=2}^{D+1}
+\bigl[\Phi_k(t)\Phi_k(u)\bigr]^{\lfloor D/(k-1)\rfloor}
+\tag{12}
+$$
+
+therefore clears the scalar activity poles of the grouped density, including joint $t$- and $u$-root intersections. The mixed hook factors have already been removed as divisors, so they cannot reappear only at such an intersection. This statement assumes source holomorphy and a neighborhood avoiding center-merger divisors. It does not bound the additional singularity where a center-merger divisor itself collides with a scalar root.
