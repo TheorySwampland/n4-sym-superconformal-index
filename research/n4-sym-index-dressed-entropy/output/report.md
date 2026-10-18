@@ -482,6 +482,17 @@ Every root jet is also determined by an exact rank difference identity:
 
 The complete polar principal part at rank \(N\) therefore retains ranks up to \(N-d\). An exact invertible Gaussian-binomial transform connects the length trace to the polynomial rank expansion. Its cumulative norms differ by at most \(2^N\), so their \(N^2\) rates agree; its scalar-charge shifts prevent the same inference for local windows. The factorization, all-jet interpolation, and transform are in [hl-root.md](../work/hl-root.md).
 
+For every sufficiently large integer onset parameter \(s\), the selected scalar phase \(\zeta=e^{2\pi i(s-1)/(3s-1)}\) has fixed order \(d=(3s-1)/\gcd(s-1,2)\). Its complete principal-part contribution now has a nonzero signed asymptotic. With \(b_n=n(n-1)/2\), \(\overline Q_r=I_{U(1)}^{-1}Q_r\), and transverse charge \(\mathbf q_N=(((N-d)^2-1)B,((N-d)^2-1)B,0)\),
+
+\[
+\mathscr R_{N,\zeta}(L,\mathbf q_N)
+=\frac{\zeta^{-L-b_N+b_d}}{d^2}
+\overline Q_{N-d,\mathbf q_N}(\zeta)
+\left(1+e^{-c_\beta N+O_\beta(\log N)}\right),
+\]
+
+uniformly for bounded \(L/N^2\), and its absolute value has rate \(S_0\). Fixing the scalar phase leaves one transverse saddle, so no conjugate cosine remains. A sharp bound on an inward interval and the polynomial degree \(O(N^3)\) transfer its amplitude and all required jets to the root. Every additional Laurent term loses more rank, overwhelming its polynomial derivative cost. The abelian normalization is applied before transverse extraction. The complete proofs are [scalar-endpoint-amplitude.md](../work/scalar-endpoint-amplitude.md) and [scalar-retained-residue.md](../work/scalar-retained-residue.md); [scalar-pole-rank.md](../work/scalar-pole-rank.md) gives the uniform root-order algebra. This establishes one complete root contribution, not a lower bound for the full scalar coefficient: distinct roots and the scalar polynomial part remain capable of cancellation.
+
 The rank weights explain why the leading root residue cannot approximate the entropy regime uniformly. If \(t_N=\zeta\rho_N\), \(\rho_N\uparrow1\), and \(-\log(1-\rho_N)=o(N)\), then
 
 \[
@@ -564,6 +575,8 @@ Thus, when \(K=O(N^2)\), a tail of width \(D=o(N^3)\) next to the largest degree
 There is now a precise positive-majorant mechanism for a smaller typical degree: for one scalar cycle of length \(\ell\), fixed Adams weights \(m_a\), and \(V=\sum_a m_a^2\), the cycle's scalar-degree shift \(M\) satisfies \(\mathbb E M\leq8\ell\sqrt V\), with Gaussian bounded-difference tails. Bounded Adams modes and transverse grading \(O(N^2)\) therefore give typical shift \(O(N^2)\), despite maximal shift \(O(N^3)\). The estimate does not survive multicycle balance conditioning or signed rank cancellation automatically. See [fermion.md](../work/fermion.md).
 
 An exact scalar transport estimate isolates another possible boundary mechanism. For \(b=(1-t^N)c\), the absolute coefficient norm in a source interval of length \(N\) is bounded by the norm in any translated target interval plus the norm of \(b\) on the intervening corridor. The coefficient is one, independent of transport distance. For a band product \(\prod_{j=M+1}^N(1-t^j)\), the corresponding inverse conditioning is subexponential at scalar shifts of order \(N^2\). This does not prove transport of entropy: the defect can itself have the full exponential rate, and multiplying by any subset of these scalar factors preserves the already-proved ordinary-core entropy. A relative defect gap, or the equivalent squared-norm phase-alignment estimate, is the missing input. The exact statements and countervailing observation are in [scalar-transport.md](../work/scalar-transport.md).
+
+Keeping the complete principal parts at roots of order \(q_N=o(N)\) gives a more local criterion. Their recurrence has degree at most \(Nq_N\), and it transfers signed coefficient vectors between source and target windows with conditioning \(\exp[O(N\log^2N)]\). For the omitted component \(r\), the exact error is the combined endpoint residual \(r_A-Mr_T\); a relative bound below the source norm would prove the dressed lower rate. This criterion is in [scalar-pole-transfer.md](../work/scalar-pole-transfer.md). The need for residual control is substantive: an explicit proper rational sequence retains every allowed scalar pole, has a numerator of subexponential norm, and has a consecutive zero block of length \(\deg E_N-1\sim N^2/2\). Thus even removing the polynomial quotient does not justify local transport. The construction in [scalar-pole-observation.md](../work/scalar-pole-observation.md) is an obstruction to that inference, not a counterexample to the index.
 
 The complete scalar-normalized numerator has a sharp exterior domain in a joint coefficient norm: \(\rho|t|^{N+1}<1\), with an explicit \(e^{O(N^2)}\) bound. Exact top monomials prove that this Taylor radius cannot be enlarged in that norm. The half-index specialization exhibits actual poles a distance \(O(1/N)\) outside the unit circle. Such a radial extension gives only \(O(N)\) Cauchy suppression across scalar distances \(O(N^2)\), so it does not supply the required defect entropy gap. These bounds and an analytic counterexample to that inference are in [scalar-exterior-bound.md](../work/scalar-exterior-bound.md) and [scalar-moving-pole.md](../work/scalar-moving-pole.md).
 
