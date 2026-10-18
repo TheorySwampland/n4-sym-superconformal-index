@@ -1,0 +1,1223 @@
+[
+  {
+    "n": 8,
+    "delta": 0.012674308362417536,
+    "status": "converged",
+    "w": [
+      [
+        -0.3426912727150088,
+        -0.3415109459420756
+      ],
+      [
+        -0.21404255018211282,
+        -0.24658900101121867
+      ],
+      [
+        -0.12088307256200241,
+        -0.14763051225258886
+      ],
+      [
+        -0.03927160710913744,
+        -0.0491136452582552
+      ],
+      [
+        0.03927160710913747,
+        0.04911364525825519
+      ],
+      [
+        0.12088307256200241,
+        0.14763051225258886
+      ],
+      [
+        0.21404255018211285,
+        0.24658900101121867
+      ],
+      [
+        0.34269127271500877,
+        0.3415109459420756
+      ]
+    ],
+    "force": 3.555210803019093e-14,
+    "action": [
+      103.64293699330774,
+      138.537172072047
+    ],
+    "action_real_per_n2": 1.6194208905204335,
+    "physical_normalization_real_per_n2": -0.18270194687789115,
+    "action_with_normalization_real_per_n2": 1.4367189436425423,
+    "hessian_condition": 3.437578647378808,
+    "hessian_min_singular": 171.12608499521494,
+    "angular_eigenvalues": [
+      -120.05221089512402,
+      -85.41597837889107,
+      -51.97121316121778,
+      -25.03227483204814,
+      28.0073999884626,
+      78.1125801030987,
+      181.16499957791203
+    ],
+    "rotation_45_decay_eigenvalues": [
+      31.589091896426947,
+      229.04159867021247,
+      257.03522560320226,
+      360.3913811421613,
+      433.4966251499102,
+      508.6650750859682,
+      576.712321958446
+    ],
+    "domain": {
+      "min_order_gap": 0.07854321421827491,
+      "span": 0.6853825454300175,
+      "source_margin": 0.11943603558349603,
+      "collision_factor_distance": 0.12090727432126445,
+      "scalar_factor_distance": 0.6416590268697184,
+      "radial_torus_homotopy_crossing_pairs": 28
+    },
+    "source_tail": {
+      "product_force_tail_bound": 2.2655701063567426e-19,
+      "product_hessian_infinity_tail_bound": 4.531140212713485e-19
+    },
+    "history": [
+      {
+        "iteration": 0,
+        "force": 19.85645508112555,
+        "condition": 4.848295978898774,
+        "action_real_per_n2": 1.5616315757919392,
+        "min_order_gap": 0.05682806854924849,
+        "span": 0.4543973470720264,
+        "source_margin": 0.35042123394148716,
+        "collision_factor_distance": 0.09480355598782338,
+        "scalar_factor_distance": 0.6356549402638968,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 1,
+        "force": 6.293612502390797,
+        "condition": 5.916564333088697,
+        "action_real_per_n2": 1.6209941508794845,
+        "min_order_gap": 0.072763086764038,
+        "span": 0.5943977172386923,
+        "source_margin": 0.21042086377482128,
+        "collision_factor_distance": 0.11942174423957459,
+        "scalar_factor_distance": 0.5872666907191643,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 2,
+        "force": 3.404964758640826,
+        "condition": 17.97745082156111,
+        "action_real_per_n2": 1.620475872356847,
+        "min_order_gap": 0.08064636099652503,
+        "span": 0.7134820303652665,
+        "source_margin": 0.09133655064824708,
+        "collision_factor_distance": 0.12301203102867007,
+        "scalar_factor_distance": 0.6280967015160924,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 0.25
+      },
+      {
+        "iteration": 3,
+        "force": 2.1147569363464878,
+        "condition": 5.003586119972891,
+        "action_real_per_n2": 1.6197416327902365,
+        "min_order_gap": 0.07900306904628909,
+        "span": 0.6756248320234152,
+        "source_margin": 0.1291937489900984,
+        "collision_factor_distance": 0.12200638375669232,
+        "scalar_factor_distance": 0.6291752208335111,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 4,
+        "force": 0.6256877791460616,
+        "condition": 3.1736170187255928,
+        "action_real_per_n2": 1.6194176986565216,
+        "min_order_gap": 0.07861345590439398,
+        "span": 0.6902341668803778,
+        "source_margin": 0.1145844141331358,
+        "collision_factor_distance": 0.12078131143211801,
+        "scalar_factor_distance": 0.6444972008060484,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 5,
+        "force": 0.030706216759354314,
+        "condition": 3.430769883931145,
+        "action_real_per_n2": 1.619420819721313,
+        "min_order_gap": 0.07855319073096848,
+        "span": 0.6856988070371777,
+        "source_margin": 0.11911977397633589,
+        "collision_factor_distance": 0.1209085340763517,
+        "scalar_factor_distance": 0.6417473160708028,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 6,
+        "force": 8.373779461110496e-05,
+        "condition": 3.437612296537687,
+        "action_real_per_n2": 1.619420890520822,
+        "min_order_gap": 0.07854323613756375,
+        "span": 0.6853827960409047,
+        "source_margin": 0.11943578497260887,
+        "collision_factor_distance": 0.12090730284452153,
+        "scalar_factor_distance": 0.6416587460632432,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 7,
+        "force": 6.212961068401609e-10,
+        "condition": 3.4375786472659184,
+        "action_real_per_n2": 1.6194208905204346,
+        "min_order_gap": 0.07854321421805138,
+        "span": 0.6853825454253634,
+        "source_margin": 0.11943603558815019,
+        "collision_factor_distance": 0.12090727432109691,
+        "scalar_factor_distance": 0.6416590268703303,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 8,
+        "force": 3.555210803019093e-14,
+        "condition": 3.437578647378808,
+        "action_real_per_n2": 1.6194208905204335,
+        "min_order_gap": 0.07854321421827491,
+        "span": 0.6853825454300175,
+        "source_margin": 0.11943603558349603,
+        "collision_factor_distance": 0.12090727432126445,
+        "scalar_factor_distance": 0.6416590268697184,
+        "radial_torus_homotopy_crossing_pairs": 28
+      }
+    ],
+    "direct_check": {
+      "modes": 402,
+      "force_difference": 2.0791723739534308e-14,
+      "hessian_difference": 1.399606873320082e-13,
+      "product_force_tail_bound": 2.2655701063567426e-19,
+      "product_hessian_infinity_tail_bound": 4.531140212713485e-19,
+      "mode_force_tail_bound": 1.8624099963035576e-18,
+      "mode_hessian_infinity_tail_bound": 1.530463846369507e-15
+    },
+    "start": {
+      "scale": 1.0,
+      "angle": 0.0
+    }
+  },
+  {
+    "n": 8,
+    "delta": 0.012674308362417536,
+    "status": "converged",
+    "w": [
+      [
+        -0.34269127271501987,
+        -0.341510945942107
+      ],
+      [
+        -0.2140425501821197,
+        -0.24658900101122586
+      ],
+      [
+        -0.1208830725620054,
+        -0.14763051225259172
+      ],
+      [
+        -0.03927160710913837,
+        -0.049113645258256
+      ],
+      [
+        0.03927160710913831,
+        0.049113645258256004
+      ],
+      [
+        0.12088307256200542,
+        0.1476305122525917
+      ],
+      [
+        0.2140425501821197,
+        0.24658900101122586
+      ],
+      [
+        0.34269127271501987,
+        0.34151094594210707
+      ]
+    ],
+    "force": 6.470998876777575e-12,
+    "action": [
+      103.64293699330779,
+      138.53717207204704
+    ],
+    "action_real_per_n2": 1.6194208905204341,
+    "physical_normalization_real_per_n2": -0.18270194687789115,
+    "action_with_normalization_real_per_n2": 1.436718943642543,
+    "hessian_condition": 3.4375786473813044,
+    "hessian_min_singular": 171.12608499508332,
+    "angular_eigenvalues": [
+      -120.05221089511714,
+      -85.41597837888584,
+      -51.971213161215324,
+      -25.032274832047168,
+      28.00739998845098,
+      78.11258010307392,
+      181.16499957774155
+    ],
+    "rotation_45_decay_eigenvalues": [
+      31.589091896286334,
+      229.041598670193,
+      257.0352256031748,
+      360.3913811421264,
+      433.4966251498791,
+      508.66507508593827,
+      576.7123219584211
+    ],
+    "domain": {
+      "min_order_gap": 0.07854321421827667,
+      "span": 0.6853825454300397,
+      "source_margin": 0.11943603558347382,
+      "collision_factor_distance": 0.12090727432126654,
+      "scalar_factor_distance": 0.6416590268696981,
+      "radial_torus_homotopy_crossing_pairs": 28
+    },
+    "source_tail": {
+      "product_force_tail_bound": 2.2655701063567927e-19,
+      "product_hessian_infinity_tail_bound": 4.531140212713585e-19
+    },
+    "history": [
+      {
+        "iteration": 0,
+        "force": 36.61970665363187,
+        "condition": 5.343543899302045,
+        "action_real_per_n2": 1.45661454147105,
+        "min_order_gap": 0.0454624548393988,
+        "span": 0.3635178776576211,
+        "source_margin": 0.44130070335589244,
+        "collision_factor_distance": 0.07627856834618203,
+        "scalar_factor_distance": 0.7043299538844308,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 1,
+        "force": 10.653233565337157,
+        "condition": 5.122376178750397,
+        "action_real_per_n2": 1.608182256485747,
+        "min_order_gap": 0.06484942753775846,
+        "span": 0.5193477552489376,
+        "source_margin": 0.28547082576457594,
+        "collision_factor_distance": 0.1103410185289478,
+        "scalar_factor_distance": 0.5870191875359927,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 2,
+        "force": 4.095346591956478,
+        "condition": 8.991199434008424,
+        "action_real_per_n2": 1.6227311734852239,
+        "min_order_gap": 0.07838848472613999,
+        "span": 0.6646191036973155,
+        "source_margin": 0.14019947731619808,
+        "collision_factor_distance": 0.12351761057246582,
+        "scalar_factor_distance": 0.6027685038194154,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 0.5
+      },
+      {
+        "iteration": 3,
+        "force": 2.9564605542941047,
+        "condition": 8.9743905572849,
+        "action_real_per_n2": 1.6200107454480266,
+        "min_order_gap": 0.07948145435913417,
+        "span": 0.710084087541641,
+        "source_margin": 0.09473449347187257,
+        "collision_factor_distance": 0.12214698358120604,
+        "scalar_factor_distance": 0.6321013805116539,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 0.5
+      },
+      {
+        "iteration": 4,
+        "force": 1.6440519229893238,
+        "condition": 4.474172983501385,
+        "action_real_per_n2": 1.6195414711328109,
+        "min_order_gap": 0.07828057274132127,
+        "span": 0.673295642326933,
+        "source_margin": 0.1315229386865806,
+        "collision_factor_distance": 0.12135878879453696,
+        "scalar_factor_distance": 0.6318843364732171,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 5,
+        "force": 0.33635025642618815,
+        "condition": 3.3345523144680698,
+        "action_real_per_n2": 1.6194138761965964,
+        "min_order_gap": 0.07863660261334596,
+        "span": 0.6887072819881919,
+        "source_margin": 0.11611129902532169,
+        "collision_factor_distance": 0.12089261040261007,
+        "scalar_factor_distance": 0.6428499816504272,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 6,
+        "force": 0.009802699934411881,
+        "condition": 3.4399044798512888,
+        "action_real_per_n2": 1.6194208904397362,
+        "min_order_gap": 0.07854658057885372,
+        "span": 0.6854477297145347,
+        "source_margin": 0.11937085129897884,
+        "collision_factor_distance": 0.12091013175097554,
+        "scalar_factor_distance": 0.6416438255755242,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 7,
+        "force": 8.54428909093338e-06,
+        "condition": 3.4375806264014797,
+        "action_real_per_n2": 1.6194208905204266,
+        "min_order_gap": 0.07854321148652973,
+        "span": 0.6853824575758553,
+        "source_margin": 0.1194361234376583,
+        "collision_factor_distance": 0.12090727407539481,
+        "scalar_factor_distance": 0.6416590014617218,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 8,
+        "force": 6.470998876777575e-12,
+        "condition": 3.4375786473813044,
+        "action_real_per_n2": 1.6194208905204341,
+        "min_order_gap": 0.07854321421827667,
+        "span": 0.6853825454300397,
+        "source_margin": 0.11943603558347382,
+        "collision_factor_distance": 0.12090727432126654,
+        "scalar_factor_distance": 0.6416590268696981,
+        "radial_torus_homotopy_crossing_pairs": 28
+      }
+    ],
+    "direct_check": {
+      "modes": 402,
+      "force_difference": 3.8346273969343695e-14,
+      "hessian_difference": 3.5979010423182454e-13,
+      "product_force_tail_bound": 2.2655701063567927e-19,
+      "product_hessian_infinity_tail_bound": 4.531140212713585e-19,
+      "mode_force_tail_bound": 1.8624099963205982e-18,
+      "mode_hessian_infinity_tail_bound": 1.5304638463835184e-15
+    },
+    "start": {
+      "scale": 0.8,
+      "angle": 0.0
+    }
+  },
+  {
+    "n": 8,
+    "delta": 0.012674308362417536,
+    "status": "converged",
+    "w": [
+      [
+        -0.34269127271500505,
+        -0.34151094594207265
+      ],
+      [
+        -0.21404255018211152,
+        -0.24658900101121836
+      ],
+      [
+        -0.12088307256200187,
+        -0.14763051225258875
+      ],
+      [
+        -0.039271607109137324,
+        -0.04911364525825517
+      ],
+      [
+        0.03927160710913729,
+        0.04911364525825517
+      ],
+      [
+        0.12088307256200183,
+        0.14763051225258875
+      ],
+      [
+        0.21404255018211155,
+        0.2465890010112184
+      ],
+      [
+        0.3426912727150051,
+        0.34151094594207265
+      ]
+    ],
+    "force": 9.307338582876997e-13,
+    "action": [
+      103.64293699330777,
+      138.53717207204704
+    ],
+    "action_real_per_n2": 1.619420890520434,
+    "physical_normalization_real_per_n2": -0.18270194687789115,
+    "action_with_normalization_real_per_n2": 1.4367189436425427,
+    "hessian_condition": 3.437578647378675,
+    "hessian_min_singular": 171.12608499522236,
+    "angular_eigenvalues": [
+      -120.05221089512665,
+      -85.41597837889319,
+      -51.97121316121961,
+      -25.032274832049765,
+      28.007399988462087,
+      78.11258010309868,
+      181.16499957792144
+    ],
+    "rotation_45_decay_eigenvalues": [
+      31.58909189645448,
+      229.04159867021536,
+      257.0352256032077,
+      360.3913811421666,
+      433.4966251499144,
+      508.66507508597124,
+      576.7123219584482
+    ],
+    "domain": {
+      "min_order_gap": 0.07854321421827462,
+      "span": 0.6853825454300102,
+      "source_margin": 0.11943603558350335,
+      "collision_factor_distance": 0.12090727432126425,
+      "scalar_factor_distance": 0.6416590268697192,
+      "radial_torus_homotopy_crossing_pairs": 28
+    },
+    "source_tail": {
+      "product_force_tail_bound": 2.2655701063567262e-19,
+      "product_hessian_infinity_tail_bound": 4.5311402127134525e-19
+    },
+    "history": [
+      {
+        "iteration": 0,
+        "force": 8.989811199173564,
+        "condition": 5.153475482006142,
+        "action_real_per_n2": 1.6127294500162388,
+        "min_order_gap": 0.06819368225909819,
+        "span": 0.5452768164864317,
+        "source_margin": 0.2595417645270819,
+        "collision_factor_distance": 0.11311326410593105,
+        "scalar_factor_distance": 0.589531639632641,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 1,
+        "force": 3.66107952289099,
+        "condition": 10.157949889240717,
+        "action_real_per_n2": 1.6219115835204638,
+        "min_order_gap": 0.07914380914923531,
+        "span": 0.6777650211294823,
+        "source_margin": 0.12705355988403122,
+        "collision_factor_distance": 0.12330316843167492,
+        "scalar_factor_distance": 0.6108488731890944,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 0.5
+      },
+      {
+        "iteration": 2,
+        "force": 2.74345991812152,
+        "condition": 4.510486831042916,
+        "action_real_per_n2": 1.6192263513846508,
+        "min_order_gap": 0.07941199742239852,
+        "span": 0.713037127549426,
+        "source_margin": 0.0917814534640875,
+        "collision_factor_distance": 0.12160250993373702,
+        "scalar_factor_distance": 0.6405044686101419,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 3,
+        "force": 1.5155979758463327,
+        "condition": 4.259962921437667,
+        "action_real_per_n2": 1.6194554146680034,
+        "min_order_gap": 0.07838647528677624,
+        "span": 0.672608944634458,
+        "source_margin": 0.13220963637905558,
+        "collision_factor_distance": 0.12121930465568174,
+        "scalar_factor_distance": 0.6331794435546402,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 4,
+        "force": 0.2623998012737853,
+        "condition": 3.394930958146487,
+        "action_real_per_n2": 1.6194156912192372,
+        "min_order_gap": 0.0786312140747811,
+        "span": 0.6880442650862791,
+        "source_margin": 0.11677431592723442,
+        "collision_factor_distance": 0.12092199039726279,
+        "scalar_factor_distance": 0.6422648676751308,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 5,
+        "force": 0.0060912813580551875,
+        "condition": 3.4404299049713947,
+        "action_real_per_n2": 1.619420893247844,
+        "min_order_gap": 0.07854439996926951,
+        "span": 0.6853866418211753,
+        "source_margin": 0.1194319391923383,
+        "collision_factor_distance": 0.12090935667494082,
+        "scalar_factor_distance": 0.6416337811617293,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 6,
+        "force": 3.2858438906128573e-06,
+        "condition": 3.437577396316541,
+        "action_real_per_n2": 1.6194208905204373,
+        "min_order_gap": 0.07854321330503918,
+        "span": 0.6853825336846252,
+        "source_margin": 0.11943604732888835,
+        "collision_factor_distance": 0.12090727321397139,
+        "scalar_factor_distance": 0.6416590371016108,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 7,
+        "force": 9.307338582876997e-13,
+        "condition": 3.437578647378675,
+        "action_real_per_n2": 1.619420890520434,
+        "min_order_gap": 0.07854321421827462,
+        "span": 0.6853825454300102,
+        "source_margin": 0.11943603558350335,
+        "collision_factor_distance": 0.12090727432126425,
+        "scalar_factor_distance": 0.6416590268697192,
+        "radial_torus_homotopy_crossing_pairs": 28
+      }
+    ],
+    "direct_check": {
+      "modes": 402,
+      "force_difference": 2.3832327871173822e-14,
+      "hessian_difference": 1.8528687647866062e-13,
+      "product_force_tail_bound": 2.2655701063567262e-19,
+      "product_hessian_infinity_tail_bound": 4.5311402127134525e-19,
+      "mode_force_tail_bound": 1.862409996298005e-18,
+      "mode_hessian_infinity_tail_bound": 1.5304638463649433e-15
+    },
+    "start": {
+      "scale": 1.2,
+      "angle": 0.0
+    }
+  },
+  {
+    "n": 8,
+    "delta": 0.012674308362417536,
+    "status": "converged",
+    "w": [
+      [
+        -0.3989404643865764,
+        -0.3945753688681691
+      ],
+      [
+        -0.23181713807531254,
+        -0.24766150361196435
+      ],
+      [
+        -0.12817868941416657,
+        -0.14781614610670463
+      ],
+      [
+        -0.041384373140127974,
+        -0.04915111955157462
+      ],
+      [
+        0.04138437314012797,
+        0.049151119551574605
+      ],
+      [
+        0.12817868941416657,
+        0.14781614610670465
+      ],
+      [
+        0.23181713807531257,
+        0.24766150361196437
+      ],
+      [
+        0.3989404643865764,
+        0.394575368868169
+      ]
+    ],
+    "force": 2.6227594425580137e-14,
+    "action": [
+      103.78180306600984,
+      138.21076050921096
+    ],
+    "action_real_per_n2": 1.6215906729064038,
+    "physical_normalization_real_per_n2": -0.18270194687789115,
+    "action_with_normalization_real_per_n2": 1.4388887260285126,
+    "hessian_condition": 4.490889476916645,
+    "hessian_min_singular": 124.36754280543491,
+    "angular_eigenvalues": [
+      -110.36223156299323,
+      -86.20107165634317,
+      -55.29671587117017,
+      -20.619405484564258,
+      3.96550509872654,
+      77.00127818773697,
+      117.93732958617016
+    ],
+    "rotation_45_decay_eigenvalues": [
+      100.25679403782718,
+      173.14072720232645,
+      222.62058113765005,
+      291.43618571987196,
+      388.4095308772255,
+      473.3011053484215,
+      552.3256916225573
+    ],
+    "domain": {
+      "min_order_gap": 0.08276874628025593,
+      "span": 0.7978809287731528,
+      "source_margin": 0.006937652240360803,
+      "collision_factor_distance": 0.12328272318113047,
+      "scalar_factor_distance": 0.6355052263081863,
+      "radial_torus_homotopy_crossing_pairs": 28
+    },
+    "source_tail": {
+      "product_force_tail_bound": 2.535332553348678e-19,
+      "product_hessian_infinity_tail_bound": 5.070665106697356e-19
+    },
+    "history": [
+      {
+        "iteration": 0,
+        "force": 23.938750416049096,
+        "condition": 5.54244699617117,
+        "action_real_per_n2": 1.5727762272148493,
+        "min_order_gap": 0.03994361396865535,
+        "span": 0.3271997497555479,
+        "source_margin": 0.47761883125796567,
+        "collision_factor_distance": 0.0955942778895902,
+        "scalar_factor_distance": 0.5644830192044938,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 1,
+        "force": 8.190691230502894,
+        "condition": 6.736639169064356,
+        "action_real_per_n2": 1.6357386805747725,
+        "min_order_gap": 0.06903045018580697,
+        "span": 0.5623521160117102,
+        "source_margin": 0.24246646500180336,
+        "collision_factor_distance": 0.12541441633670647,
+        "scalar_factor_distance": 0.5357809796090127,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 2,
+        "force": 3.1399725434651304,
+        "condition": 8.751246986314856,
+        "action_real_per_n2": 1.6216506764192387,
+        "min_order_gap": 0.08501300871881146,
+        "span": 0.7544148082998603,
+        "source_margin": 0.05040377271365326,
+        "collision_factor_distance": 0.12632679075216724,
+        "scalar_factor_distance": 0.6207751587443675,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 0.5
+      },
+      {
+        "iteration": 3,
+        "force": 1.4252126768431486,
+        "condition": 5.1876779416838525,
+        "action_real_per_n2": 1.6214460678710547,
+        "min_order_gap": 0.08408369952863351,
+        "span": 0.7866429116991619,
+        "source_margin": 0.01817566931435166,
+        "collision_factor_distance": 0.12462186261942708,
+        "scalar_factor_distance": 0.6328863397507231,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 4,
+        "force": 0.05751566234915033,
+        "condition": 4.456998342296991,
+        "action_real_per_n2": 1.621590566547265,
+        "min_order_gap": 0.08279709127678747,
+        "span": 0.7986983782415619,
+        "source_margin": 0.006120202771951688,
+        "collision_factor_distance": 0.1232975434499734,
+        "scalar_factor_distance": 0.6356695270454898,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 5,
+        "force": 0.0003725840768284497,
+        "condition": 4.490983882433765,
+        "action_real_per_n2": 1.6215906728901326,
+        "min_order_gap": 0.08276896072830225,
+        "span": 0.7978826431813375,
+        "source_margin": 0.006935937832176053,
+        "collision_factor_distance": 0.12328292515789724,
+        "scalar_factor_distance": 0.6355040389828126,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 6,
+        "force": 1.5761322444009785e-08,
+        "condition": 4.490889489314159,
+        "action_real_per_n2": 1.621590672906403,
+        "min_order_gap": 0.08276874627263853,
+        "span": 0.7978809285319672,
+        "source_margin": 0.006937652481546319,
+        "collision_factor_distance": 0.12328272318221427,
+        "scalar_factor_distance": 0.6355052262323633,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 7,
+        "force": 2.6227594425580137e-14,
+        "condition": 4.490889476916645,
+        "action_real_per_n2": 1.6215906729064038,
+        "min_order_gap": 0.08276874628025593,
+        "span": 0.7978809287731528,
+        "source_margin": 0.006937652240360803,
+        "collision_factor_distance": 0.12328272318113047,
+        "scalar_factor_distance": 0.6355052263081863,
+        "radial_torus_homotopy_crossing_pairs": 28
+      }
+    ],
+    "direct_check": {
+      "modes": 6919,
+      "force_difference": 2.6514766428029604e-13,
+      "hessian_difference": 3.5061706558203006e-11,
+      "product_force_tail_bound": 2.535332553348678e-19,
+      "product_hessian_infinity_tail_bound": 5.070665106697356e-19,
+      "mode_force_tail_bound": 3.4336221804636605e-17,
+      "mode_hessian_infinity_tail_bound": 4.85077526648319e-13
+    },
+    "start": {
+      "scale": 1.0,
+      "angle": 0.2
+    }
+  },
+  {
+    "n": 8,
+    "delta": 0.012674308362417536,
+    "status": "converged",
+    "w": [
+      [
+        -0.342691272715009,
+        -0.3415109459420756
+      ],
+      [
+        -0.2140425501821129,
+        -0.2465890010112187
+      ],
+      [
+        -0.12088307256200241,
+        -0.14763051225258886
+      ],
+      [
+        -0.039271607109137456,
+        -0.04911364525825521
+      ],
+      [
+        0.03927160710913744,
+        0.0491136452582552
+      ],
+      [
+        0.12088307256200241,
+        0.14763051225258886
+      ],
+      [
+        0.21404255018211293,
+        0.24658900101121872
+      ],
+      [
+        0.342691272715009,
+        0.3415109459420756
+      ]
+    ],
+    "force": 2.5449062913719452e-14,
+    "action": [
+      103.64293699330774,
+      138.53717207204699
+    ],
+    "action_real_per_n2": 1.6194208905204335,
+    "physical_normalization_real_per_n2": -0.18270194687789115,
+    "action_with_normalization_real_per_n2": 1.4367189436425423,
+    "hessian_condition": 3.4375786473787984,
+    "hessian_min_singular": 171.1260849952154,
+    "angular_eigenvalues": [
+      -120.05221089512405,
+      -85.415978378891,
+      -51.97121316121765,
+      -25.032274832047943,
+      28.007399988462915,
+      78.11258010309906,
+      181.16499957791285
+    ],
+    "rotation_45_decay_eigenvalues": [
+      31.589091896425753,
+      229.04159867021238,
+      257.035225603202,
+      360.3913811421611,
+      433.49662514990985,
+      508.6650750859681,
+      576.712321958446
+    ],
+    "domain": {
+      "min_order_gap": 0.0785432142182749,
+      "span": 0.685382545430018,
+      "source_margin": 0.11943603558349558,
+      "collision_factor_distance": 0.12090727432126448,
+      "scalar_factor_distance": 0.6416590268697188,
+      "radial_torus_homotopy_crossing_pairs": 28
+    },
+    "source_tail": {
+      "product_force_tail_bound": 2.2655701063567436e-19,
+      "product_hessian_infinity_tail_bound": 4.531140212713487e-19
+    },
+    "history": [
+      {
+        "iteration": 0,
+        "force": 24.125821596247054,
+        "condition": 3.9871665802095437,
+        "action_real_per_n2": 1.589755429109672,
+        "min_order_gap": 0.07144696736812357,
+        "span": 0.5634795560944916,
+        "source_margin": 0.24133902491902193,
+        "collision_factor_distance": 0.09412782940038696,
+        "scalar_factor_distance": 0.710140426616315,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 1,
+        "force": 6.270130130054555,
+        "condition": 4.5008794683119815,
+        "action_real_per_n2": 1.615855259625693,
+        "min_order_gap": 0.07625468619021458,
+        "span": 0.6009430110565112,
+        "source_margin": 0.2038755699570024,
+        "collision_factor_distance": 0.1175860432287216,
+        "scalar_factor_distance": 0.615026043038707,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 2,
+        "force": 2.4591131631379097,
+        "condition": 6.317270127388256,
+        "action_real_per_n2": 1.6201425848499464,
+        "min_order_gap": 0.0790950104402888,
+        "span": 0.6816864680993862,
+        "source_margin": 0.1231321129141274,
+        "collision_factor_distance": 0.12202634917941915,
+        "scalar_factor_distance": 0.6263375972162881,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 3,
+        "force": 1.6509252704094437,
+        "condition": 2.844687376728928,
+        "action_real_per_n2": 1.619557886704613,
+        "min_order_gap": 0.07844549971373233,
+        "span": 0.691381616162315,
+        "source_margin": 0.11343696485119859,
+        "collision_factor_distance": 0.12046986745154466,
+        "scalar_factor_distance": 0.6489529871767183,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 4,
+        "force": 0.16857541127446113,
+        "condition": 3.3519628313564205,
+        "action_real_per_n2": 1.6194225051085567,
+        "min_order_gap": 0.07854479248555121,
+        "span": 0.6861421343363119,
+        "source_margin": 0.11867644667720167,
+        "collision_factor_distance": 0.12086149791868349,
+        "scalar_factor_distance": 0.6425091223930965,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 5,
+        "force": 0.002439650438637221,
+        "condition": 3.436343915235525,
+        "action_real_per_n2": 1.6194208907071324,
+        "min_order_gap": 0.07854338870178741,
+        "span": 0.6853981129485799,
+        "source_margin": 0.11942046806493367,
+        "collision_factor_distance": 0.12090669937630147,
+        "scalar_factor_distance": 0.6416714729898364,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 6,
+        "force": 5.283285028349649e-07,
+        "condition": 3.437578436976463,
+        "action_real_per_n2": 1.6194208905204348,
+        "min_order_gap": 0.07854321433358227,
+        "span": 0.6853825503009222,
+        "source_margin": 0.11943603071259135,
+        "collision_factor_distance": 0.1209072742636979,
+        "scalar_factor_distance": 0.6416590291835582,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 7,
+        "force": 2.5449062913719452e-14,
+        "condition": 3.4375786473787984,
+        "action_real_per_n2": 1.6194208905204335,
+        "min_order_gap": 0.0785432142182749,
+        "span": 0.685382545430018,
+        "source_margin": 0.11943603558349558,
+        "collision_factor_distance": 0.12090727432126448,
+        "scalar_factor_distance": 0.6416590268697188,
+        "radial_torus_homotopy_crossing_pairs": 28
+      }
+    ],
+    "direct_check": {
+      "modes": 402,
+      "force_difference": 2.6407442894293542e-14,
+      "hessian_difference": 1.1457157353758233e-13,
+      "product_force_tail_bound": 2.2655701063567436e-19,
+      "product_hessian_infinity_tail_bound": 4.531140212713487e-19,
+      "mode_force_tail_bound": 1.86240999630394e-18,
+      "mode_hessian_infinity_tail_bound": 1.5304638463698224e-15
+    },
+    "start": {
+      "scale": 1.0,
+      "angle": -0.2
+    }
+  },
+  {
+    "n": 8,
+    "delta": 0.012674308362417536,
+    "status": "converged",
+    "w": [
+      [
+        -0.39894046438664377,
+        -0.39457536886806727
+      ],
+      [
+        -0.2318171380753133,
+        -0.24766150361191908
+      ],
+      [
+        -0.12817868941416408,
+        -0.1478161461066863
+      ],
+      [
+        -0.04138437314012713,
+        -0.049151119551569394
+      ],
+      [
+        0.04138437314012711,
+        0.04915111955156939
+      ],
+      [
+        0.12817868941416405,
+        0.1478161461066863
+      ],
+      [
+        0.2318171380753133,
+        0.24766150361191905
+      ],
+      [
+        0.3989404643866438,
+        0.39457536886806727
+      ]
+    ],
+    "force": 1.607146549173669e-11,
+    "action": [
+      103.78180306600983,
+      138.21076050921093
+    ],
+    "action_real_per_n2": 1.6215906729064036,
+    "physical_normalization_real_per_n2": -0.18270194687789115,
+    "action_with_normalization_real_per_n2": 1.4388887260285124,
+    "hessian_condition": 4.490889476903044,
+    "hessian_min_singular": 124.3675428058306,
+    "angular_eigenvalues": [
+      -110.36223156330087,
+      -86.20107165630972,
+      -55.29671587113691,
+      -20.619405484531676,
+      3.9655050987796114,
+      77.00127818783159,
+      117.93732958637176
+    ],
+    "rotation_45_decay_eigenvalues": [
+      100.25679403813177,
+      173.14072720246085,
+      222.6205811376939,
+      291.436185719968,
+      388.4095308773148,
+      473.30110534851497,
+      552.325691622649
+    ],
+    "domain": {
+      "min_order_gap": 0.08276874628025424,
+      "span": 0.7978809287732875,
+      "source_margin": 0.006937652240226022,
+      "collision_factor_distance": 0.1232827231811219,
+      "scalar_factor_distance": 0.6355052263082925,
+      "radial_torus_homotopy_crossing_pairs": 28
+    },
+    "source_tail": {
+      "product_force_tail_bound": 2.53533255334902e-19,
+      "product_hessian_infinity_tail_bound": 5.07066510669804e-19
+    },
+    "history": [
+      {
+        "iteration": 0,
+        "force": 42.582539851836785,
+        "condition": 5.967227141497326,
+        "action_real_per_n2": 1.4846680002206867,
+        "min_order_gap": 0.017173386838795872,
+        "span": 0.1495661847638677,
+        "source_margin": 0.6552523962496458,
+        "collision_factor_distance": 0.07735373544932105,
+        "scalar_factor_distance": 0.6303631832393795,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 1,
+        "force": 16.300563336383377,
+        "condition": 5.856921426348672,
+        "action_real_per_n2": 1.662817484366345,
+        "min_order_gap": 0.046459385398269916,
+        "span": 0.37640060493458255,
+        "source_margin": 0.428417976078931,
+        "collision_factor_distance": 0.11981598687278154,
+        "scalar_factor_distance": 0.45299862824327924,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 2,
+        "force": 5.5784554379595885,
+        "condition": 9.478405110393098,
+        "action_real_per_n2": 1.6301092942087008,
+        "min_order_gap": 0.08523740634750834,
+        "span": 0.6946327423428408,
+        "source_margin": 0.11018583867067278,
+        "collision_factor_distance": 0.13620796035840213,
+        "scalar_factor_distance": 0.5639025632991428,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 0.5
+      },
+      {
+        "iteration": 3,
+        "force": 2.8946489389929964,
+        "condition": 8.035531923067111,
+        "action_real_per_n2": 1.6221989705024724,
+        "min_order_gap": 0.08484554353213684,
+        "span": 0.7639416306798109,
+        "source_margin": 0.040876950333702644,
+        "collision_factor_distance": 0.12799839107864835,
+        "scalar_factor_distance": 0.6136845786950803,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 4,
+        "force": 1.6815212114943774,
+        "condition": 3.5630737107457695,
+        "action_real_per_n2": 1.6214760651404365,
+        "min_order_gap": 0.08208743192849786,
+        "span": 0.7991774670560194,
+        "source_margin": 0.005641113957494115,
+        "collision_factor_distance": 0.12214122677810722,
+        "scalar_factor_distance": 0.6436745796261668,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 5,
+        "force": 0.307999649591694,
+        "condition": 4.516488447677302,
+        "action_real_per_n2": 1.6215785758609709,
+        "min_order_gap": 0.08257496779467594,
+        "span": 0.7950900692093692,
+        "source_margin": 0.009728511804144357,
+        "collision_factor_distance": 0.12315662544211713,
+        "scalar_factor_distance": 0.6358104282205298,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 6,
+        "force": 0.010576865361150614,
+        "condition": 4.50055331565333,
+        "action_real_per_n2": 1.6215906870873498,
+        "min_order_gap": 0.08276793432843743,
+        "span": 0.7977574625018106,
+        "source_margin": 0.007061118511702991,
+        "collision_factor_distance": 0.12328721652767256,
+        "scalar_factor_distance": 0.6354344129943817,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 7,
+        "force": 1.2115267036450049e-05,
+        "condition": 4.4908785361489105,
+        "action_real_per_n2": 1.621590672906419,
+        "min_order_gap": 0.08276874647864205,
+        "span": 0.7978810583120972,
+        "source_margin": 0.006937522701416343,
+        "collision_factor_distance": 0.12328271746262236,
+        "scalar_factor_distance": 0.6355053081457197,
+        "radial_torus_homotopy_crossing_pairs": 28,
+        "step_scale": 1.0
+      },
+      {
+        "iteration": 8,
+        "force": 1.607146549173669e-11,
+        "condition": 4.490889476903044,
+        "action_real_per_n2": 1.6215906729064036,
+        "min_order_gap": 0.08276874628025424,
+        "span": 0.7978809287732875,
+        "source_margin": 0.006937652240226022,
+        "collision_factor_distance": 0.1232827231811219,
+        "scalar_factor_distance": 0.6355052263082925,
+        "radial_torus_homotopy_crossing_pairs": 28
+      }
+    ],
+    "direct_check": {
+      "modes": 6919,
+      "force_difference": 1.6769410707988108e-13,
+      "hessian_difference": 2.7665012440884568e-11,
+      "product_force_tail_bound": 2.53533255334902e-19,
+      "product_hessian_infinity_tail_bound": 5.07066510669804e-19,
+      "mode_force_tail_bound": 3.4336221837336905e-17,
+      "mode_hessian_infinity_tail_bound": 4.85077527110483e-13
+    },
+    "start": {
+      "scale": 0.8,
+      "angle": 0.4
+    }
+  }
+]
