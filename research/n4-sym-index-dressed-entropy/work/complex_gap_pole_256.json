@@ -1,0 +1,91 @@
+{
+  "modes": 256,
+  "order": 32,
+  "panel_scale": 3.0,
+  "sample": [
+    {
+      "gap": [
+        0.05,
+        3.0
+      ],
+      "edge_function": [
+        -0.003930813728605154,
+        0.004133561703550684
+      ],
+      "intercept": [
+        -1.5542468355093058e-08,
+        -0.3039635509270129
+      ],
+      "last_coefficient": [
+        2.8180429830095874e-09,
+        1.884679065406287e-09
+      ],
+      "weighted_last_ten": 1.957085649964854e-05,
+      "coefficient_l1": 4.481513022613169,
+      "condition": 147.77148963505562,
+      "smallest_singular_value": 0.05180050010213427,
+      "equation_residual": 3.895680680159941e-16,
+      "subtractions": 7,
+      "outer_nodes": 5440,
+      "tail_terms": 64,
+      "tail_max_argument": 0.1406640625,
+      "matrix_asymmetry": 3.889103087904392e-15
+    },
+    {
+      "gap": [
+        0.1,
+        3.0
+      ],
+      "edge_function": [
+        -0.010831653176276212,
+        0.011972389009557993
+      ],
+      "intercept": [
+        -2.4867739147002836e-07,
+        -0.3039635509270129
+      ],
+      "last_coefficient": [
+        2.0395893799442493e-11,
+        6.37496236745813e-12
+      ],
+      "weighted_last_ten": 1.3780547550447889e-07,
+      "coefficient_l1": 4.4413480982272455,
+      "condition": 79.46387253998847,
+      "smallest_singular_value": 0.0763468400620477,
+      "equation_residual": 3.6849708023463707e-16,
+      "subtractions": 7,
+      "outer_nodes": 5248,
+      "tail_terms": 64,
+      "tail_max_argument": 0.14078125,
+      "matrix_asymmetry": 1.7045439827675977e-15
+    },
+    {
+      "gap": [
+        0.2,
+        3.0
+      ],
+      "edge_function": [
+        -0.028978811416328742,
+        0.035431818202985466
+      ],
+      "intercept": [
+        -3.978320291054149e-06,
+        -0.3039635509270134
+      ],
+      "last_coefficient": [
+        2.7454010688496647e-16,
+        -2.7969393134016024e-16
+      ],
+      "weighted_last_ten": 2.9786276420899635e-12,
+      "coefficient_l1": 4.364794987931347,
+      "condition": 37.72850613835082,
+      "smallest_singular_value": 0.11572496991477828,
+      "equation_residual": 1.2566871346510768e-16,
+      "subtractions": 7,
+      "outer_nodes": 4992,
+      "tail_terms": 64,
+      "tail_max_argument": 0.14124999999999996,
+      "matrix_asymmetry": 9.075218787936071e-16
+    }
+  ]
+}

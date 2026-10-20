@@ -1,0 +1,154 @@
+{
+  "modes": 48,
+  "order": 24,
+  "panel_scale": 1,
+  "sample": [
+    {
+      "gap": [
+        0.3,
+        0.7
+      ],
+      "edge_function": [
+        0.9790784755467844,
+        -0.03350665000479416
+      ],
+      "intercept": [
+        -0.4032862675726952,
+        -0.6979567775979582
+      ],
+      "last_coefficient": [
+        2.0170210031362393e-18,
+        -3.7001996163005114e-18
+      ],
+      "weighted_last_ten": 4.714188019655299e-15,
+      "coefficient_l1": 1.04178510462127,
+      "condition": 1.0047264167720038,
+      "smallest_singular_value": 0.9999219107532507,
+      "equation_residual": 1.8021816896922744e-18,
+      "subtractions": 4,
+      "outer_nodes": 192,
+      "tail_terms": 64,
+      "tail_max_argument": 0.023199999999999995,
+      "matrix_asymmetry": 1.9643568892341959e-16,
+      "direct_quadrature": {
+        "gap": [
+          0.3,
+          0.7
+        ],
+        "edge_function": [
+          0.9790784755467845,
+          -0.03350665000479433
+        ],
+        "intercept": [
+          -0.40328626757269487,
+          -0.6979567775979585
+        ],
+        "last_coefficient": [
+          -7.205760935894447e-19,
+          1.3391605237005833e-18
+        ],
+        "condition": 1.0047264167720038,
+        "weighted_last_four": 2.9256212314046254e-16
+      },
+      "matrix_difference": 2.544367817706647e-16
+    },
+    {
+      "gap": [
+        0.1,
+        1.3
+      ],
+      "edge_function": [
+        0.6136861394385674,
+        -0.19920966585700978
+      ],
+      "intercept": [
+        -0.050266680512891314,
+        -0.28635406957091614
+      ],
+      "last_coefficient": [
+        -1.6135817055621695e-09,
+        -2.773316091280169e-09
+      ],
+      "weighted_last_ten": 1.5242219383629248e-05,
+      "coefficient_l1": 2.585716094121887,
+      "condition": 2.5128559614479844,
+      "smallest_singular_value": 0.6650413960395399,
+      "equation_residual": 1.629278479205112e-16,
+      "subtractions": 5,
+      "outer_nodes": 672,
+      "tail_terms": 64,
+      "tail_max_argument": 0.04722222222222223,
+      "matrix_asymmetry": 3.4757029702799384e-16,
+      "direct_quadrature": {
+        "gap": [
+          0.1,
+          1.3
+        ],
+        "edge_function": [
+          0.6136861394385719,
+          -0.19920966585701078
+        ],
+        "intercept": [
+          -0.0502666805128908,
+          -0.2863540695709163
+        ],
+        "last_coefficient": [
+          -1.6135816979720243e-09,
+          -2.7733160902057734e-09
+        ],
+        "condition": 2.512855961447983,
+        "weighted_last_four": 1.9703535011169642e-06
+      },
+      "matrix_difference": 4.1750293056360364e-16
+    },
+    {
+      "gap": [
+        0.05,
+        3.0
+      ],
+      "edge_function": [
+        -0.004486173076480249,
+        0.003989051032506588
+      ],
+      "intercept": [
+        -1.497720337223405e-08,
+        -0.3039635499710958
+      ],
+      "last_coefficient": [
+        -7.721893636193149e-06,
+        -6.929841883964014e-06
+      ],
+      "weighted_last_ten": 0.014361707912226148,
+      "coefficient_l1": 4.454977243743128,
+      "condition": 147.0148771175525,
+      "smallest_singular_value": 0.05201220699180445,
+      "equation_residual": 1.1443916996305594e-16,
+      "subtractions": 7,
+      "outer_nodes": 1968,
+      "tail_terms": 64,
+      "tail_max_argument": 0.1406640625,
+      "matrix_asymmetry": 2.997118229676775e-13,
+      "direct_quadrature": {
+        "gap": [
+          0.05,
+          3.0
+        ],
+        "edge_function": [
+          -0.00449239530551182,
+          0.003997541452191063
+        ],
+        "intercept": [
+          4.3314467952135927e-07,
+          -0.3039637208327391
+        ],
+        "last_coefficient": [
+          -7.817555043601471e-06,
+          -6.978072429125399e-06
+        ],
+        "condition": 147.01416049087877,
+        "weighted_last_four": 0.0044242885273712285
+      },
+      "matrix_difference": 1.2355467146816778e-07
+    }
+  ]
+}
