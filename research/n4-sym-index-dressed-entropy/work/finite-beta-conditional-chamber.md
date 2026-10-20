@@ -225,7 +225,9 @@ $$
 
 This is a concave quadratic functional wherever the energy is well defined. Its flat signed directions are fivefold rotation-invariant measures. If a short-arc equilibrium and its global Euler inequality could be established, a nonzero flat perturbation could not stay supported on that arc. This suggests a route to uniqueness and global dominance at sufficiently large real $c$. It has not been carried out here, and the regulator-dependent resonance singularities still require control.
 
-The existing scalar total-variation estimate suppresses a region with a fixed macroscopic deficit in $N^{-1}\sum_i\cos\theta_i$ when $c$ is sufficiently large. It does not relatively suppress a configuration with just one outlying eigenvalue. A lower bound on $\mathcal C_N$ therefore cannot yet be subtracted from an upper bound on the full complement to obtain a lower bound on $\mathcal H_N^0$.
+The scalar total-variation estimate used in this chamber argument suppresses a region with a fixed macroscopic deficit in $N^{-1}\sum_i\cos\theta_i$ when $c$ is sufficiently large. It does not relatively suppress a configuration with just one outlying eigenvalue. Thus this estimate alone cannot subtract the full complement from the chamber lower bound.
+
+The subsequent [global equilibrium theorem](finite-beta-scalar-equilibrium.md) establishes the short-arc equilibrium and global Euler inequality described above. The [all-outlier determinant estimate](finite-beta-scalar-global-tail.md) then controls the complete complement, including a single outlier, for every fixed real $c\ge200$. It upgrades the chamber result to the [complete scalar pressure theorem](finite-beta-scalar-pressure.md). The physical complex-field problem below remains unresolved.
 
 ## Complex-field prospect
 
