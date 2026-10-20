@@ -1,6 +1,6 @@
 # Deficit-filtered Hilbert–Schmidt obstruction
 
-Date: 2026-10-20. Restricting the Hall zero mode to transitions of endpoint deficit at most $b$ does not permit a squared Hilbert–Schmidt bound $A(u)B^b p(d)$ with one finite base $B$ independent of $0<u<1$. An exact generating function for each deficit proves this already in the sector where exactly $b$ rows each lose one box. The radius-dependent prefactor $A(u)$ may be arbitrary and finite; it cannot remove the obstruction. This is a new derivation awaiting independent review. The result does not disprove a normalized trace-norm or contracted-character estimate.
+Date: 2026-10-20. Restricting the Hall zero mode to transitions of endpoint deficit at most $b$ does not permit a squared Hilbert–Schmidt bound $A(u)B^b p(d)$ with one finite base $B$ independent of $0<u<1$. An exact generating function for each deficit proves this already in the sector where exactly $b$ rows each lose one box. The radius-dependent prefactor $A(u)$ may be arbitrary and finite; it cannot remove the obstruction. The generating identity and product asymptotic have been independently checked. The result does not disprove a normalized trace-norm or contracted-character estimate.
 
 ## Transition coordinate
 
