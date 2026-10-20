@@ -15,18 +15,18 @@ $$
 and write its positive peripheral monodromies as
 
 $$
-(A,B,C,D),\qquad ABCD=I,\qquad
-P=BC.
+(A,B,C,D),\qquad DCBA=I,\qquad
+P=CB.
 $$
 
-Choose the common basepoint outside a disk containing \(-q,q\) and no other pole. Fix the peripheral stems so that the positively oriented boundary of this disk represents \(P=BC\). Equivalently, from a basepoint in the right interval one may use the compatible upper detour to the left central pole. All matrices and canonical vectors below use this same marking.
+Choose the common basepoint outside a disk containing \(-q,q\) and no other pole. Use the upper peripheral stems from a basepoint in the right interval, as specified explicitly below. Monodromy matrices act on column values at the basepoint: transport along two consecutively traversed paths multiplies the second transport matrix on the left. In this convention the positively oriented central boundary has matrix \(P=CB\), and the full peripheral relation is \(DCBA=I\). All matrices and canonical vectors below use this same convention.
 
-For an explicit clockwise isotopy, rotate the inner disk by \(-2\pi t\), keep the exterior fixed, and interpolate in the intervening annulus. At the end, each stem entering the inner disk acquires one negative winding around its boundary. Thus the transported peripheral loops are
+For an explicit clockwise isotopy, rotate the inner disk by \(-2\pi t\), keep the exterior fixed, and interpolate in the intervening annulus. At the end, each outbound stem, from the basepoint to an inner pole, acquires one negative winding around the central boundary. If its original transport is \(U_\sigma\), the new transport is \(U_\sigma P^{-1}\). A positive based lasso has matrix \(U_\sigma^{-1}e^{2\pi iR_j}U_\sigma\), so the transported peripheral matrices are
 
 $$
 A\longmapsto A,\qquad
-B\longmapsto P^{-1}BP,\qquad
-C\longmapsto P^{-1}CP,\qquad
+B\longmapsto PBP^{-1},\qquad
+C\longmapsto PCP^{-1},\qquad
 D\longmapsto D.
 $$
 
@@ -35,7 +35,7 @@ Denote this loop-transport operation by \(\mathcal F\):
 $$
 \boxed{
 \mathcal F(A,B,C,D)
-=(A,P^{-1}BP,P^{-1}CP,D).
+=(A,PBP^{-1},PCP^{-1},D).
 }
 \tag{1}
 $$
@@ -43,7 +43,7 @@ $$
 It preserves \(P\). In the Hurwitz convention
 
 $$
-\mathcal H(A,B,C,D)=(A,C,C^{-1}BC,D),
+\mathcal H(A,B,C,D)=(A,C,CBC^{-1},D),
 $$
 
 one has \(\mathcal F=\mathcal H^2\). This specifies the orientation without relying on an unspecified meaning of “positive braid.”
@@ -69,12 +69,12 @@ $$
 For example,
 
 $$
-\operatorname{tr}(AC^{-1}BC)
-=2\operatorname{tr}(ABC)-\operatorname{tr}(ACBC)
+\operatorname{tr}(ACBC^{-1})
+=2\operatorname{tr}(ACB)-\operatorname{tr}(ACBC)
 =8-x-yz,
 $$
 
-using \(C^{-1}=2I-C\), \(\operatorname{tr}(ABC)=2\), and the elementary \(SL_2\) trace identity.
+using \(C^{-1}=2I-C\), \(\operatorname{tr}(ACB)=\operatorname{tr}(CBA)=2\), and the elementary \(SL_2\) trace identity.
 
 Therefore the clockwise loop transport is
 
@@ -136,7 +136,7 @@ T=\begin{pmatrix}1&1\\0&1\end{pmatrix},
 \qquad
 L=\begin{pmatrix}1&0\\-1&1\end{pmatrix},
 \qquad
-P_0=LT=\begin{pmatrix}1&1\\-1&0\end{pmatrix}.
+P_0=TL=\begin{pmatrix}0&1\\-1&1\end{pmatrix}.
 $$
 
 Its central product obeys
@@ -151,7 +151,7 @@ $$
 \boxed{
 \mathcal M_n=\mathcal F^{-n}\mathcal M_0
 =\bigl(
-L^{-1},P_0^nLP_0^{-n},P_0^nTP_0^{-n},T^{-1}
+L^{-1},P_0^{-n}LP_0^n,P_0^{-n}TP_0^n,T^{-1}
 \bigr).
 }
 \tag{5}
@@ -160,7 +160,7 @@ $$
 Let
 
 $$
-K=\begin{pmatrix}2&1\\-1&0\end{pmatrix}.
+\widetilde K=\begin{pmatrix}0&1\\-1&2\end{pmatrix}.
 $$
 
 The complete list is
@@ -170,13 +170,13 @@ $$
 n\bmod3&\mathcal M_n&(x,y,z)\\
 \hline
 0&(L^{-1},L,T,T^{-1})&(2,1,3)\\
-1&(L^{-1},T,K,T^{-1})&(3,1,3)\\
-2&(L^{-1},K,L,T^{-1})&(3,1,2).
+1&(L^{-1},T,\widetilde K,T^{-1})&(3,1,3)\\
+2&(L^{-1},\widetilde K,L,T^{-1})&(3,1,2).
 \end{array}
 \tag{6}
 $$
 
-The period is three because conjugation by \(P_0^3=-I\) is trivial. Reversing the winding direction exchanges the two nonzero residue classes.
+The period is three because conjugation by \(P_0^3=-I\) is trivial. Reversing the winding direction exchanges the two nonzero residue classes. The literal upper-stem convention changes \(P_0\) and the representative \(\widetilde K\) from the opposite matrix-order convention, but the character cycle in (6) is unchanged.
 
 At trace level, two equations that select these three classes without ambiguity are
 
@@ -222,15 +222,15 @@ The right fixed-line condition in the \(n\)-times transported marking is
 $$
 \boxed{
 D_{\mathrm r}^{(n)}
-=\det[P^{-n}f_q,f_1]=0.
+=\det[P^nf_q,f_1]=0.
 }
 \tag{8}
 $$
 
-Indeed, the transported \(q\)-cusp matrix is \(P^{-n}CP^n\), whose fixed line is spanned by \(P^{-n}f_q\). Its outer partner remains \(D\). The exact trace formula is
+Indeed, the transported \(q\)-cusp matrix is \(P^nCP^{-n}\), whose fixed line is spanned by \(P^nf_q\). Its outer partner remains \(D\). The exact trace formula is
 
 $$
-\operatorname{tr}(P^{-n}CP^nD)
+\operatorname{tr}(P^nCP^{-n}D)
 =2-4\pi^2h\bigl(D_{\mathrm r}^{(n)}\bigr)^2.
 $$
 
@@ -263,12 +263,12 @@ $$
 \Delta_P=\det[Pf_q,f_1].
 $$
 
-Since \(P^{-1}=I-P\), \(P^{-2}=-P\), and \(P^{-3}=-I\),
+Since \(P^2=P-I\) and \(P^3=-I\),
 
 $$
 D_{\mathrm r}^{(0)}=\Delta_0,\qquad
-D_{\mathrm r}^{(1)}=\Delta_0-\Delta_P,\qquad
-D_{\mathrm r}^{(2)}=-\Delta_P,\qquad
+D_{\mathrm r}^{(1)}=\Delta_P,\qquad
+D_{\mathrm r}^{(2)}=\Delta_P-\Delta_0,\qquad
 D_{\mathrm r}^{(n+3)}=-D_{\mathrm r}^{(n)}.
 \tag{10}
 $$
@@ -287,20 +287,22 @@ $$
 u=q+\epsilon e^{i\theta},\qquad \theta:\pi\longrightarrow0,
 $$
 
-and then from \(q+\epsilon\) to \(b\) along the real interval. Evaluate the determinant at \(b\). This is the upper-detour marking with positive central boundary word \(P=BC\). Changing \(\epsilon\) within the stated range does not change the continuation class.
+and then from \(q+\epsilon\) to \(b\) along the real interval. Evaluate the determinant at \(b\). This is the upper-detour marking with positive central boundary matrix \(P=CB\). Changing \(\epsilon\) within the stated range does not change the continuation class.
 
 The canonical central columns from \(u=0\) can be transported to \(b\) along the same upper detour; \(f_q\) is analytic at \(q\), so this gives the same right-interval column \(f_q(b)\), and their determinant remains \(D_{\mathrm c}\). For complex \(q\in\mathcal Q\), continue this marked path system from the positive interval. Do not replace it by a newly chosen lower detour.
 
-Since \(Cf_q=f_q\),
+Since \(C^{-1}f_q=f_q\),
 
 $$
-Pf_q=Bf_q=f_q-2\pi iD_{\mathrm c}f_{-q},
+P^{-1}f_q=B^{-1}f_q=f_q+2\pi iD_{\mathrm c}f_{-q}.
 $$
 
-so
+On the central trace-one locus, \(P=I-P^{-1}\), hence
 
 $$
-\Delta_P=D_{\mathrm r}-2\pi iD_{\mathrm c}D_{\mathrm s}.
+Pf_q=-2\pi iD_{\mathrm c}f_{-q},
+\qquad
+\Delta_P=-2\pi iD_{\mathrm c}D_{\mathrm s}.
 $$
 
 The higher-sheet conditions become
@@ -312,13 +314,13 @@ n\bmod3&\text{unsquared condition, in addition to (9)}\\
 \hline
 0&D_{\mathrm r}=0\\
 1&D_{\mathrm s}=0\\
-2&D_{\mathrm r}-2\pi iD_{\mathrm c}D_{\mathrm s}=0.
+2&D_{\mathrm r}+2\pi iD_{\mathrm c}D_{\mathrm s}=0.
 \end{array}
 }
 \tag{11}
 $$
 
-Here \(D_{\mathrm c}\ne0\) on (9). The cross determinant \(D_{\mathrm s}\) is marked: its continuation from one side of \(q\) to the other must use the chosen detour. Replacing it by an unmarked straight-path expression would lose precisely the sheet information being computed.
+Here \(D_{\mathrm c}\ne0\) on (9). The cross determinant \(D_{\mathrm s}\) is marked: its continuation from one side of \(q\) to the other must use the chosen detour. Replacing it by an unmarked straight-path expression would lose precisely the sheet information being computed. In particular the plus sign in the final row is required by the literal upper detour and the value-space convention \(P=CB\). The character conditions (7), their sheet labels, and the excluded bands below are unchanged by this convention correction.
 
 ## Consequence and remaining scope
 
@@ -335,4 +337,4 @@ The odd-imaginary boundary lines are not included in this application of the ene
 
 The other two rows are different matching problems. They are not covered by the right-interval coercivity proof, and this braid calculation does not assert that they have solutions. The central trace-one condition survives every winding, but the right fixed-line condition changes.
 
-In particular, periodicity of \(q=e^{-\pi a}\) does not justify identifying \(a\) and \(a+2i\). The weaker three-cycle of the prescribed character follows from the finite order of the particular target product \(LT\), not from periodicity of the inverse kernel or of the full moment problem.
+In particular, periodicity of \(q=e^{-\pi a}\) does not justify identifying \(a\) and \(a+2i\). The weaker three-cycle of the prescribed character follows from the finite order of the particular target product \(TL\), not from periodicity of the inverse kernel or of the full moment problem.

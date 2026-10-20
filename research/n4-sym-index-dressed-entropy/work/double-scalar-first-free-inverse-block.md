@@ -122,6 +122,8 @@ C_{3,s}\,n_q(z_{v_i}+2\ell_s)
 \tag{10}
 $$
 
+**Correction, 2026-10-20.** Equation (10) describes the isolated pure-axis contribution, with all other positive-parent divisors separated. It is not the full mixed term for an arbitrary \(\rho^m\). At the positive fork \(x_1=tv,x_2=uv\), the shared node \(q=ux_1=tx_2=tu\,v\) has two scalar poles and only one wheel zero, leaving a nonzero square residue. The complete unexpanded equation (6) must be retained before that limit. The exact coefficient and the resulting common-block transport are in [simultaneous inverse transport](double-scalar-simultaneous-inverse-transport.md), equations (18)–(21). The inverse-root clipping, plateau completeness, and face identities below are unchanged.
+
 Here \(\mathcal D_{i,s}^{(3,+)}\) is the exact remaining density with the physical alphabet \(\{v_i,sv_i,s^2v_i\}\) substituted, its three internal pair factors removed into \(C_{3,s}\), and every other interaction and source factor retained. The remaining positive contours in (10) have their inherited prescription. Replacing them by a broader common contour could cross further poles and is not part of this identity.
 
 Equations (6)–(10) are initially read where the pole nodes clear the sector boundaries and each other. On contact, they denote the complete joint current obtained from the finite contours. Taking a residue of a discontinuous indicator at a boundary, term by term, is not a replacement for that current.

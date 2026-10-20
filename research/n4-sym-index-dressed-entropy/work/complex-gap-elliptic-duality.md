@@ -142,7 +142,7 @@ Write the original reference tuple as
 
 $$
 (A,B,C,D)=(M_{-1},M_{-q},M_q,M_1),
-\qquad ABCD=I.
+\qquad DCBA=I.
 $$
 
 The new increasing real order \((-1,-q^\vee,q^\vee,1)\) corresponds to the old cyclic order \((B,C,D,A)\). This statement must include the peripheral stems. Use the upper-detour convention of the matching notes. The new reference basepoint
@@ -153,17 +153,17 @@ $$
 
 pulls back to \(u=-1/s<-1\). Transport the old basepoint \(b=(1+q)/2\) along the real projective arc to \(-1/s\), taking an upper detour past \(u=1\) and passing through ordinary infinity. Its image has the corresponding upper detour past \(v=q^\vee\).
 
-The change of peripheral order is represented by three Hurwitz moves carrying \(A\) past \(B,C,D\):
+These are value-space monodromies with the literal upper stems. Successive path transports act on vectors in reverse traversal order, which accounts for the displayed sphere relation. In this convention a half twist has the matrix action \((A,B)\mapsto(B,BAB^{-1})\). The change of peripheral order is represented by three such moves carrying \(A\) past \(B,C,D\):
 
 $$
 (A,B,C,D)
 \longmapsto
-\bigl(B,C,D,(BCD)^{-1}A(BCD)\bigr)
+\bigl(B,C,D,(DCB)A(DCB)^{-1}\bigr)
 =(B,C,D,A),
 \tag{9}
 $$
 
-where \(BCD=A^{-1}\) removes the last conjugation. A change of the common transport path conjugates the entire tuple simultaneously. Equation (9) therefore fixes the marked action up to precisely the simultaneous conjugacy allowed in matching.
+where \(DCB=A^{-1}\) removes the last conjugation. A change of the common transport path conjugates the entire tuple simultaneously. Equation (9) therefore fixes the marked action up to precisely the simultaneous conjugacy allowed in matching.
 
 This is more than an exchange of unordered pole partitions. The old right interval \([q,1]\) maps to the new central interval \([-q^\vee,q^\vee]\). The old central interval maps to the new left outer interval \([-1,-q^\vee]\). The new right pair is the complementary old outer pair, with its route through infinity included.
 
@@ -179,7 +179,7 @@ y=\operatorname{tr}(BC),\qquad
 z=\operatorname{tr}(AC).
 $$
 
-The first two traces under (9) are \(y,x\). The third is the crossed trace \(\operatorname{tr}(BD)\). With all four local traces equal to two and \(ABCD=I\), the elementary \(SL_2\) identity gives
+The first two traces under (9) are \(y,x\). The third is the crossed trace \(\operatorname{tr}(BD)\). With all four local traces equal to two and \(DCBA=I\), the elementary \(SL_2\) identity gives
 
 $$
 \operatorname{tr}(BD)=8-xy-z.
