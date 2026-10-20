@@ -287,7 +287,7 @@ There is an equivalent finite differential version. In the Schur polynomial \(s_
 
 $$
 p_m\longmapsto
-p_m[C_K]\,m\partial_{A_m}-z^{-m}.
+p_m[C_K] m\partial_{A_m}-z^{-m}.
 $$
 
 Then
@@ -297,7 +297,7 @@ $$
 X_{(a,\tau)}(\xi;u)
 =P_K[z^a]
 \left.
-s_\tau\!\left[p_m[C_K]\,m\partial_{A_m}-z^{-m}\right]
+s_\tau\!\left[p_m[C_K] m\partial_{A_m}-z^{-m}\right]
 \mathcal F_{u^K}(A)
 \right|_{A_m=p_m[C_K]z^m-p_m[Q_K]}.
 }

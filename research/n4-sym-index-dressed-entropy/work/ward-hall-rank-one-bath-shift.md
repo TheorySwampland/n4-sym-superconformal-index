@@ -230,7 +230,8 @@ There is also a uniform all-rank endpoint at $u=0$. For every $N\geq1$ and $\eta
 \left\|
 \left\langle K_{N,r}(A,B;h,0),s_\eta[AB]\right\rangle
 \right\|_H
-\leq f^\eta\delta^{-r}\mathcal Z(H).
+\leq f^\eta p(r)\delta^{-r}\mathcal Z(H)
+\leq f^\eta 2^{r-1}\delta^{-r}\mathcal Z(H),\qquad r\geq1.
 }
 \tag{18}
 \end{equation}
@@ -256,18 +257,27 @@ D_{N,\lambda}(h,0)
 \tag{20}
 \end{equation}
 
-In either case $D_{N,\lambda}\preceq\mathcal Z(h)$ coefficientwise in $h$. After removing the common sign $(-1)^r$, every source Schur coefficient in (19) is nonnegative. Kronecker coefficients are nonnegative as well. Thus one may bound $D_{N,\lambda}$ by $\mathcal Z(h)$, then complete the sum to all $\lambda\vdash r$. Native Macdonald Cauchy contracts the latter sum to the homogeneous part of $\Omega[\epsilon AB/(1-h)]$. Its pairing with $s_\eta[AB]$ is exactly $s_{\eta'}[1/(1-h)]$. This proves
+In either case $D_{N,\lambda}\preceq\mathcal Z(h)$ coefficientwise in $h$. After removing the common sign $(-1)^r$, every source Schur coefficient in (19) is nonnegative. Kronecker coefficients are nonnegative as well. Thus one may bound $D_{N,\lambda}$ by $\mathcal Z(h)$, then complete the sum to all $\lambda\vdash r$. Native Macdonald Cauchy contracts the latter sum to the homogeneous part of $\Omega[\epsilon AB/(1-h)]$. Its pairing with $s_\eta[AB]$ is
+
+\begin{equation}
+\sum_{\nu\vdash r}\chi^{\eta'}(\nu)
+\prod_{m\in\nu}\frac{1}{1-h^m}.
+\tag{20a}
+\end{equation}
+
+There is no factor $1/z_\nu$ in (20a): the two source Hall pairings supply $z_\nu^2$, cancelling the two factors $1/z_\nu$ from the Cauchy and character expansions. Consequently
 
 \begin{equation}
 \left\|
 \left\langle K_{N,r},s_\eta[AB]\right\rangle
 \right\|_H
-\leq\mathcal Z(H)s_{\eta'}\!\left[\frac{1}{1-H}\right]
-\leq f^\eta\delta^{-r}\mathcal Z(H).
+\leq f^\eta\mathcal Z(H)
+\sum_{\nu\vdash r}\prod_{m\in\nu}\frac{1}{1-H^m}
+\leq f^\eta p(r)\delta^{-r}\mathcal Z(H).
 \tag{21}
 \end{equation}
 
-For the last inequality, the power-sum character bound gives $s_{\eta'}[X]\leq f^\eta h_r[X]$ on the positive alphabet $X=1+H+H^2+\cdots$, and $h_r[X]\leq p_1[X]^r=\delta^{-r}$. This endpoint requires no source-degree factorial estimate and has universal base one.
+The last inequality uses $|\chi^{\eta'}(\nu)|\leq f^\eta$ and $\ell(\nu)\leq r$. Since $p(r)\leq2^{r-1}$ for $r\geq1$, this endpoint requires no source-degree factorial estimate and has universal base two. This corrects the earlier endpoint normalization, which incorrectly identified (20a) with a Schur specialization. The rank-one derivation (4)--(16), based on a separated coherent source and the Kronecker identity, is unchanged.
 
 ## Remaining finite-rank step
 
