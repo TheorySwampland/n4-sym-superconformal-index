@@ -1,5 +1,7 @@
 # Koszul descent of the physical source
 
+Subsequent result: [the global physical Koszul trace](finite-beta-global-koszul-trace.md) identifies the canonical trace constructed here with the original compact index for the actual balanced equal-nome family. It uses a globally regular cleared source complex; the source-descent derivation below retains its original local scope.
+
 Date: 2026-10-20. The physical source need not become a scalar holomorphic top form on a neighborhood of the untwisted Bethe fiber. Nevertheless, its precise period transition admits an explicit scalar descent after tensoring with the Koszul complex of the untwisted Bethe equations. A smooth period coordinate supplies the descent; changing this coordinate changes the result by an explicit chain homotopy. Proper pushforward of the resulting Dolbeault current defines a canonical scalar at the special fiber, including a fiber with positive dimension.
 
 This construction addresses source gluing. It does not identify that scalar with the original compact index or determine the incidence coefficients of a decomposition into local residues. Polar target strata remain relevant to that comparison. The deductions below await independent review.

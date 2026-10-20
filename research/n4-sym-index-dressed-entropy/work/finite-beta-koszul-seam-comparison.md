@@ -1,5 +1,7 @@
 # A precise seam comparison for the Koszul trace
 
+Subsequent result: [the global physical Koszul trace](finite-beta-global-koszul-trace.md) proves that the remainder \(\mathcal E_N\) defined here vanishes for the actual balanced equal-nome family, by gluing the cleared source complex across the mixed boundary. The derivation below is retained with its original intermediate scope.
+
 Date: 2026-10-20. The explicit source descent in [the Koszul note](finite-beta-koszul-source-descent.md) has the correct physical seam coefficient: concentrating the smooth period coordinate at its cut makes each integrated seam factor exactly the original source in the lower period representative. The highest seam intersection is the original gauge cycle.
 
 A compactly supported Koszul representative gives an exact comparison between that gauge period and the canonical proper trace. The remaining term is an explicit integral over a target collar together with the part of the gauge cycle outside that collar. This construction fixes the normalization and retains the missing current; it does not prove that the remaining term vanishes. The deductions await independent review.
