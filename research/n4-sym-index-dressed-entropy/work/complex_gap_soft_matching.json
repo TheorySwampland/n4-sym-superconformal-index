@@ -1,0 +1,224 @@
+{
+  "scope": "Floating-point canonical-solution diagnostics; no accepted soft root or zero-free enclosure.",
+  "tight_rtol": 1e-12,
+  "zero_coupling": {
+    "right_determinant": [
+      -1.0,
+      0.0
+    ],
+    "middle_determinant": [
+      1.0,
+      0.0
+    ],
+    "middle_trace": [
+      2.0,
+      0.0
+    ]
+  },
+  "small_gap_check": {
+    "q": 0.99,
+    "h": 0.25,
+    "q_to_one_limit_right_determinant": -0.6366197723675814,
+    "right_determinant": [
+      -0.6366148140858267,
+      -0.0
+    ],
+    "middle_determinant": [
+      161.33620249568818,
+      0.0
+    ],
+    "middle_trace": [
+      256901.58703614218,
+      0.0
+    ]
+  },
+  "real_spectrum": [
+    {
+      "h": 0.9249580271651696,
+      "tight": {
+        "right_determinant": [
+          5.004330283497893e-13,
+          -0.0
+        ],
+        "middle_determinant": [
+          17.541730784879306,
+          0.0
+        ],
+        "middle_trace": [
+          11238.385885733971,
+          0.0
+        ]
+      },
+      "default": {
+        "right_determinant": [
+          6.828149157200869e-13,
+          -0.0
+        ],
+        "middle_determinant": [
+          17.541730782901205,
+          0.0
+        ],
+        "middle_trace": [
+          11238.385883199819,
+          0.0
+        ]
+      }
+    },
+    {
+      "h": 3.758279261660964,
+      "tight": {
+        "right_determinant": [
+          -1.412064909445121e-14,
+          0.0
+        ],
+        "middle_determinant": [
+          1338.0733758070157,
+          0.0
+        ],
+        "middle_trace": [
+          265649281.99212828,
+          0.0
+        ]
+      },
+      "default": {
+        "right_determinant": [
+          -3.198691311823154e-13,
+          0.0
+        ],
+        "middle_determinant": [
+          1338.0733753011764,
+          0.0
+        ],
+        "middle_trace": [
+          265649281.7912785,
+          0.0
+        ]
+      }
+    }
+  ],
+  "root_attempt": [
+    {
+      "initial_q": [
+        0.4,
+        0.4
+      ],
+      "initial_h": [
+        0.9,
+        0.0
+      ],
+      "q": [
+        -0.7346463139286915,
+        0.2768107309315948
+      ],
+      "h": [
+        1.3092762822380664,
+        8.292818876667258
+      ],
+      "a_principal": [
+        0.0770268128363302,
+        -0.8852992448409579
+      ],
+      "inside_first_strip_domain": true,
+      "solver_success": false,
+      "residual": 0.19945567466442848,
+      "calls": 102,
+      "message": "The number of calls to function has reached maxfev = 100.",
+      "matching": {
+        "right_determinant": [
+          -0.015785961823785055,
+          0.19883000167263576
+        ],
+        "middle_determinant": [
+          0.034486858193422815,
+          0.04229532670317275
+        ],
+        "middle_trace": [
+          1.0139343096347107,
+          -0.045497419638018365
+        ]
+      }
+    },
+    {
+      "initial_q": [
+        -0.4,
+        0.4
+      ],
+      "initial_h": [
+        0.5,
+        0.0
+      ],
+      "q": [
+        -1.1829755999660159,
+        0.45624094609666827
+      ],
+      "h": [
+        4.602591405953908,
+        -4.85804620373695
+      ],
+      "a_principal": [
+        -0.07555631704844411,
+        -0.882831963906755
+      ],
+      "inside_first_strip_domain": false,
+      "solver_success": false,
+      "residual": 0.16940127097396357,
+      "calls": 102,
+      "message": "The number of calls to function has reached maxfev = 100.",
+      "matching": {
+        "right_determinant": [
+          -0.16305778163066115,
+          0.045923310608903825
+        ],
+        "middle_determinant": [
+          -0.024626474414028342,
+          0.05644147231357044
+        ],
+        "middle_trace": [
+          0.998202703781035,
+          -0.010462813446042227
+        ]
+      }
+    },
+    {
+      "initial_q": [
+        0.05,
+        0.4
+      ],
+      "initial_h": [
+        1.0,
+        0.0
+      ],
+      "q": [
+        -0.8781032848994549,
+        0.42838278886932013
+      ],
+      "h": [
+        6.337955483542585,
+        2.7944293701844223
+      ],
+      "a_principal": [
+        0.007398598699008174,
+        -0.8555253360454943
+      ],
+      "inside_first_strip_domain": true,
+      "solver_success": false,
+      "residual": 0.195312823817125,
+      "calls": 102,
+      "message": "The number of calls to function has reached maxfev = 100.",
+      "matching": {
+        "right_determinant": [
+          -0.12262550480550594,
+          0.152020014204098
+        ],
+        "middle_determinant": [
+          0.01385802808517586,
+          0.05945804507816982
+        ],
+        "middle_trace": [
+          0.9816857363393323,
+          0.04351352293020999
+        ]
+      }
+    }
+  ]
+}

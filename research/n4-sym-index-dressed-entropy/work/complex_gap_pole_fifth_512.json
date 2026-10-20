@@ -1,0 +1,65 @@
+{
+  "modes": 512,
+  "order": 32,
+  "panel_scale": 3,
+  "sample": [
+    {
+      "gap": [
+        0.2,
+        5.0
+      ],
+      "edge_function": [
+        -1.4017017123858935,
+        -10.104516545185666
+      ],
+      "intercept": [
+        -0.1876680313271726,
+        -0.2984919990413326
+      ],
+      "last_coefficient": [
+        1.2971591773380735e-13,
+        8.774153296874503e-13
+      ],
+      "weighted_last_ten": 1.0984205030180667e-08,
+      "coefficient_l1": 124.0757819278763,
+      "condition": 215.17441535204776,
+      "smallest_singular_value": 0.06550189108962763,
+      "equation_residual": 1.9860273225978185e-15,
+      "subtractions": 9,
+      "outer_nodes": 10048,
+      "tail_terms": 64,
+      "tail_max_argument": 0.25040000000000007,
+      "uniform_kernel_tail_bound": 2.2711000298584698e-39,
+      "matrix_asymmetry": 1.7577233442920998e-15
+    },
+    {
+      "gap": [
+        0.1,
+        5.0
+      ],
+      "edge_function": [
+        1.884282157229448,
+        -11.753068586076022
+      ],
+      "intercept": [
+        -0.17675716269257238,
+        -0.3951090948134429
+      ],
+      "last_coefficient": [
+        -1.6796009914295582e-08,
+        2.2340396629610946e-08
+      ],
+      "weighted_last_ten": 0.00031525411096647136,
+      "coefficient_l1": 205.36333130782924,
+      "condition": 389.8024713544824,
+      "smallest_singular_value": 0.05352269816825556,
+      "equation_residual": 7.993605777301127e-15,
+      "subtractions": 9,
+      "outer_nodes": 10496,
+      "tail_terms": 64,
+      "tail_max_argument": 0.25009999999999993,
+      "uniform_kernel_tail_bound": 2.099996096307401e-39,
+      "matrix_asymmetry": 4.0528455565078875e-15
+    }
+  ]
+}

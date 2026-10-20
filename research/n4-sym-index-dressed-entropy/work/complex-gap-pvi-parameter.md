@@ -1,8 +1,6 @@
 # Painlevé VI parameter test for the modular monodromy tuple
 
-This note classifies a proposed rank-two lift of the [finite-arc moment continuation data](complex-gap-moment-rh.md). It does not construct a fundamental matrix from the three moment functions, prove that the gap parameter is an isomonodromic time, or identify the intercept \(B\) with a Painlevé coordinate or tau function.
-
-The subsequent [soft Fuchsian construction](complex-gap-soft-fuchsian.md) does provide an explicit four-cusp rank-two connection at a regular soft point, with nilpotent residues and the cross-ratio below. It is restricted to the soft locus. A rank-two isomonodromic realization of the full varying-gap family, and the identification of \(B(a)\), remain missing.
+This note classifies a proposed rank-two lift of the [finite-arc moment continuation data](complex-gap-moment-rh.md). The subsequent [soft-gap frame construction](complex-gap-soft-fuchsian.md) gives an explicit four-cusp connection on the soft locus, whose marked matching is [excluded in the regular first strip](complex-gap-central-coercivity.md). A rank-two isomonodromic realization of the full varying-gap family, and the identification of \(B(a)\) with a Painlevé coordinate or tau function, remain missing.
 
 The precise conclusion is that the proposed tuple is outside the Picard–Hitchin Okamoto orbit. The standard quadratic covering leads to the integer-\(\mu\) all-parabolic equation, rather than the Picard equation. A further nonalgebraicity statement is conditional on constructing the required Fuchsian family and its quadratic transformation.
 
@@ -150,6 +148,8 @@ $$
 $$
 
 Other point labelings produce the usual six cross-ratios. This endpoint-to-cover relation is exact geometry; it does not identify a Painlevé dependent variable with any moment or with \(B\).
+
+The [explicit soft-gap connection](complex-gap-soft-fuchsian.md#endpoint-cover) realizes the same four-cusp geometry directly from the moment curve's orthonormal frame. Its nonzero nilpotent residues verify the local exponent sector on the soft locus. Its global character still has to match the pulled-back modular representation; arbitrary values of its two parameters do not provide that matching.
 
 A scalar twist with monodromy \(-1\) at the two ramification points and \(+1\) at the four cusp preimages removes the two scalar projective singularities. In the regular semisimple half-exponent Fuchsian setting, a meromorphic gauge then removes their integer apparent residues. All four remaining local traces are \(+2\). The minimal exponent representative is
 
