@@ -1,5 +1,7 @@
 # The exact core-lift norm
 
+Continuation (2026-10-20): [the complete binary-core strip calculation](finite-beta-binary-core-strip-saddle.md) now evaluates the one-outlier strip and all polynomial core boxes with nonzero signed rate. The cap and remaining core integral are still open.
+
 Date: 2026-10-20. The complete binary lift sum of a uniform folded core reduces exactly to finitely many theta factors. For fixed outlier number \(m\), the number of factors is at most \(3m\), independently of core size \(K\). In the dual coordinate their nome is \(Q^K\), so their rapid dependence can be extracted into a finite sum of exponential phases. This gives an explicit replacement for an unjustified slow-amplitude estimate in the core-lift sum. It does not yet determine the resulting saddles or integrate the full core.
 
 The setup and physical interpretation are those of [the fixed-population insertion](finite-beta-many-outlier-local-insertion.md). All parameters retain the actual regulator \(\delta_N=\beta/N^2\), with \(K=N-m\). The new deductions await independent review.

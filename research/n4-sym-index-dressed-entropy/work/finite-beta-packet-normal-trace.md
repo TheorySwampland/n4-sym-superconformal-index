@@ -1,5 +1,7 @@
 # The normal source for a three-packet trace
 
+Continuation (2026-10-20): [the exact packet determinant factorization](finite-beta-packet-determinant-factorization.md), [physical base extension](finite-beta-packet-base-extension.md), and [whole collision quotient](finite-beta-packet-collision-quotient.md) now resolve the restricted divisor and local geometry described here. The [rank-six collision](finite-beta-rank-six-packet-collision.md) is certified; the full compact signed trace remains open.
+
 Date: 2026-10-20. A continuous three-packet Bethe component at rank \(N=3k\) admits an exact local reduction to two equations whenever all its nonzero Fourier blocks are invertible. The reduced source is the packet source divided by the product of those block determinants, with a fixed factor \(1/k\) in effective-center coordinates. The packet symmetry eliminates an otherwise possible displacement away from the packet locus. Its remaining first normal jet contains a derivative of the block determinant, and its period character is the \(k\)-th power of the effective rank-three character.
 
 This is an actual-source reduction, not a bound on the resulting signed trace. A compact-component conclusion requires transverse invertibility and source regularity along the complete resolved component. A check at one value of the continuous parameter does not supply that hypothesis. The deductions below await independent review.

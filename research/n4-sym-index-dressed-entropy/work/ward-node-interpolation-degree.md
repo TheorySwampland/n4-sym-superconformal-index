@@ -1,5 +1,7 @@
 # Interpolation degree at the original node
 
+Continuation (2026-10-20): [all-degree regularity](ward-node-interpolation-regularity.md) now removes the complete groups' mixed poles and gives their axis limits. The [actual fixed-rank source asymptotic](ward-node-fixed-rank-source-obstruction.md) disproves the prospective uniform \(\exp(C\sqrt{Dr})\) group envelope discussed below. The weaker universal exponential source-base target remains open.
+
 Date: 2026-10-20. The complete original-node operator admits an exact expansion by the size of an interpolation Macdonald partition. At native rank \(N\), only interpolation degrees \(D\le N\) contribute. The first two complete degree groups can be written without mixed-parameter poles and have explicit joint-axis limits in the original source frame. The all-degree regularity and source norm estimate are not established here. In particular, the Gaussian factors in the interpolation normalization are not separately available as a source bound. The new deductions below await independent review.
 
 ## Complete eigenvalue and interpolation convention

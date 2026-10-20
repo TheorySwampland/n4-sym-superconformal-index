@@ -1,5 +1,7 @@
 # Exclusion on the vertical complementary-modulus line
 
+Continuation (2026-10-20): [uniform spectral growth and period transversality](complex-gap-period-transversality.md) extend this excluded line, together with the real-modulus interval, to an open target-free neighborhood. Remaining higher-target pairs are locally finite; neither a numerical width nor global exclusion is proved.
+
 Date: 2026-10-20. The two higher-sheet target characters are excluded on the entire complex parameter curve
 
 $$

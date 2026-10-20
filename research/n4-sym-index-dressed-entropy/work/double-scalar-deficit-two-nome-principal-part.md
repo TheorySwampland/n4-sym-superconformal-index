@@ -1,5 +1,7 @@
 # Complete deficit-two first-nome principal part
 
+Continuation (2026-10-20): [the signed first-layer estimate](double-scalar-deficit-two-nome-signed-bound.md) now bounds this complete principal part on its stationary compact chart. It is not uniform in nome depth or period coalescence and does not sum the layers.
+
 Date: 2026-10-20. At the first pure wall \(t_0^2=p^{-1}\), the complete deficit-two physical current has three polar shape types: two horizontal pairs, one horizontal pair together with one vertical pair, and one three-box horizontal row. Their two negative-power coefficients are given below with the original factorials, Fourier marks, relative root faces, and scalar Jacobian. The horizontal-pair double pole includes the diagonal and row–core contact currents from the first normal jet.
 
 The remaining shape \((2,1)\) has a one-sided moving root pole but no internal nome pole. Its compact original-root pairing is at worst logarithmic at this wall in the specified isolated parameter patch, so it contributes no negative power. This distinction is needed to justify completeness of the polar list after the root pairing.
