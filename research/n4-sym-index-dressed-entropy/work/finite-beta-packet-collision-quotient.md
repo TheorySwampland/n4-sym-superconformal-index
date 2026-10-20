@@ -1,5 +1,7 @@
 # A source-weighted quotient at a packet collision
 
+Continuation: [the full-mode collision theorem](finite-beta-packet-collision-full-mode.md) resolves the squared quotient for both actual families at every sufficiently large packet size. [Full-class transport](finite-beta-packet-full-class-transport.md) and [the actual quotient jet](finite-beta-packet-quotient-normal-jet.md) supply the physical compact gluing used in [the complete packet bound](finite-beta-packet-compact-trace-bound.md).
+
 Date: 2026-10-20. At the multiplier value \(\lambda=-1\), two packets of an actual three-packet Bethe family coincide. Every nonzero packet Fourier block is singular there. The physical source nevertheless has exactly the even collision factors needed for a finite Weyl quotient: after dividing each odd Bethe equation by the corresponding particle difference, the complete source-weighted proper trace is the trace of the squared-difference quotient.
 
 This statement concerns the complete local Weyl orbit of the collision, including its intersecting branches and any nonreduced structure. It does not identify one labeled packet branch with a smooth compact component. The exact Koszul comparison below works for a proper localized class, without replacing a positive-dimensional zero fiber by individual inverse Jacobians. Determining the actual quotient equations and their remaining transverse rank is a separate requirement.

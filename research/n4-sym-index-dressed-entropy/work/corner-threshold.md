@@ -1,5 +1,7 @@
 # Convergence threshold at a double facet
 
+Continuation: [the fixed-radius positive-pressure criterion](corner-positive-pressure-criterion.md) weakens the analytic hypothesis below. A sufficiently small positive pressure at one fixed admissible radius tuple already gives a fixed interior counterexample. The required actual signed coefficient estimate remains open.
+
 This note turns a possible fixed-radius estimate from [ward-bound.md](ward-bound.md) into a precise test of the universal proposition. The geometric calculation is unconditional. The coefficient implication is conditional on a stated zero-pressure bound for the exact index; that bound is not proved here. The resulting threshold depends on both angular radii, and includes negative spin difference.
 
 ## Joint facet asymptotic

@@ -1,5 +1,7 @@
 # Signed bound for the first deficit-two nome layer
 
+Continuation: [the diffuse-root estimate](double-scalar-nome-diffuse-root-bound.md) and [sparse-root closure](double-scalar-nome-sparse-root-closure.md) extend this compact-chart result to the full original-root torus under fixed global radial gaps. The estimate remains specific to the first pure-p nome layer.
+
 Date: 2026-10-20. The complete deficit-two principal part at \(pt^2=1\) admits a signed compact-core estimate with a fixed number of boundary rows. At fixed temperature and in the isolated parameter patch specified below, its normalized size is at most \(N^C\exp(C_\beta N)\). This includes the two-horizontal-row contact current, the horizontal–vertical term, and the three-box horizontal row with their original coefficients. No cancellation between these three shape classes is needed for this upper bound.
 
 The conclusion is for the actual common compact original-root chart. It is not uniform in successive nome depth, through additional nome intersections, or on the complementary root region. In particular it does not supply a nome-layer summation.

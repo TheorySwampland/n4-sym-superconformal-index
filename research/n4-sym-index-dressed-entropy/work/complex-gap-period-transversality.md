@@ -1,5 +1,7 @@
 # Period transversality and an open exclusion neighborhood
 
+Continuation: [collision waves](complex-gap-collision-wave-asymptotic.md), [finite-lip continuation](complex-gap-negative-modulus-boundary-spectrum.md), and [the infinite-modulus scale](complex-gap-infinite-modulus-scale.md) strengthen compact-modulus finiteness to global finiteness at every bounded spectral scale. The remaining joint collision and unbounded-spectral regime is not excluded.
+
 Date: 2026-10-20. The two complementary elliptic periods are transverse throughout the doubly slit modulus domain. Together with the uniform Bessel estimate proved in [the companion note](complex-gap-uniform-bessel-growth.md), this prevents simultaneous bounded right and central traces at arbitrarily large spectral parameter on a compact modulus set. Consequently the established real-modulus and vertical-modulus exclusions extend to open neighborhoods. The neighborhoods are proved to exist; this note does not give numerical widths.
 
 The argument also strengthens the previous isolation statement: the possible higher-target moduli form a locally finite set in the principal domain. It does not prove that this set is empty away from the excluded neighborhoods. The new deductions await independent review.

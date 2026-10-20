@@ -1,5 +1,7 @@
 # Residual projector shape flow
 
+Continuation: [the base central-inverse identity](double-scalar-base-central-inverse.md) reduces the root-only base at arbitrary order. [The terminal signed estimate](double-scalar-terminal-inverse-signed-bound.md) controls its components with no remaining inner slot at general temperature-scale angular detuning. Nonterminal inner slots and additional postreturn seed providers remain open.
+
 Date: 2026-10-20. The full normalized residual projector has a finite contour-operator reduction at fixed seed coordinates and fixed material primitive. Each nonempty shell term lowers the residual degree, and a guarded endpoint is the pure primitive operator \((-\rho)^r/r!\). A staircase of at most \(r\) guarded inner radii therefore removes every residual projector, with exponentially many compositions and the original factorial denominators. The coupled scalar kernel, negative pole pool, and square branches remain in each operator. The original Fourier phase is literally unchanged by this auxiliary-circle identity.
 
 This is an algebraic and contour-operator closure, not a norm bound for its terms. In particular, a shell is not replaced by a seed-only residue sum or by a cleared full-circle period. An endpoint equal to zero requires an additional realized absorption of the marked primitive. That absorption is distinguished below from the unconditional finite closure.

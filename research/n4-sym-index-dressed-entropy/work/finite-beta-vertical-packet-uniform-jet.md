@@ -1,5 +1,7 @@
 # Uniform vertical packet constant and first normal jet
 
+Continuation: [the resolved atlas](finite-beta-vertical-packet-resolved-atlas.md) and [compact packet trace bound](finite-beta-packet-compact-trace-bound.md) now include the extreme fibers, bases, complete collision class, and compact period. The present note supplies the regular-locus input to that stronger group bound.
+
 Date: 2026-10-20. For the actual vertical three-packet family \(N=3m\), the exact determinant factorization from [the packet determinant calculation](finite-beta-packet-determinant-factorization.md) upgrades the local multiplier-one result to an exact restriction formula on the ordinary continuous curve:
 
 $$
