@@ -1,0 +1,42 @@
+{
+  "status": "exploratory, not interval-certified",
+  "precision": 70,
+  "result": [
+    {
+      "delta": "0.01",
+      "steps": 4096,
+      "radius_fraction": "0.125",
+      "known_sheet": "physical A half-period",
+      "unknown_sheet_discriminant_winding": "-1.0",
+      "unknown_sheets_exchange": true,
+      "physical_multiplier_winding": "1.0",
+      "largest_discriminant_argument_step": "1.77410750020919",
+      "largest_multiplier_argument_step": "0.811529031389107",
+      "minimum_unknown_discriminant_modulus": "2.250643654554678685071009e-14",
+      "branch_value": [
+        {
+          "inside": {
+            "real": "-0.00033765759045700645567088070865849537",
+            "imag": "-0.0024068911978638243682209111912483479"
+          },
+          "inside_modulus": "0.002430460426904249523719651",
+          "physical_image_winding_inside": "1.0",
+          "physical_image_winding_reciprocal": "6.167034871631768120379223e-72",
+          "largest_argument_step_inside": "0.493934623992392",
+          "largest_argument_step_reciprocal": "0.493695840603434"
+        },
+        {
+          "inside": {
+            "real": "0.000098651039114789031925064807505315801",
+            "imag": "-0.001980467903811036801677177714648115"
+          },
+          "inside_modulus": "0.00198292338367979052710735",
+          "physical_image_winding_inside": "-2.709111053756728902657331e-70",
+          "physical_image_winding_reciprocal": "1.0",
+          "largest_argument_step_inside": "0.493934624535642",
+          "largest_argument_step_reciprocal": "0.493791953172627"
+        }
+      ]
+    }
+  ]
+}
