@@ -1,6 +1,6 @@
 # Mixed scalar node identity
 
-Date: 2026-10-18. Assigning the two hyperbolic periods oppositely to the two external orientations places the first mixed pole-node collision at the scalar product $tu$. The third chiral factor cancels one order of the resulting double node divisor exactly. The remaining interaction is a single hyperbolic light factor involving only external variables. This is an algebraic reduction, not a bound for the mixed external current.
+Date: 2026-10-18. Assigning the two hyperbolic periods oppositely to the two external orientations places the first mixed pole-node collision at the scalar product $tu$. The third chiral factor cancels one order of the resulting double node divisor exactly. The vector-quotient/third-chiral combination reduces to one hyperbolic light factor involving only external variables. The other two outgoing external light factors remain, as made explicit in [double-scalar-mixed-external-wall.md](double-scalar-mixed-external-wall.md). This is an algebraic reduction, not a bound for the mixed external current.
 
 The one-orientation determinant and signed core estimate are proved in [double-scalar-one-direction.md](double-scalar-one-direction.md). The present note identifies the additional factor that appears when that algebra is applied with both orientations.
 
