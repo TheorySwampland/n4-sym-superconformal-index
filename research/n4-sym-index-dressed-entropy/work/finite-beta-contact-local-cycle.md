@@ -37,7 +37,7 @@ $$
 c_{ij}(\boldsymbol\theta)
 =\min_{1\le\ell\le L}
 \left\{\frac{\gamma_\ell}{2}
-C\,d_{\mathbb T}(\theta_j-\theta_i,-\phi_\ell)\right\}.
++C\,d_{\mathbb T}(\theta_j-\theta_i,-\phi_\ell)\right\}.
 \tag{4}
 $$
 
