@@ -1,0 +1,36 @@
+{
+  "status": "exploratory, not certified",
+  "modes": 1024,
+  "quadrature": 3584,
+  "exterior_nodes": 768,
+  "exterior_cutoff": 70,
+  "sample": [],
+  "upper_kernel_sample": [
+    {
+      "gap": [
+        0.0,
+        0.99998
+      ],
+      "edge_function": [
+        -1096.7467201757072,
+        0.0
+      ],
+      "upper_kernel_resolvent": [
+        -0.0,
+        23.823799100396503
+      ],
+      "quadratic_invariant": [
+        567.5734035760532,
+        0.0
+      ],
+      "predicted_invariant": [
+        567.573400193603,
+        0.0
+      ],
+      "relative_discrepancy": 5.9594939510421625e-09,
+      "weighted_last_four": 2.4817365080560063e-07,
+      "edge_square_lower_bound": 3124.8125027063393,
+      "edge_square_margin": 1199728.5557134645
+    }
+  ]
+}
