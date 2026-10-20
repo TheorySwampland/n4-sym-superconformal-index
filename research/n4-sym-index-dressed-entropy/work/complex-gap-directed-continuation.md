@@ -2,6 +2,8 @@
 
 Date: 2026-10-20. A single continuation from a canonical self-dual transmission eigenvalue approaches the negative-real marking cut before attaining the higher target. This is a numerical entry point for later work, not an existence certificate, a global exclusion, or a search over arbitrary initial guesses. The substantive analytic result of this batch is the [exclusion of both higher targets at real positive \(q\)](complex-gap-real-spectral-product.md).
 
+Subsequent result: [the exact marking transition](complex-gap-cut-transition.md) permits [this same branch to continue across the cut](complex-gap-cut-continuation.md). Its new sampled continuation then leaves the unit disk before reaching the target. The old numerical stopping point below is therefore a chart obstruction, not evidence that the branch terminates.
+
 ## Analytic anchor
 
 At

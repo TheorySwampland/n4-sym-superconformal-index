@@ -12,6 +12,8 @@ Provided the four groups are isolated from the continuous fiber and the complete
 
 This note also derives an explicit one-dimensional integral for the continuous trace under the compact reduced rank-one hypothesis of [adjunction](finite-beta-continuous-koszul-adjunction.md). The first normal derivative of the source enters that integral. The companion [period and jet calculation](finite-beta-continuous-period-jet.md) reduces it further to elliptic periods and finite residues.
 
+Subsequent result: [the nonzero continuous-group certificate](finite-beta-rank-three-nonzero-continuous-group.md) now proves the stated nondegeneracy and compact-component conditions at this actual parameter and encloses (1) with error below \(6\times10^{-50}\) in each component. [The direct period evaluation](finite-beta-continuous-period-evaluation.md) resolves the same contribution through its elliptic period and source jets. The conditional wording above records the scope of the original calculation.
+
 ## Fiber classification
 
 Use logarithmic quotient coordinates \(P=\log z_1\), \(Q=\log z_2\), and set, on the elliptic curve,

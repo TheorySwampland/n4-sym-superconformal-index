@@ -4,6 +4,8 @@ Date: 2026-10-20. The canonical rank-three continuous-component trace admits a c
 
 The compact-component statement below assumes the reduced, isolated, rank-one normal hypothesis of [continuous adjunction](finite-beta-continuous-koszul-adjunction.md). The ordinary physical curve and its six isolated three-point base charts have the required local mechanism. This note does not assert that those local checks alone exclude every other component or exceptional intersection of a chosen global resolution. Simple branching is additionally assumed when identifying the finite pole set with six distinct points. The new deductions await independent review.
 
+Subsequent result: [the actual rank-three certificate](finite-beta-rank-three-nonzero-continuous-group.md) establishes these component and branching hypotheses at the physical regulator. [The scalar-reference torsion formula](finite-beta-scalar-reference-torsion.md) evaluates the reference residue sum, and [the actual period calculation](finite-beta-continuous-period-evaluation.md) supplies the period, source jets, and lift corrections. The general formula below retains its stated hypotheses away from that certified parameter.
+
 ## Convention
 
 Use additive coordinates \(P,Q\) of period lattice \(\mathbb Z+\tau\mathbb Z\), with \(z_1=e^{2\pi iP}\), \(z_2=e^{2\pi iQ}\), and \(z_3=1\). Write \(W(q)\) and \(\mathcal R(q)\) for the physical multiplicative functions evaluated at \(e^{2\pi iq}\). Thus
