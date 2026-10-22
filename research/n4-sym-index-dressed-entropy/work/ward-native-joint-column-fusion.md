@@ -225,4 +225,3 @@ where the source fractions in (21) are plethystic. Thus (20) retains every mixed
 The new result is the all-$\mathcal A^\circ$ equality (2) and its joint compressed-trace consequence (20). They justify completed column projector insertion inside the prescribed row-first paired scalar, including its cutoff and common bath.
 
 The projector estimates in [the color-fusion note](ward-native-colour-fusion.md) and scalar cutoff estimate in [the paired conic note](ward-native-conic-cutoff-pairing.md) remain available in their stated norms and sectors. A combined bound still requires control of the complete propagation between columns after the joint scalar specialization. No such propagation bound, entrywise fused-operator regularity, or pressure estimate is proved here.
-
