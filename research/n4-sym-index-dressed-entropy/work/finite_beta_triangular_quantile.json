@@ -1,0 +1,85 @@
+{
+  "scope": "Floating-point diagnostic of explicit quantiles; the theorem uses analytic estimates. No stationary solve or contour contribution is asserted.",
+  "record": [
+    {
+      "rank": 64,
+      "delta": 0.000198036068162774,
+      "tilt": 0.25,
+      "modular_modes": 24,
+      "trace_residual": 4.440892098500626e-16,
+      "maximum_normalized_force": 1.0547515010288298,
+      "force_over_proved_scale": 1.0106886906592156,
+      "pair_action": [
+        1.266781482177211,
+        2.1645320097532825
+      ],
+      "target_action": [
+        1.2165355912762004,
+        2.199114879455733
+      ],
+      "action_error": 0.060996921473898354,
+      "force_tail_upper_bound": 2.2622398522858115e-30,
+      "pair_action_tail_upper_bound": 7.001710549435004e-33
+    },
+    {
+      "rank": 128,
+      "delta": 4.95090170406935e-05,
+      "tilt": 0.19842513149602495,
+      "modular_modes": 24,
+      "trace_residual": 1.9984014443252818e-15,
+      "maximum_normalized_force": 0.8900981215083469,
+      "force_over_proved_scale": 0.9230425098333003,
+      "pair_action": [
+        1.2473819172527865,
+        2.1821538467394337
+      ],
+      "target_action": [
+        1.2166840953095501,
+        2.1991148588843266
+      ],
+      "action_error": 0.03507181496640637,
+      "force_tail_upper_bound": 3.089817294968805e-37,
+      "pair_action_tail_upper_bound": 9.563092002175003e-40
+    },
+    {
+      "rank": 256,
+      "delta": 1.2377254260173375e-05,
+      "tilt": 0.15749013123685915,
+      "modular_modes": 24,
+      "trace_residual": 0.0,
+      "maximum_normalized_force": 0.7479999598931627,
+      "force_over_proved_scale": 0.855908915315583,
+      "pair_action": [
+        1.2348668140343193,
+        2.1907844542517334
+      ],
+      "target_action": [
+        1.21672122563373,
+        2.199114857598573
+      ],
+      "action_error": 0.019966421770678682,
+      "force_tail_upper_bound": 9.776241414865954e-43,
+      "pair_action_tail_upper_bound": 3.0257807750096955e-45
+    },
+    {
+      "rank": 512,
+      "delta": 3.0943135650433437e-06,
+      "tilt": 0.12500000000000003,
+      "modular_modes": 24,
+      "trace_residual": 2.842170943040401e-14,
+      "maximum_normalized_force": 0.6243181188745596,
+      "force_over_proved_scale": 0.8003724634803858,
+      "pair_action": [
+        1.2272029613688864,
+        2.195015433541525
+      ],
+      "target_action": [
+        1.2167305084845133,
+        2.1991148575182127
+      ],
+      "action_error": 0.011246223648676777,
+      "force_tail_upper_bound": 3.9775533731056767e-47,
+      "pair_action_tail_upper_bound": 1.2310666307173175e-49
+    }
+  ]
+}

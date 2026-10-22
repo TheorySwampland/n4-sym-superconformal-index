@@ -1,0 +1,15 @@
+{
+  "status": "Arb enclosures of explicit formulas; no signed integral asymptotic.",
+  "precision_bits": 128,
+  "beta": "[0.81115573519472237939059215405958780999 +/- 7.44e-39]",
+  "scalar_projection": "[2.466198919177685251964097 +/- 6.45e-25] + [-0.401598847696356834282681 +/- 6.91e-25]j",
+  "two_mode_projection": "[-2.41197419333505107186710031952484428 +/- 5.02e-36] + [1.55393209712460388912180681743130000 +/- 5.62e-36]j",
+  "complete_forcing_projection_at_zero_regulator": "[0.054224725842634180096997 +/- 8.73e-25] + [1.152333249428247054839126 +/- 6.91e-25]j",
+  "projection_derivative_enclosure_on_delta_0_to_0_01": "[+/- 1.20] + [-1e+0 +/- 0.403]j",
+  "projection_derivative_modulus_upper_bound": "1.8444502130150794982910156250000000000",
+  "uniform_projection_imaginary_lower_bound": "[1.1338887472980962598562151535771259790 +/- 2.11e-38]",
+  "uniform_physical_rank_threshold": 10,
+  "derivative_riemann_subintervals_per_unit_interval": 256,
+  "folded_inverse_offconstant_kernel_norm_bound": "[0.005062594687705085586663552351488673818 +/- 5.00e-40]",
+  "folded_inverse_operator_norm_bound": "[1.0050883549665277869494584754115842712 +/- 5.50e-38]"
+}
