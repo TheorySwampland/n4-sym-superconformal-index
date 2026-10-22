@@ -1,0 +1,13 @@
+{
+  "status": "exact symbolic identities verified",
+  "mass_surface": "(A - B)**2*(A**2 - B)**2/((A*B - 1)**2*(A**2*B - 1)**2)",
+  "right_kernel_first": "2*(A**2 - B)**2/((A**2 + 1)*(A*B - 1)**2)",
+  "left_kernel_first": "2*(A**2*B - 1)**2/((A - B)**2*(A**2 + 1))",
+  "quartic": "16*A*(A**2 - B)**2*(B - 1)**2*(A**2*B - 1)**2*(A**2 + A + 1)*(A**6*B**2 - 4*A**4*B**3 - A**4*B**2 - 4*A**4*B + A**3*B**4 + 4*A**3*B**3 + 6*A**3*B**2 + 4*A**3*B + A**3 - 4*A**2*B**3 - A**2*B**2 - 4*A**2*B + B**2)/(B**3*(A - 1)**3*(A + 1)**3*(A - B)**2*(A**2 + 1)**4*(A*B - 1)**2)",
+  "bloch_parameter_derivative": "0",
+  "class3_leading": "32*A**2 + 32*A + 16",
+  "class4_regular_frame_leading": "2*A**3 + 2*A + 1",
+  "class3_cyclotomic_norm": "327680",
+  "class4_cyclotomic_norm": "5",
+  "sympy_version": "1.14.0"
+}
