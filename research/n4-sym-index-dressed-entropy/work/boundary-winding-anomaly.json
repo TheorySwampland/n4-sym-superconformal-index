@@ -1,0 +1,54 @@
+{
+  "shape_identity": {
+    "max_area": 14,
+    "shape_count": 507,
+    "maximum_boundary": 10,
+    "all_exact_assertions_passed": true
+  },
+  "radial_recurrence": [
+    {
+      "winding": -7,
+      "direct_log_modulus": -63.72017003762997,
+      "folded_log_modulus": -63.72017003762994,
+      "absolute_error": 2.842170943040401e-14
+    },
+    {
+      "winding": -4,
+      "direct_log_modulus": -17.86302723208445,
+      "folded_log_modulus": -17.86302723208445,
+      "absolute_error": 0.0
+    },
+    {
+      "winding": -1,
+      "direct_log_modulus": -0.6444301462475645,
+      "folded_log_modulus": -0.6444301462475637,
+      "absolute_error": 7.771561172376096e-16
+    },
+    {
+      "winding": 0,
+      "direct_log_modulus": 0.5111617281435469,
+      "folded_log_modulus": 0.5111617281435469,
+      "absolute_error": 0.0
+    },
+    {
+      "winding": 1,
+      "direct_log_modulus": 0.03271593857910586,
+      "folded_log_modulus": 0.03271593857910671,
+      "absolute_error": 8.465450562766819e-16
+    },
+    {
+      "winding": 3,
+      "direct_log_modulus": -10.767095607231864,
+      "folded_log_modulus": -10.767095607231859,
+      "absolute_error": 5.329070518200751e-15
+    },
+    {
+      "winding": 7,
+      "direct_log_modulus": -70.57702847841043,
+      "folded_log_modulus": -70.57702847841043,
+      "absolute_error": 0.0
+    }
+  ],
+  "maximum_radial_error": 2.842170943040401e-14,
+  "scope": "Finite shape algebra and numerical radial identity only; no contour-current norm is tested."
+}

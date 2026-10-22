@@ -1,0 +1,682 @@
+{
+  "status": "Floating-point continuum diagnostic; no interval or saddle-participation theorem.",
+  "two_mode_endpoint": [
+    0.7146080743907026,
+    -0.5131321507129125
+  ],
+  "edge_polynomial": [
+    1.687032922010641,
+    -0.03315813818305884
+  ],
+  "moment_leading_coefficient": [
+    0.10499852716084372,
+    -0.8089977341358009
+  ],
+  "moment_action_growth_exponent": 0.21510856623110275,
+  "bare_abel_radius": 0.806453881765968,
+  "two_mode_admissibility_crossing": {
+    "coupling": 0.6325191730068673,
+    "endpoint": [
+      0.743189807903189,
+      -0.4055778675973608
+    ]
+  },
+  "moment_asymptotic": [
+    {
+      "mode": 41,
+      "scaled_moment_ratio": [
+        1.0097932387897433,
+        -0.0035868503472009537
+      ],
+      "log_absolute_source_action_term": -4.924680704844995
+    },
+    {
+      "mode": 81,
+      "scaled_moment_ratio": [
+        1.0050401109307232,
+        -0.0020864346819952644
+      ],
+      "log_absolute_source_action_term": 0.946708997618444
+    },
+    {
+      "mode": 161,
+      "scaled_moment_ratio": [
+        1.002558885956934,
+        -0.0011207697604598292
+      ],
+      "log_absolute_source_action_term": 15.40262672591848
+    },
+    {
+      "mode": 321,
+      "scaled_moment_ratio": [
+        1.001289551598683,
+        -0.000580350401980985
+      ],
+      "log_absolute_source_action_term": 47.0573155830491
+    },
+    {
+      "mode": 481,
+      "scaled_moment_ratio": [
+        1.0008619886209265,
+        -0.0003913960894878849
+      ],
+      "log_absolute_source_action_term": 79.856127202072
+    }
+  ],
+  "bare_tail_partial_sum": [
+    {
+      "cutoff": 11,
+      "bare_tail_action_sum": [
+        -0.04902701298845786,
+        0.039113994474563096
+      ]
+    },
+    {
+      "cutoff": 21,
+      "bare_tail_action_sum": [
+        -0.05132274044810882,
+        0.036957779153848395
+      ]
+    },
+    {
+      "cutoff": 41,
+      "bare_tail_action_sum": [
+        -0.04172112085155005,
+        0.039289083265583544
+      ]
+    },
+    {
+      "cutoff": 81,
+      "bare_tail_action_sum": [
+        1.7105152004136492,
+        2.4522181743653695
+      ]
+    },
+    {
+      "cutoff": 161,
+      "bare_tail_action_sum": [
+        -3319248.6545005785,
+        4620216.239012419
+      ]
+    },
+    {
+      "cutoff": 321,
+      "bare_tail_action_sum": [
+        -1.0287000518018927e+19,
+        -3.1828570876606965e+20
+      ]
+    },
+    {
+      "cutoff": 401,
+      "bare_tail_action_sum": [
+        3.638494192323937e+27,
+        -1.3773222679753708e+27
+      ]
+    }
+  ],
+  "product_retained_response": [
+    {
+      "quadrature": 64,
+      "product_retained_tail_derivative": [
+        -0.0497047136370659,
+        0.03685720278950858
+      ]
+    },
+    {
+      "quadrature": 128,
+      "product_retained_tail_derivative": [
+        -0.049704713637065495,
+        0.0368572027895086
+      ]
+    },
+    {
+      "quadrature": 256,
+      "product_retained_tail_derivative": [
+        -0.04970471363706486,
+        0.03685720278950863
+      ]
+    }
+  ],
+  "auxiliary_product_tail_bound": 4.5224142420701554e-20,
+  "full_tail_stationary_branch": [
+    {
+      "tail_coupling": 0.0,
+      "endpoint": [
+        0.7146080743907026,
+        -0.5131321507129125
+      ],
+      "first_field": [
+        3.197889771953844,
+        1.6627192064539063
+      ],
+      "first_moment": [
+        0.9685773401215764,
+        0.08520506192458391
+      ],
+      "second_moment": [
+        0.8490458110891712,
+        0.3185838773198962
+      ],
+      "condition_number": 1.4765542483632443,
+      "endpoint_residual": 1.4217791915866692e-15,
+      "independent_force_residual": 5.824918406178464e-15,
+      "product_retained_tail_derivative": [
+        -0.049704713637065634,
+        0.03685720278950848
+      ],
+      "candidate_real_action": 1.2867320991412674,
+      "basis_resolution": [
+        {
+          "size": 32,
+          "endpoint": [
+            0.7146080743907026,
+            -0.5131321507129125
+          ],
+          "force_residual": 5.824918406178464e-15
+        }
+      ],
+      "accepted_as_resolved_numerical_branch": true,
+      "product_logarithm_domain": {
+        "largest_radius_at_positive_real_crossing": 0.6976869755273055,
+        "modulus_bound_for_every_k_at_least_2": 0.24482713126401318
+      }
+    },
+    {
+      "tail_coupling": 0.025,
+      "endpoint": [
+        0.713550326253675,
+        -0.515281497683272
+      ],
+      "first_field": [
+        3.199643233216974,
+        1.6639515501043074
+      ],
+      "first_moment": [
+        0.9691414528605368,
+        0.08533172758654814
+      ],
+      "second_moment": [
+        0.851046003328349,
+        0.31940374544564515
+      ],
+      "condition_number": 1.4797200210081947,
+      "endpoint_residual": 9.155133597044475e-16,
+      "independent_force_residual": 6.641264667690197e-14,
+      "product_retained_tail_derivative": [
+        -0.05029193224706019,
+        0.03712108349548295
+      ],
+      "candidate_real_action": 1.2854821719017588,
+      "basis_resolution": [
+        {
+          "size": 32,
+          "endpoint": [
+            0.713550326253675,
+            -0.515281497683272
+          ],
+          "force_residual": 6.641264667690197e-14
+        }
+      ],
+      "accepted_as_resolved_numerical_branch": true,
+      "product_logarithm_domain": {
+        "largest_radius_at_positive_real_crossing": 0.6994763333554649,
+        "modulus_bound_for_every_k_at_least_2": 0.24588183346655232
+      }
+    },
+    {
+      "tail_coupling": 0.05,
+      "endpoint": [
+        0.7124777009674236,
+        -0.5174820571733035
+      ],
+      "first_field": [
+        3.201434207184615,
+        1.6651989616530605
+      ],
+      "first_moment": [
+        0.9697164705189985,
+        0.08545828657758062
+      ],
+      "second_moment": [
+        0.8530875292954566,
+        0.32023160465829975
+      ],
+      "condition_number": 1.4835254679966452,
+      "endpoint_residual": 2.220446049250313e-16,
+      "independent_force_residual": 1.6318764225380181e-13,
+      "product_retained_tail_derivative": [
+        -0.05089432549785649,
+        0.03739131697144503
+      ],
+      "candidate_real_action": 1.2842173759555477,
+      "basis_resolution": [
+        {
+          "size": 32,
+          "endpoint": [
+            0.7124777009674236,
+            -0.5174820571733035
+          ],
+          "force_residual": 1.6318764225380181e-13
+        }
+      ],
+      "accepted_as_resolved_numerical_branch": true,
+      "product_logarithm_domain": {
+        "largest_radius_at_positive_real_crossing": 0.7013139683229238,
+        "modulus_bound_for_every_k_at_least_2": 0.24696637351495637
+      }
+    },
+    {
+      "tail_coupling": 0.1,
+      "endpoint": [
+        0.7102851397661197,
+        -0.5220468769823525
+      ],
+      "first_field": [
+        3.205135570753931,
+        1.6677407799591863
+      ],
+      "first_moment": [
+        0.9709011198779299,
+        0.08571082288800076
+      ],
+      "second_moment": [
+        0.8573020681877248,
+        0.32191190449853985
+      ],
+      "condition_number": 1.49333487643395,
+      "endpoint_residual": 8.005932084973442e-16,
+      "independent_force_residual": 4.898746674087052e-13,
+      "product_retained_tail_derivative": [
+        -0.05214755958365314,
+        0.03795206448124955
+      ],
+      "candidate_real_action": 1.281641606417261,
+      "basis_resolution": [
+        {
+          "size": 32,
+          "endpoint": [
+            0.7102851397661197,
+            -0.5220468769823525
+          ],
+          "force_residual": 4.898746674087052e-13
+        }
+      ],
+      "accepted_as_resolved_numerical_branch": true,
+      "product_logarithm_domain": {
+        "largest_radius_at_positive_real_crossing": 0.7051442760681564,
+        "modulus_bound_for_every_k_at_least_2": 0.24923141125948786
+      }
+    },
+    {
+      "tail_coupling": 0.2,
+      "endpoint": [
+        0.7056892036440687,
+        -0.5319132557675227
+      ],
+      "first_field": [
+        3.2130713423143162,
+        1.6730263950829076
+      ],
+      "first_moment": [
+        0.9734241247757066,
+        0.0862113549129599
+      ],
+      "second_moment": [
+        0.8663174117381278,
+        0.32537535197771444
+      ],
+      "condition_number": 1.5238834947796451,
+      "endpoint_residual": 2.220446049250313e-16,
+      "independent_force_residual": 2.3764197219012154e-12,
+      "product_retained_tail_derivative": [
+        -0.05487155186830783,
+        0.03916453624770033
+      ],
+      "candidate_real_action": 1.276293233449296,
+      "basis_resolution": [
+        {
+          "size": 32,
+          "endpoint": [
+            0.7056892036440687,
+            -0.5319132557675227
+          ],
+          "force_residual": 2.3764197219012154e-12
+        }
+      ],
+      "accepted_as_resolved_numerical_branch": true,
+      "product_logarithm_domain": {
+        "largest_radius_at_positive_real_crossing": 0.713508716090323,
+        "modulus_bound_for_every_k_at_least_2": 0.2541982781001936
+      }
+    },
+    {
+      "tail_coupling": 0.4,
+      "endpoint": [
+        0.6954224244190891,
+        -0.5554972099972437
+      ],
+      "first_field": [
+        3.231670625234924,
+        1.6845470980008435
+      ],
+      "first_moment": [
+        0.9792480301635721,
+        0.08716821262689713
+      ],
+      "second_moment": [
+        0.8873429558830113,
+        0.33275445950051935
+      ],
+      "condition_number": 1.6438412581644237,
+      "endpoint_residual": 1.4043333874306805e-15,
+      "independent_force_residual": 3.859096914841292e-11,
+      "product_retained_tail_derivative": [
+        -0.061449600338193654,
+        0.042059328216788906
+      ],
+      "candidate_real_action": 1.2646903308080675,
+      "basis_resolution": [
+        {
+          "size": 32,
+          "endpoint": [
+            0.6954224244190891,
+            -0.5554972099972437
+          ],
+          "force_residual": 3.859096914841292e-11
+        }
+      ],
+      "accepted_as_resolved_numerical_branch": true,
+      "product_logarithm_domain": {
+        "largest_radius_at_positive_real_crossing": 0.7339895298041423,
+        "modulus_bound_for_every_k_at_least_2": 0.2664755496897956
+      }
+    },
+    {
+      "tail_coupling": 0.6,
+      "endpoint": [
+        0.6829903377873581,
+        -0.5872363451052929
+      ],
+      "first_field": [
+        3.2557978662424616,
+        1.6977429234498391
+      ],
+      "first_moment": [
+        0.9866227455955615,
+        0.08797338721730641
+      ],
+      "second_moment": [
+        0.9144334261618807,
+        0.3408315552438314
+      ],
+      "condition_number": 1.8816958609710783,
+      "endpoint_residual": 1.8115356374411762e-14,
+      "independent_force_residual": 9.085385902269041e-10,
+      "product_retained_tail_derivative": [
+        -0.07038848786662158,
+        0.04591348372047565
+      ],
+      "candidate_real_action": 1.2515587037369977,
+      "basis_resolution": [
+        {
+          "size": 32,
+          "endpoint": [
+            0.6829903377873581,
+            -0.5872363451052929
+          ],
+          "force_residual": 9.085385902269041e-10
+        }
+      ],
+      "accepted_as_resolved_numerical_branch": true,
+      "product_logarithm_domain": {
+        "largest_radius_at_positive_real_crossing": 0.7626726956231555,
+        "modulus_bound_for_every_k_at_least_2": 0.2839393796977236
+      }
+    },
+    {
+      "tail_coupling": 0.8,
+      "endpoint": [
+        0.6663717690488736,
+        -0.6364238819233256
+      ],
+      "first_field": [
+        3.290719665906775,
+        1.713633349622747
+      ],
+      "first_moment": [
+        0.9969663901520709,
+        0.08833864194255625
+      ],
+      "second_moment": [
+        0.9534130925684888,
+        0.3497742877678778
+      ],
+      "condition_number": 2.4090705989055943,
+      "endpoint_residual": 1.6011864169946884e-15,
+      "independent_force_residual": 1.9004768933710625e-10,
+      "product_retained_tail_derivative": [
+        -0.0842129345341719,
+        0.05161021716630428
+      ],
+      "candidate_real_action": 1.2362215805393055,
+      "basis_resolution": [
+        {
+          "size": 32,
+          "endpoint": [
+            0.6663717690460181,
+            -0.6364238819252902
+          ],
+          "force_residual": 6.798161521430014e-08
+        },
+        {
+          "size": 48,
+          "endpoint": [
+            0.6663717690488736,
+            -0.6364238819233256
+          ],
+          "force_residual": 1.9004768933710625e-10
+        }
+      ],
+      "accepted_as_resolved_numerical_branch": true,
+      "product_logarithm_domain": {
+        "largest_radius_at_positive_real_crossing": 0.8097134057536917,
+        "modulus_bound_for_every_k_at_least_2": 0.3132920545892038
+      }
+    },
+    {
+      "tail_coupling": 0.9,
+      "endpoint": [
+        0.6545133432005011,
+        -0.6781397206759081
+      ],
+      "first_field": [
+        3.317361690258702,
+        1.7235240698862229
+      ],
+      "first_moment": [
+        1.0046277131111887,
+        0.08806075057200899
+      ],
+      "second_moment": [
+        0.9831210425935075,
+        0.3547014965270351
+      ],
+      "condition_number": 3.0568402228764384,
+      "endpoint_residual": 1.3322676295501878e-15,
+      "independent_force_residual": 3.404148546050724e-10,
+      "product_retained_tail_derivative": [
+        -0.09560681082029433,
+        0.05591109029368157
+      ],
+      "candidate_real_action": 1.2272740389146028,
+      "basis_resolution": [
+        {
+          "size": 32,
+          "endpoint": [
+            0.654513345103014,
+            -0.678139721171786
+          ],
+          "force_residual": 1.7511463031779351e-06
+        },
+        {
+          "size": 48,
+          "endpoint": [
+            0.6545133432009874,
+            -0.6781397206754168
+          ],
+          "force_residual": 2.2104333627908125e-08
+        },
+        {
+          "size": 64,
+          "endpoint": [
+            0.6545133432005011,
+            -0.6781397206759081
+          ],
+          "force_residual": 3.404148546050724e-10
+        }
+      ],
+      "accepted_as_resolved_numerical_branch": true,
+      "product_logarithm_domain": {
+        "largest_radius_at_positive_real_crossing": 0.8520105262040892,
+        "modulus_bound_for_every_k_at_least_2": 0.34055189246287876
+      }
+    },
+    {
+      "tail_coupling": 0.95,
+      "endpoint": [
+        0.6462913063221393,
+        -0.7119925586373007
+      ],
+      "first_field": [
+        3.3364023378574363,
+        1.7295886784831627
+      ],
+      "first_moment": [
+        1.009999724356596,
+        0.08761178442371405
+      ],
+      "second_moment": [
+        1.004436400456208,
+        0.3573949040779439
+      ],
+      "condition_number": 3.8006750682630193,
+      "endpoint_residual": 3.1791949213824896e-15,
+      "independent_force_residual": 8.951895099874337e-11,
+      "product_retained_tail_derivative": [
+        -0.10431707265637959,
+        0.05883358713531214
+      ],
+      "candidate_real_action": 1.222289878900245,
+      "basis_resolution": [
+        {
+          "size": 32,
+          "endpoint": [
+            0.6462912181747957,
+            -0.7119923858324075
+          ],
+          "force_residual": 1.866487450788285e-05
+        },
+        {
+          "size": 48,
+          "endpoint": [
+            0.6462913060366929,
+            -0.7119925592075542
+          ],
+          "force_residual": 7.432568988174871e-07
+        },
+        {
+          "size": 64,
+          "endpoint": [
+            0.6462913063244475,
+            -0.7119925586368961
+          ],
+          "force_residual": 3.4910925987170876e-08
+        },
+        {
+          "size": 96,
+          "endpoint": [
+            0.6462913063221393,
+            -0.7119925586373007
+          ],
+          "force_residual": 8.951895099874337e-11
+        }
+      ],
+      "accepted_as_resolved_numerical_branch": true,
+      "product_logarithm_domain": {
+        "largest_radius_at_positive_real_crossing": 0.8878406107897431,
+        "modulus_bound_for_every_k_at_least_2": 0.3644076616950428
+      }
+    },
+    {
+      "tail_coupling": 0.975,
+      "endpoint": [
+        0.6406900445201059,
+        -0.7384377052989121
+      ],
+      "first_field": [
+        3.3492428573390036,
+        1.7332665260953894
+      ],
+      "first_moment": [
+        1.0135800398295187,
+        0.08720629759356373
+      ],
+      "second_moment": [
+        1.0188985091086438,
+        0.35888970399340214
+      ],
+      "condition_number": 4.613299260219983,
+      "endpoint_residual": 9.155133597044475e-16,
+      "independent_force_residual": 1.2759573551394648e-08,
+      "product_retained_tail_derivative": [
+        -0.11052269537112434,
+        0.06065572268132937
+      ],
+      "candidate_real_action": null,
+      "basis_resolution": [
+        {
+          "size": 32,
+          "endpoint": [
+            0.6406869574153509,
+            -0.7384416470123496
+          ],
+          "force_residual": 0.00010503345369757015
+        },
+        {
+          "size": 48,
+          "endpoint": [
+            0.6406900896403988,
+            -0.7384376380970308
+          ],
+          "force_residual": 9.339385865033801e-06
+        },
+        {
+          "size": 64,
+          "endpoint": [
+            0.6406900437991948,
+            -0.7384377065719504
+          ],
+          "force_residual": 9.563317688707667e-07
+        },
+        {
+          "size": 96,
+          "endpoint": [
+            0.6406900445201059,
+            -0.7384377052989121
+          ],
+          "force_residual": 1.2759573551394648e-08
+        }
+      ],
+      "accepted_as_resolved_numerical_branch": false,
+      "product_logarithm_domain": {
+        "largest_radius_at_positive_real_crossing": 0.9166981621758364,
+        "modulus_bound_for_every_k_at_least_2": 0.3842000897726966
+      }
+    }
+  ],
+  "product_logarithm_domain": {
+    "largest_radius_at_positive_real_crossing": 0.6976869755273055,
+    "modulus_bound_for_every_k_at_least_2": 0.24482713126401318
+  },
+  "represented_measure_variation_bound": 1.1703994049817426
+}
