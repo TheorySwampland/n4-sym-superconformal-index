@@ -1,0 +1,13 @@
+{
+  "population": 9,
+  "offset": "a_i=i/K^2 for i=0,...,K-1",
+  "precision_bits": 256,
+  "python_flint_version": "0.9.0",
+  "root_order": 1458,
+  "center_node_count": 81,
+  "determinant_count": 41391,
+  "Q_over_tau_real_ball": "[-0.043373905587796708077951595931919890047543802987650 +/- 4.60e-52]",
+  "Q_over_tau_imag_ball": "[-0.032645524275863629363678030206946888983231740668348 +/- 2.61e-52]",
+  "strictly_negative_real_part_certified": true,
+  "elapsed_seconds": 3.7792341250024037
+}

@@ -1,0 +1,15 @@
+{
+  "status": "exact symbolic identities verified",
+  "scope": "nodal rational model; finite-nome theta identity is not proved",
+  "mass_surface": "(-A + B)**2*(-A**2 + B)**2/((A*B - 1)**2*(A**2*B - 1)**2)",
+  "kernel_p_plus": "2*(A**2 - B)**2/((A**2 + 1)*(A*B - 1)**2)",
+  "interpolant_alpha_over_beta": "-(A - B)**2/(A*B - 1)**2",
+  "nodal_f": "X**2*(X - 1)",
+  "nodal_g": "X**2*(X*(A - B)**2/(A*B - 1)**2 - 1)",
+  "wronskian_root_section": "X**2*(A*B + A*X*(A - B) - 1)",
+  "wronskian_first_constant": "A**4*(1 - B)/(A*B - 1)**2",
+  "wronskian_second_constant": "A**4*(1 - B**2)/(A*B - 1)**2",
+  "universal_pencil_obstruction": "X*(A - 1)**2*(B - 1)**2*(X - 1)*(X*u + 1)*(X**2*u + 1)*(A**2*B**2*u + A**2 - 2*A*B*u - 2*A*B + B**2 + u)/(A**2*B**2)",
+  "mass_pencil_obstruction": "0",
+  "sympy_version": "1.14.0"
+}

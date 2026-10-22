@@ -1,0 +1,18 @@
+{
+  "population": 11,
+  "offset": "a_i=i/K^2 for i=0,...,K-1",
+  "precision_bits": 256,
+  "python_flint_version": "0.9.0",
+  "root_order": 2662,
+  "center_node_count": 121,
+  "determinant_count": 247687,
+  "Q_over_tau_real_ball": "[-0.067382893022356185450631605470547669068555836726837 +/- 2.65e-52]",
+  "Q_over_tau_imag_ball": "[0.0060770901124931486787124908229864915286320928926262 +/- 1.93e-53]",
+  "strictly_negative_real_part_certified": true,
+  "elapsed_seconds": 38.63493712499621,
+  "single_offset": "a=(0,...,0,1/(2K))",
+  "single_Q_over_tau_real_ball": "[146.35909841920153487179825017471561432309853099396 +/- 4.45e-48]",
+  "single_Q_over_tau_imag_ball": "[-13.481095241172923234275086938962874650443499508983 +/- 4.70e-49]",
+  "orientation_ball": "[-0.018957768583408871574052221603676968205553338075486 +/- 5.17e-53]",
+  "origin_strictly_inside_anchor_single_ramp_triangle_certified": true
+}
