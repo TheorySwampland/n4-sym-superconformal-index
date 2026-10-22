@@ -1,0 +1,245 @@
+{
+  "status": "Floating-point check of a new exact identity on frozen endpoints; no new stationary solve or interval proof.",
+  "period_identity_diagnostic": [
+    {
+      "scale": 0.1,
+      "linear_period_error": 2.3801295765954108e-11,
+      "integer_odd_period_max_error": 4.8582507481992535e-12,
+      "integer_affine_period_max_error": 2.8671492401139175e-11
+    },
+    {
+      "scale": 0.03,
+      "linear_period_error": 1.1048354158361625e-10,
+      "integer_odd_period_max_error": 6.455395430812797e-12,
+      "integer_affine_period_max_error": 1.1106709961042565e-10
+    },
+    {
+      "scale": 0.01,
+      "linear_period_error": 2.855338273114167e-10,
+      "integer_odd_period_max_error": 5.518467566728665e-12,
+      "integer_affine_period_max_error": 2.856611544127018e-10
+    }
+  ],
+  "frozen_stationary_endpoint": [
+    {
+      "tail_coupling": 0.4,
+      "saved_basis_size": 32,
+      "endpoint": [
+        0.6954224244190891,
+        -0.5554972099972437
+      ],
+      "period_endpoint": [
+        0.8430633725697617,
+        0.2042888654718689
+      ],
+      "eta": [
+        -1.2835847979532338,
+        -0.9860619116279901
+      ],
+      "retained_modular_modes": 24,
+      "complete_affine_period_truncated": [
+        0.002719048163144088,
+        -0.0008237819940176534
+      ],
+      "affine_period_over_eta_squared": [
+        -3.6308027975937944e-05,
+        -0.001083818750599827
+      ],
+      "affine_quadratic_coefficient_at_current_measure": [
+        -0.0001335881047763696,
+        -0.0010510846367613692
+      ],
+      "period_resolution": [
+        {
+          "endpoint_period_quadrature": 256,
+          "lower_mode_period": [
+            -0.14931445523535716,
+            -0.3931532757878739
+          ],
+          "actual_endpoint_condition_residual": [
+            -2.1507795544550845e-13,
+            -4.059419467239422e-12
+          ],
+          "actual_endpoint_condition_absolute_residual": 4.065113151920991e-12
+        },
+        {
+          "endpoint_period_quadrature": 512,
+          "lower_mode_period": [
+            -0.1493144552368353,
+            -0.39315327578563564
+          ],
+          "actual_endpoint_condition_residual": [
+            -2.432276602348793e-12,
+            -7.02105040772949e-13
+          ],
+          "actual_endpoint_condition_absolute_residual": 2.5315846734036318e-12
+        }
+      ]
+    },
+    {
+      "tail_coupling": 0.8,
+      "saved_basis_size": 48,
+      "endpoint": [
+        0.6663717690488736,
+        -0.6364238819233256
+      ],
+      "period_endpoint": [
+        0.8880794900843332,
+        0.1336056246366989
+      ],
+      "eta": [
+        -0.8394688976738575,
+        -0.703217303474165
+      ],
+      "retained_modular_modes": 24,
+      "complete_affine_period_truncated": [
+        0.0005030042119138503,
+        -0.0001496088254630425
+      ],
+      "affine_period_over_eta_squared": [
+        -4.930600196223094e-05,
+        -0.0004348151313283269
+      ],
+      "affine_quadratic_coefficient_at_current_measure": [
+        -6.83691774735825e-05,
+        -0.00042972472284287457
+      ],
+      "period_resolution": [
+        {
+          "endpoint_period_quadrature": 256,
+          "lower_mode_period": [
+            -0.26573233877493146,
+            -1.1555477915821744
+          ],
+          "actual_endpoint_condition_residual": [
+            -2.0650148258027912e-14,
+            -7.329137297062971e-13
+          ],
+          "actual_endpoint_condition_absolute_residual": 7.332045852387133e-13
+        },
+        {
+          "endpoint_period_quadrature": 512,
+          "lower_mode_period": [
+            -0.26573233878611857,
+            -1.155547791569802
+          ],
+          "actual_endpoint_condition_residual": [
+            -2.8174268473790676e-12,
+            2.360167616899389e-12
+          ],
+          "actual_endpoint_condition_absolute_residual": 3.675361916899191e-12
+        }
+      ]
+    },
+    {
+      "tail_coupling": 0.9,
+      "saved_basis_size": 64,
+      "endpoint": [
+        0.6545133432005011,
+        -0.6781397206759081
+      ],
+      "period_endpoint": [
+        0.9131442989864248,
+        0.09957133436094334
+      ],
+      "eta": [
+        -0.6256251450729451,
+        -0.5457304644532788
+      ],
+      "retained_modular_modes": 24,
+      "complete_affine_period_truncated": [
+        0.00015772194349577886,
+        -4.4221640561564114e-05
+      ],
+      "affine_period_over_eta_squared": [
+        -3.249463727983987e-05,
+        -0.00023543097212375128
+      ],
+      "affine_quadratic_coefficient_at_current_measure": [
+        -3.859792628683051e-05,
+        -0.00023404239335025675
+      ],
+      "period_resolution": [
+        {
+          "endpoint_period_quadrature": 256,
+          "lower_mode_period": [
+            -0.25397778194457166,
+            -1.522204147151793
+          ],
+          "actual_endpoint_condition_residual": [
+            6.201116009574292e-13,
+            -7.541745006278688e-13
+          ],
+          "actual_endpoint_condition_absolute_residual": 9.763798313357774e-13
+        },
+        {
+          "endpoint_period_quadrature": 512,
+          "lower_mode_period": [
+            -0.2539777819563432,
+            -1.5222041471197743
+          ],
+          "actual_endpoint_condition_residual": [
+            -6.878386749065157e-13,
+            2.803479670632214e-12
+          ],
+          "actual_endpoint_condition_absolute_residual": 2.8866278434092015e-12
+        }
+      ]
+    },
+    {
+      "tail_coupling": 0.95,
+      "saved_basis_size": 96,
+      "endpoint": [
+        0.6462913063221393,
+        -0.7119925586373007
+      ],
+      "period_endpoint": [
+        0.9343209318977632,
+        0.07303178489995135
+      ],
+      "eta": [
+        -0.4588722378404743,
+        -0.4126737556892216
+      ],
+      "retained_modular_modes": 24,
+      "complete_affine_period_truncated": [
+        4.640399515668267e-05,
+        -1.203124367825949e-05
+      ],
+      "affine_period_over_eta_squared": [
+        -1.8531806736803224e-05,
+        -0.00012449575897567378
+      ],
+      "affine_quadratic_coefficient_at_current_measure": [
+        -2.035082893460677e-05,
+        -0.00012414425515740895
+      ],
+      "period_resolution": [
+        {
+          "endpoint_period_quadrature": 256,
+          "lower_mode_period": [
+            -0.21995700698354448,
+            -1.7920150523006755
+          ],
+          "actual_endpoint_condition_residual": [
+            1.583715797393026e-13,
+            -1.8945955915228296e-13
+          ],
+          "actual_endpoint_condition_absolute_residual": 2.4693416495758477e-13
+        },
+        {
+          "endpoint_period_quadrature": 512,
+          "lower_mode_period": [
+            -0.21995700700295595,
+            -1.7920150522793894
+          ],
+          "actual_endpoint_condition_residual": [
+            -8.632851378198581e-13,
+            9.308664949969625e-13
+          ],
+          "actual_endpoint_condition_absolute_residual": 1.2695564818819923e-12
+        }
+      ]
+    }
+  ]
+}

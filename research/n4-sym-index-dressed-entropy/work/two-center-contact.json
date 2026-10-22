@@ -1,0 +1,55 @@
+{
+  "conditional_symbolic_check": [
+    {
+      "size": 1,
+      "formula": "2/(x**2 + 1)"
+    },
+    {
+      "size": 2,
+      "formula": "3/((x**2 + 1)*(x**2 + 4))"
+    },
+    {
+      "size": 3,
+      "formula": "10/(3*(x**2 + 1)*(x**2 + 4)*(x**2 + 9))"
+    },
+    {
+      "size": 4,
+      "formula": "35/(12*(x**2 + 1)*(x**2 + 4)*(x**2 + 9)*(x**2 + 16))"
+    }
+  ],
+  "contact_residue_check": [
+    {
+      "size": 1,
+      "exact": "1/2"
+    },
+    {
+      "size": 2,
+      "exact": "1/12"
+    },
+    {
+      "size": 3,
+      "exact": "7/864"
+    },
+    {
+      "size": 4,
+      "exact": "41/103680"
+    },
+    {
+      "size": 5,
+      "exact": "221/20736000"
+    },
+    {
+      "size": 6,
+      "exact": "2263/13063680000"
+    },
+    {
+      "size": 7,
+      "exact": "27949/15362887680000"
+    },
+    {
+      "size": 8,
+      "exact": "26893/2064772104192000"
+    }
+  ],
+  "asymptotic_constant": "3/4 - log(2)"
+}

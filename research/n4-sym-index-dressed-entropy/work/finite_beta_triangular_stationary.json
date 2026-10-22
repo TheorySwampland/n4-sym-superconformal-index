@@ -1,0 +1,949 @@
+{
+  "scope": "One triangular start per rank; floating-point stationary diagnostic only. No interval existence theorem, rank limit, or contour incidence.",
+  "record": [
+    {
+      "rank": 16,
+      "status": "resolved numerical stationary point",
+      "initial_tilt": 0.3968502629920499,
+      "modular_modes": 32,
+      "maximum_normalized_force": 1.5034781046780183e-13,
+      "reflected_hessian_minimum_singular_value": 21.61754881434911,
+      "reflected_hessian_maximum_singular_value": 145.03344092778977,
+      "reflected_hessian_condition_number": 6.709060410749285,
+      "trace_residual": 6.938893903907228e-18,
+      "root": [
+        [
+          -0.6979711663416522,
+          -0.044914722210286855
+        ],
+        [
+          -0.5274133231043637,
+          -0.038121591274419345
+        ],
+        [
+          -0.4131548621351475,
+          -0.03328842861372661
+        ],
+        [
+          -0.32958669649024164,
+          -0.020304495523280182
+        ],
+        [
+          -0.23215084136855335,
+          -0.020630538016654872
+        ],
+        [
+          -0.1613229786550797,
+          -0.019035716883244156
+        ],
+        [
+          -0.0954952350569049,
+          -0.012730625540253641
+        ],
+        [
+          -0.03164253461896503,
+          -0.004433897630016577
+        ],
+        [
+          0.03164253461896503,
+          0.004433897630016577
+        ],
+        [
+          0.0954952350569049,
+          0.012730625540253641
+        ],
+        [
+          0.1613229786550797,
+          0.019035716883244156
+        ],
+        [
+          0.23215084136855335,
+          0.020630538016654872
+        ],
+        [
+          0.32958669649024164,
+          0.020304495523280182
+        ],
+        [
+          0.4131548621351475,
+          0.03328842861372661
+        ],
+        [
+          0.5274133231043637,
+          0.038121591274419345
+        ],
+        [
+          0.6979711663416522,
+          0.044914722210286855
+        ]
+      ],
+      "iteration": [
+        {
+          "step": 0,
+          "residual": 1.4976685159573515,
+          "pair_real_action": 1.3264090487631703,
+          "target_real_action": 1.2135713119702185,
+          "minimum_vector_factor": 0.3971825707407023,
+          "maximum_pair_imaginary_part": 0.5797729732928811,
+          "modular_tail_ratio": 0.08605839936903734,
+          "normalized_force_tail_bound": 2.9650119253649713e-33,
+          "normalized_hessian_row_tail_bound": 1.23422976467776e-30
+        },
+        {
+          "step": 1,
+          "residual": 0.6156930805578984,
+          "pair_real_action": 1.286132227538593,
+          "target_real_action": 1.2135713119702185,
+          "minimum_vector_factor": 0.4521355598089362,
+          "maximum_pair_imaginary_part": 0.1835094163783113,
+          "modular_tail_ratio": 0.007136545028328226,
+          "normalized_force_tail_bound": 5.606216965972035e-69,
+          "normalized_hessian_row_tail_bound": 2.327570596142152e-66
+        },
+        {
+          "step": 2,
+          "residual": 0.5375649042946872,
+          "pair_real_action": 1.2845684037783744,
+          "target_real_action": 1.2135713119702185,
+          "minimum_vector_factor": 0.43005867792672403,
+          "maximum_pair_imaginary_part": 0.13094589932933878,
+          "modular_tail_ratio": 0.005129265397874113,
+          "normalized_force_tail_bound": 1.0308352472553677e-73,
+          "normalized_hessian_row_tail_bound": 4.279537087034235e-71
+        },
+        {
+          "step": 3,
+          "residual": 0.5324062501186246,
+          "pair_real_action": 1.2843179828637814,
+          "target_real_action": 1.2135713119702185,
+          "minimum_vector_factor": 0.39510999886494325,
+          "maximum_pair_imaginary_part": 0.0927983488081155,
+          "modular_tail_ratio": 0.004036081609561434,
+          "normalized_force_tail_bound": 3.755039470358172e-77,
+          "normalized_hessian_row_tail_bound": 1.558871759496159e-74
+        },
+        {
+          "step": 4,
+          "residual": 0.44303153638081605,
+          "pair_real_action": 1.2856482021580158,
+          "target_real_action": 1.2135713119702185,
+          "minimum_vector_factor": 0.4050785588056178,
+          "maximum_pair_imaginary_part": 0.11385114248767747,
+          "modular_tail_ratio": 0.004606889620653797,
+          "normalized_force_tail_bound": 2.9524363441770476e-75,
+          "normalized_hessian_row_tail_bound": 1.2257006989302617e-72
+        },
+        {
+          "step": 5,
+          "residual": 0.3603891841587858,
+          "pair_real_action": 1.2852963941754543,
+          "target_real_action": 1.2135713119702185,
+          "minimum_vector_factor": 0.40163352012076137,
+          "maximum_pair_imaginary_part": 0.09952728388040297,
+          "modular_tail_ratio": 0.00421038237368301,
+          "normalized_force_tail_bound": 1.5159989264538366e-76,
+          "normalized_hessian_row_tail_bound": 6.293569205491391e-74
+        },
+        {
+          "step": 6,
+          "residual": 0.1606097336358523,
+          "pair_real_action": 1.2859257342564059,
+          "target_real_action": 1.2135713119702185,
+          "minimum_vector_factor": 0.4002671792571047,
+          "maximum_pair_imaginary_part": 0.09213616137324772,
+          "modular_tail_ratio": 0.004019323787159378,
+          "normalized_force_tail_bound": 3.269165945673808e-77,
+          "normalized_hessian_row_tail_bound": 1.3571665567706711e-74
+        },
+        {
+          "step": 7,
+          "residual": 0.03847133723447153,
+          "pair_real_action": 1.2858277837417393,
+          "target_real_action": 1.2135713119702185,
+          "minimum_vector_factor": 0.3986694516077568,
+          "maximum_pair_imaginary_part": 0.08901624679427518,
+          "modular_tail_ratio": 0.00394130022371952,
+          "normalized_force_tail_bound": 1.7138403239989599e-77,
+          "normalized_hessian_row_tail_bound": 7.114837952547227e-75
+        },
+        {
+          "step": 8,
+          "residual": 0.0008513877088627434,
+          "pair_real_action": 1.2858260388106038,
+          "target_real_action": 1.2135713119702185,
+          "minimum_vector_factor": 0.39892288403017717,
+          "maximum_pair_imaginary_part": 0.08980162014324285,
+          "modular_tail_ratio": 0.00396079721204069,
+          "normalized_force_tail_bound": 2.0165706293854323e-77,
+          "normalized_hessian_row_tail_bound": 8.371599358609128e-75
+        },
+        {
+          "step": 9,
+          "residual": 5.002109307387217e-07,
+          "pair_real_action": 1.2858260399281174,
+          "target_real_action": 1.2135713119702185,
+          "minimum_vector_factor": 0.3989286282027148,
+          "maximum_pair_imaginary_part": 0.08982943116098362,
+          "modular_tail_ratio": 0.003961489389262381,
+          "normalized_force_tail_bound": 2.0282256888832108e-77,
+          "normalized_hessian_row_tail_bound": 8.419984430606156e-75
+        },
+        {
+          "step": 10,
+          "residual": 1.5034781046780183e-13,
+          "pair_real_action": 1.2858260399281172,
+          "target_real_action": 1.2135713119702185,
+          "minimum_vector_factor": 0.3989286283477826,
+          "maximum_pair_imaginary_part": 0.08982944442057371,
+          "modular_tail_ratio": 0.003961489719303828,
+          "normalized_force_tail_bound": 2.0282312664843e-77,
+          "normalized_hessian_row_tail_bound": 8.420007585564075e-75
+        }
+      ],
+      "pair_real_action": 1.2858260399281172,
+      "target_real_action": 1.2135713119702185,
+      "minimum_vector_factor": 0.3989286283477826,
+      "maximum_pair_imaginary_part": 0.08982944442057371,
+      "modular_tail_ratio": 0.003961489719303828,
+      "normalized_force_tail_bound": 2.0282312664843e-77,
+      "normalized_hessian_row_tail_bound": 8.420007585564075e-75,
+      "full_trace_hessian_minimum_singular_value": 21.617548814349114,
+      "full_trace_hessian_maximum_singular_value": 145.03344092778974,
+      "sampled_common_plane_decay_gap": 12.358820930805242,
+      "sampled_common_plane_angle": 0.27847912718801493
+    },
+    {
+      "rank": 32,
+      "status": "resolved numerical stationary point",
+      "initial_tilt": 0.3149802624737183,
+      "modular_modes": 32,
+      "maximum_normalized_force": 7.505304724888781e-15,
+      "reflected_hessian_minimum_singular_value": 21.777767912717653,
+      "reflected_hessian_maximum_singular_value": 293.02122548981316,
+      "reflected_hessian_condition_number": 13.455062367465874,
+      "trace_residual": 6.938893903907228e-18,
+      "root": [
+        [
+          -0.7861367592291788,
+          -0.03437808506017443
+        ],
+        [
+          -0.6722960572079708,
+          -0.03062231037246473
+        ],
+        [
+          -0.6013302444392242,
+          -0.026214178437871365
+        ],
+        [
+          -0.5377075256495526,
+          -0.019305484358490783
+        ],
+        [
+          -0.47581304811465536,
+          -0.013700341805550017
+        ],
+        [
+          -0.4155307056080909,
+          -0.010906614497616306
+        ],
+        [
+          -0.35951322789607876,
+          -0.01036767730145406
+        ],
+        [
+          -0.30812208602229835,
+          -0.009120411283733755
+        ],
+        [
+          -0.2675356171298627,
+          -0.010259283406991873
+        ],
+        [
+          -0.22792582283117097,
+          -0.00533620538354867
+        ],
+        [
+          -0.18291712271300106,
+          -0.006602302066264811
+        ],
+        [
+          -0.14690590358034872,
+          -0.008458952778615457
+        ],
+        [
+          -0.11313581210956053,
+          -0.00808814977459385
+        ],
+        [
+          -0.08032105689635081,
+          -0.0064697458996878995
+        ],
+        [
+          -0.048017206602889356,
+          -0.004133205447147151
+        ],
+        [
+          -0.01597811486733687,
+          -0.0014174332165580034
+        ],
+        [
+          0.01597811486733687,
+          0.0014174332165580034
+        ],
+        [
+          0.048017206602889356,
+          0.004133205447147151
+        ],
+        [
+          0.08032105689635081,
+          0.0064697458996878995
+        ],
+        [
+          0.11313581210956053,
+          0.00808814977459385
+        ],
+        [
+          0.14690590358034872,
+          0.008458952778615457
+        ],
+        [
+          0.18291712271300106,
+          0.006602302066264811
+        ],
+        [
+          0.22792582283117097,
+          0.00533620538354867
+        ],
+        [
+          0.2675356171298627,
+          0.010259283406991873
+        ],
+        [
+          0.30812208602229835,
+          0.009120411283733755
+        ],
+        [
+          0.35951322789607876,
+          0.01036767730145406
+        ],
+        [
+          0.4155307056080909,
+          0.010906614497616306
+        ],
+        [
+          0.47581304811465536,
+          0.013700341805550017
+        ],
+        [
+          0.5377075256495526,
+          0.019305484358490783
+        ],
+        [
+          0.6013302444392242,
+          0.026214178437871365
+        ],
+        [
+          0.6722960572079708,
+          0.03062231037246473
+        ],
+        [
+          0.7861367592291788,
+          0.03437808506017443
+        ]
+      ],
+      "iteration": [
+        {
+          "step": 0,
+          "residual": 1.2516212601941499,
+          "pair_real_action": 1.2942800031055481,
+          "target_real_action": 1.2159418513669646,
+          "minimum_vector_factor": 0.19764712251004543,
+          "maximum_pair_imaginary_part": 0.51006538066787,
+          "modular_tail_ratio": 0.056033629064943136,
+          "normalized_force_tail_bound": 2.0938109235368026e-39,
+          "normalized_hessian_row_tail_bound": 8.706417906243758e-37
+        },
+        {
+          "step": 1,
+          "residual": 0.46779565254948985,
+          "pair_real_action": 1.2735561701843707,
+          "target_real_action": 1.2159418513669646,
+          "minimum_vector_factor": 0.22459489938109087,
+          "maximum_pair_imaginary_part": 0.15373364579039694,
+          "modular_tail_ratio": 0.005971831763794353,
+          "normalized_force_tail_bound": 1.6031224997871178e-71,
+          "normalized_hessian_row_tail_bound": 6.655403682540448e-69
+        },
+        {
+          "step": 2,
+          "residual": 0.43790010013692876,
+          "pair_real_action": 1.271987264546791,
+          "target_real_action": 1.2159418513669646,
+          "minimum_vector_factor": 0.20733386510657484,
+          "maximum_pair_imaginary_part": 0.0765101361146448,
+          "modular_tail_ratio": 0.0036760694130623757,
+          "normalized_force_tail_bound": 1.7766855610372937e-78,
+          "normalized_hessian_row_tail_bound": 7.375445459435599e-76
+        },
+        {
+          "step": 3,
+          "residual": 0.42442472396917924,
+          "pair_real_action": 1.2717950257889714,
+          "target_real_action": 1.2159418513669646,
+          "minimum_vector_factor": 0.20584524611176036,
+          "maximum_pair_imaginary_part": 0.06729597504307411,
+          "modular_tail_ratio": 0.0034692894572301847,
+          "normalized_force_tail_bound": 2.630843986949649e-79,
+          "normalized_hessian_row_tail_bound": 1.0921184977005183e-76
+        },
+        {
+          "step": 4,
+          "residual": 0.3275513561025937,
+          "pair_real_action": 1.2718864055689847,
+          "target_real_action": 1.2159418513669646,
+          "minimum_vector_factor": 0.20616831684633208,
+          "maximum_pair_imaginary_part": 0.07629930375747573,
+          "modular_tail_ratio": 0.0036712029524455544,
+          "normalized_force_tail_bound": 1.701065854257384e-78,
+          "normalized_hessian_row_tail_bound": 7.06152749163838e-76
+        },
+        {
+          "step": 5,
+          "residual": 0.29584848707253397,
+          "pair_real_action": 1.2717629870423428,
+          "target_real_action": 1.2159418513669646,
+          "minimum_vector_factor": 0.20470367974509981,
+          "maximum_pair_imaginary_part": 0.06855175795380576,
+          "modular_tail_ratio": 0.0034967715284324637,
+          "normalized_force_tail_bound": 3.4140769818605695e-79,
+          "normalized_hessian_row_tail_bound": 1.4172558646116994e-76
+        },
+        {
+          "step": 6,
+          "residual": 0.25070314833041424,
+          "pair_real_action": 1.2718261152061507,
+          "target_real_action": 1.2159418513669646,
+          "minimum_vector_factor": 0.20352119426385382,
+          "maximum_pair_imaginary_part": 0.06292351321730834,
+          "modular_tail_ratio": 0.0033752750514251867,
+          "normalized_force_tail_bound": 1.0617745375867489e-79,
+          "normalized_hessian_row_tail_bound": 4.4076388139055426e-77
+        },
+        {
+          "step": 7,
+          "residual": 0.12521904766191477,
+          "pair_real_action": 1.2717283404714168,
+          "target_real_action": 1.2159418513669646,
+          "minimum_vector_factor": 0.20252071277003292,
+          "maximum_pair_imaginary_part": 0.06776823959978893,
+          "modular_tail_ratio": 0.0034795992577834746,
+          "normalized_force_tail_bound": 2.902401126624768e-79,
+          "normalized_hessian_row_tail_bound": 1.2048475995185375e-76
+        },
+        {
+          "step": 8,
+          "residual": 0.011883413195768374,
+          "pair_real_action": 1.2717276921362455,
+          "target_real_action": 1.2159418513669646,
+          "minimum_vector_factor": 0.20120482471812465,
+          "maximum_pair_imaginary_part": 0.06849848850695045,
+          "modular_tail_ratio": 0.0034956013485290044,
+          "normalized_force_tail_bound": 3.3789570199892185e-79,
+          "normalized_hessian_row_tail_bound": 1.4026758495629777e-76
+        },
+        {
+          "step": 9,
+          "residual": 0.00024585034506712444,
+          "pair_real_action": 1.2717275719352088,
+          "target_real_action": 1.2159418513669646,
+          "minimum_vector_factor": 0.20123923480098074,
+          "maximum_pair_imaginary_part": 0.06875288097278205,
+          "modular_tail_ratio": 0.0035011931680366186,
+          "normalized_force_tail_bound": 3.561881484498655e-79,
+          "normalized_hessian_row_tail_bound": 1.4786119213878853e-76
+        },
+        {
+          "step": 10,
+          "residual": 9.262474057113789e-08,
+          "pair_real_action": 1.2717275718852012,
+          "target_real_action": 1.2159418513669646,
+          "minimum_vector_factor": 0.2012396520687309,
+          "maximum_pair_imaginary_part": 0.0687561696765191,
+          "modular_tail_ratio": 0.0035012655158116667,
+          "normalized_force_tail_bound": 3.5643092854599256e-79,
+          "normalized_hessian_row_tail_bound": 1.47961975671134e-76
+        },
+        {
+          "step": 11,
+          "residual": 7.505304724888781e-15,
+          "pair_real_action": 1.2717275718852012,
+          "target_real_action": 1.2159418513669646,
+          "minimum_vector_factor": 0.20123965216771217,
+          "maximum_pair_imaginary_part": 0.06875617012034886,
+          "modular_tail_ratio": 0.0035012655255755223,
+          "normalized_force_tail_bound": 3.5643096127560376e-79,
+          "normalized_hessian_row_tail_bound": 1.4796198925795694e-76
+        }
+      ],
+      "pair_real_action": 1.2717275718852012,
+      "target_real_action": 1.2159418513669646,
+      "minimum_vector_factor": 0.20123965216771217,
+      "maximum_pair_imaginary_part": 0.06875617012034886,
+      "modular_tail_ratio": 0.0035012655255755223,
+      "normalized_force_tail_bound": 3.5643096127560376e-79,
+      "normalized_hessian_row_tail_bound": 1.4796198925795694e-76,
+      "full_trace_hessian_minimum_singular_value": 21.661383215397468,
+      "full_trace_hessian_maximum_singular_value": 293.0212254898132,
+      "sampled_common_plane_decay_gap": 6.338304199671217,
+      "sampled_common_plane_angle": 0.1827519272171348
+    },
+    {
+      "rank": 64,
+      "status": "resolved numerical stationary point",
+      "initial_tilt": 0.25,
+      "modular_modes": 32,
+      "maximum_normalized_force": 1.8039330623815047e-14,
+      "reflected_hessian_minimum_singular_value": 20.747044610238625,
+      "reflected_hessian_maximum_singular_value": 609.9248675823914,
+      "reflected_hessian_condition_number": 29.39815665511196,
+      "trace_residual": 1.1104181638668013e-15,
+      "root": [
+        [
+          -0.8297235520213722,
+          -0.017118966998305236
+        ],
+        [
+          -0.7526355259396318,
+          -0.01565851503376191
+        ],
+        [
+          -0.6938337694875253,
+          -0.015228566173616094
+        ],
+        [
+          -0.6466162551577326,
+          -0.014459808868616003
+        ],
+        [
+          -0.6041083930678528,
+          -0.013435232262634364
+        ],
+        [
+          -0.5686245112821544,
+          -0.013555634740996395
+        ],
+        [
+          -0.535575124482638,
+          -0.012285445018765969
+        ],
+        [
+          -0.5038444359963925,
+          -0.010978470298388863
+        ],
+        [
+          -0.4732048392515822,
+          -0.010215605267989222
+        ],
+        [
+          -0.4437354756718112,
+          -0.009873035849933605
+        ],
+        [
+          -0.41547478724026937,
+          -0.009543281836278937
+        ],
+        [
+          -0.388513388993082,
+          -0.008753583375008629
+        ],
+        [
+          -0.3650335636144924,
+          -0.009025459987724114
+        ],
+        [
+          -0.3401478656700139,
+          -0.008891581477864504
+        ],
+        [
+          -0.3183674524853427,
+          -0.008450066103249774
+        ],
+        [
+          -0.2947666132023487,
+          -0.008122194382742193
+        ],
+        [
+          -0.27450542952762985,
+          -0.008493321823595149
+        ],
+        [
+          -0.25426876310924734,
+          -0.006522603379084038
+        ],
+        [
+          -0.23192684272793876,
+          -0.007061069147086544
+        ],
+        [
+          -0.21314106061111598,
+          -0.007651595871260123
+        ],
+        [
+          -0.19504358284078704,
+          -0.006601654032817386
+        ],
+        [
+          -0.17585670282485555,
+          -0.003970512915109779
+        ],
+        [
+          -0.15444321619377285,
+          -0.00499558710354966
+        ],
+        [
+          -0.136664715464835,
+          -0.006355473851305704
+        ],
+        [
+          -0.11985063806973041,
+          -0.0067945548895701835
+        ],
+        [
+          -0.10344119052514456,
+          -0.006652403250325558
+        ],
+        [
+          -0.087261873542764,
+          -0.006120609292786191
+        ],
+        [
+          -0.07123320312974481,
+          -0.0053147088799435985
+        ],
+        [
+          -0.055309190678804736,
+          -0.004312604197500998
+        ],
+        [
+          -0.039458354149974485,
+          -0.0031718914443088133
+        ],
+        [
+          -0.023656317750278492,
+          -0.001938571687719356
+        ],
+        [
+          -0.00788237752671421,
+          -0.0006519885195143579
+        ],
+        [
+          0.00788237752671421,
+          0.0006519885195143579
+        ],
+        [
+          0.023656317750278492,
+          0.001938571687719356
+        ],
+        [
+          0.039458354149974485,
+          0.0031718914443088133
+        ],
+        [
+          0.055309190678804736,
+          0.004312604197500998
+        ],
+        [
+          0.07123320312974481,
+          0.0053147088799435985
+        ],
+        [
+          0.087261873542764,
+          0.006120609292786191
+        ],
+        [
+          0.10344119052514456,
+          0.006652403250325558
+        ],
+        [
+          0.11985063806973041,
+          0.0067945548895701835
+        ],
+        [
+          0.136664715464835,
+          0.006355473851305704
+        ],
+        [
+          0.15444321619377285,
+          0.00499558710354966
+        ],
+        [
+          0.17585670282485555,
+          0.003970512915109779
+        ],
+        [
+          0.19504358284078704,
+          0.006601654032817386
+        ],
+        [
+          0.21314106061111598,
+          0.007651595871260123
+        ],
+        [
+          0.23192684272793876,
+          0.007061069147086544
+        ],
+        [
+          0.25426876310924734,
+          0.006522603379084038
+        ],
+        [
+          0.27450542952762985,
+          0.008493321823595149
+        ],
+        [
+          0.2947666132023487,
+          0.008122194382742193
+        ],
+        [
+          0.3183674524853427,
+          0.008450066103249774
+        ],
+        [
+          0.3401478656700139,
+          0.008891581477864504
+        ],
+        [
+          0.3650335636144924,
+          0.009025459987724114
+        ],
+        [
+          0.388513388993082,
+          0.008753583375008629
+        ],
+        [
+          0.41547478724026937,
+          0.009543281836278937
+        ],
+        [
+          0.4437354756718112,
+          0.009873035849933605
+        ],
+        [
+          0.4732048392515822,
+          0.010215605267989222
+        ],
+        [
+          0.5038444359963925,
+          0.010978470298388863
+        ],
+        [
+          0.535575124482638,
+          0.012285445018765969
+        ],
+        [
+          0.5686245112821544,
+          0.013555634740996395
+        ],
+        [
+          0.6041083930678528,
+          0.013435232262634364
+        ],
+        [
+          0.6466162551577326,
+          0.014459808868616003
+        ],
+        [
+          0.6938337694875253,
+          0.015228566173616094
+        ],
+        [
+          0.7526355259396318,
+          0.01565851503376191
+        ],
+        [
+          0.8297235520213722,
+          0.017118966998305236
+        ]
+      ],
+      "iteration": [
+        {
+          "step": 0,
+          "residual": 1.0547515010288298,
+          "pair_real_action": 1.266781482177211,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.09852628542781935,
+          "maximum_pair_imaginary_part": 0.43295692869541513,
+          "modular_tail_ratio": 0.0345944492463093,
+          "normalized_force_tail_bound": 2.5590753719366486e-46,
+          "normalized_hessian_row_tail_bound": 1.0633318385646015e-43
+        },
+        {
+          "step": 1,
+          "residual": 0.33054200239388776,
+          "pair_real_action": 1.2562260861959735,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.11054247704894353,
+          "maximum_pair_imaginary_part": 0.1342516014618665,
+          "modular_tail_ratio": 0.005295578989511821,
+          "normalized_force_tail_bound": 3.0885350124695805e-73,
+          "normalized_hessian_row_tail_bound": 1.2821661978367476e-70
+        },
+        {
+          "step": 2,
+          "residual": 0.22364668699397075,
+          "pair_real_action": 1.2552652242572195,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.10410026320162534,
+          "maximum_pair_imaginary_part": 0.07586275871746367,
+          "modular_tail_ratio": 0.0036693128151351734,
+          "normalized_force_tail_bound": 1.705938343980736e-78,
+          "normalized_hessian_row_tail_bound": 7.081624087090128e-76
+        },
+        {
+          "step": 3,
+          "residual": 0.22095645372499195,
+          "pair_real_action": 1.255226341678778,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.10211592174838954,
+          "maximum_pair_imaginary_part": 0.05422131173688022,
+          "modular_tail_ratio": 0.003202805610640926,
+          "normalized_force_tail_bound": 1.9161197028979853e-80,
+          "normalized_hessian_row_tail_bound": 7.954016887600068e-78
+        },
+        {
+          "step": 4,
+          "residual": 0.1939946625040427,
+          "pair_real_action": 1.2552444704636319,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.10142358857477228,
+          "maximum_pair_imaginary_part": 0.046838801935206405,
+          "modular_tail_ratio": 0.003057634267899803,
+          "normalized_force_tail_bound": 4.1412985960069366e-81,
+          "normalized_hessian_row_tail_bound": 1.7190911246816928e-78
+        },
+        {
+          "step": 5,
+          "residual": 0.16452938860971913,
+          "pair_real_action": 1.2552570577359448,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.10090978306952819,
+          "maximum_pair_imaginary_part": 0.04150604632654219,
+          "modular_tail_ratio": 0.0029568804489368667,
+          "normalized_force_tail_bound": 1.3696879420538028e-81,
+          "normalized_hessian_row_tail_bound": 5.685686305175838e-79
+        },
+        {
+          "step": 6,
+          "residual": 0.1537551961267582,
+          "pair_real_action": 1.2552657166133558,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.10064769412842982,
+          "maximum_pair_imaginary_part": 0.03793237175022439,
+          "modular_tail_ratio": 0.002891226338251618,
+          "normalized_force_tail_bound": 6.526792046403959e-82,
+          "normalized_hessian_row_tail_bound": 2.7093196772862776e-79
+        },
+        {
+          "step": 7,
+          "residual": 0.14445272231445225,
+          "pair_real_action": 1.2552977581655764,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.10023922505384336,
+          "maximum_pair_imaginary_part": 0.035071560370434275,
+          "modular_tail_ratio": 0.002839720814494656,
+          "normalized_force_tail_bound": 3.604909068048507e-82,
+          "normalized_hessian_row_tail_bound": 1.496422624534758e-79
+        },
+        {
+          "step": 8,
+          "residual": 0.10352008737673259,
+          "pair_real_action": 1.2552972380716079,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.09996184359268939,
+          "maximum_pair_imaginary_part": 0.03407455901330414,
+          "modular_tail_ratio": 0.002821987427669495,
+          "normalized_force_tail_bound": 2.9336872256038736e-82,
+          "normalized_hessian_row_tail_bound": 1.2177923629728967e-79
+        },
+        {
+          "step": 9,
+          "residual": 0.05444773335097626,
+          "pair_real_action": 1.255303163114934,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.09967869679572237,
+          "maximum_pair_imaginary_part": 0.03401782839971051,
+          "modular_tail_ratio": 0.0028209817124457016,
+          "normalized_force_tail_bound": 2.9004077313830683e-82,
+          "normalized_hessian_row_tail_bound": 1.2039774029626659e-79
+        },
+        {
+          "step": 10,
+          "residual": 0.026720874521881932,
+          "pair_real_action": 1.2553032784652667,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.09933222278456173,
+          "maximum_pair_imaginary_part": 0.03404638630510464,
+          "modular_tail_ratio": 0.0028214879396195177,
+          "normalized_force_tail_bound": 2.9189292651534756e-82,
+          "normalized_hessian_row_tail_bound": 1.2116653335704404e-79
+        },
+        {
+          "step": 11,
+          "residual": 0.0014460745727689257,
+          "pair_real_action": 1.2553033828227236,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.09935022098730868,
+          "maximum_pair_imaginary_part": 0.03422611086423754,
+          "modular_tail_ratio": 0.002824675883947339,
+          "normalized_force_tail_bound": 3.029615748226425e-82,
+          "normalized_hessian_row_tail_bound": 1.2576121462224949e-79
+        },
+        {
+          "step": 12,
+          "residual": 4.429550708480995e-06,
+          "pair_real_action": 1.2553033835290694,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.09935079744187593,
+          "maximum_pair_imaginary_part": 0.03423791080449799,
+          "modular_tail_ratio": 0.00282488531660252,
+          "normalized_force_tail_bound": 3.0370351609167884e-82,
+          "normalized_hessian_row_tail_bound": 1.2606919991742511e-79
+        },
+        {
+          "step": 13,
+          "residual": 3.098025693262904e-11,
+          "pair_real_action": 1.2553033835290723,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.09935079662899042,
+          "maximum_pair_imaginary_part": 0.034237933996708346,
+          "modular_tail_ratio": 0.002824885728247537,
+          "normalized_force_tail_bound": 3.037049778497073e-82,
+          "normalized_hessian_row_tail_bound": 1.2606980670331396e-79
+        },
+        {
+          "step": 14,
+          "residual": 1.8039330623815047e-14,
+          "pair_real_action": 1.2553033835290726,
+          "target_real_action": 1.2165355912762004,
+          "minimum_vector_factor": 0.09935079662897835,
+          "maximum_pair_imaginary_part": 0.03423793399661047,
+          "modular_tail_ratio": 0.0028248857282457997,
+          "normalized_force_tail_bound": 3.0370497784355004e-82,
+          "normalized_hessian_row_tail_bound": 1.2606980670075803e-79
+        }
+      ],
+      "pair_real_action": 1.2553033835290726,
+      "target_real_action": 1.2165355912762004,
+      "minimum_vector_factor": 0.09935079662897835,
+      "maximum_pair_imaginary_part": 0.03423793399661047,
+      "modular_tail_ratio": 0.0028248857282457997,
+      "normalized_force_tail_bound": 3.0370497784355004e-82,
+      "normalized_hessian_row_tail_bound": 1.2606980670075803e-79,
+      "full_trace_hessian_minimum_singular_value": 20.74704461023867,
+      "full_trace_hessian_maximum_singular_value": 609.9248675823915,
+      "sampled_common_plane_decay_gap": -1.249818720524633,
+      "sampled_common_plane_angle": 0.27847912718801493
+    }
+  ]
+}

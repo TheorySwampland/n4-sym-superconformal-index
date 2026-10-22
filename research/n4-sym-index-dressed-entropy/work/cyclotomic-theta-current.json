@@ -1,0 +1,509 @@
+{
+  "scope": "Fresh checks of the exact cyclotomic cycle formula and leading polygon-current evaluation; no physical powered-kernel pressure is tested.",
+  "record": [
+    {
+      "polygon_order": 2,
+      "rank": 2,
+      "evaluation": [
+        {
+          "h": 0.001,
+          "source": "constant",
+          "scaled_current": [
+            1.9994998749376809,
+            -4.893688915555582e-13
+          ],
+          "predicted_limit": [
+            2.0,
+            -2.4492935982947064e-16
+          ],
+          "absolute_error": 0.0005001250623191122
+        },
+        {
+          "h": 0.001,
+          "source": "p1_pminus1",
+          "scaled_current": [
+            0.0010000000000000503,
+            -1.2310618160233076e-29
+          ],
+          "predicted_limit": [
+            0.0,
+            0.0
+          ],
+          "absolute_error": 0.0010000000000000503
+        },
+        {
+          "h": 0.001,
+          "source": "pd_pminusd",
+          "scaled_current": [
+            7.994999999875787,
+            -1.9574754438188e-12
+          ],
+          "predicted_limit": [
+            8.0,
+            -9.797174393178826e-16
+          ],
+          "absolute_error": 0.005000000124213422
+        },
+        {
+          "h": 1e-05,
+          "source": "constant",
+          "scaled_current": [
+            1.999994999996602,
+            -4.8985382107926494e-11
+          ],
+          "predicted_limit": [
+            2.0,
+            -2.4492935982947064e-16
+          ],
+          "absolute_error": 5.0000033982212995e-06
+        },
+        {
+          "h": 1e-05,
+          "source": "p1_pminus1",
+          "scaled_current": [
+            9.99999999997618e-06,
+            5.834872949646623e-28
+          ],
+          "predicted_limit": [
+            0.0,
+            0.0
+          ],
+          "absolute_error": 9.99999999997618e-06
+        },
+        {
+          "h": 1e-05,
+          "source": "pd_pminusd",
+          "scaled_current": [
+            7.999950000036408,
+            -1.9594152843048134e-10
+          ],
+          "predicted_limit": [
+            8.0,
+            -9.797174393178826e-16
+          ],
+          "absolute_error": 4.999996359205762e-05
+        }
+      ]
+    },
+    {
+      "polygon_order": 2,
+      "rank": 4,
+      "evaluation": [
+        {
+          "h": 0.001,
+          "source": "constant",
+          "scaled_current": [
+            2.0010001246875255,
+            -9.789824063860243e-13
+          ],
+          "predicted_limit": [
+            2.0,
+            -4.898587196589413e-16
+          ],
+          "absolute_error": 0.0010001246875255276
+        },
+        {
+          "h": 0.001,
+          "source": "p1_pminus1",
+          "scaled_current": [
+            0.0020004998746876793,
+            -4.893688916782058e-16
+          ],
+          "predicted_limit": [
+            0.0,
+            0.0
+          ],
+          "absolute_error": 0.0020004998746876793
+        },
+        {
+          "h": 0.001,
+          "source": "pd_pminusd",
+          "scaled_current": [
+            15.98600249987814,
+            -7.826476193035295e-12
+          ],
+          "predicted_limit": [
+            16.0,
+            -3.91886975727153e-15
+          ],
+          "absolute_error": 0.013997500121860185
+        },
+        {
+          "h": 1e-05,
+          "source": "constant",
+          "scaled_current": [
+            2.0000100000307044,
+            -9.797100914259708e-11
+          ],
+          "predicted_limit": [
+            2.0,
+            -4.898587196589413e-16
+          ],
+          "absolute_error": 1.0000030704873391e-05
+        },
+        {
+          "h": 1e-05,
+          "source": "p1_pminus1",
+          "scaled_current": [
+            2.000004999991838e-05,
+            -4.898538210769313e-16
+          ],
+          "predicted_limit": [
+            0.0,
+            0.0
+          ],
+          "absolute_error": 2.000004999991838e-05
+        },
+        {
+          "h": 1e-05,
+          "source": "pd_pminusd",
+          "scaled_current": [
+            15.999860000395635,
+            -7.837626847487448e-10
+          ],
+          "predicted_limit": [
+            16.0,
+            -3.91886975727153e-15
+          ],
+          "absolute_error": 0.0001399996043666985
+        }
+      ]
+    },
+    {
+      "polygon_order": 2,
+      "rank": 6,
+      "evaluation": [
+        {
+          "h": 0.001,
+          "source": "constant",
+          "scaled_current": [
+            1.3363363898806182,
+            -9.802065761091191e-13
+          ],
+          "predicted_limit": [
+            1.3333333333333333,
+            -4.898587196589413e-16
+          ],
+          "absolute_error": 0.0030030565472849435
+        },
+        {
+          "h": 0.001,
+          "source": "p1_pminus1",
+          "scaled_current": [
+            0.002003001624060575,
+            -9.79471775401138e-16
+          ],
+          "predicted_limit": [
+            0.0,
+            0.0
+          ],
+          "absolute_error": 0.002003001624060575
+        },
+        {
+          "h": 0.001,
+          "source": "pd_pminusd",
+          "scaled_current": [
+            15.997997998127591,
+            -1.1743873435457891e-11
+          ],
+          "predicted_limit": [
+            16.0,
+            -5.878304635907295e-15
+          ],
+          "absolute_error": 0.002002001872408954
+        },
+        {
+          "h": 1e-05,
+          "source": "constant",
+          "scaled_current": [
+            1.333363333657098,
+            -9.797223378507981e-11
+          ],
+          "predicted_limit": [
+            1.3333333333333333,
+            -4.898587196589413e-16
+          ],
+          "absolute_error": 3.000032376492722e-05
+        },
+        {
+          "h": 1e-05,
+          "source": "p1_pminus1",
+          "scaled_current": [
+            2.0000300001759405e-05,
+            -9.797149899606798e-16
+          ],
+          "predicted_limit": [
+            0.0,
+            0.0
+          ],
+          "absolute_error": 2.0000300001759405e-05
+        },
+        {
+          "h": 1e-05,
+          "source": "pd_pminusd",
+          "scaled_current": [
+            15.99998000001849,
+            -1.1756481908810482e-09
+          ],
+          "predicted_limit": [
+            16.0,
+            -5.878304635907295e-15
+          ],
+          "absolute_error": 1.999998154369791e-05
+        }
+      ]
+    },
+    {
+      "polygon_order": 3,
+      "rank": 3,
+      "evaluation": [
+        {
+          "h": 0.001,
+          "source": "constant",
+          "scaled_current": [
+            0.0006670001595102747,
+            -1.7320506149263712
+          ],
+          "predicted_limit": [
+            -2.9605947323337506e-16,
+            -1.7320508075688767
+          ],
+          "absolute_error": 0.0006670001873300051
+        },
+        {
+          "h": 0.001,
+          "source": "p1_pminus1",
+          "scaled_current": [
+            0.0005003335000798718,
+            -0.0008660253074629822
+          ],
+          "predicted_limit": [
+            0.0,
+            0.0
+          ],
+          "absolute_error": 0.001000166708338429
+        },
+        {
+          "h": 0.001,
+          "source": "pd_pminusd",
+          "scaled_current": [
+            0.004998833434968733,
+            -15.576333778108785
+          ],
+          "predicted_limit": [
+            -2.6645352591003757e-15,
+            -15.58845726811989
+          ],
+          "absolute_error": 0.013113632058281213
+        },
+        {
+          "h": 1e-05,
+          "source": "constant",
+          "scaled_current": [
+            6.66662308137767e-06,
+            -1.732050807538285
+          ],
+          "predicted_limit": [
+            -2.9605947323337506e-16,
+            -1.7320508075688767
+          ],
+          "absolute_error": 6.6666230817439186e-06
+        },
+        {
+          "h": 1e-05,
+          "source": "p1_pminus1",
+          "scaled_current": [
+            5.000033333545812e-06,
+            -8.660254037841946e-06
+          ],
+          "predicted_limit": [
+            0.0,
+            0.0
+          ],
+          "absolute_error": 1.0000016666812459e-05
+        },
+        {
+          "h": 1e-05,
+          "source": "pd_pminusd",
+          "scaled_current": [
+            4.999919106468746e-05,
+            -15.588336024547845
+          ],
+          "predicted_limit": [
+            -2.6645352591003757e-15,
+            -15.58845726811989
+          ],
+          "absolute_error": 0.00013114847642993672
+        }
+      ]
+    },
+    {
+      "polygon_order": 3,
+      "rank": 6,
+      "evaluation": [
+        {
+          "h": 0.001,
+          "source": "constant",
+          "scaled_current": [
+            -1.502251068365911,
+            -0.0011570121087690077
+          ],
+          "predicted_limit": [
+            -1.4999999999999991,
+            3.9474596431116675e-16
+          ],
+          "absolute_error": 0.0025310049007949286
+        },
+        {
+          "h": 0.001,
+          "source": "p1_pminus1",
+          "scaled_current": [
+            -0.0015011661091959793,
+            -0.000868048054759517
+          ],
+          "predicted_limit": [
+            0.0,
+            0.0
+          ],
+          "absolute_error": 0.001734072407014879
+        },
+        {
+          "h": 0.001,
+          "source": "pd_pminusd",
+          "scaled_current": [
+            -26.978999664613557,
+            -0.019048517686434504
+          ],
+          "predicted_limit": [
+            -26.999999999999986,
+            7.105427357601002e-15
+          ],
+          "absolute_error": 0.028352426922455345
+        },
+        {
+          "h": 1e-05,
+          "source": "constant",
+          "scaled_current": [
+            -1.5000225000872864,
+            -1.15471030973622e-05
+          ],
+          "predicted_limit": [
+            -1.4999999999999991,
+            3.9474596431116675e-16
+          ],
+          "absolute_error": 2.5290107114986033e-05
+        },
+        {
+          "h": 1e-05,
+          "source": "p1_pminus1",
+          "scaled_current": [
+            -1.5000116666709744e-05,
+            -8.660456111719562e-06
+          ],
+          "predicted_limit": [
+            0.0,
+            0.0
+          ],
+          "absolute_error": 1.7320710149353697e-05
+        },
+        {
+          "h": 1e-05,
+          "source": "pd_pminusd",
+          "scaled_current": [
+            -26.99978999961311,
+            -0.0001905227865977277
+          ],
+          "predicted_limit": [
+            -26.999999999999986,
+            7.105427357601002e-15
+          ],
+          "absolute_error": 0.0002835473412033965
+        }
+      ]
+    },
+    {
+      "polygon_order": 4,
+      "rank": 4,
+      "evaluation": [
+        {
+          "h": 0.001,
+          "source": "constant",
+          "scaled_current": [
+            -1.000249749609363,
+            -0.0007505627576086789
+          ],
+          "predicted_limit": [
+            -0.9999999999999998,
+            2.2204460492503128e-16
+          ],
+          "absolute_error": 0.0007910242224398347
+        },
+        {
+          "h": 0.001,
+          "source": "p1_pminus1",
+          "scaled_current": [
+            -0.0004998746872107418,
+            -0.0005005002344063326
+          ],
+          "predicted_limit": [
+            0.0,
+            0.0
+          ],
+          "absolute_error": 0.0007073720291012579
+        },
+        {
+          "h": 0.001,
+          "source": "pd_pminusd",
+          "scaled_current": [
+            -15.984501874192052,
+            -0.009496250511653787
+          ],
+          "predicted_limit": [
+            -15.999999999999996,
+            3.5527136788005005e-15
+          ],
+          "absolute_error": 0.0181761018191203
+        },
+        {
+          "h": 1e-05,
+          "source": "constant",
+          "scaled_current": [
+            -1.0000024999573462,
+            -7.500031757461225e-06
+          ],
+          "predicted_limit": [
+            -0.9999999999999998,
+            2.2204460492503128e-16
+          ],
+          "absolute_error": 7.905710790335174e-06
+        },
+        {
+          "h": 1e-05,
+          "source": "p1_pminus1",
+          "scaled_current": [
+            -4.999987499616924e-06,
+            -5.000050000125395e-06
+          ],
+          "predicted_limit": [
+            0.0,
+            0.0
+          ],
+          "absolute_error": 7.07109432832567e-06
+        },
+        {
+          "h": 1e-05,
+          "source": "pd_pminusd",
+          "scaled_current": [
+            -15.99984499990505,
+            -9.499923311577023e-05
+          ],
+          "predicted_limit": [
+            -15.999999999999996,
+            3.5527136788005005e-15
+          ],
+          "absolute_error": 0.00018179626983644653
+        }
+      ]
+    }
+  ]
+}

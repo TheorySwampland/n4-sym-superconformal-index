@@ -1,0 +1,11 @@
+{
+  "status": "Arb bounds for the exact linear theorem; no nonlinear Newton iteration.",
+  "precision_bits": 128,
+  "C_coefficient_majorant": "[1.0100125468750986340377807713509802520 +/- 4.23e-38]",
+  "V_coefficient_majorant": "[3.190848864499117939849752717662883287 +/- 3.50e-37]",
+  "affine_force_derivative_bound_on_real_difference_interval": "[1.1236130616709615674283452681760818542 +/- 6.46e-38]",
+  "bare_trace_inverse_infinity_norm_bound": "[0.21740969540139568026227350626449954137 +/- 5.71e-39]",
+  "full_source_neumann_ratio_bound": "[0.4885687469738267479446199421793082211 +/- 8.11e-38]",
+  "full_trace_inverse_infinity_norm_bound": "[0.4251005274217557780130204327107973830 +/- 7.12e-38]",
+  "balanced_first_step_constant": "[9.346251077533354554182615223634097574 +/- 9.13e-37]"
+}

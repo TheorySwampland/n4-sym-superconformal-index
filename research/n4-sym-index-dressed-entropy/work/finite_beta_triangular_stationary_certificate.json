@@ -1,0 +1,44 @@
+{
+  "scope": "Local finite-rank existence by complex Banach contraction only. No all-rank construction, asymptotic pressure, or physical-cycle contribution.",
+  "record": [
+    {
+      "rank": 16,
+      "precision_bits": 160,
+      "modular_mode_cutoff": 16,
+      "complex_polydisk_radius": "[1.0000000000000000000000000000000000000000000000e-9 +/- 1.4e-59]",
+      "normalized_force_tail_bound": "[5.5179196030721904975444139805035363840674244081e-39 +/- 1.19e-86]",
+      "normalized_hessian_row_tail_bound": "[1.1812655851838658090917856220924434367190106351e-36 +/- 1.54e-83]",
+      "preconditioned_center_residual_bound": "[5.1852427656382101010020142790929458316759746844e-15 +/- 3.27e-62]",
+      "contraction_norm_bound": "[1.4441553835425890994770270481240004301071166992e-6 +/- 1.88e-53]",
+      "image_radius_bound": "[6.6293981491807992004790413272169462617830913837e-15 +/- 4.23e-62]",
+      "certified_distance_to_critical_point": "[5.1852502539452793516544432608020779282984650047e-15 +/- 3.74e-63]",
+      "status": "Unique reflected critical point in the stated complex polydisk; by oddness this is a full trace-constrained critical point."
+    },
+    {
+      "rank": 32,
+      "precision_bits": 160,
+      "modular_mode_cutoff": 16,
+      "complex_polydisk_radius": "[1.0000000000000000000000000000000000000000000000e-9 +/- 1.4e-59]",
+      "normalized_force_tail_bound": "[6.9944848980311827140168503316458704734206908224e-40 +/- 8.03e-88]",
+      "normalized_hessian_row_tail_bound": "[1.4972305304472219185371283874623469145242073481e-37 +/- 3.21e-84]",
+      "preconditioned_center_residual_bound": "[1.4471706205075454470469693559262889597015136772e-16 +/- 1.83e-63]",
+      "contraction_norm_bound": "[5.8840552846495253191960728145204484462738037109e-6 +/- 3.75e-53]",
+      "image_radius_bound": "[6.0287723467002798639007697501130773422439550787e-15 +/- 3.41e-62]",
+      "certified_distance_to_critical_point": "[1.4471791357895872243006787888569663320121336808e-16 +/- 6.48e-64]",
+      "status": "Unique reflected critical point in the stated complex polydisk; by oddness this is a full trace-constrained critical point."
+    },
+    {
+      "rank": 64,
+      "precision_bits": 160,
+      "modular_mode_cutoff": 16,
+      "complex_polydisk_radius": "[1.0000000000000000000000000000000000000000000000e-9 +/- 1.4e-59]",
+      "normalized_force_tail_bound": "[1.8484708259661920783136504048300669082392200870e-41 +/- 2.89e-88]",
+      "normalized_hessian_row_tail_bound": "[3.9565384921850225125471130698929317725025675019e-39 +/- 3.23e-86]",
+      "preconditioned_center_residual_bound": "[2.6000234023509159417618973403769982795078542051e-16 +/- 4.20e-63]",
+      "contraction_norm_bound": "[2.2638622981435707615105457080062478780746459961e-5 +/- 6.25e-53]",
+      "image_radius_bound": "[2.2898625321670799209281646814100178608697245381e-14 +/- 4.72e-61]",
+      "certified_distance_to_critical_point": "[2.6000822646330256863763751051326244064543145910e-16 +/- 2.39e-64]",
+      "status": "Unique reflected critical point in the stated complex polydisk; by oddness this is a full trace-constrained critical point."
+    }
+  ]
+}
