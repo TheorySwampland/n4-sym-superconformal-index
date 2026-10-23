@@ -1,0 +1,16 @@
+{
+  "exact_rational_assertions_passed": true,
+  "physical_nome_squared": "349/400",
+  "physical_gap_squared": "29/400",
+  "source_radius": "2/7",
+  "contour_ratio": "1/2",
+  "mode_cutoff": 30,
+  "residual_prefix": 3.1143172654457523,
+  "residual_tail_upper": 1.1683772685204164e-07,
+  "cross_upper": 0.18333423472147106,
+  "quadratic_exponent_upper": 3.2976516170049504,
+  "rational_comparison": "quadratic exponent < 10/3",
+  "sector_bound": "|G_N^(m)| <= 2^128 * 2^(-m*N) * exp((10/3)*m^2)",
+  "controlled_sector_range": "1 <= m <= floor(N/10)",
+  "limitation": "No bound on the summed tail m > N/10 is asserted."
+}

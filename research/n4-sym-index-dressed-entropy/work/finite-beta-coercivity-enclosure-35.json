@@ -1,0 +1,14 @@
+{
+  "status": "Verified real-energy coercivity for the exact represented polynomial transport; no exact-equilibrium assertion.",
+  "nodes": 512,
+  "block": 256,
+  "precision_bits": 110,
+  "verified_finite_discrete_gap": "[0.34000000000000000000000000000000 +/- 2.47e-34]",
+  "preconditioned_residual_row_norm_upper": 7.352125661451289e-15,
+  "analytic_alias_operator_error_upper": 4.4939399062297655e-21,
+  "product_operator_error_upper": 2.0372572535450762e-11,
+  "analytic_infinite_tail_upper": 3.660721085165939e-05,
+  "infinite_coercivity_lower": 0.3399633927687757,
+  "kernel_evaluations": 65792,
+  "elapsed_seconds": 6.45
+}

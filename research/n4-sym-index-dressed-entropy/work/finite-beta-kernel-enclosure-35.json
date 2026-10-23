@@ -1,0 +1,56 @@
+{
+  "ellipse": "1.075",
+  "half_arc_count_per_sign": 256,
+  "separation": [
+    {
+      "divisor": "scalar",
+      "normal_angle_exact_float": 0.8713010875190442,
+      "separation_verified": true,
+      "half_difference_separation_lower": 0.2962489008654256
+    },
+    {
+      "divisor": "first_product_0",
+      "normal_angle_exact_float": 4.03283549135135,
+      "separation_verified": true,
+      "half_difference_separation_lower": 0.0006064225615521387
+    },
+    {
+      "divisor": "first_product_1",
+      "normal_angle_exact_float": 4.01366073150278,
+      "separation_verified": true,
+      "half_difference_separation_lower": 0.404466736856358
+    },
+    {
+      "divisor": "first_product_2",
+      "normal_angle_exact_float": 4.0128937411088375,
+      "separation_verified": true,
+      "half_difference_separation_lower": 0.8088494533410812
+    },
+    {
+      "divisor": "first_product_3",
+      "normal_angle_exact_float": 4.0128937411088375,
+      "separation_verified": true,
+      "half_difference_separation_lower": 1.2133807423994711
+    }
+  ],
+  "image_imaginary_absolute_upper": 0.6332893774452952,
+  "image_real_absolute_upper": 0.8831847015648954,
+  "higher_product_ratio_upper": 0.7006598707335816,
+  "all_divisors_separated": true,
+  "analytic_bound": {
+    "complete_boundary_cover": true,
+    "transport_sup_buffer": "0.00017",
+    "transport_derivative_sup_buffer": "0.00045",
+    "divided_log_bound_upper": 3.2002914996706604,
+    "regular_pair_bound_upper": 6.7499091252343835,
+    "complete_real_kernel_bound_upper": 9.950200624905044,
+    "pair_derivative_bound_upper": 199.98782067482674,
+    "fourier_product_tail_upper": 1.3576172784297742e-17,
+    "derivative_tail_upper": 1.534107524625645e-15,
+    "accepted_cells": 36575,
+    "evaluations": 72894,
+    "largest_level": 12,
+    "failures": [],
+    "elapsed_seconds": 36.27
+  }
+}

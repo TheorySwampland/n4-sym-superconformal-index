@@ -1,0 +1,54 @@
+Certified analytic bound [790.30581809233143005166702950233769102988825072 +/- 4.74e-45] force majorant [878.17083345153529031203712039749582820807244415 +/- 3.82e-45] sample error [1.6086230079182249386079447428827858510985714077e-14 +/- 3.01e-63]
+sample 16 of 512
+sample 32 of 512
+sample 48 of 512
+sample 64 of 512
+sample 80 of 512
+sample 96 of 512
+sample 112 of 512
+sample 128 of 512
+sample 144 of 512
+sample 160 of 512
+sample 176 of 512
+sample 192 of 512
+sample 208 of 512
+sample 224 of 512
+sample 240 of 512
+sample 256 of 512
+sample 272 of 512
+sample 288 of 512
+sample 304 of 512
+sample 320 of 512
+sample 336 of 512
+sample 352 of 512
+sample 368 of 512
+sample 384 of 512
+sample 400 of 512
+sample 416 of 512
+sample 432 of 512
+sample 448 of 512
+sample 464 of 512
+sample 480 of 512
+sample 496 of 512
+sample 512 of 512
+{
+  "status": "certified residual only; equilibrium existence not established",
+  "precision_bits": 160,
+  "fft_size": 512,
+  "quadrature_size": 96,
+  "retained_odd_coefficients": 192,
+  "product_cutoff": 48,
+  "reference_basis": 48,
+  "coefficient_weight_radius": "6/5",
+  "outer_ellipse_radius": "13/10",
+  "quadrature_ellipse_radius": "3/2",
+  "smooth_kernel_ellipse_radius": "31/20",
+  "smooth_kernel_majorant": "[790.30581809233143005166702950233769102988825072 +/- 4.74e-45]",
+  "force_majorant": "[878.17083345153529031203712039749582820807244415 +/- 3.82e-45]",
+  "sample_error": "[1.6086230079182249386079447428827858510985714077e-14 +/- 3.01e-63]",
+  "computed_finite_norm": "[1.317487578435008540154423703964816972274125780e-6 +/- 4.25e-52]",
+  "alias_bound": "[4.12827398034706366780802587917060365874436384e-13 +/- 6.81e-58]",
+  "analytic_tail": "[4.09226307167157474038624910462290316209332771e-10 +/- 8.95e-55]",
+  "residual_bound": "[1.3179023651631990706546326551010444045654245031e-6 +/- 3.64e-53]",
+  "residual_below_1e_minus_4": true
+}

@@ -1,0 +1,158 @@
+{
+  "N": 2,
+  "q_u_h_degree": [
+    2,
+    2,
+    2
+  ],
+  "parameters_a_b_kappa": [
+    2,
+    3,
+    5
+  ],
+  "arithmetic": "exact rational",
+  "current_triangle_dimensions_degree_0_1_2": [
+    30,
+    36,
+    9
+  ],
+  "current_triangle_differential_ranks": [
+    27,
+    9
+  ],
+  "current_triangle_H1": 0,
+  "double_theta_closed_dimension": 3,
+  "double_theta_boundary_dimension": 2,
+  "x_trace_expression": [
+    [
+      "tr(T0) tr(c1 T1)",
+      "1/7"
+    ],
+    [
+      "tr(T1) tr(c1 T0)",
+      "-6/5"
+    ],
+    [
+      "tr(c1 T0 T1)",
+      "1"
+    ]
+  ],
+  "y_trace_expression": [
+    [
+      "tr(X0) tr(Y0) tr(T2)",
+      "-233/90"
+    ],
+    [
+      "tr(X0 Y0) tr(T2)",
+      "28"
+    ],
+    [
+      "tr(X0 T2) tr(Y0)",
+      "49/18"
+    ],
+    [
+      "tr(Y0 T2) tr(X0)",
+      "-35/153"
+    ],
+    [
+      "tr(X0 Y0 T2)",
+      "-245/9"
+    ],
+    [
+      "tr(X0) tr(Y1) tr(T1)",
+      "18713/5040"
+    ],
+    [
+      "tr(X0 Y1) tr(T1)",
+      "5373/100"
+    ],
+    [
+      "tr(X0 T1) tr(Y1)",
+      "-6229/1008"
+    ],
+    [
+      "tr(Y1 T1) tr(X0)",
+      "803/8568"
+    ],
+    [
+      "tr(X0 Y1 T1)",
+      "-3823/72"
+    ],
+    [
+      "tr(X0) tr(Y2) tr(T0)",
+      "-4043/144"
+    ],
+    [
+      "tr(X0 Y2) tr(T0)",
+      "1016/7"
+    ],
+    [
+      "tr(X0 T0) tr(Y2)",
+      "-1813/144"
+    ],
+    [
+      "tr(Y2 T0) tr(X0)",
+      "-259/306"
+    ],
+    [
+      "tr(X0 Y2 T0)",
+      "-1813/18"
+    ],
+    [
+      "tr(X1) tr(Y0) tr(T1)",
+      "-7979/840"
+    ],
+    [
+      "tr(X1 Y0) tr(T1)",
+      "4532/175"
+    ],
+    [
+      "tr(X1 T1) tr(Y0)",
+      "655/168"
+    ],
+    [
+      "tr(Y0 T1) tr(X1)",
+      "127/42"
+    ],
+    [
+      "tr(X1 Y0 T1)",
+      "-919/42"
+    ],
+    [
+      "tr(X1) tr(Y1) tr(T0)",
+      "-2297/48"
+    ],
+    [
+      "tr(X1 Y1) tr(T0)",
+      "2915/28"
+    ],
+    [
+      "tr(X1 T0) tr(Y1)",
+      "-1015/48"
+    ],
+    [
+      "tr(Y1 T0) tr(X1)",
+      "217/24"
+    ],
+    [
+      "tr(X1 Y1 T0)",
+      "-1015/24"
+    ],
+    [
+      "tr(X2) tr(Y0) tr(T0)",
+      "-110"
+    ],
+    [
+      "tr(X2 Y0) tr(T0)",
+      "660/7"
+    ]
+  ],
+  "z_definition": "z=d_K y, with d_K T_n=sum_{i+j=n}(2^j X_i Y_j-5*3^j Y_i X_j)",
+  "current_homotopy_identity": "d_current y = d_K x",
+  "full_pair_identity": "d(x-y)=-z",
+  "first_page_image_rank": 3,
+  "rank_after_adjoining_z": 4,
+  "z_monomial_count": 196,
+  "universal_x_s_current_closed": true,
+  "universal_x_s_definition": "tr(T0)tr(c1T1)/(1+s)-s*tr(T1)tr(c1T0)/(s-1)+tr(c1T0T1)"
+}

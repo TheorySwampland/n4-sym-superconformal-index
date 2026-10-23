@@ -1,0 +1,18 @@
+{
+  "scope": "All cell periods and all color words in |Re lambda| < 1/(6l); arbitrary assemblies on real intervals. Complex coarse-tangent gluing is not claimed.",
+  "cell_continuation": {
+    "pair_relative_strain_cap": "1/8",
+    "contraction_factor_cap": "15/49",
+    "energy_ball_invariance_factor_cap": "143/147",
+    "vertical_strip": "abs(Re(lambda)) < 1/(6*l)",
+    "balanced_word_disk_at_zero": "abs(lambda) <= 1/(30*sqrt(l))",
+    "balanced_word_invariance_factor_cap": "[0.89850684073404066967014467622577956797854819804 +/- 5.06e-48]"
+  },
+  "complete_real_interval_assembly": {
+    "complete_modular_source_norm_cap": "[3.4109884969521437147745291026074955237608523743 +/- 6.66e-47]",
+    "energy_coercivity_lower_bound": "[0.52107485506961324070534717374611765429332121574 +/- 4.60e-48]",
+    "energy_inverse_upper_bound": "[1.9191100669526732948362450217487139727965445670 +/- 1.67e-47]",
+    "euclidean_inverse_upper_bound": "[0.09722325176178547340360530496855847869910716948 +/- 3.31e-48]",
+    "regulator": "Original delta_N = beta/N^2, every integer N >= 2."
+  }
+}
