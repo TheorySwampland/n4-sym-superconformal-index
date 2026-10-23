@@ -1,0 +1,138 @@
+{
+  "status": "Exact finite-box evidence; generic positivity remains conjectural.",
+  "variable_order": [
+    "q",
+    "u",
+    "h"
+  ],
+  "normalization": "S_N,r = (h;h)_infinity^-1 Haar[X_1^r exp(sum_m f_m X_m/m)]; f_m = 1-(1-q^m)(1-u^m)/(1-h^m). Tested series: S_N,r/(1-h)^(2r).",
+  "arithmetic": "Exact integers; Haar division by N! checked for integrality.",
+  "case": [
+    {
+      "rank": 2,
+      "degree_bounds_q_u_h": [
+        8,
+        8,
+        10
+      ],
+      "fixed_q_degree": null,
+      "density_nonzero_laurent_terms": 17822,
+      "source_result": [
+        {
+          "r": 1,
+          "coefficient_count": 891,
+          "negative_count": 0,
+          "first_negative_coefficients": [],
+          "minimum": 1,
+          "maximum": 2389,
+          "coefficients_sha256": "02ee560cacbc71e7343d85c6f20af66e309c710385ad902e566d7105c000423d"
+        },
+        {
+          "r": 2,
+          "coefficient_count": 891,
+          "negative_count": 0,
+          "first_negative_coefficients": [],
+          "minimum": 2,
+          "maximum": 53893,
+          "coefficients_sha256": "ad769a14b442fa1a656f868762e8440157c129ca77cd4601c12682b1944f31bc"
+        },
+        {
+          "r": 3,
+          "coefficient_count": 891,
+          "negative_count": 0,
+          "first_negative_coefficients": [],
+          "minimum": 5,
+          "maximum": 1044359,
+          "coefficients_sha256": "a44b98caa97513d5d75ac52e928182909f5fa650e0f1dd3b92b878320004f6bf"
+        },
+        {
+          "r": 4,
+          "coefficient_count": 891,
+          "negative_count": 0,
+          "first_negative_coefficients": [],
+          "minimum": 14,
+          "maximum": 16123151,
+          "coefficients_sha256": "cc0240c110e6b53aaa3b64fad9c3c2c375aa96ded5c4b6d472ee91719460f746"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "degree_bounds_q_u_h": [
+        6,
+        6,
+        6
+      ],
+      "fixed_q_degree": 6,
+      "density_nonzero_laurent_terms": 107117,
+      "source_result": [
+        {
+          "r": 3,
+          "coefficient_count": 49,
+          "negative_count": 0,
+          "first_negative_coefficients": [],
+          "minimum": 337,
+          "maximum": 1085609,
+          "coefficients_sha256": "dd6e4af64eb14a80d832fc23813270794162bfc591c746a17fbb4390cac8c7f7"
+        },
+        {
+          "r": 4,
+          "coefficient_count": 49,
+          "negative_count": 0,
+          "first_negative_coefficients": [],
+          "minimum": 1970,
+          "maximum": 22223181,
+          "coefficients_sha256": "8060eafda99902cad587d1caf057e5614e97413e9079a376b12f31f44fc8d760"
+        }
+      ]
+    }
+  ],
+  "fixed_bath_counterexample": {
+    "rank": 2,
+    "bath_partition": [
+      4,
+      2
+    ],
+    "r": 1,
+    "coefficient_u_h": [
+      2,
+      1
+    ],
+    "normalized_coefficient": -1,
+    "nonzero_truncation_q_u_h": [
+      [
+        [
+          0,
+          0,
+          0
+        ],
+        2
+      ],
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        6
+      ],
+      [
+        [
+          0,
+          1,
+          1
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          2,
+          1
+        ],
+        -1
+      ]
+    ],
+    "scope": "Negative fixed-bath summand, not a counterexample to the full-bath conjecture."
+  }
+}

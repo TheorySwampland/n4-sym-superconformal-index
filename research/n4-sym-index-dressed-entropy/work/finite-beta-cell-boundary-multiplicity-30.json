@@ -1,0 +1,28 @@
+{
+  "status": "Exact finite formal calculation supporting the analytic local-multiplicity theorem; no stationary search.",
+  "cell_multiplicity": [
+    3,
+    4
+  ],
+  "local_length": 4,
+  "positive_weight_identity_residual": "0",
+  "alpha_through_first_obstruction_order": {
+    "1": "2592*u**3",
+    "2": "36*u**2",
+    "3": "u"
+  },
+  "beta_through_first_obstruction_order": {
+    "1": "8640*u**3",
+    "2": "162*u**2",
+    "3": "8*u"
+  },
+  "residue_path_before_first_zero": [
+    3,
+    2,
+    1
+  ],
+  "first_reduced_obstruction_coefficient": "58320",
+  "positive_chain_lower_bound": "12960",
+  "first_original_E_obstruction_coefficient": "408240",
+  "eliminated_equation_residual_through_first_obstruction_order": "0"
+}

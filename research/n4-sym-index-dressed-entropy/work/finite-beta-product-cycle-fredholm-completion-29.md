@@ -236,7 +236,7 @@ X(\theta)=
 \sum_{m,n}
 \sqrt{\frac{|b_{mn}|}{2}}
 \left[\xi_{mn}e^{im\theta}
-\frac{b_{mn}}{|b_{mn}|}\overline{\xi_{mn}}e^{in\theta}\right].
++\frac{b_{mn}}{|b_{mn}|}\overline{\xi_{mn}}e^{in\theta}\right].
 \tag{22}
 \]
 

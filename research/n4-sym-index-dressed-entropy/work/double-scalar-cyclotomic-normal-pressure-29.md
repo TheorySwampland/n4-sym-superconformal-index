@@ -159,8 +159,8 @@ Since \(g\le m\) and \(\operatorname{Re}\ell>0\), equations (12)–(14) prove, f
 |C_{N,j}[1]|
 \le\exp\!\left[
 \frac{N^2}{2d}\operatorname{Re}\ell
-C N\bigl(1+\min(N,j)\bigr)
-j\log(CN)
++C N\bigl(1+\min(N,j)\bigr)
++j\log(CN)
 \right].
 }
 \tag{15}

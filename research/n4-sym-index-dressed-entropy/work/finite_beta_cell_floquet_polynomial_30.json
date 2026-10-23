@@ -1,0 +1,28 @@
+{
+  "scope": "Exact frozen-cell Floquet algebra; not a physical stationary point or an entropy estimate.",
+  "four_site": {
+    "parameter": "s=theta*(1-theta), w=1-coupling^2",
+    "characteristic_coefficient_in_ascending_x": [
+      "s*(81*s**3 + 1296*s**2*w + 324*s**2 + 3456*s*w**2 + 4752*s*w + 540*s + 2048*w**3 + 5376*w**2 + 3840*w + 400)/20736",
+      "(162*s**3 + 1620*s**2*w + 405*s**2 + 2208*s*w**2 + 2928*s*w + 210*s + 256*w**3 + 672*w**2 + 480*w + 50)/2592",
+      "(162*s**2 + 864*s*w + 216*s + 368*w**2 + 488*w + 35)/432",
+      "(2*s + 4*w + 1)/2",
+      "1"
+    ],
+    "second_hurwitz_minor": "(810*s**3 + 5508*s**2*w + 1377*s**2 + 10368*s*w**2 + 5184*s*w + 648*s + 4160*w**3 + 6288*w**2 + 1404*w + 55)/2592",
+    "third_hurwitz_minor": "(104976*s**6 + 1679616*s**5*w + 419904*s**5 + 9486720*s**4*w**2 + 5241024*s**4*w + 546264*s**4 + 23016960*s**3*w**3 + 23048064*s**3*w**2 + 5155488*s**3*w + 270216*s**3 + 23908608*s**2*w**4 + 41700096*s**2*w**3 + 16399584*s**2*w**2 + 2082672*s**2*w + 53865*s**2 + 9185280*s*w**5 + 26064384*s*w**4 + 22384896*s*w**3 + 5552832*s*w**2 + 455880*s*w + 11550*s + 1064960*w**6 + 4405248*w**5 + 6581760*w**4 + 4183808*w**3 + 1025280*w**2 + 96600*w + 2750)/6718464",
+    "all_displayed_polynomial_coefficients_positive": true,
+    "acoustic_eigenvalue_derivative_for_J_over_pi_squared": "-1"
+  },
+  "five_site": {
+    "determinant_J_over_pi_squared": "-1024*s**5/9765625 - 2048*s**4/1953125 - 127616*s**3/29296875 - 10997056*s**2/791015625 - 33124*s/2109375",
+    "optical_characteristic_at_zero_frequency": "(1265625*x**4 + 1012500*x**3 + 307950*x**2 + 97111*x + 24843)/1265625",
+    "third_hurwitz_minor": "-5629110361/1601806640625",
+    "right_half_plane_optical_eigenvalue_count": 2
+  },
+  "six_site": {
+    "parameter_relation": "45*a**4 - 84*a**2 + 16",
+    "determinant_J_over_pi_squared": "s*(37968750*a**2*s**3 + 779625000*a**2*s**2 + 4187143125*a**2*s + 5130505170*a**2 + 1562500*s**5 + 34375000*s**4 + 227875000*s**3 + 481950000*s**2 - 24678000*s - 567290304)/830376562500",
+    "determinant_divided_by_s_positive_for_both_cells": true
+  }
+}

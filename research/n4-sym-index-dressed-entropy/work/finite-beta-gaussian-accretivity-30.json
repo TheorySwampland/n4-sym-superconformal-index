@@ -1,0 +1,19 @@
+{
+  "scope": "Uniform in delta in [0,beta/4] and every integer m >= 1; includes the original delta_N=beta/N^2 for every N>=2.",
+  "precision_bits": 192,
+  "covering_panels": 1024,
+  "delta_over_beta_interval": "[0,1/4]",
+  "low_mode_Re_a_upper": {
+    "1": "[0.918953699335305670571331203826231267983377705331840297405 +/- 1.24e-58]",
+    "2": "[-0.453307953557130888045509482756312874585901324769691519557 +/- 4.95e-58]"
+  },
+  "low_mode_Re_1_minus_a_lower": {
+    "1": "[0.0810463006649217031041120282332474917822472946681597025950 +/- 2.37e-59]",
+    "2": "[1.45330795355713088804550948275631287458590132476969151956 +/- 3.50e-57]"
+  },
+  "m_ge_3_modulus_majorant": "[0.54794196527677706646137825838661754645299935215350649502 +/- 4.45e-57]",
+  "uniform_Re_a_bound": "Re a_m < 0.92",
+  "uniform_accretivity_gap": "Re(1-a_m) > 0.08",
+  "Re_a1_at_delta_beta_over_4": "[0.9189018571281002397636664964052619309948398513172513448 +/- 5.83e-56]",
+  "analytic_tail_majorant": "(V^m+R^m)(2+V^m+R^m)/(1-R^m)^2, R=exp(-beta), V=exp(-7 beta/8)"
+}

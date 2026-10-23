@@ -1,0 +1,38 @@
+{
+  "letter_identity_checks": 20,
+  "balanced_numerator_norm_checks": 30,
+  "cap_values": [
+    {
+      "kappa": 0.01,
+      "beta": 6.688971369746904,
+      "cap": 0.07686794102397158
+    },
+    {
+      "kappa": 0.1111111111111111,
+      "beta": 4.323466301169322,
+      "cap": 0.5889289378357528
+    },
+    {
+      "kappa": 0.15,
+      "beta": 4.038942040024752,
+      "cap": 0.7512411562626635
+    },
+    {
+      "kappa": 1,
+      "beta": 2.411156195812916,
+      "cap": 3.2597919877881214
+    },
+    {
+      "kappa": 6,
+      "beta": 1.344041964347129,
+      "cap": 11.68422860085287
+    },
+    {
+      "kappa": 100,
+      "beta": 0.5154362852907617,
+      "cap": 77.65295120079708
+    }
+  ],
+  "numerical_note": "Floating point illustration; theorem is analytic.",
+  "large_kappa_constant": 3.4924433293299804
+}
