@@ -1,0 +1,618 @@
+{
+  "scope": "Full-kernel product-contour clearance through existing critical-point enclosures at ranks 16, 32, and 64. No new critical-point solve, thimble coefficient, dominance estimate, or index lower bound.",
+  "coordinate_source": "finite_beta_triangular_stationary.json",
+  "existence_source": "finite_beta_triangular_stationary_certificate.json",
+  "record": [
+    {
+      "rank": 16,
+      "precision_bits": 160,
+      "critical_coordinate_radius": "[1.0000000000000000000000000000000000000000000000e-9 +/- 1.4e-59]",
+      "minimum_center_angular_gap_lower": "[0.045796106942998901254108512084931269033248573493 +/- 4.60e-49]",
+      "angular_and_height_displacement_upper": "[1.4394742659126810270831208307154883868304356925e-9 +/- 1.32e-56]",
+      "center_lipschitz_upper": "[3.5082262186216097806624212586789750547783429846 +/- 1.88e-47]",
+      "perturbed_lipschitz_upper": "[3.5082262609431332055684887292467715182608138285 +/- 9.18e-49]",
+      "center_half_period_difference_upper": "[0.70897305207494624858992762753369276668967937661 +/- 3.30e-48]",
+      "uniform_graph_displacement_upper": "[6.4894756266186435876704749018106890281411787153e-9 +/- 4.11e-56]",
+      "robust_half_period_difference_upper": "[0.70897306505389750182721480287464257031105743289 +/- 5.37e-49]",
+      "permitted_half_period_difference": "[0.80957144664942018724334490375869017754961313722 +/- 2.79e-48]",
+      "full_chiral_half_period_clearance_lower": "[0.10059838159552268541613010088404760723855570433 +/- 2.26e-48]",
+      "interpolation_branch": [
+        {
+          "node": 0,
+          "interval": 10,
+          "wrapped": false
+        },
+        {
+          "node": 1,
+          "interval": 12,
+          "wrapped": false
+        },
+        {
+          "node": 2,
+          "interval": 13,
+          "wrapped": false
+        },
+        {
+          "node": 3,
+          "interval": 14,
+          "wrapped": false
+        },
+        {
+          "node": 4,
+          "interval": 14,
+          "wrapped": false
+        },
+        {
+          "node": 5,
+          "interval": 15,
+          "wrapped": false
+        },
+        {
+          "node": 6,
+          "interval": 15,
+          "wrapped": false
+        },
+        {
+          "node": 7,
+          "interval": 15,
+          "wrapped": false
+        },
+        {
+          "node": 8,
+          "interval": 15,
+          "wrapped": false
+        },
+        {
+          "node": 9,
+          "interval": 15,
+          "wrapped": false
+        },
+        {
+          "node": 10,
+          "interval": 15,
+          "wrapped": false
+        },
+        {
+          "node": 11,
+          "interval": 0,
+          "wrapped": true
+        },
+        {
+          "node": 12,
+          "interval": 0,
+          "wrapped": true
+        },
+        {
+          "node": 13,
+          "interval": 1,
+          "wrapped": true
+        },
+        {
+          "node": 14,
+          "interval": 2,
+          "wrapped": true
+        },
+        {
+          "node": 15,
+          "interval": 4,
+          "wrapped": true
+        }
+      ],
+      "status": "Every reflected coordinate configuration in the stated box admits a fifth-periodic graph with a strict full-chiral half-period margin. In particular this applies to the already certified exact critical point."
+    },
+    {
+      "rank": 32,
+      "precision_bits": 160,
+      "critical_coordinate_radius": "[1.0000000000000000000000000000000000000000000000e-9 +/- 1.4e-59]",
+      "minimum_center_angular_gap_lower": "[0.021120483421213966181837623806105211816001075153 +/- 3.89e-49]",
+      "angular_and_height_displacement_upper": "[1.4394742659126810270831208307154883868304356925e-9 +/- 1.32e-56]",
+      "center_lipschitz_upper": "[5.7854168534175281923315904190316680409468888585 +/- 7e-51]",
+      "perturbed_lipschitz_upper": "[5.7854169451406290339472892327803096358832562934 +/- 4.96e-47]",
+      "center_half_period_difference_upper": "[0.76347941059672350309219539017714803535254701528 +/- 1.12e-48]",
+      "uniform_graph_displacement_upper": "[9.7674329439847303557375223307022420714699554817e-9 +/- 2.45e-56]",
+      "robust_half_period_difference_upper": "[0.76347943013158939106165610165219269675703115822 +/- 1.63e-48]",
+      "permitted_half_period_difference": "[0.81075966305839683135378034148436340188065464378 +/- 3.42e-48]",
+      "full_chiral_half_period_clearance_lower": "[0.047280232926807440292124239832170705123623485557 +/- 1.87e-49]",
+      "interpolation_branch": [
+        {
+          "node": 0,
+          "interval": 20,
+          "wrapped": false
+        },
+        {
+          "node": 1,
+          "interval": 23,
+          "wrapped": false
+        },
+        {
+          "node": 2,
+          "interval": 24,
+          "wrapped": false
+        },
+        {
+          "node": 3,
+          "interval": 26,
+          "wrapped": false
+        },
+        {
+          "node": 4,
+          "interval": 27,
+          "wrapped": false
+        },
+        {
+          "node": 5,
+          "interval": 28,
+          "wrapped": false
+        },
+        {
+          "node": 6,
+          "interval": 28,
+          "wrapped": false
+        },
+        {
+          "node": 7,
+          "interval": 29,
+          "wrapped": false
+        },
+        {
+          "node": 8,
+          "interval": 30,
+          "wrapped": false
+        },
+        {
+          "node": 9,
+          "interval": 30,
+          "wrapped": false
+        },
+        {
+          "node": 10,
+          "interval": 30,
+          "wrapped": false
+        },
+        {
+          "node": 11,
+          "interval": 31,
+          "wrapped": false
+        },
+        {
+          "node": 12,
+          "interval": 31,
+          "wrapped": false
+        },
+        {
+          "node": 13,
+          "interval": 31,
+          "wrapped": false
+        },
+        {
+          "node": 14,
+          "interval": 31,
+          "wrapped": false
+        },
+        {
+          "node": 15,
+          "interval": 31,
+          "wrapped": false
+        },
+        {
+          "node": 16,
+          "interval": 31,
+          "wrapped": false
+        },
+        {
+          "node": 17,
+          "interval": 31,
+          "wrapped": false
+        },
+        {
+          "node": 18,
+          "interval": 31,
+          "wrapped": false
+        },
+        {
+          "node": 19,
+          "interval": 31,
+          "wrapped": false
+        },
+        {
+          "node": 20,
+          "interval": 31,
+          "wrapped": false
+        },
+        {
+          "node": 21,
+          "interval": 0,
+          "wrapped": true
+        },
+        {
+          "node": 22,
+          "interval": 0,
+          "wrapped": true
+        },
+        {
+          "node": 23,
+          "interval": 0,
+          "wrapped": true
+        },
+        {
+          "node": 24,
+          "interval": 1,
+          "wrapped": true
+        },
+        {
+          "node": 25,
+          "interval": 2,
+          "wrapped": true
+        },
+        {
+          "node": 26,
+          "interval": 2,
+          "wrapped": true
+        },
+        {
+          "node": 27,
+          "interval": 3,
+          "wrapped": true
+        },
+        {
+          "node": 28,
+          "interval": 4,
+          "wrapped": true
+        },
+        {
+          "node": 29,
+          "interval": 6,
+          "wrapped": true
+        },
+        {
+          "node": 30,
+          "interval": 7,
+          "wrapped": true
+        },
+        {
+          "node": 31,
+          "interval": 10,
+          "wrapped": true
+        }
+      ],
+      "status": "Every reflected coordinate configuration in the stated box admits a fifth-periodic graph with a strict full-chiral half-period margin. In particular this applies to the already certified exact critical point."
+    },
+    {
+      "rank": 64,
+      "precision_bits": 160,
+      "critical_coordinate_radius": "[1.0000000000000000000000000000000000000000000000e-9 +/- 1.4e-59]",
+      "minimum_center_angular_gap_lower": "[0.010067481521716772859972223222434446464623886968 +/- 4.46e-49]",
+      "angular_and_height_displacement_upper": "[1.4394742659126810270831208307154883868304356925e-9 +/- 1.32e-56]",
+      "center_lipschitz_upper": "[7.1134990906803164909149104774189228456044813934 +/- 3.49e-47]",
+      "perturbed_lipschitz_upper": "[7.1134992161256457366828910890774666306480790760 +/- 5.72e-48]",
+      "center_half_period_difference_upper": "[0.77683649418557080127464833330155568036626227542 +/- 4.05e-48]",
+      "uniform_graph_displacement_upper": "[1.1679173147540253614047198105063367271740583489e-8 +/- 1.22e-55]",
+      "robust_half_period_difference_upper": "[0.77683651754391709635515556139595189049299681890 +/- 2.66e-48]",
+      "permitted_half_period_difference": "[0.81105671716064099238138920091578170796341502042 +/- 3.31e-48]",
+      "full_chiral_half_period_clearance_lower": "[0.034220199616723896026233639519829817470418201521 +/- 3.54e-49]",
+      "interpolation_branch": [
+        {
+          "node": 0,
+          "interval": 40,
+          "wrapped": false
+        },
+        {
+          "node": 1,
+          "interval": 44,
+          "wrapped": false
+        },
+        {
+          "node": 2,
+          "interval": 47,
+          "wrapped": false
+        },
+        {
+          "node": 3,
+          "interval": 49,
+          "wrapped": false
+        },
+        {
+          "node": 4,
+          "interval": 51,
+          "wrapped": false
+        },
+        {
+          "node": 5,
+          "interval": 52,
+          "wrapped": false
+        },
+        {
+          "node": 6,
+          "interval": 53,
+          "wrapped": false
+        },
+        {
+          "node": 7,
+          "interval": 54,
+          "wrapped": false
+        },
+        {
+          "node": 8,
+          "interval": 55,
+          "wrapped": false
+        },
+        {
+          "node": 9,
+          "interval": 56,
+          "wrapped": false
+        },
+        {
+          "node": 10,
+          "interval": 57,
+          "wrapped": false
+        },
+        {
+          "node": 11,
+          "interval": 58,
+          "wrapped": false
+        },
+        {
+          "node": 12,
+          "interval": 59,
+          "wrapped": false
+        },
+        {
+          "node": 13,
+          "interval": 59,
+          "wrapped": false
+        },
+        {
+          "node": 14,
+          "interval": 60,
+          "wrapped": false
+        },
+        {
+          "node": 15,
+          "interval": 60,
+          "wrapped": false
+        },
+        {
+          "node": 16,
+          "interval": 61,
+          "wrapped": false
+        },
+        {
+          "node": 17,
+          "interval": 61,
+          "wrapped": false
+        },
+        {
+          "node": 18,
+          "interval": 61,
+          "wrapped": false
+        },
+        {
+          "node": 19,
+          "interval": 62,
+          "wrapped": false
+        },
+        {
+          "node": 20,
+          "interval": 62,
+          "wrapped": false
+        },
+        {
+          "node": 21,
+          "interval": 62,
+          "wrapped": false
+        },
+        {
+          "node": 22,
+          "interval": 62,
+          "wrapped": false
+        },
+        {
+          "node": 23,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 24,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 25,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 26,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 27,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 28,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 29,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 30,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 31,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 32,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 33,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 34,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 35,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 36,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 37,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 38,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 39,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 40,
+          "interval": 63,
+          "wrapped": false
+        },
+        {
+          "node": 41,
+          "interval": 0,
+          "wrapped": true
+        },
+        {
+          "node": 42,
+          "interval": 0,
+          "wrapped": true
+        },
+        {
+          "node": 43,
+          "interval": 0,
+          "wrapped": true
+        },
+        {
+          "node": 44,
+          "interval": 0,
+          "wrapped": true
+        },
+        {
+          "node": 45,
+          "interval": 1,
+          "wrapped": true
+        },
+        {
+          "node": 46,
+          "interval": 1,
+          "wrapped": true
+        },
+        {
+          "node": 47,
+          "interval": 1,
+          "wrapped": true
+        },
+        {
+          "node": 48,
+          "interval": 2,
+          "wrapped": true
+        },
+        {
+          "node": 49,
+          "interval": 2,
+          "wrapped": true
+        },
+        {
+          "node": 50,
+          "interval": 3,
+          "wrapped": true
+        },
+        {
+          "node": 51,
+          "interval": 3,
+          "wrapped": true
+        },
+        {
+          "node": 52,
+          "interval": 4,
+          "wrapped": true
+        },
+        {
+          "node": 53,
+          "interval": 5,
+          "wrapped": true
+        },
+        {
+          "node": 54,
+          "interval": 6,
+          "wrapped": true
+        },
+        {
+          "node": 55,
+          "interval": 7,
+          "wrapped": true
+        },
+        {
+          "node": 56,
+          "interval": 8,
+          "wrapped": true
+        },
+        {
+          "node": 57,
+          "interval": 9,
+          "wrapped": true
+        },
+        {
+          "node": 58,
+          "interval": 10,
+          "wrapped": true
+        },
+        {
+          "node": 59,
+          "interval": 11,
+          "wrapped": true
+        },
+        {
+          "node": 60,
+          "interval": 13,
+          "wrapped": true
+        },
+        {
+          "node": 61,
+          "interval": 15,
+          "wrapped": true
+        },
+        {
+          "node": 62,
+          "interval": 18,
+          "wrapped": true
+        },
+        {
+          "node": 63,
+          "interval": 22,
+          "wrapped": true
+        }
+      ],
+      "status": "Every reflected coordinate configuration in the stated box admits a fifth-periodic graph with a strict full-chiral half-period margin. In particular this applies to the already certified exact critical point."
+    }
+  ]
+}

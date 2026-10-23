@@ -1,0 +1,270 @@
+{
+  "description": "Full highest cyclotomic coefficient, ranks N=d*m; no claim about the full index.",
+  "numerical_scope": "Analytic bounds evaluated in ordinary floating point; rounding is not interval-certified.",
+  "case": [
+    {
+      "p": 0.6,
+      "q": 0.025,
+      "u": 0.8,
+      "a": 1,
+      "d": 2,
+      "branch": "repulsive",
+      "contact_rate": -0.2231435513142097,
+      "log_kernel_at_one_product": -1.6523579388326168,
+      "log_kernel_at_one_series": -1.6523579388326168,
+      "series_absolute_tail_bound": 6.687817057397098e-42,
+      "finite_bound": [
+        {
+          "anchor_rank": 2,
+          "original_rank": 4,
+          "normalized_log_Z_lower": -0.11157177565710483,
+          "normalized_log_Z_upper": -0.01659880896013255
+        },
+        {
+          "anchor_rank": 4,
+          "original_rank": 8,
+          "normalized_log_Z_lower": -0.16735766348565723,
+          "normalized_log_Z_upper": -0.11987118013717109
+        },
+        {
+          "anchor_rank": 16,
+          "original_rank": 32,
+          "normalized_log_Z_lower": -0.20919707935707155,
+          "normalized_log_Z_upper": -0.19732545851995
+        },
+        {
+          "anchor_rank": 64,
+          "original_rank": 128,
+          "normalized_log_Z_lower": -0.21965693332492514,
+          "normalized_log_Z_upper": -0.21668902811564475
+        },
+        {
+          "anchor_rank": 256,
+          "original_rank": 512,
+          "normalized_log_Z_lower": -0.22227189681688853,
+          "normalized_log_Z_upper": -0.22152992051456843
+        }
+      ]
+    },
+    {
+      "p": 0.6,
+      "q": 0.025,
+      "u": 1.2,
+      "a": 1,
+      "d": 2,
+      "branch": "attractive",
+      "contact_rate": 0.2612754809094119,
+      "log_kernel_at_one_product": 1.0451019236376475,
+      "log_kernel_at_one_series": 1.0451019236376475,
+      "series_absolute_tail_bound": 2.851400880787092e-73,
+      "finite_bound": [
+        {
+          "anchor_rank": 2,
+          "original_rank": 4,
+          "normalized_log_Z_lower": -0.1642151393719298,
+          "normalized_log_Z_upper": 0.13063774045470594
+        },
+        {
+          "anchor_rank": 4,
+          "original_rank": 8,
+          "normalized_log_Z_lower": -0.0002406649513732942,
+          "normalized_log_Z_upper": 0.1959566106820589
+        },
+        {
+          "anchor_rank": 16,
+          "original_rank": 32,
+          "normalized_log_Z_lower": 0.17998289731153844,
+          "normalized_log_Z_upper": 0.24494576335257365
+        },
+        {
+          "anchor_rank": 64,
+          "original_rank": 128,
+          "normalized_log_Z_lower": 0.2379270336836045,
+          "normalized_log_Z_upper": 0.25719305152020233
+        },
+        {
+          "anchor_rank": 256,
+          "original_rank": 512,
+          "normalized_log_Z_lower": 0.25474161161242714,
+          "normalized_log_Z_upper": 0.26025487356210947
+        }
+      ]
+    },
+    {
+      "p": 0.6,
+      "q": 0.025,
+      "u": 0.8,
+      "a": 1,
+      "d": 3,
+      "branch": "repulsive",
+      "contact_rate": -0.2231435513142097,
+      "log_kernel_at_one_product": -1.9480349589627517,
+      "log_kernel_at_one_series": -1.9480349589627513,
+      "series_absolute_tail_bound": 3.880068251035244e-62,
+      "finite_bound": [
+        {
+          "anchor_rank": 2,
+          "original_rank": 6,
+          "normalized_log_Z_lower": -0.11157177565710483,
+          "normalized_log_Z_upper": -0.06080730473398039
+        },
+        {
+          "anchor_rank": 4,
+          "original_rank": 12,
+          "normalized_log_Z_lower": -0.16735766348565725,
+          "normalized_log_Z_upper": -0.14197542802409505
+        },
+        {
+          "anchor_rank": 16,
+          "original_rank": 48,
+          "normalized_log_Z_lower": -0.20919707935707155,
+          "normalized_log_Z_upper": -0.202851520491681
+        },
+        {
+          "anchor_rank": 64,
+          "original_rank": 192,
+          "normalized_log_Z_lower": -0.2196569333249251,
+          "normalized_log_Z_upper": -0.21807054360857747
+        },
+        {
+          "anchor_rank": 256,
+          "original_rank": 768,
+          "normalized_log_Z_lower": -0.22227189681688853,
+          "normalized_log_Z_upper": -0.2218752993878016
+        }
+      ]
+    },
+    {
+      "p": 0.6,
+      "q": 0.025,
+      "u": 1.2,
+      "a": 1,
+      "d": 3,
+      "branch": "attractive",
+      "contact_rate": 0.21890943007784888,
+      "log_kernel_at_one_product": 1.3134565804670932,
+      "log_kernel_at_one_series": 1.3134565804670932,
+      "series_absolute_tail_bound": 4.456652473903425e-109,
+      "finite_bound": [
+        {
+          "anchor_rank": 2,
+          "original_rank": 6,
+          "normalized_log_Z_lower": -0.004745396208640473,
+          "normalized_log_Z_upper": 0.10945471503892443
+        },
+        {
+          "anchor_rank": 4,
+          "original_rank": 12,
+          "normalized_log_Z_lower": 0.08961749322784393,
+          "normalized_log_Z_upper": 0.16418207255838665
+        },
+        {
+          "anchor_rank": 16,
+          "original_rank": 48,
+          "normalized_log_Z_lower": 0.1803033963658164,
+          "normalized_log_Z_upper": 0.20522759069798333
+        },
+        {
+          "anchor_rank": 64,
+          "original_rank": 192,
+          "normalized_log_Z_lower": 0.20796269566476594,
+          "normalized_log_Z_upper": 0.2154889702328825
+        },
+        {
+          "anchor_rank": 256,
+          "original_rank": 768,
+          "normalized_log_Z_lower": 0.21586616100267245,
+          "normalized_log_Z_upper": 0.21805431511660728
+        }
+      ]
+    },
+    {
+      "p": 0.6,
+      "q": 0.025,
+      "u": 0.8,
+      "a": 1,
+      "d": 5,
+      "branch": "repulsive",
+      "contact_rate": -0.2231435513142097,
+      "log_kernel_at_one_product": -2.611329087686698,
+      "log_kernel_at_one_series": -2.611329087686698,
+      "series_absolute_tail_bound": 1.7307329753081583e-102,
+      "finite_bound": [
+        {
+          "anchor_rank": 2,
+          "original_rank": 10,
+          "normalized_log_Z_lower": -0.11157177565710485,
+          "normalized_log_Z_upper": -0.09257709692987483
+        },
+        {
+          "anchor_rank": 4,
+          "original_rank": 20,
+          "normalized_log_Z_lower": -0.16735766348565728,
+          "normalized_log_Z_upper": -0.15786032412204226
+        },
+        {
+          "anchor_rank": 16,
+          "original_rank": 80,
+          "normalized_log_Z_lower": -0.20919707935707157,
+          "normalized_log_Z_upper": -0.20682274451616783
+        },
+        {
+          "anchor_rank": 64,
+          "original_rank": 320,
+          "normalized_log_Z_lower": -0.21965693332492517,
+          "normalized_log_Z_upper": -0.21906334961469923
+        },
+        {
+          "anchor_rank": 256,
+          "original_rank": 1280,
+          "normalized_log_Z_lower": -0.22227189681688858,
+          "normalized_log_Z_upper": -0.2221235008893321
+        }
+      ]
+    },
+    {
+      "p": 0.6,
+      "q": 0.025,
+      "u": 1.2,
+      "a": 1,
+      "d": 5,
+      "branch": "attractive",
+      "contact_rate": 0.19216173696142497,
+      "log_kernel_at_one_product": 1.9216173696142496,
+      "log_kernel_at_one_series": 1.9216173696142496,
+      "series_absolute_tail_bound": 1.3905183334265144e-180,
+      "finite_bound": [
+        {
+          "anchor_rank": 2,
+          "original_rank": 10,
+          "normalized_log_Z_lower": 0.060442111315122275,
+          "normalized_log_Z_upper": 0.09608086848071247
+        },
+        {
+          "anchor_rank": 4,
+          "original_rank": 20,
+          "normalized_log_Z_lower": 0.12138301632472319,
+          "normalized_log_Z_upper": 0.1441213027210687
+        },
+        {
+          "anchor_rank": 16,
+          "original_rank": 80,
+          "normalized_log_Z_lower": 0.17246171911758393,
+          "normalized_log_Z_upper": 0.18015162840133592
+        },
+        {
+          "anchor_rank": 64,
+          "original_rank": 320,
+          "normalized_log_Z_lower": 0.1867864861542856,
+          "normalized_log_Z_upper": 0.18915920982140266
+        },
+        {
+          "anchor_rank": 256,
+          "original_rank": 1280,
+          "normalized_log_Z_lower": 0.19070855567778205,
+          "normalized_log_Z_upper": 0.19141110517641938
+        }
+      ]
+    }
+  ]
+}

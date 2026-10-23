@@ -1,0 +1,9 @@
+{
+  "status": "Outward-rounded enclosure of an analytically proved all-rank sharp kernel constant; no finite-rank stationary solve.",
+  "precision_bits": 192,
+  "series_terms": 48,
+  "alternating_remainder_upper": "[1.80315293571776415415080106509788744524751067191684571801e-78 +/- 1.70e-135]",
+  "integral": "[2.4376533930572244118107103414366841444123243310161139570 +/- 7.36e-56]",
+  "sharp_uniform_N_second_difference_inverse_norm": "[0.4939718541886376243002580551911770050648152926048560502 +/- 2.84e-56]",
+  "gap_constant_for_unit_discrepancy_oscillation": "[1.5518583481991524961723782293040274607662567311458392914 +/- 7.89e-56]"
+}

@@ -1,0 +1,57 @@
+{
+  "status": "Exact fixed-dimensional frozen-cell algebra and rigorous arithmetic; no full-rank stationary or cycle claim.",
+  "polynomial_A": "z**2 - 2*z + 10",
+  "polynomial_B": "z**2 + 10*z + 250",
+  "polynomial_residual": "0",
+  "coupling_branch_residual": "0",
+  "coupling_branch_r": "(2*coupling + 3)/(2*coupling - 3)",
+  "coupling_branch_b": "(18 - 8*coupling**2)/(9 - 8*coupling**2)",
+  "generic_scaled_quadratic_resultant": "b*(1 - r)**2*(-a**2*r + b*(r + 1)**2)",
+  "coupling_jacobian_characteristic_polynomial": "-lambda*(4*coupling**2 - 12*lambda - 9)*(32*coupling**4 - 180*coupling**2*lambda - 108*coupling**2 + 108*lambda**2 + 189*lambda + 81)/1296",
+  "coupling_trace_zero_inverse_two_norm_upper": "25/pi**2",
+  "discriminant_A": "-36",
+  "discriminant_B": "-900",
+  "resultant": "64800",
+  "jacobian_divided_by_pi_squared": [
+    [
+      "-1/8 - I/9",
+      "5/36",
+      "-1/12 + I/9",
+      "5/72"
+    ],
+    [
+      "5/36",
+      "-1/8 + I/9",
+      "5/72",
+      "-1/12 - I/9"
+    ],
+    [
+      "-1/12 + I/9",
+      "5/72",
+      "-1/8 - I/9",
+      "5/36"
+    ],
+    [
+      "5/72",
+      "-1/12 - I/9",
+      "5/36",
+      "-1/8 + I/9"
+    ]
+  ],
+  "jacobian_characteristic_polynomial": "lambda*(12*lambda + 5)*(108*lambda**2 + 9*lambda + 5)/1296",
+  "squared_singular_characteristic_polynomial": "lambda*(144*lambda - 25)*(11664*lambda**2 - 1305*lambda + 25)/1679616",
+  "real_part_characteristic_polynomial": "lambda*(9*lambda + 1)*(12*lambda + 5)*(36*lambda - 1)/3888",
+  "sine_denominator_modulus_squared": {
+    "1,2": "9/10",
+    "1,3": "9/10",
+    "1,4": "9/5",
+    "2,3": "9/5",
+    "2,4": "9/10",
+    "3,4": "9/10"
+  },
+  "arithmetic_precision_bits": 160,
+  "centered_real_coordinate_a": "[0.79516723530086654835080215244948105190226904777 +/- 5.14e-48]",
+  "centered_imaginary_coordinate_h": "[0.51229999872677614747633099562125698556880332333 +/- 4.13e-48]",
+  "minimum_repeated_cell_pole_distance": "[1.1034631850492256697732251308697100012718353211 +/- 2.77e-47]",
+  "trace_zero_jacobian_inverse_two_norm": "[0.64679858679293329133162159074710500512519896037 +/- 8.44e-48]"
+}
