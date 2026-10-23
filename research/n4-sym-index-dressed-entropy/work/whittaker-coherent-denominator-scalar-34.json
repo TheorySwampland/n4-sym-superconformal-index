@@ -1,0 +1,70 @@
+{
+  "log_B_at_one": 6.695193076277318,
+  "log_B_first_logarithmic_derivative_at_one": 7.648804363961441,
+  "log_B_second_logarithmic_derivative_at_one": -12.30257300827,
+  "case": [
+    {
+      "rho": 5,
+      "r": 0.5541021253907616,
+      "sigma_squared": 7.943086219180962,
+      "denominator_entropy": 6.976404785430685,
+      "pure_Hall_density": 1.2426659935895588
+    },
+    {
+      "rho": 8,
+      "r": 0.7171454489452866,
+      "sigma_squared": 17.34770546698359,
+      "denominator_entropy": 8.310768568353211,
+      "pure_Hall_density": 2.5353859298752
+    },
+    {
+      "rho": 10,
+      "r": 0.78680572367448,
+      "sigma_squared": 27.11360875991147,
+      "denominator_entropy": 8.876139232196223,
+      "pure_Hall_density": 3.6905574447652136
+    },
+    {
+      "rho": 11,
+      "r": 0.8133841312889606,
+      "sigma_squared": 33.50584332117998,
+      "denominator_entropy": 9.098716400395693,
+      "pure_Hall_density": 4.358601103470062
+    },
+    {
+      "rho": 15,
+      "r": 0.8828846475637773,
+      "sigma_squared": 73.54948829152451,
+      "denominator_entropy": 9.739587515568989,
+      "pure_Hall_density": 7.538590195035002
+    },
+    {
+      "rho": 20,
+      "r": 0.9241726038446694,
+      "sigma_squared": 166.29228102103824,
+      "denominator_entropy": 10.232661638315845,
+      "pure_Hall_density": 12.187845695657591
+    },
+    {
+      "rho": 25,
+      "r": 0.9447507582125542,
+      "sigma_squared": 311.7261565750139,
+      "denominator_entropy": 10.56613732569922,
+      "pure_Hall_density": 17.09979590031637
+    },
+    {
+      "rho": 40,
+      "r": 0.9697997925281066,
+      "sigma_squared": 1059.8025032063838,
+      "denominator_entropy": 11.18281458950692,
+      "pure_Hall_density": 32.11235530188573
+    },
+    {
+      "rho": 80,
+      "r": 0.9863407415917292,
+      "sigma_squared": 5278.367169656971,
+      "denominator_entropy": 11.982572982134318,
+      "pure_Hall_density": 72.21041670860362
+    }
+  ]
+}

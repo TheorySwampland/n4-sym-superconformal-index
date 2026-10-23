@@ -146,7 +146,7 @@ $$
 \liminf_{N\to\infty}\frac1{N^2}\log\mathcal Q_N
 \ge L(t):=
 \sum_{m\ge1}\frac{\gamma_m t^{2m}}m
-\log(1-t^2)-C_0.
++\log(1-t^2)-C_0.
 }
 \tag{12}
 $$

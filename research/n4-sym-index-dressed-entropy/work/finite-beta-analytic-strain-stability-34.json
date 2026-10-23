@@ -1,0 +1,22 @@
+{
+  "scope": "Exact finite-rank energy-form comparison for arbitrary base arrays, plus an all-rank coercive deformed balanced-grid corollary. No force-zero or staged-complement claim.",
+  "regularized_corrector": {
+    "amplitude_constant": "[0.084389730639730639730639730639730639730639730640 +/- 5.33e-49]",
+    "strain_constant": "[0.32234502666016094722241296357396822961140912694 +/- 5.21e-48]",
+    "difference_from_unsmoothed_corrector_constant": "[0.051302804374053400384374422141874971910891358357 +/- 6.65e-49]",
+    "continuum_acoustic_L2_residual_constant": "[1.6693552508322997712637304294793676206040937077 +/- 3.33e-47]",
+    "analytic_half_strip": "abs(Im z) <= 1 / (4*pi*M*K)",
+    "cutoff_choice": "K = exp(sqrt(M))"
+  },
+  "deformed_balanced_grid_all_rank": {
+    "minimum_stage": 16,
+    "maximum_strain_cap_at_minimum_stage": "[0.094926940801551734367066441041398452515816599634 +/- 6.31e-49]",
+    "cotangent_relative_form_change_cap": "[0.22076684198524672152370796538320643872459789746 +/- 5.13e-48]",
+    "complete_source_relative_form_change_cap": "[0.0013456719702497985269890241207541952041985149761 +/- 1.95e-50]",
+    "complete_energy_coercivity_lower_bound": "[0.6633945485286617982177192170690471341092781722 +/- 2.33e-47]",
+    "complete_energy_inverse_upper_bound": "[1.5073985793490361280607076265353962264292645884 +/- 5.41e-47]",
+    "complete_inverse_l2_upper_bound": "[0.07636570414021137727079008113961510878642000407 +/- 2.80e-48]",
+    "rank_scope": "Every integer N >= 2, with the original regulator beta/N^2."
+  },
+  "general_thin_array_source_change_constant_over_M_squared": "[0.85332031250000000000000000000000000000000000000 +/- 2.20e-48]"
+}

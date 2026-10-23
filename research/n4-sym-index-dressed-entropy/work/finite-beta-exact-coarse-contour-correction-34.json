@@ -1,0 +1,25 @@
+{
+  "scope": "Analytic-proof arithmetic only; no finite-particle or continuum stationary solve.",
+  "base_stage": 4,
+  "operator_bound_at_M4": 3.12500000012207e-10,
+  "weighted_log_error_at_M4": 3.906250001525879e-09,
+  "allowed_weighted_log_error_at_M4": 6.25e-05,
+  "boundary_margin_exact": {
+    "rotated_constant": "63919/576000",
+    "rotated_log_coefficient": "1997/48000",
+    "upper_constant_over_epsilon": "7919/128000",
+    "upper_log_coefficient_over_epsilon": "15991/128000",
+    "lower_constant_over_epsilon": "3191/51200",
+    "lower_log_coefficient_over_epsilon_squared": "399/12800"
+  },
+  "finite_rank_coefficient_upper_bound": 0.16666667100694443,
+  "finite_rank_target_exact": "1/5",
+  "hilbert_identity_exact_checks": 150,
+  "bare_convolution_exact_checks": 24,
+  "geometric_float_diagnostic": {
+    "two_cosh_pi_over_four": 2.6492181785040114,
+    "e": 2.718281828459045,
+    "exp_pi_over_two": 4.810477380965351,
+    "maximum_vertex_modulus_at_M4": 1.0915155747858112
+  }
+}

@@ -1,8 +1,8 @@
 # Rotated contact projection and forced cancellation
 
-Date: 2026-10-23. Batch 33. The small-nome antipodal contact cannot transmit its coefficient excess intact to the full index. A quarter-turn of the remaining scalar flavor gives a rigorous three-charge local rate for its highest coefficient, bounded away from zero as the second nome tends to zero. The established full-index facet estimate instead tends uniformly to zero on the entire relevant compact four-charge interval. For a sufficiently small fixed positive nome, any physical assembly retaining this contact must therefore cancel its excess, either at the same wall or through the remaining contribution. The limits are taken with that nome fixed before rank tends to infinity.
+Date: 2026-10-23. Batch 33, with the coefficient-chamber correction of batch 34. The small-nome antipodal contact in the auxiliary \(U(N)\) convention cannot transmit its coefficient excess intact to the complete \(U(N)\) index. A quarter-turn of the remaining scalar flavor gives a rigorous three-charge local rate for its highest coefficient, bounded away from zero as the second nome tends to zero. The established \(SU(N)\) facet estimate transfers to the complete \(U(N)\) index and tends uniformly to zero on the entire relevant compact four-charge interval. For a sufficiently small fixed positive nome, an assembly retaining this contact must therefore cancel its excess, either at the same wall or through the remaining contribution. The limits are taken with that nome fixed before rank tends to infinity.
 
-The new coefficient theorem concerns the highest coefficient of the existing closed physical contact component. The complete-filter implication applies to a cyclotomic polar assembly only when its **aggregate** antipodal highest coefficient is this coefficient. The location of cancellation in the actual contour incidence is not identified. The component rate also exceeds a gravitational upper bound on that interior interval, but the full-index facet estimate prevents using a smaller-remainder argument to turn this small-nome component gap into a counterexample. The new deductions await independent review.
+The coefficient theorem concerns the highest coefficient of the existing closed physical contact in the auxiliary \(U(N)\) convention. As explained in [the abelian chamber correction](scalar-abelian-chamber-34.md), dividing it on an exterior flavor annulus does not prove a theorem about the original \(SU(N)\) component coefficients. The complete-filter implication applies to a cyclotomic polar assembly only when its **aggregate** antipodal highest coefficient is this coefficient. Its component rate exceeds a gravitational upper bound, but the complete-index facet estimate prevents a smaller-remainder counterexample in this regime. The new deductions await independent review.
 
 The [entry](../ENTRY.md) was read in full for this batch. The exact contact formula is from [polygon pressure](double-scalar-polygon-pressure.md), the scalar charge polynomial is from [signed residue charge window](double-scalar-signed-residue-charge-window-32.md), and the complete filter is from [cyclotomic annihilator](double-scalar-cyclotomic-annihilator-32.md).
 
@@ -51,7 +51,7 @@ Z_m=\operatorname{CT}_{A_1,\ldots,A_m}
 \tag{4}
 \]
 
-Here \(A_m=\mathfrak a_2(p,q,iU)^m/m!\), with the fixed abelian normalization included when required by the original convention. In particular \(Z_m\) has nonnegative Laurent coefficients in all three remaining variables. At generic parameters, the activity is a nonzero analytic factor. On a slightly larger product annulus avoiding its divisors, its Laurent coefficient norm and inverse norm are \(\exp[O(N\log N)]\); this includes the factorial. One may choose generic parameters throughout the strict open region used below.
+Here \(A_m=\mathfrak a_2(p,q,iU)^m/m!\), with no abelian division. In particular \(Z_m\) has nonnegative Laurent coefficients in all three remaining variables. The exact activity telescopes to \(C_a(p,q)\prod_{j=1}^a\theta(p^{-2j}u^2;q^2)^2\). Absorbing its flavor-dependent theta product into \(Z_m\) preserves nonnegative rotated Laurent coefficients and changes its logarithm by only \(O(N)\). The remaining multiplier depends only on \(p,q\); it and its inverse have coefficient norms \(\exp[O(N\log N)]\) on a fixed common annulus at generic parameters. This exact reorganization, proved in [the chamber correction](scalar-abelian-chamber-34.md), avoids transporting a flavor expansion through an abelian pole.
 
 The original diffuse filter gives the same \(H_{2m}\), since it is exactly one on the highest polygon alphabet. This does not replace the filter at lower normal orders.
 
@@ -100,7 +100,7 @@ Here \(D\) is a transverse charge, not a normal derivative order.
 
 ## Three-charge local coefficient theorem
 
-Expand the actual highest coefficient in the chosen Laurent chamber as
+Expand the actual highest \(U(N)\) coefficient in the inherited Laurent chamber as
 
 \[
 H_N(p,q,u)=\sum_{b,c,d}h_N(b,c,d)u^bq^cp^d.
@@ -122,7 +122,7 @@ For the box \(\mathcal V_{N,\epsilon}=\{(b,c,d):\|(b,c,d)/N^2-(B,C,D)\|_\infty<\
 
 For proof, the nonnegative coefficients of \(Z_m\), weighted by the chosen radii and divided by \(Z_m(p,q,U)\), define a probability distribution. Equation (6) holds on a fixed logarithmic neighborhood, and \(s_a\) is differentiable. The exponential Markov bound at the six radii \(v\pm\delta e_i\), with sufficiently small fixed \(\delta\), makes the probability outside each fixed \(\epsilon N^2\) box about \(N^2(D,C,B)\) exponentially small. The weighted coefficient mass inside the box has rate \(s_a\). Removing the weights and shrinking the box gives \(\mathfrak h_a\).
 
-The analytic activity in (4) preserves this conclusion despite possible signs. Write \(\|\cdot\|_{1,v}\) for the weighted Laurent coefficient norm. Its norm and inverse norm are \(e^{O(N\log N)}\). A slightly larger annulus gives an inverse coefficient tail outside each fixed \(\epsilon N^2\) box bounded by \(e^{-c_\epsilon N^2+O(N\log N)}\). Also
+Use the reorganized positive core and the multiplier depending only on the nomes described after (4). Its analytic activity preserves the conclusion despite possible signs. Write \(\|\cdot\|_{1,v}\) for the weighted Laurent coefficient norm. Its norm and inverse norm are \(e^{O(N\log N)}\). A slightly larger annulus gives an inverse coefficient tail outside each fixed \(\epsilon N^2\) box bounded by \(e^{-c_\epsilon N^2+O(N\log N)}\). With \(A_m,Z_m\) denoting these reorganized factors in this paragraph,
 
 \[
 \|H_N\|_{1,v}\le \|A_m\|_{1,v}Z_m(v)
@@ -132,7 +132,7 @@ The analytic activity in (4) preserves this conclusion despite possible signs. W
 
 Apply \(Z_m=A_m^{-1}H_N\) to its concentrated coefficient box. Inverse coefficients with displacement larger than half the target-box width contribute exponentially less than \(Z_m(v)\), using (10). The others involve only a slightly larger local box of \(H_N\), at subquadratic coefficient cost. This gives the local lower bound; (10) gives the upper bound. Finally \(u=iU\) multiplies an original coefficient by \(i^b\), preserving its absolute value.
 
-This proves a coefficient statement for the actual highest closed contact, with all three remaining charge projections. It needs no positivity of the physical activity or lower normal coefficients. It does not identify these coefficients with coefficients of the full index.
+This proves a coefficient statement for the actual highest closed \(U(N)\) contact, with all three remaining charge projections. It needs no positivity of the remaining nome activity or lower normal coefficients. It does not identify these coefficients with coefficients of the full \(U(N)\) index or the \(SU(N)\) closed component.
 
 ## Directional gravitational bound
 
@@ -297,7 +297,7 @@ Thus the quadratic support of the exact filter does not obstruct an existential 
 
 ## Forced cancellation from the actual facet estimate
 
-The established [Macdonald cycle bound](macdonald-cycle.md) rules out transferring this small-\(q\) contact excess intact to the full index. For every fixed \(L<\infty\), define
+The established [Macdonald cycle bound](macdonald-cycle.md), together with [the original-chamber abelian transfer](scalar-abelian-chamber-34.md), rules out transferring this small-\(q\) contact excess intact to the complete \(U(N)\) index. Write \(c_N^U\) for those complete auxiliary coefficients. For every fixed \(L<\infty\), define
 
 \[
 F_L(\eta)=
@@ -306,11 +306,11 @@ F_L(\eta)=
 \sum_{\substack{0\le a_3\le\eta N^2\\
 0\le a_1,a_2\le LN^2\\
 -\eta N^2\le a_4\le LN^2}}
-|c_N(a)|\right).
+|c_N^U(a)|\right).
 \tag{25}
 \]
 
-That exact-index theorem gives \(F_L(\eta)\to0\) as \(\eta\downarrow0\), with the nonoptimal bound \(F_L(\eta)=O_L(\eta^{1/4})\). This applies to the absolute values of already-signed full-index coefficients. It does not make an assumption about the gravitational comparison.
+The \(SU(N)\) theorem and rank-independent abelian coefficient growth give \(F_L(\eta)\to0\) as \(\eta\downarrow0\), retaining the nonoptimal bound \(F_L(\eta)=O_L(\eta^{1/4})\). This concerns absolute values of already-signed complete \(U(N)\) coefficients in the original chamber. It makes no assumption about the gravitational comparison.
 
 Fix \(a,p,U\) as above, and write \(\mathfrak h_0>0\) for (15). Choose \(L\) large enough to contain every interval (21), and a small fixed neighborhood of those intervals, for all sufficiently small \(q\). The bounded limits in (14) make this possible. Choose \(\eta>0\) so small that
 
@@ -334,7 +334,7 @@ For this fixed \(q\), let \(\mathcal K_q\) be the compact interval (21). Choose 
 \boxed{
 \limsup_{N\to\infty}\frac1{N^2}
 \log\left(1+
-\sum_{a/N^2\in(\mathcal K_q)_{\delta_q}}|c_N(a)|\right)
+\sum_{a/N^2\in(\mathcal K_q)_{\delta_q}}|c_N^U(a)|\right)
 \le F_L(\eta)<\mathfrak h_0/4<\mathfrak h_a(q).
 }
 \tag{27}
