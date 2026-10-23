@@ -1,0 +1,178 @@
+{
+  "dps": 70,
+  "method": "Rayleigh lower probe via conjugate(B) G B G",
+  "case": [
+    {
+      "rank": 3,
+      "degree": 60,
+      "dimension": 331,
+      "rayleigh_norm_lower_probe": 84360479944.20287,
+      "weighted_lower_probe": 8115806.1290644305,
+      "iterations": 9,
+      "final_relative_change": 0.0,
+      "convergence_criterion_reached": true,
+      "gram_minimum_arb_accuracy_bits": 281,
+      "fourier_cache_size": 1551,
+      "timing_seconds": {
+        "gram_and_conversion": 4.399235000018962,
+        "iteration": 0.2522891249973327,
+        "total": 4.651524125016294
+      },
+      "max_rss_bytes_macos": 237617152,
+      "history": [
+        {
+          "iteration": 0,
+          "rayleigh_norm": 17857068626.630363
+        },
+        {
+          "iteration": 1,
+          "rayleigh_norm": 83964223448.04884
+        },
+        {
+          "iteration": 2,
+          "rayleigh_norm": 84358494983.58388
+        },
+        {
+          "iteration": 3,
+          "rayleigh_norm": 84360469927.1309
+        },
+        {
+          "iteration": 4,
+          "rayleigh_norm": 84360479893.643
+        },
+        {
+          "iteration": 5,
+          "rayleigh_norm": 84360479943.94768
+        },
+        {
+          "iteration": 6,
+          "rayleigh_norm": 84360479944.20158
+        },
+        {
+          "iteration": 7,
+          "rayleigh_norm": 84360479944.20287
+        },
+        {
+          "iteration": 8,
+          "rayleigh_norm": 84360479944.20287
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "degree": 120,
+      "dimension": 1261,
+      "rayleigh_norm_lower_probe": 9012831277635408.0,
+      "weighted_lower_probe": 83415447.76268388,
+      "iterations": 9,
+      "final_relative_change": 0.0,
+      "convergence_criterion_reached": true,
+      "gram_minimum_arb_accuracy_bits": 281,
+      "fourier_cache_size": 6101,
+      "timing_seconds": {
+        "gram_and_conversion": 56.3511105409998,
+        "iteration": 2.240819750004448,
+        "total": 58.591930291004246
+      },
+      "max_rss_bytes_macos": 1728708608,
+      "history": [
+        {
+          "iteration": 0,
+          "rayleigh_norm": 5732171685303893.0
+        },
+        {
+          "iteration": 1,
+          "rayleigh_norm": 8995231452312856.0
+        },
+        {
+          "iteration": 2,
+          "rayleigh_norm": 9012730353788390.0
+        },
+        {
+          "iteration": 3,
+          "rayleigh_norm": 9012830695099332.0
+        },
+        {
+          "iteration": 4,
+          "rayleigh_norm": 9012831274272190.0
+        },
+        {
+          "iteration": 5,
+          "rayleigh_norm": 9012831277615992.0
+        },
+        {
+          "iteration": 6,
+          "rayleigh_norm": 9012831277635296.0
+        },
+        {
+          "iteration": 7,
+          "rayleigh_norm": 9012831277635408.0
+        },
+        {
+          "iteration": 8,
+          "rayleigh_norm": 9012831277635408.0
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "degree": 140,
+      "dimension": 1704,
+      "rayleigh_norm_lower_probe": 4.032645734163316e+16,
+      "weighted_lower_probe": 17101709.416551974,
+      "iterations": 10,
+      "final_relative_change": 0.0,
+      "convergence_criterion_reached": true,
+      "gram_minimum_arb_accuracy_bits": 281,
+      "fourier_cache_size": 8284,
+      "timing_seconds": {
+        "gram_and_conversion": 112.55542304200935,
+        "iteration": 4.588212125003338,
+        "total": 117.14363516701269
+      },
+      "max_rss_bytes_macos": 2166505472,
+      "history": [
+        {
+          "iteration": 0,
+          "rayleigh_norm": 2.741533185256143e+16
+        },
+        {
+          "iteration": 1,
+          "rayleigh_norm": 4.0222759237195096e+16
+        },
+        {
+          "iteration": 2,
+          "rayleigh_norm": 4.032549452010968e+16
+        },
+        {
+          "iteration": 3,
+          "rayleigh_norm": 4.0326448342130136e+16
+        },
+        {
+          "iteration": 4,
+          "rayleigh_norm": 4.032645725749417e+16
+        },
+        {
+          "iteration": 5,
+          "rayleigh_norm": 4.032645734084651e+16
+        },
+        {
+          "iteration": 6,
+          "rayleigh_norm": 4.032645734162581e+16
+        },
+        {
+          "iteration": 7,
+          "rayleigh_norm": 4.032645734163309e+16
+        },
+        {
+          "iteration": 8,
+          "rayleigh_norm": 4.032645734163316e+16
+        },
+        {
+          "iteration": 9,
+          "rayleigh_norm": 4.032645734163316e+16
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "scope": "Exact integer arithmetic for a dyadic positive kernel, with rigorous metric comparison to the target; no actual D_N norm certificate.",
+  "case": [
+    {
+      "rank": 2,
+      "degree": 16,
+      "dimension": 9,
+      "computed_row_count": 9,
+      "dyadic_bits": 160,
+      "denominator_bits": 641,
+      "positive_log_coefficients_exact": true,
+      "symmetric_exact": true,
+      "rank_two_formula_exact": true,
+      "row_sample": [
+        {
+          "lambda": [
+            16,
+            0
+          ],
+          "first_entry": "853.7456253302439172859044",
+          "last_entry": "153812.7007395112016083706",
+          "max_numerator_bits": 658
+        },
+        {
+          "lambda": [
+            8,
+            8
+          ],
+          "first_entry": "153812.7007395112016083706",
+          "last_entry": "214056936.4269759163599543",
+          "max_numerator_bits": 668
+        }
+      ],
+      "elapsed_seconds": 0.004112875001737848,
+      "max_rss_bytes_macos": 45842432
+    },
+    {
+      "rank": 3,
+      "degree": 20,
+      "dimension": 44,
+      "computed_row_count": 44,
+      "dyadic_bits": 160,
+      "denominator_bits": 1441,
+      "positive_log_coefficients_exact": true,
+      "symmetric_exact": true,
+      "rank_two_formula_exact": null,
+      "row_sample": [
+        {
+          "lambda": [
+            20,
+            0,
+            0
+          ],
+          "first_entry": "892.7713744868148771604447",
+          "last_entry": "20902903.43401055727656473",
+          "max_numerator_bits": 1465
+        },
+        {
+          "lambda": [
+            7,
+            7,
+            6
+          ],
+          "first_entry": "20902903.43401055727656473",
+          "last_entry": "129587826973561.3377856686",
+          "max_numerator_bits": 1487
+        }
+      ],
+      "elapsed_seconds": 0.027489625004818663,
+      "max_rss_bytes_macos": 47251456
+    },
+    {
+      "rank": 3,
+      "degree": 40,
+      "dimension": 154,
+      "computed_row_count": 154,
+      "dyadic_bits": 160,
+      "denominator_bits": 1441,
+      "positive_log_coefficients_exact": true,
+      "symmetric_exact": true,
+      "rank_two_formula_exact": null,
+      "row_sample": [
+        {
+          "lambda": [
+            40,
+            0,
+            0
+          ],
+          "first_entry": "795.2912554731154072423126",
+          "last_entry": "445942332.5680851646874524",
+          "max_numerator_bits": 1469
+        },
+        {
+          "lambda": [
+            14,
+            13,
+            13
+          ],
+          "first_entry": "445942332.5680851646874524",
+          "last_entry": "769410907481994032298.1699",
+          "max_numerator_bits": 1510
+        }
+      ],
+      "elapsed_seconds": 0.36824145799619146,
+      "max_rss_bytes_macos": 56983552
+    },
+    {
+      "rank": 4,
+      "degree": 20,
+      "dimension": 108,
+      "computed_row_count": 108,
+      "dyadic_bits": 160,
+      "denominator_bits": 2561,
+      "positive_log_coefficients_exact": true,
+      "symmetric_exact": true,
+      "rank_two_formula_exact": null,
+      "row_sample": [
+        {
+          "lambda": [
+            20,
+            0,
+            0,
+            0
+          ],
+          "first_entry": "892.7713744868148771604447",
+          "last_entry": "509830065.5402638905411308",
+          "max_numerator_bits": 2589
+        },
+        {
+          "lambda": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "first_entry": "509830065.5402638905411308",
+          "last_entry": "493257668928024638.1464069",
+          "max_numerator_bits": 2619
+        }
+      ],
+      "elapsed_seconds": 2.783071875019232,
+      "max_rss_bytes_macos": 123387904
+    },
+    {
+      "rank": 3,
+      "degree": 100,
+      "dimension": 884,
+      "computed_row_count": 3,
+      "dyadic_bits": 160,
+      "denominator_bits": 1441,
+      "positive_log_coefficients_exact": true,
+      "symmetric_exact": null,
+      "rank_two_formula_exact": null,
+      "row_sample": [
+        {
+          "lambda": [
+            100,
+            0,
+            0
+          ],
+          "first_entry": "808.5861566272108429001152",
+          "last_entry": "531543824.1562250533838444",
+          "max_numerator_bits": 1470
+        },
+        {
+          "lambda": [
+            59,
+            40,
+            1
+          ],
+          "first_entry": "3898736.241490171337377671",
+          "last_entry": "806156841737090213516.8689",
+          "max_numerator_bits": 1510
+        },
+        {
+          "lambda": [
+            34,
+            33,
+            33
+          ],
+          "first_entry": "531543824.1562250533838444",
+          "last_entry": "8.551486131196791483259145e+28",
+          "max_numerator_bits": 1537
+        }
+      ],
+      "elapsed_seconds": 0.14877591698314063,
+      "max_rss_bytes_macos": 123682816
+    },
+    {
+      "rank": 4,
+      "degree": 40,
+      "dimension": 632,
+      "computed_row_count": 3,
+      "dyadic_bits": 160,
+      "denominator_bits": 2561,
+      "positive_log_coefficients_exact": true,
+      "symmetric_exact": null,
+      "rank_two_formula_exact": null,
+      "row_sample": [
+        {
+          "lambda": [
+            40,
+            0,
+            0,
+            0
+          ],
+          "first_entry": "795.2912554731154072423126",
+          "last_entry": "97352914944.9157264110993",
+          "max_numerator_bits": 2597
+        },
+        {
+          "lambda": [
+            20,
+            18,
+            2,
+            0
+          ],
+          "first_entry": "15670871.00118251805128184",
+          "last_entry": "1732693620755221661775.189",
+          "max_numerator_bits": 2631
+        },
+        {
+          "lambda": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "first_entry": "97352914944.9157264110993",
+          "last_entry": "1.584419367283271318862355e+28",
+          "max_numerator_bits": 2654
+        }
+      ],
+      "elapsed_seconds": 0.5395941249735188,
+      "max_rss_bytes_macos": 555155456
+    }
+  ],
+  "quantization_certificate": {
+    "maximum_degree": 100,
+    "dyadic_bits": 160,
+    "arb_precision_bits": 400,
+    "positive_log_coefficients_exact": true,
+    "maximum_log_ratio_per_degree": "[2.4903538802660113892892143476426447311148216501850149671906756888915666332e-47 +/- 7.96e-121]",
+    "norm_comparison_factor_minus_one": "[2.4903538802660113892892143476426447311148216532859461916686653843675330556e-45 +/- 9.67e-119]",
+    "explicit_bound_2_491e_minus_47": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "rank": 2,
+  "R": "2/7",
+  "p": "9/10 - i/4",
+  "contour_radius": "99/100",
+  "source_modes": 160,
+  "reference_modes": 64,
+  "gauge_grid": 512,
+  "source_grid": 1024,
+  "polynomial_degree": 512,
+  "dense_grid": 2048,
+  "ball_precision_bits": 128,
+  "full_index_zero_count": 2,
+  "source_bound_at_outer_radius_upper": 5.861378360582488,
+  "sample_value_analytic_error_upper": 2.7000136642676443e-55,
+  "polynomial_analytic_error_upper": 1.3977938888342442e-30,
+  "polygon_distance_lower": 0.005097963294441703,
+  "curve_to_polygon_error_upper": 0.002464539001642843,
+  "winding_interval": "[2.000000000000000000000000000 +/- 6.10e-28]",
+  "elapsed_seconds": 1.373,
+  "claim_scope": "Exact SU(2) only; no growing-rank conclusion."
+}

@@ -1,0 +1,111 @@
+{
+  "rank": 3,
+  "dps": 70,
+  "p": {
+    "real": "0.91541688849225878430146882638473242033728118930909",
+    "imag": "-0.14209898584493113176484132739114299996878052180679"
+  },
+  "method": "finite monomial Cauchy Gram and affine Weyl density Fourier coefficients",
+  "case": [
+    {
+      "rank": 3,
+      "degree": 40,
+      "dimension": 154,
+      "norm": 44093816.125813514,
+      "log_norm": 17.601830106680328,
+      "weighted_by_6_over_7": 92577.63914796028,
+      "degree_root": 1.5527782606328366,
+      "smallest_singular_value": 0.12791994217463384,
+      "gram_minimum_arb_accuracy_bits": 281,
+      "fourier_cache_size": 701,
+      "timing_seconds": {
+        "positive_gram": 0.3747677500068676,
+        "finite_gram": 0.11189662502147257,
+        "cholesky": 0.5360899589722976,
+        "reduction_svd": 0.3575367500016,
+        "total": 1.3802910840022378
+      },
+      "max_rss_bytes_macos": 148799488
+    },
+    {
+      "rank": 3,
+      "degree": 50,
+      "dimension": 234,
+      "norm": 2476986462.4758215,
+      "log_norm": 21.630308522148358,
+      "weighted_by_6_over_7": 1113228.0776532108,
+      "degree_root": 1.5412691038297657,
+      "smallest_singular_value": 0.1281328106965971,
+      "gram_minimum_arb_accuracy_bits": 281,
+      "fourier_cache_size": 1084,
+      "timing_seconds": {
+        "positive_gram": 1.1525752920133527,
+        "finite_gram": 0.2528465409995988,
+        "cholesky": 2.2468977499811444,
+        "reduction_svd": 0.8693486670090351,
+        "total": 4.521668250003131
+      },
+      "max_rss_bytes_macos": 236748800
+    },
+    {
+      "rank": 3,
+      "degree": 60,
+      "dimension": 331,
+      "norm": 84360479944.20285,
+      "log_norm": 25.15836488177981,
+      "weighted_by_6_over_7": 8115806.129064429,
+      "degree_root": 1.5209058044754489,
+      "smallest_singular_value": 0.11895025721538985,
+      "gram_minimum_arb_accuracy_bits": 281,
+      "fourier_cache_size": 1551,
+      "timing_seconds": {
+        "positive_gram": 2.149920124997152,
+        "finite_gram": 0.512724000000162,
+        "cholesky": 6.546656749997055,
+        "reduction_svd": 1.9355678749852814,
+        "total": 11.14486874997965
+      },
+      "max_rss_bytes_macos": 367001600
+    },
+    {
+      "rank": 3,
+      "degree": 80,
+      "dimension": 574,
+      "norm": 20459622574756.19,
+      "log_norm": 30.649474429300266,
+      "weighted_by_6_over_7": 90189181.88821003,
+      "degree_root": 1.4668517395707121,
+      "smallest_singular_value": 0.12943381161218775,
+      "gram_minimum_arb_accuracy_bits": 281,
+      "fourier_cache_size": 2734,
+      "timing_seconds": {
+        "positive_gram": 5.95483141602017,
+        "finite_gram": 1.9896204999822658,
+        "cholesky": 48.604721584008075,
+        "reduction_svd": 7.4268716250080615,
+        "total": 63.97604512501857
+      },
+      "max_rss_bytes_macos": 906903552
+    },
+    {
+      "rank": 3,
+      "degree": 100,
+      "dimension": 884,
+      "norm": 826272909691796.2,
+      "log_norm": 34.34794623402236,
+      "weighted_by_6_over_7": 166895470.84015334,
+      "degree_root": 1.4098445672774753,
+      "smallest_singular_value": 0.12716609877866533,
+      "gram_minimum_arb_accuracy_bits": 281,
+      "fourier_cache_size": 4251,
+      "timing_seconds": {
+        "positive_gram": 14.232634582993342,
+        "finite_gram": 4.248202999995556,
+        "cholesky": 183.3927530000219,
+        "reduction_svd": 21.048760791978566,
+        "total": 222.92235137498938
+      },
+      "max_rss_bytes_macos": 1602797568
+    }
+  ]
+}

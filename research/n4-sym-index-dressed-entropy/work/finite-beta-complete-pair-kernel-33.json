@@ -1,0 +1,65 @@
+{
+  "status": "floating-point identity check; not an interval certificate",
+  "records": [
+    {
+      "delta": 0.0,
+      "coefficient_1": [
+        3.4261359479623237,
+        1.4152665193196368
+      ],
+      "coefficient_2": [
+        -0.3255470985693837,
+        0.39324129916421274
+      ],
+      "product_fourier_error_by_derivative": [
+        1.3526622183405932e-14,
+        3.179194921382489e-15,
+        4.446439748506845e-15
+      ],
+      "product_tail_bound_at_span_0_45": {
+        "log_or_first_derivative": 2.87418128717514e-20,
+        "second_derivative": 2.87418128717514e-20
+      },
+      "fourier_tail_bound_at_span_0_45": {
+        "value": 4.706481126892697e-41,
+        "first_derivative": 1.209565649611423e-38,
+        "second_derivative": 3.136390662422588e-36
+      },
+      "sampled_divisor_clearance": {
+        "scalar_pole": 0.41602788576599314,
+        "bath_pole": 0.6558756100059066,
+        "bath_zero": 0.4040285502531452
+      }
+    },
+    {
+      "delta": 0.21,
+      "coefficient_1": [
+        3.188330066359139,
+        1.7114614908037415
+      ],
+      "coefficient_2": [
+        -0.3854160049151364,
+        0.2986306307179018
+      ],
+      "product_fourier_error_by_derivative": [
+        6.897693335176787e-15,
+        3.202372833989377e-15,
+        1.1102230246251565e-14
+      ],
+      "product_tail_bound_at_span_0_45": {
+        "log_or_first_derivative": 2.87418128717514e-20,
+        "second_derivative": 2.87418128717514e-20
+      },
+      "fourier_tail_bound_at_span_0_45": {
+        "value": 3.3653291317049665e-29,
+        "first_derivative": 8.648895868481764e-27,
+        "second_derivative": 2.252390420048629e-24
+      },
+      "sampled_divisor_clearance": {
+        "scalar_pole": 0.5169984227750584,
+        "bath_pole": 0.7164408425504207,
+        "bath_zero": 0.4040285502531452
+      }
+    }
+  ]
+}

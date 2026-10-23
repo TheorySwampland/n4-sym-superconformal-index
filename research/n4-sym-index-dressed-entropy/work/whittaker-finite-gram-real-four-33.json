@@ -1,0 +1,33 @@
+{
+  "rank": 4,
+  "dps": 70,
+  "p": {
+    "real": "0.5",
+    "imag": "0.0"
+  },
+  "method": "finite monomial Cauchy Gram and affine Weyl density Fourier coefficients",
+  "case": [
+    {
+      "rank": 4,
+      "degree": 16,
+      "dimension": 64,
+      "norm": 3.250793650793651,
+      "log_norm": 1.17889916677382,
+      "weighted_by_6_over_7": 0.27595658938781115,
+      "degree_root": 1.0764635719651798,
+      "smallest_singular_value": 0.999999999999999,
+      "gram_minimum_arb_accuracy_bits": 282,
+      "fourier_cache_size": 567,
+      "timing_seconds": {
+        "positive_gram": 0.5825042500218842,
+        "finite_gram": 0.057843124988721684,
+        "cholesky": 0.050437708996469155,
+        "reduction_svd": 0.047027666005305946,
+        "total": 0.737812750012381
+      },
+      "max_rss_bytes_macos": 96878592,
+      "real_nome_expected": "3.25079365079365079365079365079",
+      "real_nome_relative_error": 8.673617379884035e-19
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "Necessary correction scale for the staged triangular array; exact coarse moment and bounds for its continuum acoustic model. Not a finite-rank inverse theorem.",
+  "coarse_stage_moment": "b_(k*M) = 1/(2*pi*i*k*M), k nonzero; other nonzero moments vanish",
+  "minimal_force_after_o_M_minus_2_correction": "liminf M * mean_abs_force >= 1",
+  "joined_four_five_force_lower_rational": "19949/25000",
+  "joined_four_five_force_lower_decimal": 0.79796,
+  "continuum_acoustic_displacement_cap_times_M_squared": "[0.084389730639730639730639730639730639730639730640 +/- 5.92e-49]",
+  "continuum_acoustic_derivative_remainder_cap_times_M_squared": "[0.087917891485352675192820214090814020606212949772 +/- 5.93e-49]"
+}

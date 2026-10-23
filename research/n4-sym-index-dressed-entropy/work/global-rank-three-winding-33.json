@@ -1,0 +1,21 @@
+{
+  "rank": 3,
+  "R": "2/7",
+  "p": "9/10 - i/4",
+  "contour_radius": "99/100",
+  "source_modes": 160,
+  "reference_modes": 64,
+  "gauge_grid": 256,
+  "source_grid": 512,
+  "polynomial_degree": 256,
+  "dense_grid": 2048,
+  "ball_precision_bits": 128,
+  "full_index_zero_count": 0,
+  "sample_value_analytic_error_upper": 1.8779409877135477e-26,
+  "polynomial_analytic_error_upper": 1.7703538335947272e-24,
+  "polygon_distance_lower": 0.02374531661448112,
+  "curve_to_polygon_error_upper": 0.0006950772393349029,
+  "winding_interval": "[+/- 4.86e-21]",
+  "elapsed_seconds": 0.593,
+  "claim_scope": "Exact SU(3) only; comparison with rank two proves no rank monotonicity here."
+}

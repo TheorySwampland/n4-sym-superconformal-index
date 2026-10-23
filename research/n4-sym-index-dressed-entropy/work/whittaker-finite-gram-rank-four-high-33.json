@@ -1,0 +1,131 @@
+{
+  "rank": 4,
+  "dps": 70,
+  "p": {
+    "real": "0.91541688849225878430146882638473242033728118930909",
+    "imag": "-0.14209898584493113176484132739114299996878052180679"
+  },
+  "method": "finite monomial Cauchy Gram and affine Weyl density Fourier coefficients",
+  "case": [
+    {
+      "rank": 4,
+      "degree": 12,
+      "dimension": 34,
+      "norm": 69.1063888872085,
+      "log_norm": 4.235647185069905,
+      "weighted_by_6_over_7": 10.868177536519426,
+      "degree_root": 1.4232892963422938,
+      "smallest_singular_value": 0.549760742380706,
+      "gram_minimum_arb_accuracy_bits": 281,
+      "fourier_cache_size": 260,
+      "timing_seconds": {
+        "positive_gram": 0.09053420799318701,
+        "finite_gram": 0.018629083991982043,
+        "cholesky": 0.00780108300386928,
+        "reduction_svd": 0.014380875014467165,
+        "total": 0.1313452500035055
+      },
+      "max_rss_bytes_macos": 86228992
+    },
+    {
+      "rank": 4,
+      "degree": 18,
+      "dimension": 84,
+      "norm": 550.8075379567213,
+      "log_norm": 6.3113854522305735,
+      "weighted_by_6_over_7": 34.35244569272981,
+      "degree_root": 1.4199654284061172,
+      "smallest_singular_value": 0.33990058959381975,
+      "gram_minimum_arb_accuracy_bits": 280,
+      "fourier_cache_size": 786,
+      "timing_seconds": {
+        "positive_gram": 0.6722636669874191,
+        "finite_gram": 0.091208458004985,
+        "cholesky": 0.09647308400599286,
+        "reduction_svd": 0.0979431250016205,
+        "total": 0.9578883340000175
+      },
+      "max_rss_bytes_macos": 107085824
+    },
+    {
+      "rank": 4,
+      "degree": 24,
+      "dimension": 169,
+      "norm": 5327.626845338549,
+      "log_norm": 8.580661173231995,
+      "weighted_by_6_over_7": 131.76827103353793,
+      "degree_root": 1.429789955024073,
+      "smallest_singular_value": 0.20488776628919442,
+      "gram_minimum_arb_accuracy_bits": 280,
+      "fourier_cache_size": 1764,
+      "timing_seconds": {
+        "positive_gram": 2.8065811669803225,
+        "finite_gram": 0.3373347920132801,
+        "cholesky": 0.7331169579993002,
+        "reduction_svd": 0.42902549999416806,
+        "total": 4.306058416987071
+      },
+      "max_rss_bytes_macos": 173064192
+    },
+    {
+      "rank": 4,
+      "degree": 30,
+      "dimension": 297,
+      "norm": 61179.90029231268,
+      "log_norm": 11.021573987960393,
+      "weighted_by_6_over_7": 600.0743673642711,
+      "degree_root": 1.4439548888855565,
+      "smallest_singular_value": 0.1274561595310855,
+      "gram_minimum_arb_accuracy_bits": 280,
+      "fourier_cache_size": 3334,
+      "timing_seconds": {
+        "positive_gram": 10.414363209012663,
+        "finite_gram": 1.1477237499784678,
+        "cholesky": 4.701388833025703,
+        "reduction_svd": 1.7959242499782704,
+        "total": 18.059400041995104
+      },
+      "max_rss_bytes_macos": 324583424
+    },
+    {
+      "rank": 4,
+      "degree": 36,
+      "dimension": 478,
+      "norm": 797984.4456160353,
+      "log_norm": 13.589844384532752,
+      "weighted_by_6_over_7": 3103.916284536581,
+      "degree_root": 1.4586271386433738,
+      "smallest_singular_value": 0.08489642395395233,
+      "gram_minimum_arb_accuracy_bits": 280,
+      "fourier_cache_size": 5637,
+      "timing_seconds": {
+        "positive_gram": 26.351694540993776,
+        "finite_gram": 3.7267075839918107,
+        "cholesky": 24.830393040989293,
+        "reduction_svd": 4.575191209005425,
+        "total": 59.483986374980304
+      },
+      "max_rss_bytes_macos": 776601600
+    },
+    {
+      "rank": 4,
+      "degree": 42,
+      "dimension": 720,
+      "norm": 11241429.8496078,
+      "log_norm": 16.235116605158407,
+      "weighted_by_6_over_7": 17340.29135049792,
+      "degree_root": 1.471894571855514,
+      "smallest_singular_value": 0.06205548824282471,
+      "gram_minimum_arb_accuracy_bits": 280,
+      "fourier_cache_size": 8813,
+      "timing_seconds": {
+        "positive_gram": 59.02930133297923,
+        "finite_gram": 6.5778805000009015,
+        "cholesky": 96.9378821249993,
+        "reduction_svd": 12.6926642920007,
+        "total": 175.23772824998014
+      },
+      "max_rss_bytes_macos": 1167949824
+    }
+  ]
+}
