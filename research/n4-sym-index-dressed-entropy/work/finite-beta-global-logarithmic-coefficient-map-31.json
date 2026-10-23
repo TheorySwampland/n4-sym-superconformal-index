@@ -1,0 +1,14 @@
+{
+  "status": "Outward-rounded source inverse and exact algebraic identities; no triangular stationary solve.",
+  "precision_bits": 160,
+  "pair_annulus_log_modulus_width": "pi",
+  "geometric_majorant_t": "[0.057851731581948172514322715919871368450665265607 +/- 6.65e-49]",
+  "source_laplacian_Neumann_ratio_upper": "[0.25052857683501532953534295101641892331308341257 +/- 4.08e-48]",
+  "complete_lift_inverse_infinity_norm_upper": "[0.21235625291727742014283229194990229448089613358 +/- 1.22e-48]",
+  "bare_N2_cotangent_vector_first_component": "(w**2 + 1)/((w - 1)*(w + 1))",
+  "bare_N2_trace_zero_lift_first_component": "-(w**2 + 1)/(2*(w - 1)*(w + 1))",
+  "lognormal_leading_phase_in_units_pi_i": "-N",
+  "lognormal_moment_ratio_phase_in_units_pi_i": "-3*N - 2*shift",
+  "physical_degree_N_moment_polynomial": "w**N - (-1)**N",
+  "physical_degree_N_bilinear_moment_norm": "0"
+}

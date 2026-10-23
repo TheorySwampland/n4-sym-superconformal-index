@@ -1,0 +1,43 @@
+{
+  "file": [
+    "normalized-packet-character-31.json",
+    "normalized-packet-character-deep-31.json",
+    "normalized-packet-character-mixed-31.json",
+    "normalized-packet-character-thermal-31.json"
+  ],
+  "raw_count_including_overlap": 12696,
+  "distinct_coefficients": 9184,
+  "negative_count": 0,
+  "stable_formula_checks_including_overlap": 428,
+  "independent_laurent_product_crosscheck": {
+    "rank": 2,
+    "r": 3,
+    "bounds": [
+      2,
+      2,
+      2
+    ],
+    "coefficient_count": 27,
+    "matched": true
+  },
+  "weak_normalization_witness": {
+    "scope": "S_N,1/(1-h), not target S_N,1/(1-h)^2",
+    "all_rank_formula": "[q u^(N-2) h^2]=-1 for N>=3",
+    "computed": [
+      {
+        "rank": 4,
+        "q": 1,
+        "u": 2,
+        "h": 2,
+        "coefficient": -1
+      },
+      {
+        "rank": 5,
+        "q": 1,
+        "u": 3,
+        "h": 2,
+        "coefficient": -1
+      }
+    ]
+  }
+}

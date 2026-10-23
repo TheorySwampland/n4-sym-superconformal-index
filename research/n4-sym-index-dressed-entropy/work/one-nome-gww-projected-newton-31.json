@@ -1,0 +1,171 @@
+{
+  "status": "diagnostic projected shape solve, not a full-density saddle",
+  "quadrature_order": 48,
+  "product_cutoff": {
+    "p": 400,
+    "q": 8
+  },
+  "finite_difference_relative_step": 0.01,
+  "points": [
+    {
+      "g": [
+        2.6326654130375977,
+        6.494156334063968
+      ],
+      "projected_gradient": [
+        -0.2478447928422584,
+        -0.04477694896566678
+      ],
+      "projected_gradient_abs": 0.251857135093878,
+      "full_reference_action_real": -0.028406924713056725,
+      "residual_force_weighted_rms": 13.152354793122512,
+      "residual_force_max": 23.403746933593297,
+      "endpoint": [
+        0.44156199693984743,
+        -0.3047267229947193
+      ],
+      "chiral_radial_margin": 0.6905465540105614,
+      "iteration": 0
+    },
+    {
+      "g": [
+        4.478163022841375,
+        10.419921206392079
+      ],
+      "projected_gradient": [
+        -0.11565585048720758,
+        -0.017965008847304925
+      ],
+      "projected_gradient_abs": 0.11704280112336281,
+      "full_reference_action_real": -0.22568492929729667,
+      "residual_force_weighted_rms": 12.613585015406445,
+      "residual_force_max": 22.445321840435376,
+      "endpoint": [
+        0.35009218664411695,
+        -0.23404242064812747
+      ],
+      "chiral_radial_margin": 0.8319151587037451,
+      "iteration": 1
+    },
+    {
+      "g": [
+        7.946914634542087,
+        16.739711945278586
+      ],
+      "projected_gradient": [
+        -0.05350361475509799,
+        -0.007486426946053604
+      ],
+      "projected_gradient_abs": 0.05402484040032452,
+      "full_reference_action_real": -0.42164352156313956,
+      "residual_force_weighted_rms": 12.186136255231752,
+      "residual_force_max": 21.75351643621164,
+      "endpoint": [
+        0.2774910893175795,
+        -0.17703394696188696
+      ],
+      "chiral_radial_margin": 0.9459321060762261,
+      "iteration": 2
+    },
+    {
+      "g": [
+        14.183450577159125,
+        26.669902589923446
+      ],
+      "projected_gradient": [
+        -0.025004440553298812,
+        -0.002771562966613912
+      ],
+      "projected_gradient_abs": 0.025157575572009316,
+      "full_reference_action_real": -0.600233661748518,
+      "residual_force_weighted_rms": 11.851244959773993,
+      "residual_force_max": 21.248761772299154,
+      "endpoint": [
+        0.2205241064221513,
+        -0.13322818920032725
+      ],
+      "chiral_radial_margin": 1.0335436215993457,
+      "iteration": 3
+    },
+    {
+      "g": [
+        26.077982731895418,
+        42.96051169529305
+      ],
+      "projected_gradient": [
+        -0.011238662271914578,
+        -0.00081463177883998
+      ],
+      "projected_gradient_abs": 0.011268147789111222,
+      "full_reference_action_real": -0.7707318735905568,
+      "residual_force_weighted_rms": 11.479929534028507,
+      "residual_force_max": 21.981176220076147,
+      "endpoint": [
+        0.17385816009132707,
+        -0.09817276367452667
+      ],
+      "chiral_radial_margin": 1.1036544726509467,
+      "iteration": 4
+    },
+    {
+      "g": [
+        45.648640677512454,
+        66.5439131803088
+      ],
+      "projected_gradient": [
+        -0.00563705756331372,
+        -2.0012481680898968e-05
+      ],
+      "projected_gradient_abs": 0.005637093087002861,
+      "full_reference_action_real": -0.9190538543282534,
+      "residual_force_weighted_rms": 11.989971185636046,
+      "residual_force_max": 24.105146280195964,
+      "endpoint": [
+        0.13931028989000524,
+        -0.0735245669447487
+      ],
+      "chiral_radial_margin": 1.1529508661105026,
+      "iteration": 5
+    },
+    {
+      "g": [
+        54.05752550635303,
+        77.84223166672706
+      ],
+      "projected_gradient": [
+        -0.0044795197776966705,
+        0.00021767415134080117
+      ],
+      "projected_gradient_abs": 0.0044848053998961385,
+      "full_reference_action_real": -0.9625057483727377,
+      "residual_force_weighted_rms": 12.175345593813724,
+      "residual_force_max": 26.030669778824283,
+      "endpoint": [
+        0.1287416878468207,
+        -0.0674546702774596
+      ],
+      "chiral_radial_margin": 1.165090659445081,
+      "iteration": 6
+    },
+    {
+      "g": [
+        53.45374608426937,
+        83.9564563416485
+      ],
+      "projected_gradient": [
+        -0.004080784881228448,
+        0.000499539929116429
+      ],
+      "projected_gradient_abs": 0.00411124620858984,
+      "full_reference_action_real": -0.9620245080322136,
+      "residual_force_weighted_rms": 11.908143601102381,
+      "residual_force_max": 25.555748838946258,
+      "endpoint": [
+        0.12427914624501535,
+        -0.06831856431684122
+      ],
+      "chiral_radial_margin": 1.1633628713663176,
+      "iteration": 7
+    }
+  ]
+}

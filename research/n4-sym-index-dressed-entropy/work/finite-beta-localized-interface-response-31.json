@@ -1,0 +1,11 @@
+{
+  "scope": "Full physical Jacobian at repeated period-four lifted pattern; N >= 32 divisible by four. No nonlinear or variable-cell conclusion.",
+  "dependency": "finite_beta_grouped_cell_bloch.json",
+  "gaussian_shifted_symbol_row_cap": "[0.28835378625076514923164066349113424303599429804 +/- 3.17e-48]",
+  "gaussian_shifted_symbol_max_entry_cap": "[0.09955466672097989756359102978828301432514913348 +/- 4.19e-48]",
+  "source_neumann_factor_cap": "[1.9826966857701841307477429127024197514831585369 +/- 2.75e-47]",
+  "zero_mode_scaled_entry_cap_at_N_32": "[0.095113127293856984606681594580503259837405237258 +/- 5.78e-49]",
+  "full_l1_to_linf_bound": "0.4 * (1 + log(N)) / N",
+  "full_cell_difference_l1_to_linf_constant_cap": "[2.8518046552442516914755623438261096136661053689 +/- 5.16e-47]",
+  "full_cell_difference_l1_to_linf_bound": "3 / N"
+}

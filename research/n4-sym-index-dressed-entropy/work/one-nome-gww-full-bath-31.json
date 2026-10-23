@@ -1,0 +1,262 @@
+{
+  "status": "diagnostic; no full saddle or contour dominance claim",
+  "theta": 1.3,
+  "ell": 50,
+  "epsilon": 0.07647058823529412,
+  "tilt": 2.0138414446088415,
+  "p": [
+    0.9154168884922588,
+    -0.1420989858449311
+  ],
+  "q": [
+    0.0033516912682603267,
+    -0.021591954184147034
+  ],
+  "xi": [
+    0.0,
+    0.2725317930340126
+  ],
+  "balancing_residual_abs": 3.0583126118495044e-17,
+  "f1": [
+    2.8857774919364543,
+    6.485674099511635
+  ],
+  "g": [
+    2.6326654130375977,
+    6.494156334063968
+  ],
+  "gww_instanton_action": [
+    5.510704364645174,
+    24.774224502313217
+  ],
+  "product_cutoff": {
+    "p": 600,
+    "q": 12
+  },
+  "runs": [
+    {
+      "quadrature_order": 24,
+      "weight_sum": 1.0,
+      "first_moment": [
+        0.9865967531183144,
+        0.0330626065137882
+      ],
+      "reference_first_moment": [
+        0.9865967531183144,
+        0.0330626065137882
+      ],
+      "theta_endpoint": [
+        0.44156199693984743,
+        -0.3047267229947193
+      ],
+      "logarithmic_radial_span": 0.6044524444533272,
+      "components": {
+        "p_vector": {
+          "action_principal_product_log": [
+            -2.9449873015051526,
+            6.457867051740682
+          ],
+          "force_max": 19.71458472937497,
+          "force_weighted_rms": 11.338330426565273
+        },
+        "q_vector": {
+          "action_principal_product_log": [
+            -0.004046249795684688,
+            0.021053141708483325
+          ],
+          "force_max": 0.023023427607564036,
+          "force_weighted_rms": 0.011643455545395318
+        },
+        "chiral": {
+          "action_principal_product_log": [
+            4.4930414528353735,
+            1.7411683599422367
+          ],
+          "force_max": 4.509756311432651,
+          "force_weighted_rms": 2.3018370678880715
+        }
+      },
+      "bath_correction_principal_product_log": [
+        -0.8386575115030613,
+        1.7259322193274338
+      ],
+      "reference_doubletrace_action": [
+        0.8126016393408726,
+        5.9013302671687775
+      ],
+      "full_reference_action_real": -0.026055872162188742,
+      "residual_force_max": 23.19312301719093,
+      "residual_force_weighted_rms": 13.060870662073937,
+      "firstmode_source_force_max": 7.337801554682166,
+      "p_vector_divisor_grid_distance": 0.024614093034180388
+    },
+    {
+      "quadrature_order": 48,
+      "weight_sum": 1.0,
+      "first_moment": [
+        0.9865967531183144,
+        0.0330626065137882
+      ],
+      "reference_first_moment": [
+        0.9865967531183144,
+        0.0330626065137882
+      ],
+      "theta_endpoint": [
+        0.44156199693984743,
+        -0.3047267229947193
+      ],
+      "logarithmic_radial_span": 0.6081499262616411,
+      "components": {
+        "p_vector": {
+          "action_principal_product_log": [
+            -2.9473383540563365,
+            6.573711824480091
+          ],
+          "force_max": 19.812034673848782,
+          "force_weighted_rms": 11.452048054911321
+        },
+        "q_vector": {
+          "action_principal_product_log": [
+            -0.004046249795684682,
+            0.021053141708483325
+          ],
+          "force_max": 0.02315699279174783,
+          "force_weighted_rms": 0.011643455545395318
+        },
+        "chiral": {
+          "action_principal_product_log": [
+            4.49304145283538,
+            1.7411683599422367
+          ],
+          "force_max": 4.534907456329319,
+          "force_weighted_rms": 2.301837067888069
+        }
+      },
+      "bath_correction_principal_product_log": [
+        -0.8410085640542395,
+        1.8417769920668414
+      ],
+      "reference_doubletrace_action": [
+        0.8126016393408726,
+        5.9013302671687775
+      ],
+      "full_reference_action_real": -0.02840692471336692,
+      "residual_force_max": 23.40374693359276,
+      "residual_force_weighted_rms": 13.152354793122225,
+      "firstmode_source_force_max": 7.379946982630196,
+      "p_vector_divisor_grid_distance": 0.022666783651609644
+    },
+    {
+      "quadrature_order": 96,
+      "weight_sum": 1.0,
+      "first_moment": [
+        0.9865967531183144,
+        0.0330626065137882
+      ],
+      "reference_first_moment": [
+        0.9865967531183144,
+        0.0330626065137882
+      ],
+      "theta_endpoint": [
+        0.44156199693984743,
+        -0.3047267229947193
+      ],
+      "logarithmic_radial_span": 0.6091206971485389,
+      "components": {
+        "p_vector": {
+          "action_principal_product_log": [
+            -2.947201777927516,
+            6.557422973272317
+          ],
+          "force_max": 19.82151997025932,
+          "force_weighted_rms": 11.43614902181984
+        },
+        "q_vector": {
+          "action_principal_product_log": [
+            -0.0040462497956846675,
+            0.02105314170848332
+          ],
+          "force_max": 0.023192041014946655,
+          "force_weighted_rms": 0.011643455545395318
+        },
+        "chiral": {
+          "action_principal_product_log": [
+            4.4930414528353815,
+            1.7411683599422378
+          ],
+          "force_max": 4.541504272400059,
+          "force_weighted_rms": 2.3018370678880693
+        }
+      },
+      "bath_correction_principal_product_log": [
+        -0.8408719879254172,
+        1.8254881408590702
+      ],
+      "reference_doubletrace_action": [
+        0.8126016393408726,
+        5.9013302671687775
+      ],
+      "full_reference_action_real": -0.02827034858454458,
+      "residual_force_max": 23.41977733654917,
+      "residual_force_weighted_rms": 13.13879132621891,
+      "firstmode_source_force_max": 7.391004940205462,
+      "p_vector_divisor_grid_distance": 0.022740629756194317
+    },
+    {
+      "quadrature_order": 160,
+      "weight_sum": 1.0,
+      "first_moment": [
+        0.9865967531183144,
+        0.0330626065137882
+      ],
+      "reference_first_moment": [
+        0.9865967531183144,
+        0.0330626065137882
+      ],
+      "theta_endpoint": [
+        0.44156199693984743,
+        -0.3047267229947193
+      ],
+      "logarithmic_radial_span": 0.6093326531844419,
+      "components": {
+        "p_vector": {
+          "action_principal_product_log": [
+            -2.9472008316115135,
+            6.564340094486492
+          ],
+          "force_max": 19.824430126444984,
+          "force_weighted_rms": 11.435904445711897
+        },
+        "q_vector": {
+          "action_principal_product_log": [
+            -0.004046249795684669,
+            0.021053141708483325
+          ],
+          "force_max": 0.023199692305424624,
+          "force_weighted_rms": 0.011643455545395316
+        },
+        "chiral": {
+          "action_principal_product_log": [
+            4.49304145283538,
+            1.741168359942238
+          ],
+          "force_max": 4.5429442417249195,
+          "force_weighted_rms": 2.3018370678880693
+        }
+      },
+      "bath_correction_principal_product_log": [
+        -0.8408710416094155,
+        1.8324052620732443
+      ],
+      "reference_doubletrace_action": [
+        0.8126016393408726,
+        5.9013302671687775
+      ],
+      "full_reference_action_real": -0.02826940226854291,
+      "residual_force_max": 23.424317011402085,
+      "residual_force_weighted_rms": 13.13855620273353,
+      "firstmode_source_force_max": 7.393418907279294,
+      "p_vector_divisor_grid_distance": 0.02300167328832709
+    }
+  ]
+}

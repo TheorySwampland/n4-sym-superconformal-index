@@ -46,7 +46,7 @@ F_{m,n}(\theta,L)=\Re\left\{-\pi i\left[\Psi_{m,n}((L+1)\omega)+3\Psi_{m,n}(\Del
 
 At a bracket endpoint either convention gives the same real action. The normalization is \(N^2\).
 
-The candidate \((m,n)=(1,1)\) is associated with an actual finite-rank shifted standard configuration: choose the source's integers \(p_{\rm HL}=1\), \(q_{\rm HL}=N\), and \(\widehat r=1\). Its condition \(\gcd(L,N,1)=1\) holds for every \(N\ge2\). Thus this family does not require a rank subsequence. The source's chiral pole-avoidance condition becomes
+The candidate \((m,n)=(1,1)\) is associated with an actual finite-rank shifted standard configuration: choose the source's shifted-configuration integers \(p=1\), \(q=N\), and \(\widehat r=1\). Its condition \(\gcd(L,N,1)=1\) holds for every \(N\ge2\). These are not generally the underlying Hong–Liu root labels: with \(h=\gcd(L,N)\), those are \(\widetilde p=h\), \(\widetilde q=N/h\), and \((L/h)\widetilde r\equiv1\pmod{N/h}\). Thus this family does not require a rank subsequence. The source's chiral pole-avoidance condition becomes
 
 \[
 \Delta\notin L^{-1}\mathbb Z+(L\omega+1)\mathbb R.
