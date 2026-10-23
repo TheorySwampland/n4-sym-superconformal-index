@@ -1,0 +1,41 @@
+{
+  "scope": "Repeated grouped cell; full physical Jacobian at a specified lifted pattern, not a stationary-point theorem.",
+  "symbol_determinant": "theta*(theta - 1)*(81*theta**6 - 243*theta**5 - 81*theta**4 + 567*theta**3 + 216*theta**2 - 540*theta - 400)/20736",
+  "interval_subdivision": 4096,
+  "scaled_inverse_entry_cap": [
+    [
+      0.072,
+      0.029,
+      0.06,
+      0.029
+    ],
+    [
+      0.029,
+      0.072,
+      0.029,
+      0.06
+    ],
+    [
+      0.06,
+      0.029,
+      0.072,
+      0.029
+    ],
+    [
+      0.029,
+      0.06,
+      0.029,
+      0.072
+    ]
+  ],
+  "scaled_inverse_row_cap": "0.19",
+  "zero_bloch_inverse_norm": "[0.66105185634877464434833702768862623604410535791 +/- 6.93e-48]",
+  "bare_gaussian_physical_inverse_bound_N_ge_32": "[0.17816030950417533299185297619812838115026062240 +/- 5.10e-48]",
+  "complete_modular_source_norm_bound": "[2.7819574552573590111417160233333992576936081639 +/- 5.88e-47]",
+  "full_physical_inverse_bound_N_ge_32": "[0.3532364418744563536316096821521465183827898065 +/- 1.68e-47]",
+  "finite_period_phase_check": {
+    "cell_count": 3,
+    "mode": 1,
+    "residual": "8.377990717e-61"
+  }
+}

@@ -29,7 +29,7 @@ $$
 \begin{aligned}
 K_{\delta,+}(s)={}&
 2S_\delta-\frac{i\pi}{6}+i\pi s^2
-s h_\delta(s)+v_\delta(s)\\
++s h_\delta(s)+v_\delta(s)\\
 &+2\log|2\sin\pi s|-2\pi i\lfloor|s|\rfloor,
 \end{aligned}
 \tag{2}
