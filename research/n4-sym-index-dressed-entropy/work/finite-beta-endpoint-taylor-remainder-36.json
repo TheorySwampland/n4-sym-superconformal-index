@@ -1,0 +1,25 @@
+{
+  "status": "Certified endpoint disk and analytic Taylor remainder; no Newton existence assertion.",
+  "precision_bits": 128,
+  "b_disk_radius": "0.005",
+  "newton_radius": "0.000002",
+  "smooth_domain_gauge_upper": "[0.99822299015964956377727814694601006837 +/- 3.60e-39]",
+  "six_cauchy_cut_margin_lower": [
+    "[0.40693516976449295503041632919533633061 +/- 2.27e-39]",
+    "[0.40693516976449295503041632919533633061 +/- 2.27e-39]",
+    "[0.011431048607148717367723777056195110371 +/- 9.46e-41]",
+    "[0.011431048607148717367723777056195110371 +/- 9.46e-41]",
+    "[0.28824671259891281935083216949700560536 +/- 1.62e-39]",
+    "[0.28824671259891281935083216949700560536 +/- 1.62e-39]"
+  ],
+  "existing_smooth_majorant_used": "791",
+  "source_majorant": "[5.2580391081754429093256993314904133041 +/- 3.03e-38]",
+  "force_majorant_on_E1.3": "[882.97805247121448351087899973773574794 +/- 3.63e-37]",
+  "weighted_force_majorant": "[9182.9717457006306285131415972724517798 +/- 4.58e-35]",
+  "weighted_compact_density_operator_majorant": "[5356.0000000000000000000000000000000007 +/- 4.63e-35]",
+  "degree_four_force_endpoint_derivative_tail": "[2.3519696972966393892874040896291480743e-7 +/- 2.60e-45]",
+  "degree_four_density_column_tail": "[5.4867386954781912765106042416966786724e-14 +/- 4.10e-52]",
+  "degree_four_mixed_derivative_tail": "[1.3717944525549315364401062545866686013e-7 +/- 4.21e-45]",
+  "full_derivative_remainder_upper": "[2.3519729895594140469696046209020814173e-7 +/- 1.19e-45]",
+  "preconditioned_remainder_if_preconditioner_norm_at_most_three": "[7.0559189686782421409088138627062442519e-7 +/- 7.67e-46]"
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "Conditional bound throughout the radius-2e-6 complex endpoint/density ball; no existence claim.",
+  "source_sha256": "00865d106efd37e4e039d0c9f835755ab18fc45edfc9e5cfb6f90c3e7ad2d623",
+  "precision_bits": 128,
+  "threads": 1,
+  "radius": "[2.0000000000000000000000000000000000000e-6 +/- 3.54e-45]",
+  "density_sup_error_upper": "[6.5454545454545454545454545454545454546e-6 +/- 1.22e-46]",
+  "bessel_series_cut": 64,
+  "moment_reference": "[0.975092707236344855467777009552097864 +/- 7.02e-37] + [0.122876234666311686739577538510505888 +/- 5.98e-37]j",
+  "moment_series_error_upper": "[9.1636038878981003955511300128940471629e-220 +/- 1.05e-258]",
+  "moment_perturbation_upper": "[8.7599959158260655961751945095442231940e-6 +/- 3.21e-44]",
+  "outer_residual_reference": "[0.00923839204727450660829750266377708 +/- 5.77e-36] + [-0.38574022720521117980789492978232388 +/- 6.78e-36]j",
+  "outer_residual_error_upper": "[3.2472758808494378124663068809404245440e-5 +/- 2.56e-43]",
+  "outer_residual_real_lower": "[0.0092059192884660122301728395949676758390 +/- 4.80e-41]",
+  "outer_residual_real_upper": "[0.0092708648060830009864221657325864900114 +/- 1.17e-41]",
+  "outer_residual_imag_lower": "[-0.38577269996401967418601959285113328251 +/- 3.56e-39]",
+  "outer_residual_imag_upper": "[-0.38570775444640268542977026671351446897 +/- 1.81e-39]",
+  "outer_residual_modulus_lower": "[0.38581836729722544875464809866396628813 +/- 3.06e-39]",
+  "excludes_outer_stationarity": true
+}

@@ -175,6 +175,8 @@ S_{\mathrm{can}}(a,a,a,0)
 
 This is an obstruction for **every** canonical chemical potential, including anisotropic ones. If a point in (16) maximized \(\widehat s_{\mathrm{dress}}(\alpha)-\beta\cdot\alpha\) for some \(\beta\), the corresponding affine majorant would touch the entropy there, forcing equality with \(S_{\mathrm{can}}\), a contradiction.
 
+Equation (15) also holds when the infimum in (12) is restricted to \(\beta\in\operatorname{int}C^*\), the convergent index-radius chamber: every support used for the upper bound has the form \(\beta=(H'(a)/6)(2,2,2,3)\), with strictly positive slope at every finite \(a\), including slope \(\tau_c\) on the linear interval.
+
 The strict gap extends to an open neighborhood of every point in (16). Indeed, \(S_{\mathrm{can}}\) is finite on \(\mathscr D\), being bounded below by the positive finite comparison and above by (14), so its concavity makes it continuous there. The original comparison is continuous by [geometry.md](geometry.md).
 
 At small charge the gap is parametrically large in relative terms:

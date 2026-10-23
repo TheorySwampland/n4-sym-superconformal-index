@@ -1,0 +1,14 @@
+{
+  "scope": "Exact pullback algebra, tail primitive, and sufficient asymptotic exponents only. The all-rank seam inverse is proved analytically; no global complement inverse is asserted.",
+  "rational_pullback_mixed_identity": true,
+  "rational_pullback_diagonal_identity": true,
+  "complete_smooth_chain_rule_identity": true,
+  "far_tail_integral_derivative": true,
+  "window_cap": "R <= (log N)^(1/4), with any slower R tending to infinity",
+  "bounded_force_exponent": {
+    "phase_loss_relative_to_annulus": "O((log log N)^2 (log N)^(-7/4))",
+    "newton_contraction_parameter": "O((log N)^(-1/2))",
+    "displacement_relative_to_least_gap": "O((log N)^(-3/4))"
+  },
+  "conclusion_boundary": "The seam equations can be solved with the exterior fixed. The exterior force can change by O_M(R * g), and the global Schur complement is not controlled."
+}

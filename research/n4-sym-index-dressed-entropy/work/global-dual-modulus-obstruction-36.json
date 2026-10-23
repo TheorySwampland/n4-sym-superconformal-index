@@ -1,0 +1,19 @@
+{
+  "exact_rational_assertions_passed": true,
+  "p": "9/10-i/4",
+  "x": "99i/350",
+  "w": "99i/100",
+  "delta_1_real": -0.20796253153257335,
+  "delta_1_imaginary": -0.037437016602621186,
+  "d": 0.20796253153257335,
+  "e": 0.06848137535816619,
+  "log_nome_lower": -0.06840795128939828,
+  "uniform_annulus_pressure_lower": 0.02173104883414207,
+  "uniform_annulus_comparison": "> 1/50 for every fixed |x| < rho < 1",
+  "outer_pressure_derivative_lower": 0.6180090183836282,
+  "half_radius_pressure_lower": 0.04384656138540123,
+  "sector_ratio": "m=20N",
+  "rank_pressure_lower": 3.538624554160493,
+  "rank_pressure_comparison": "> 7/2",
+  "object": "Exact positive contour envelope, not the signed sector or index"
+}
