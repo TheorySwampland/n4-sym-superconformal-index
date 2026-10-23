@@ -1,0 +1,54 @@
+{
+  "scope": "Finite-source algebra diagnostic only; the note proves the full-source limiting theorem.",
+  "rank": 7,
+  "source_modes_in_algebra_check": 12,
+  "moment_identity_check": [
+    {
+      "moment": 1,
+      "absolute_error": 1.9506192212679625e-16
+    },
+    {
+      "moment": -1,
+      "absolute_error": 2.0026854743534788e-16
+    },
+    {
+      "moment": 2,
+      "absolute_error": 9.8879238130678e-17
+    },
+    {
+      "moment": -2,
+      "absolute_error": 3.6566473121511455e-16
+    },
+    {
+      "moment": 6,
+      "absolute_error": 1.0591761858187545e-16
+    },
+    {
+      "moment": -6,
+      "absolute_error": 6.684427777288335e-16
+    },
+    {
+      "moment": 7,
+      "absolute_error": 4.308824046522781e-16
+    },
+    {
+      "moment": -7,
+      "absolute_error": 1.0934428697813141e-15
+    },
+    {
+      "moment": 9,
+      "absolute_error": 1.7235854893846466e-16
+    },
+    {
+      "moment": -9,
+      "absolute_error": 6.280369834735101e-16
+    }
+  ],
+  "maximum_moment_identity_error": 1.0934428697813141e-15,
+  "physical_force_tail_bound_at_check_configuration": 5.444314165447633e-31,
+  "contraction_u_exact": "347/10000",
+  "contraction_v_exact": "51/5000",
+  "radius_two_contraction_exact": "619/10000",
+  "radius_threshold_exact": "3195/34",
+  "triangle_second_moment_exact": "1/6"
+}

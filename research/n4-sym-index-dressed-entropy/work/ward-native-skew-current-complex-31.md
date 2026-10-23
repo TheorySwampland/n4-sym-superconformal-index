@@ -2,6 +2,8 @@
 
 Date: 2026-10-23. The complete normalized native packet admits an exact family of current-complex models with three independent numerical deformation parameters. Their zero-mode relation is the generic quantum plane, whose complete-intersection theorem gives an actual invariant-ring interpretation and coefficient positivity on the entire rational face, including every tensor source. The full shifted-current model retains all three fugacity gradings. Its higher-rank vanishing requirement remains open; neither ordinary quantum-plane regularity nor the scalar shifted-jet calculation proves it. The new construction and deductions await separate review.
 
+Subsequent result: [the batch-32 dimension obstruction](ward-native-shifted-jet-dimension-obstruction-32.md) disproves the proposed higher-rank shifted-jet regularity requirement below. At every nonzero parameter choice, the first jet has dimension at least $2N^2+\lfloor N/4\rfloor^2$, so it is not a complete intersection for $N\ge4$. The exact current-complex construction and rational-face theorem remain valid; a positivity argument must retain the coupled derived complex.
+
 ## Exact scalar cancellation
 
 Let $V=\mathbb C^N$, and write

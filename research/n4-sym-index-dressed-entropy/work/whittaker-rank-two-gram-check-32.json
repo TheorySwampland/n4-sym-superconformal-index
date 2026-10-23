@@ -1,0 +1,159 @@
+{
+  "theta": "1.3",
+  "L": 50,
+  "dps": 100,
+  "backend": "gmpy",
+  "p": {
+    "real": "0.91541688849225878430146882638473242033728118930909",
+    "imag": "-0.14209898584493113176484132739114299996878052180679"
+  },
+  "norm_metric": "z_nu product_m |1-p^m|",
+  "operator": "actual length cutoff with bottom norm 1/(p;p)_(lambda_2)",
+  "case": [
+    {
+      "degree": 0,
+      "dimension": 1,
+      "norm": 1.0,
+      "log_norm": 0.0,
+      "degree_root": null,
+      "largest_reduced_entry": 1.0,
+      "cholesky_absolute_residual": "0.0",
+      "smallest_singular_value": 1.0,
+      "rank_one_norm_same_degree": "1.0",
+      "elapsed_seconds": 0.00047620799159631133
+    },
+    {
+      "degree": 1,
+      "dimension": 1,
+      "norm": 1.0,
+      "log_norm": 0.0,
+      "degree_root": 1.0,
+      "largest_reduced_entry": 1.0,
+      "cholesky_absolute_residual": "0.0",
+      "smallest_singular_value": 1.0,
+      "rank_one_norm_same_degree": "6.0471358359656699555788",
+      "elapsed_seconds": 0.00018075000843964517
+    },
+    {
+      "degree": 2,
+      "dimension": 2,
+      "norm": 6.276792639118689,
+      "log_norm": 1.8368591237600445,
+      "degree_root": 2.505352797335874,
+      "largest_reduced_entry": 5.797695365304567,
+      "cholesky_absolute_residual": "0.0",
+      "smallest_singular_value": 0.9634117587823858,
+      "rank_one_norm_same_degree": "19.85814283707983738630843",
+      "elapsed_seconds": 0.00022958399495109916
+    },
+    {
+      "degree": 6,
+      "dimension": 4,
+      "norm": 54.99201106479571,
+      "log_norm": 4.007187921314828,
+      "degree_root": 1.950068799118434,
+      "largest_reduced_entry": 41.60569563441186,
+      "cholesky_absolute_residual": "0.0",
+      "smallest_singular_value": 0.7188294617933446,
+      "rank_one_norm_same_degree": "223.4891712270305041736264",
+      "elapsed_seconds": 0.0006247920100577176
+    },
+    {
+      "degree": 12,
+      "dimension": 7,
+      "norm": 934.0716669679924,
+      "log_norm": 6.839553166514267,
+      "degree_root": 1.7682012092487382,
+      "largest_reduced_entry": 251.86023784550295,
+      "cholesky_absolute_residual": "3.74534108375e-96",
+      "smallest_singular_value": 0.5065802291614783,
+      "rank_one_norm_same_degree": "695.7545877754952382369803",
+      "elapsed_seconds": 0.002067166002234444
+    },
+    {
+      "degree": 18,
+      "dimension": 10,
+      "norm": 14507.139020873827,
+      "log_norm": 9.582396153513171,
+      "degree_root": 1.7029385912359407,
+      "largest_reduced_entry": 3404.3286080460934,
+      "cholesky_absolute_residual": "0.0",
+      "smallest_singular_value": 0.5342044824952052,
+      "rank_one_norm_same_degree": "883.92262169362978531767",
+      "elapsed_seconds": 0.0044206249876879156
+    },
+    {
+      "degree": 30,
+      "dimension": 16,
+      "norm": 1055680.5582553614,
+      "log_norm": 13.86969619583337,
+      "degree_root": 1.5877583941814915,
+      "largest_reduced_entry": 196125.0438555949,
+      "cholesky_absolute_residual": "3.83522926976e-93",
+      "smallest_singular_value": 1.1675187802450018,
+      "rank_one_norm_same_degree": "829.0033661225579027251721",
+      "elapsed_seconds": 0.013309915986610577
+    },
+    {
+      "degree": 40,
+      "dimension": 21,
+      "norm": 10447140.151490102,
+      "log_norm": 16.16183882920684,
+      "degree_root": 1.4978728036819182,
+      "largest_reduced_entry": 1545971.0559706413,
+      "cholesky_absolute_residual": "4.7940365872e-94",
+      "smallest_singular_value": 1.3451184298130479,
+      "rank_one_norm_same_degree": "795.2912554731154072423126",
+      "elapsed_seconds": 0.025978916994063184
+    },
+    {
+      "degree": 50,
+      "dimension": 26,
+      "norm": 43063579.46361659,
+      "log_norm": 17.578188173793876,
+      "degree_root": 1.4212883705631336,
+      "largest_reduced_entry": 5134928.547909794,
+      "cholesky_absolute_residual": "3.06818341581e-92",
+      "smallest_singular_value": 1.1556207932730915,
+      "rank_one_norm_same_degree": "804.606564444352044737764",
+      "elapsed_seconds": 0.047356124996440485
+    },
+    {
+      "degree": 60,
+      "dimension": 31,
+      "norm": 99046985.66554292,
+      "log_norm": 18.411104898192885,
+      "degree_root": 1.3591394584043983,
+      "largest_reduced_entry": 9581370.909793336,
+      "cholesky_absolute_residual": "1.91761463488e-93",
+      "smallest_singular_value": 1.119240184269376,
+      "rank_one_norm_same_degree": "810.7871601847063858231505",
+      "elapsed_seconds": 0.06522629200480878
+    },
+    {
+      "degree": 100,
+      "dimension": 51,
+      "norm": 242039701.7944249,
+      "log_norm": 19.304612327666838,
+      "degree_root": 1.2129387369379083,
+      "largest_reduced_entry": 13008730.676085321,
+      "cholesky_absolute_residual": "1.22727336632e-91",
+      "smallest_singular_value": 1.1552012819140551,
+      "rank_one_norm_same_degree": "808.5861566272108429001152",
+      "elapsed_seconds": 0.2874777920078486
+    },
+    {
+      "degree": 200,
+      "dimension": 101,
+      "norm": 266211588.88937795,
+      "log_norm": 19.399801997498265,
+      "degree_root": 1.1018592827659979,
+      "largest_reduced_entry": 12447256.954011582,
+      "cholesky_absolute_residual": "7.85454954448e-90",
+      "smallest_singular_value": 1.15701214831395,
+      "rank_one_norm_same_degree": "808.5100053411313513042802",
+      "elapsed_seconds": 1.9191716669884045
+    }
+  ],
+  "max_rss_bytes_macos": 101761024
+}

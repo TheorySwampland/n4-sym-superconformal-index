@@ -1,0 +1,42 @@
+{
+  "scope": "Rigorous dipole response and small-total-variation nonperiodic perturbations of the period-four array; separate floating density-interface probe.",
+  "rigorous_arithmetic": {
+    "frequency_interval_count": 512,
+    "scaled_inverse_entry_derivative_cap": "0.4",
+    "observed_interval_derivative_upper": 0.390184776391834,
+    "unrounded_dipole_constant_cap": "[10.609140383364854305330067279707237232745040195 +/- 3.49e-46]",
+    "full_dipole_bound": "12 * (1 + log(1 + circular_index_distance)) / N",
+    "complete_source_second_derivative_cap": "[11.093756143770598228547073054563323135498230230 +/- 1.77e-46]",
+    "relative_global_jacobian_defect_per_total_variation": "[14505.131037083861078228253739998327837249779211 +/- 1.50e-43]",
+    "allowed_microscopic_total_variation": "0.00001",
+    "full_nonperiodic_inverse_linf_bound": "0.42",
+    "full_nonperiodic_inverse_l1_to_linf_bound": "0.48 * (1 + log(N)) / N"
+  },
+  "floating_density_interface_probe": {
+    "status": "Exploratory float64 calculation, not a certificate or an all-rank theorem.",
+    "left_bulk": "period four, color fraction 1/2",
+    "right_bulk": "period five, color fraction 3/5, microscopic imaginary shift 0.13",
+    "data": [
+      {
+        "rank": 40,
+        "bare_inverse_maximum_row_sum": 0.04433819500309316,
+        "bare_inverse_maximum_entry_times_N_over_logN": 0.08889987518125034
+      },
+      {
+        "rank": 80,
+        "bare_inverse_maximum_row_sum": 0.03696829702189155,
+        "bare_inverse_maximum_entry_times_N_over_logN": 0.0813234255029197
+      },
+      {
+        "rank": 160,
+        "bare_inverse_maximum_row_sum": 0.0343134939478484,
+        "bare_inverse_maximum_entry_times_N_over_logN": 0.07556200824054014
+      },
+      {
+        "rank": 320,
+        "bare_inverse_maximum_row_sum": 0.03325827354350208,
+        "bare_inverse_maximum_entry_times_N_over_logN": 0.07119123741946329
+      }
+    ]
+  }
+}

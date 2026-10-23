@@ -1,0 +1,8 @@
+{
+  "scope": "Fixed macroscopic Fourier-band compression of the full physical Jacobian along bounded thin approximate critical configurations with triangular empirical limit. No full-matrix inverse theorem.",
+  "exact_rational_cotangent_identity_checks": 70,
+  "relative_complete_source_acoustic_perturbation_cap": "[0.0090616902097686662124213071931998232463757441933 +/- 5.89e-50]",
+  "acoustic_coercivity_per_absolute_mode": "[39.120676414054869749884106833999240624370634421 +/- 5.01e-46]",
+  "uniform_simple_relative_margin": "0.99",
+  "source": "Every modular mode and the original delta_N are retained analytically."
+}
