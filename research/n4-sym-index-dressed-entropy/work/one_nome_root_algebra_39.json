@@ -1,0 +1,27 @@
+{
+  "tangent_identity": true,
+  "record": [
+    {
+      "spectator_count": 1,
+      "root_degree": 3,
+      "expected_degree": 3,
+      "primitive_x_coordinate": true,
+      "squarefree": true,
+      "curve_relation_mod_root_polynomial": true,
+      "all_weighted_residue_duality_checks": true,
+      "monic_root_polynomial": "x**3 - 9*x**2 - 213*x - 2507",
+      "physical_residue_multiplier_mod_polynomial": "20"
+    },
+    {
+      "spectator_count": 2,
+      "root_degree": 6,
+      "expected_degree": 6,
+      "primitive_x_coordinate": true,
+      "squarefree": true,
+      "curve_relation_mod_root_polynomial": true,
+      "all_weighted_residue_duality_checks": true,
+      "monic_root_polynomial": "x**6 - 78*x**5 - 1365*x**4 - 21940*x**3 - 150585*x**2 - 1014558*x + 109",
+      "physical_residue_multiplier_mod_polynomial": "-100*x**3 - 300*x**2 + 9300*x + 9500"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "status": "passed; exact integer/rational arithmetic for all assertions",
+  "nome": "9/10-i/4",
+  "physical_radius": "2/7",
+  "surplus_circle_radius": "1/500",
+  "forward_spectral_bound": "4/3",
+  "reverse_spectral_bound": "(4/3)/500",
+  "forward_squared_margins_modes_1_to_6": [
+    1.1200279257110561,
+    0.7641492358219668,
+    0.7253908330202927,
+    2.185734027543632,
+    6.951092142527912,
+    17.94303676542493
+  ],
+  "reverse_margins_modes_1_to_6": [
+    1.253754308510497,
+    1.4699253029180734,
+    1.6944315865226907,
+    2.001485407147698,
+    2.4880218975680126,
+    3.2785454790390567
+  ],
+  "forward_tail_bound": 6.0,
+  "reverse_tail_ratio_bound": 0.8873770555390028,
+  "twice_residual_mode_sum_bound": 0.0032502750236015955,
+  "reverse_log_bound": 0.003568242640499554,
+  "total_quadratic_perturbation_upper": "7/1000",
+  "imported_pressure_upper": "241/250",
+  "imported_linear_cost": "787/26",
+  "unit_aspect": {
+    "m_over_N_upper": "1",
+    "surplus_fraction": "1/100",
+    "rate_upper_before_linear_cost": "-609/50000",
+    "coefficient_band_bound": "(1000/993) exp((787/26)m-3mN/250)"
+  },
+  "beyond_unit_aspect": {
+    "m_over_N_upper": "103/100",
+    "surplus_fraction": "1/200",
+    "rate_upper_before_linear_cost": "-50477/5000000",
+    "coefficient_band_bound": "(1000/993) exp((787/26)m-mN/100)"
+  },
+  "simplified_bound_for_N_at_least_8192": "(1000/993) exp(-mN/200)",
+  "scope": "Complete signed contraction before modulus; all coefficients in the specified growing surplus bands, not the entire H_N."
+}

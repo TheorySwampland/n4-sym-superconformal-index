@@ -1,0 +1,26 @@
+{
+  "method": "Symbolic rational identities in independent h,u,c,m,t,z,n; no endpoint scan",
+  "substitution": "n=c+m, t=h^m, z=h^(c-1) for a mirror pair; z=h^(n-1) at the center",
+  "checks": {
+    "paired_constant_residual": true,
+    "paired_u_residual": true,
+    "central_constant_residual": true,
+    "central_u_residual": true,
+    "averaged_difference": true,
+    "averaged_row_residual": true,
+    "size_four_base_row": true
+  },
+  "pair_constant_positive_coefficients": [
+    "2c-3",
+    "2c+4m-3",
+    "1",
+    "1"
+  ],
+  "pair_domain": "c>=2, m>=1",
+  "center_constant_positive_coefficients": [
+    "2n-3",
+    "1"
+  ],
+  "center_domain": "n>=2",
+  "scope": "All two-row rectangles (n,n), nearrectangles (n,n-1), and transposes; arbitrary unequal two-row not proved"
+}

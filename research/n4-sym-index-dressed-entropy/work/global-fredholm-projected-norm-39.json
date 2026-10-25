@@ -1,0 +1,30 @@
+{
+  "status": "all exact rational assertions passed",
+  "mode_coefficient": {
+    "1": "4/5",
+    "2": "99/400",
+    "3": "241/6000",
+    "4": "-22999/320000",
+    "5": "-556091/4000000",
+    "6": "-11443967/64000000",
+    "7": "-447098459/2240000000",
+    "8": "-21137255599/102400000000",
+    "9": "-233713238591/1152000000000",
+    "10": "-9821650974501/51200000000000"
+  },
+  "all_mode_tail_sign": "2*(187/200)^11 < 1",
+  "paired_mode_upper": 0.1976658704377457,
+  "first_moment_split": "489/500",
+  "chebyshev5_at_split": 0.496927938021888,
+  "low_first_moment_pressure_upper": 0.9628530704377457,
+  "high_first_moment_pressure_upper": 0.9633359574059018,
+  "pressure_upper": "241/250",
+  "finite_rank_linear_cost": "787/26",
+  "norm_product_cost": "374/13",
+  "absorbed_all_rank_constant": 229085.3520710059,
+  "rectangular_norm_bound": "exp(230000 + (193/200)*m^2), uniformly in N",
+  "leading_sector_bound": "exp((787/26)*m - (239/4000)*m*N), m <= N",
+  "leading_sum_bound_for_N_ge_1024": "exp(-239*N/8000)/(1-exp(-239*N/8000))",
+  "extended_aspect": "m <= 17*N/16, with margin 223/64000 before linear cost",
+  "scope": "Projected rectangular norm and minimal monomial; no full-sector estimate."
+}

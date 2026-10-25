@@ -1,0 +1,52 @@
+{
+  "rank": 4,
+  "partition": [
+    4,
+    2,
+    2,
+    1
+  ],
+  "nome": "1/2",
+  "normal_coordinate": "delta=t/t0-1, t0=-2",
+  "shifted_row": [
+    1,
+    0,
+    1,
+    1
+  ],
+  "defect_count": 0,
+  "contact": {
+    "sign": "+",
+    "height": 0,
+    "denominator_multiplicity": 2,
+    "numerator_multiplicity": 0
+  },
+  "added_row_term": [
+    {
+      "added_row": 1,
+      "laurent_coefficient": {
+        "-1": "-6615/8"
+      }
+    },
+    {
+      "added_row": 2,
+      "laurent_coefficient": {
+        "-2": "14175/64",
+        "-1": "178875/32"
+      }
+    },
+    {
+      "added_row": 4,
+      "laurent_coefficient": {
+        "-1": "2835/8"
+      }
+    }
+  ],
+  "completed_partition_laurent_coefficient": {
+    "-2": "14175/64",
+    "-1": "163755/32"
+  },
+  "requested_rational_pole_order": 1,
+  "actual_rational_pole_order": 2,
+  "status": "Exact excess pole remains after the full added-row sum for this partition."
+}
