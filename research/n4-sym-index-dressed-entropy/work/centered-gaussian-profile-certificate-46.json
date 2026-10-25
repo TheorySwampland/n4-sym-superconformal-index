@@ -1,0 +1,21 @@
+{
+  "status": "All adaptive Arb intervals and complete-mode tails passed",
+  "precision_bits": 192,
+  "finite_mode_cutoff": 512,
+  "tail_start": 513,
+  "physical_first_source": "[2.885777491936454854024946156320678502919185189152740454 +/- 3.51e-55] + [6.485674099511634269714668913686804910306725000746857281 +/- 2.19e-55]j",
+  "profile_height": "49/100",
+  "clock_phase_exponential": "[0.6003340982616179682998296033209729701647718172245846406 +/- 6.62e-56] + [0.7997493172641099678626298636848237210293790994973548545 +/- 5.20e-56]j",
+  "scalar_covariance_tail_bound": "[2.621739997642619276427136587070127081975842453796579171e-13 +/- 5.24e-68]",
+  "tested_interval_count": 549,
+  "accepted_interval_count": 275,
+  "maximum_dyadic_depth": 10,
+  "complete_profile_modulus_lower_bound": "1/8",
+  "complete_profile_scaled_action_lower_bound": "4/5",
+  "inequalities": [
+    "|a(c(r))| > 1/8 for every 0<=r<=1",
+    "Re(exp(2i psi(r))/a(c(r))) > 4/5 for every 0<=r<=1",
+    "Re(c(r)^2/a(c(r))) > (4/5)r^2 for every 0<r<=1"
+  ],
+  "scope": "Signed Gaussian contraction of the actual complete-source center quadratic form. No replacement of the exact centered Haar shape measure is asserted."
+}
