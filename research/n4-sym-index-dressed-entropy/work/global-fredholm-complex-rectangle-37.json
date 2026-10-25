@@ -1,0 +1,23 @@
+{
+  "status": "passed; all assertions use exact rational arithmetic",
+  "nome_modulus_squared": "349/400",
+  "nome_modulus_upper": "187/200",
+  "spectral_upper": "4/3",
+  "spectral_squared_margins_modes_1_to_6": [
+    1.1252777777777778,
+    0.7641875771604938,
+    0.7253909896047668,
+    2.185734028043023,
+    6.951092142529296,
+    17.943036765424935
+  ],
+  "phi_finite_minimum_squared": 0.00909939259497067,
+  "phi_tail_lower_squared": 0.9041256509478123,
+  "phi_uniform_lower": "9/100",
+  "prefactor_upper": 128,
+  "far_jet_threshold": "m >= 32 N",
+  "far_jet_sum_upper": "384 exp(-192 N^2 / 25)",
+  "low_jet_threshold": "1 <= m <= floor(N/2)",
+  "low_jet_ratio_squared": "48/49",
+  "scope": "Minimal physical monomials only; no complete-sector upper bound."
+}

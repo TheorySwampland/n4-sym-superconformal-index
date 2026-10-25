@@ -1,0 +1,20 @@
+{
+  "status": "all exact rational assertions passed",
+  "circle_radius": "1/2",
+  "physical_radius": "2/7",
+  "mode_cutoff": 128,
+  "square_root_decimal_precision": 40,
+  "circle_partial_upper": 11.215003112000833,
+  "circle_tail_upper": 3.0055928989637867e-05,
+  "circle_total_upper": 11.215033167929823,
+  "circle_constant": "45/4",
+  "finite_product_modulus_squared": 1.2771673006181672,
+  "product_tail_log_loss_upper": 0.0038772148396632846,
+  "infinite_p_product_modulus_lower_exceeds": 1,
+  "stable_prefactor_log_upper": "715/252",
+  "log_7_over_4_lower": 0.5589782118707739,
+  "polynomial_degree": "24*N^2",
+  "max_sector": "24*N",
+  "absolute_error_bound": "(4*exp(3)/3)*exp(-25*N^2/12)",
+  "scope": "Finite physical-degree resummation; no ordinary sector summability or asymptotic cancellation bound."
+}

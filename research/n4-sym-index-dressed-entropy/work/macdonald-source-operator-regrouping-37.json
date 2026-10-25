@@ -1,0 +1,12 @@
+{
+  "maximum_homogeneous_degree": 12,
+  "maximum_transverse_degree": 6,
+  "checked_partition": 272,
+  "checked_monomial": 23330,
+  "checked_marking": 2016,
+  "source_ratio_identity": true,
+  "marked_binomial_identity": true,
+  "trace_degree_band": true,
+  "rank_two_marked_trace_identity": true,
+  "status": "Exact finite algebra checks; no current norm estimate inferred."
+}

@@ -1,0 +1,60 @@
+{
+  "exact_cases": 136,
+  "status": "passed",
+  "probe": [
+    {
+      "N": 8,
+      "K": 64,
+      "threshold": 21,
+      "log_multiplier": 178.8971611537111,
+      "ratio_to_K_log_N": 1.3442398292998579,
+      "leading_term_lower": 165.72074655028814,
+      "binomial_upper": 234.8768924306187
+    },
+    {
+      "N": 16,
+      "K": 256,
+      "threshold": 85,
+      "log_multiplier": 861.3969431461668,
+      "ratio_to_K_log_N": 1.213606541126843,
+      "leading_term_lower": 817.6901292183912,
+      "binomial_upper": 1091.6963564663026
+    },
+    {
+      "N": 32,
+      "K": 1024,
+      "threshold": 341,
+      "log_multiplier": 4067.7340190316277,
+      "ratio_to_K_log_N": 1.1461913470531762,
+      "leading_term_lower": 3933.989060502821,
+      "binomial_upper": 5023.475337489515
+    },
+    {
+      "N": 64,
+      "K": 4096,
+      "threshold": 1365,
+      "log_multiplier": 18874.684627496386,
+      "ratio_to_K_log_N": 1.1080083785169348,
+      "leading_term_lower": 18480.57438538757,
+      "binomial_upper": 22824.029578902937
+    },
+    {
+      "N": 128,
+      "K": 16384,
+      "threshold": 5461,
+      "log_multiplier": 86228.39345204682,
+      "ratio_to_K_log_N": 1.0846930421412033,
+      "leading_term_lower": 85088.3288396,
+      "binomial_upper": 102431.68647062713
+    },
+    {
+      "N": 256,
+      "K": 65536,
+      "threshold": 21845,
+      "log_multiplier": 388663.7740591905,
+      "ratio_to_K_log_N": 1.0694948185126927,
+      "leading_term_lower": 385396.9271497414,
+      "binomial_upper": 454707.9085478916
+    }
+  ]
+}

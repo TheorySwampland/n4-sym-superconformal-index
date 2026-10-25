@@ -1,6 +1,6 @@
 # Literature and abelian-factor analysis
 
-This note records primary-source inspection on 2026-10-16, with a further source added on 2026-10-20. It does not establish or refute the proposition in the input. The precise distinction between a strict coefficientwise infinite-rank limit and coefficients at charges of order $N^2$ is essential throughout.
+This note records primary-source inspection on 2026-10-16, with further sources added on 2026-10-20 and 2026-10-25. It does not establish or refute the proposition in the input. The precise distinction between a strict coefficientwise infinite-rank limit and coefficients at charges of order $N^2$ is essential throughout.
 
 ## Source assessment
 
@@ -19,6 +19,12 @@ This note records primary-source inspection on 2026-10-16, with a further source
 ### Hyperbolic endpoint
 
 A possible analytic connection for the complex endpoint is [Eynard–Kristjansen, hep-th/9512052](https://arxiv.org/abs/hep-th/9512052). They express the auxiliary function of the random-lattice \(O(n)\) model using theta functions and study \(|n|>2\). This suggests a method worth testing against the hyperbolic collision monodromy in [complex-gap-monodromy.md](complex-gap-monodromy.md): infinite algebraic branching does not itself prevent a transcendental uniformization. No identification of that model with the present three-component rotated-resolvent problem has been established.
+
+### Giant-graviton continuation
+
+[Chen–Mahajan–Tang, 2407.08155v1](https://arxiv.org/html/2407.08155), inspected on 2026-10-25, derives the double-contour Fredholm sectors from eigenvalue instantons without the intermediate Hubbard–Stratonovich transformation. The discussion explicitly restricts the instanton analysis to the confining phase and uses formal large-rank expansions. The abstract's convergence description does not supply the marked-Gaussian integrability or macroscopic-sector estimate needed at the complex points considered here. The [finite physical-degree resummation](global-fredholm-resummation-37.md) provides a separate reconstruction that does not exchange the infinite sector sum and the Gaussian integral.
+
+[Ezroura–Liu–Rajappa, 2408.02759v1](https://arxiv.org/html/2408.02759), also inspected on 2026-10-25, relates Murthy sectors to wrapped D3-brane contributions while retaining the distinction between analytic continuation and a fixed unit-circle prescription. A wrapped rank-$m$ contribution generally receives several sector sizes up to $m$. The paper gives explicit half-BPS and Schur calculations; its full $1/16$-BPS pole-family identification remains incomplete without the additional continuation terms. This is a useful model for regrouping physical currents before estimating them, rather than a theorem bounding the complete source current or the entropy in the present problem.
 
 ### Variable-rank block check
 
