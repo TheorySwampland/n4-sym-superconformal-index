@@ -1,0 +1,19 @@
+{
+  "status": "passed; exact integer/rational inequalities only",
+  "polynomial": "x^3+3p x^2-3p x-p^2, p=9/10-i/4",
+  "rouche_center": [
+    "-494847/2000000",
+    "573129/10000000"
+  ],
+  "rouche_radius": "1/1000000",
+  "constant_residual_upper": 1.375778803590818e-07,
+  "linear_coefficient_modulus_lower": "15/4",
+  "rouche_remainder_upper": 1.3757992164880751e-07,
+  "rouche_linear_boundary_lower": 3.75e-06,
+  "zero_modulus_upper": 0.2539757169673785,
+  "higher_mode_disk_radius": "51/200",
+  "higher_mode_relative_error_upper": 0.5528061380952909,
+  "higher_mode_total_error_sum_upper": 0.7613218290590282,
+  "conclusion": "The scalar contracted-bulk Gaussian product has a simple pole at |x|<127/500<|x*|<2/7; modes k>=2 are analytic and nonzero there.",
+  "scope": "This certifies a singular covariance factor and an obstruction to its separate Taylor transfer. It does not assert a pole of the exact physical sector or prove that every singularity survives the remaining rank-N integral."
+}

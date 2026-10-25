@@ -1,0 +1,19 @@
+{
+  "arithmetic": "exact rational",
+  "nome_radius": "19/20",
+  "activity_radius": "2",
+  "chiral_ratio_decimal": 0.8362406704383548,
+  "vector_genus_one_upper_decimal": 18.524732094126364,
+  "chiral_numerator_upper_decimal": 1.8920416363060948,
+  "chiral_denominator_head_cutoff": 32,
+  "chiral_denominator_head_decimal": 19.949984060039384,
+  "chiral_denominator_tail_upper_decimal": 0.0018606184308657884,
+  "complete_bath_upper_decimal": 40.368618408902705,
+  "complete_bath_certified_upper": "41",
+  "log_activity_nome_gain_lower": "83/120",
+  "native_nome_cutoff": "348 N^2",
+  "removed_balanced_degree": "d >= 72 N^2",
+  "scalar_removed_part_bound": "82 exp(64 - 29 N^2/5)",
+  "unit_probe_removed_part_bound": "82 exp(64 - 19 N^2/5)",
+  "all_assertions_passed": true
+}
