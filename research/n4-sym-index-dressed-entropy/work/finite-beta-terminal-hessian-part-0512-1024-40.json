@@ -1,0 +1,12 @@
+{
+  "node_sha256": "bc71bb9e1f6bd50548ec70d07b89d0b16e4f5f6a4c50c56cfa983cc641fe538d",
+  "start": 512,
+  "stop": 1024,
+  "engine_sha256": "9ddd9158e8879e65ad32f5d6c60dbc0d330395d1df0227cc57ccacb8b677c59d",
+  "force_engine_sha256": "717e1d33513fa3562a7e59f4ee6fd45a7c1c56580786a01ee053a6de5b202e9c",
+  "unscaled_quadrature_sum": "[-2.77261e+5 +/- 0.819]",
+  "kernel_evaluations": 262144,
+  "logarithm_product_tail": "[4.1790228970503046860400667266972558216e-21 +/- 1.03e-59]",
+  "elapsed_seconds": 13.39,
+  "passed": true
+}

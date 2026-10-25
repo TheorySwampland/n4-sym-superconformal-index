@@ -1,0 +1,308 @@
+{
+  "status": "passed",
+  "parameters": {
+    "p": "1/2",
+    "t": "1/3"
+  },
+  "cartan_check_count": 17,
+  "external_residue_check_count": 5,
+  "thermal_block_check_count": 16,
+  "cartan": [
+    {
+      "rank": 1,
+      "partition": [
+        0
+      ],
+      "diagonal": "3/2"
+    },
+    {
+      "rank": 1,
+      "partition": [
+        1
+      ],
+      "diagonal": "-1/2"
+    },
+    {
+      "rank": 1,
+      "partition": [
+        2
+      ],
+      "diagonal": "-5/56"
+    },
+    {
+      "rank": 1,
+      "partition": [
+        3
+      ],
+      "diagonal": "31/2464"
+    },
+    {
+      "rank": 2,
+      "partition": [
+        0,
+        0
+      ],
+      "diagonal": "20/27"
+    },
+    {
+      "rank": 2,
+      "partition": [
+        1,
+        0
+      ],
+      "diagonal": "388/297"
+    },
+    {
+      "rank": 2,
+      "partition": [
+        2,
+        0
+      ],
+      "diagonal": "79451/54648"
+    },
+    {
+      "rank": 2,
+      "partition": [
+        1,
+        1
+      ],
+      "diagonal": "-38/81"
+    },
+    {
+      "rank": 2,
+      "partition": [
+        3,
+        0
+      ],
+      "diagonal": "4182835/2801952"
+    },
+    {
+      "rank": 2,
+      "partition": [
+        2,
+        1
+      ],
+      "diagonal": "-1459/3240"
+    },
+    {
+      "rank": 3,
+      "partition": [
+        0,
+        0,
+        0
+      ],
+      "diagonal": "5863/8262"
+    },
+    {
+      "rank": 3,
+      "partition": [
+        1,
+        0,
+        0
+      ],
+      "diagonal": "304007/404838"
+    },
+    {
+      "rank": 3,
+      "partition": [
+        2,
+        0,
+        0
+      ],
+      "diagonal": "66296989/87921288"
+    },
+    {
+      "rank": 3,
+      "partition": [
+        1,
+        1,
+        0
+      ],
+      "diagonal": "31037/23814"
+    },
+    {
+      "rank": 3,
+      "partition": [
+        3,
+        0,
+        0
+      ],
+      "diagonal": "59197657/78949728"
+    },
+    {
+      "rank": 3,
+      "partition": [
+        2,
+        1,
+        0
+      ],
+      "diagonal": "1270096987/967134168"
+    },
+    {
+      "rank": 3,
+      "partition": [
+        1,
+        1,
+        1
+      ],
+      "diagonal": "-1417/3402"
+    }
+  ],
+  "residue": [
+    {
+      "rank": 1,
+      "partition": [
+        2
+      ],
+      "diagonal": "-5/56"
+    },
+    {
+      "rank": 2,
+      "partition": [
+        2,
+        0
+      ],
+      "diagonal": "79451/54648"
+    },
+    {
+      "rank": 2,
+      "partition": [
+        1,
+        1
+      ],
+      "diagonal": "-38/81"
+    },
+    {
+      "rank": 3,
+      "partition": [
+        2,
+        0,
+        0
+      ],
+      "diagonal": "66296989/87921288"
+    },
+    {
+      "rank": 3,
+      "partition": [
+        1,
+        1,
+        0
+      ],
+      "diagonal": "31037/23814"
+    }
+  ],
+  "thermal": [
+    {
+      "rank": 2,
+      "marks": 2,
+      "weight": "unit",
+      "degree": 0,
+      "value": "12160/8019"
+    },
+    {
+      "rank": 2,
+      "marks": 2,
+      "weight": "unit",
+      "degree": 1,
+      "value": "14340164/2766555"
+    },
+    {
+      "rank": 2,
+      "marks": 2,
+      "weight": "unit",
+      "degree": 2,
+      "value": "443671695913/46810110600"
+    },
+    {
+      "rank": 2,
+      "marks": 2,
+      "weight": "unit",
+      "degree": 3,
+      "value": "59732343667969/4269082086720"
+    },
+    {
+      "rank": 2,
+      "marks": 2,
+      "weight": "rational",
+      "degree": 0,
+      "value": "2432/2673"
+    },
+    {
+      "rank": 2,
+      "marks": 2,
+      "weight": "rational",
+      "degree": 1,
+      "value": "3585041/1089855"
+    },
+    {
+      "rank": 2,
+      "marks": 2,
+      "weight": "rational",
+      "degree": 2,
+      "value": "46281338065631/7302377253600"
+    },
+    {
+      "rank": 2,
+      "marks": 2,
+      "weight": "rational",
+      "degree": 3,
+      "value": "46626291860318191/4764295608779520"
+    },
+    {
+      "rank": 2,
+      "marks": 3,
+      "weight": "unit",
+      "degree": 0,
+      "value": "17925205/4979799"
+    },
+    {
+      "rank": 2,
+      "marks": 3,
+      "weight": "unit",
+      "degree": 1,
+      "value": "5698725222089/421290995400"
+    },
+    {
+      "rank": 2,
+      "marks": 3,
+      "weight": "unit",
+      "degree": 2,
+      "value": "10009211812981745/368848692292608"
+    },
+    {
+      "rank": 2,
+      "marks": 3,
+      "weight": "unit",
+      "degree": 3,
+      "value": "52236403373878308119/1252446226273566720"
+    },
+    {
+      "rank": 2,
+      "marks": 3,
+      "weight": "rational",
+      "degree": 0,
+      "value": "3585041/1659933"
+    },
+    {
+      "rank": 2,
+      "marks": 3,
+      "weight": "rational",
+      "degree": 1,
+      "value": "5698725222089/663852477600"
+    },
+    {
+      "rank": 2,
+      "marks": 3,
+      "weight": "rational",
+      "degree": 2,
+      "value": "297827233508243748827/16399012859329351680"
+    },
+    {
+      "rank": 2,
+      "marks": 3,
+      "weight": "rational",
+      "degree": 3,
+      "value": "122389919568017466088843/4193189965563901378560"
+    }
+  ]
+}

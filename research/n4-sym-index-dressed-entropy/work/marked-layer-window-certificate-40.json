@@ -1,0 +1,67 @@
+{
+  "status": "all exact rational inequalities passed",
+  "t": {
+    "fraction": "1/300",
+    "decimal": 0.0033333333333333335
+  },
+  "window_fraction": {
+    "fraction": "1/100",
+    "decimal": 0.01
+  },
+  "D_remainder_factor_upper": {
+    "fraction": "6060000000000000000000000000000010100000000000000000000000000000000000000000000000000000000000000000000/999999999999999999999999999999999700000000000000000000000000000000029999999999999999999999999999999999",
+    "decimal": 6.06
+  },
+  "F_remainder_factor_upper": {
+    "fraction": "4190400000000000000000000000000000013/1000000000000000000000000000000000000",
+    "decimal": 4.1904
+  },
+  "F_upper": {
+    "fraction": "2320218261900000000000000000000000000268801/231420033030420000000000000000000000000000000",
+    "decimal": 0.010026004367543275
+  },
+  "F_simplified_upper": {
+    "fraction": "101/10000",
+    "decimal": 0.0101
+  },
+  "log_300_upper": {
+    "fraction": "23/4",
+    "decimal": 5.75
+  },
+  "exp_23_over_4_positive_partial_sum": {
+    "fraction": "840460654925602705030928189358481/2675004047229796708138352640000",
+    "decimal": 314.1904236728068
+  },
+  "quadratic_exponent_upper": {
+    "fraction": "-377/42500",
+    "decimal": -0.008870588235294118
+  },
+  "certified_quadratic_decay": {
+    "fraction": "1/125",
+    "decimal": 0.008
+  },
+  "exp_13_over_10_positive_partial_sum": {
+    "fraction": "871241/240000",
+    "decimal": 3.630170833333333
+  },
+  "linear_window_fraction": {
+    "fraction": "1/30",
+    "decimal": 0.03333333333333333
+  },
+  "log_3_upper": {
+    "fraction": "11/10",
+    "decimal": 1.1
+  },
+  "exp_11_over_10_positive_partial_sum": {
+    "fraction": "36338391274547567/12096000000000000",
+    "decimal": 3.0041659453164327
+  },
+  "linear_exponent_upper": {
+    "fraction": "-1/120",
+    "decimal": -0.008333333333333333
+  },
+  "certified_linear_decay": {
+    "fraction": "1/120",
+    "decimal": 0.008333333333333333
+  }
+}

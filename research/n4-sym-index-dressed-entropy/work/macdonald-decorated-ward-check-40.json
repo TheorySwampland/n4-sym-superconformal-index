@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "exact_arithmetic": true,
+  "checks": [
+    {
+      "current_factor_count": 1,
+      "reduced_kernel_degree": 4,
+      "rank": 2,
+      "thermal_degree_checked": 3,
+      "partition_count": 6,
+      "thermal_pairing": true,
+      "all_auxiliary_residues": true,
+      "auxiliary_residue_sum_at_sample": "1242258927511/4341833873760"
+    },
+    {
+      "current_factor_count": 2,
+      "reduced_kernel_degree": 7,
+      "rank": 2,
+      "thermal_degree_checked": 3,
+      "partition_count": 6,
+      "thermal_pairing": true,
+      "all_auxiliary_residues": true,
+      "auxiliary_residue_sum_at_sample": "9620814255065725029773/61641861745233595567830"
+    }
+  ],
+  "scope": "Decorated one-box spectral trace; no claim that it equals a higher physical mark."
+}

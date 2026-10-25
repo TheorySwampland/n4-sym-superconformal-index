@@ -1,0 +1,33 @@
+{
+  "scope": "A bounded real zero-mass semicircle-density variation at the exact terminal equilibrium.",
+  "node_sha256": "bc71bb9e1f6bd50548ec70d07b89d0b16e4f5f6a4c50c56cfa983cc641fe538d",
+  "nodes": 2048,
+  "parts": [
+    [
+      0,
+      137
+    ],
+    [
+      137,
+      300
+    ],
+    [
+      300,
+      512
+    ],
+    [
+      512,
+      1024
+    ]
+  ],
+  "engine_sha256": "9ddd9158e8879e65ad32f5d6c60dbc0d330395d1df0227cc57ccacb8b677c59d",
+  "force_engine_sha256": "717e1d33513fa3562a7e59f4ee6fd45a7c1c56580786a01ee053a6de5b202e9c",
+  "logarithmic_energy": "[0.9988823381072969377086554023987821189 +/- 4.37e-38]",
+  "analytic_kernel_integral": "[1.00634 +/- 4.47e-6]",
+  "represented_hessian_energy": "[-0.00745 +/- 5.51e-6]",
+  "analytic_quadrature_error": "[0.00025934663125667889024997989224127231247 +/- 5.63e-42]",
+  "complete_product_error": "[4.1106404616128536751336840189899350116e-21 +/- 4.19e-59]",
+  "exact_hessian_upper": "[-0.0071938517413841700772227643321816414654 +/- 4.30e-41]",
+  "admissible_epsilon": "[0.0065695636013597668628704405981042040777 +/- 3.05e-41]",
+  "passed": true
+}

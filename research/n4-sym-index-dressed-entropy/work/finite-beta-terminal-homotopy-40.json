@@ -1,0 +1,29 @@
+{
+  "scope": "H_t(x)=(1-t)b x+t chi(x), for all t in [0,1] and x in the filled E1.005; all mixed t,s pairs are guarded.",
+  "cdf_sha256": "9e074062d88f39db941352780163180153e517c9191d121a136a486ea2e2f7fa",
+  "geometry_sha256": "2a431d165be6725dfeb950724629889f5d49c24bff6414c6e72f7955b8e01f8d",
+  "precision_bits": 128,
+  "threads": 1,
+  "normalized_union_imaginary_radius": "[0.065706218114972144817599981863892653901 +/- 4.28e-40]",
+  "normalized_homotopy_ellipse": "1.11",
+  "angular_derivative_real_lower": "[0.46714573805704034947794411891663912684 +/- 2.75e-39]",
+  "shifted_divisor_guard": [
+    {
+      "divisor": "scalar",
+      "normalized_imaginary_margin": "[0.71239728323481320667407770399823820113 +/- 6.65e-40]",
+      "angular_modulus_margin": "[0.74292892611026426447071706832326258327 +/- 3.83e-39]"
+    },
+    {
+      "divisor": "vector_one",
+      "normalized_imaginary_margin": "[0.0019587130771289267387654558806626793762 +/- 3.18e-41]",
+      "angular_modulus_margin": "[0.0020426588326416757146570681417152135501 +/- 4.56e-41]"
+    },
+    {
+      "divisor": "vector_two",
+      "normalized_imaginary_margin": "[0.13532986238420214311273087548911066656 +/- 4.69e-39]",
+      "angular_modulus_margin": "[0.14112977645733947853814767567514178470 +/- 1.22e-39]"
+    }
+  ],
+  "smooth_pair_domain": "2 b E1.11, contained in the already certified 2 b E1.45 smooth-product domain",
+  "passed": true
+}

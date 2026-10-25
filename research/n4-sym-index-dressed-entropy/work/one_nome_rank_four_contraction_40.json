@@ -1,0 +1,45 @@
+{
+  "arithmetic_progression": {
+    "root_mode_count": 5,
+    "rank3": "c**3 + 4*t**3",
+    "rank4": "c**6 + 16*c**3*t**3 + 12*c**2*t**4 + 36*c*t**5",
+    "matrix_trace_equal": true,
+    "partition_equal": true,
+    "partition": {
+      "diagonal": "c**6",
+      "moment3": "16*c**3*t**3",
+      "moment4": "12*c**2*t**4",
+      "additive": "36*c*t**5",
+      "distinct": "0"
+    }
+  },
+  "sum_free_nonzero_support": {
+    "root_mode_count": 5,
+    "rank3": "c**3 + 4*t**3",
+    "rank4": "c**6 + 16*c**3*t**3 + 12*c**2*t**4",
+    "matrix_trace_equal": true,
+    "partition_equal": true,
+    "partition": {
+      "diagonal": "c**6",
+      "moment3": "16*c**3*t**3",
+      "moment4": "12*c**2*t**4",
+      "additive": "0",
+      "distinct": "0"
+    }
+  },
+  "complex_signed": {
+    "root_mode_count": 7,
+    "rank3": "196/125 + 8230*I/343",
+    "rank4": "-15852804/42875 - 367903288*I/1500625",
+    "matrix_trace_equal": true,
+    "partition_equal": true,
+    "partition": {
+      "diagonal": "-8*I",
+      "moment3": "-8767824/42875 - 6320176*I/42875",
+      "moment4": "-288 - 123711228*I/1500625",
+      "additive": "167004/1225 - 11988*I/1225",
+      "distinct": "-2376/175 + 432*I/175"
+    }
+  },
+  "isospectral_difference": "36*c*t**5"
+}

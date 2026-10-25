@@ -1,0 +1,138 @@
+{
+  "status": "all exact symbolic and rational assertions passed",
+  "formal_identity": [
+    "geometric row sum",
+    "excluded-output defect",
+    "relative defect factor"
+  ],
+  "rank_two_case": [
+    {
+      "N": 1,
+      "reverse_degree": 0,
+      "HS_squared": "119840000/1235429",
+      "match": true
+    },
+    {
+      "N": 1,
+      "reverse_degree": 1,
+      "HS_squared": "299600/841",
+      "match": true
+    },
+    {
+      "N": 1,
+      "reverse_degree": 2,
+      "HS_squared": "1123111269/1235429",
+      "match": true
+    },
+    {
+      "N": 1,
+      "reverse_degree": 3,
+      "HS_squared": "614630149/336400",
+      "match": true
+    },
+    {
+      "N": 1,
+      "reverse_degree": 4,
+      "HS_squared": "637318813019469/197668640000",
+      "match": true
+    },
+    {
+      "N": 1,
+      "reverse_degree": 5,
+      "HS_squared": "276446029978349/53824000000",
+      "match": true
+    },
+    {
+      "N": 1,
+      "reverse_degree": 6,
+      "HS_squared": "241265746688737943669/31626982400000000",
+      "match": true
+    },
+    {
+      "N": 2,
+      "reverse_degree": 0,
+      "HS_squared": "168560400/1235429",
+      "match": true
+    },
+    {
+      "N": 2,
+      "reverse_degree": 1,
+      "HS_squared": "421401/841",
+      "match": true
+    },
+    {
+      "N": 2,
+      "reverse_degree": 2,
+      "HS_squared": "612394632881/494171600",
+      "match": true
+    },
+    {
+      "N": 2,
+      "reverse_degree": 3,
+      "HS_squared": "326313922001/134560000",
+      "match": true
+    },
+    {
+      "N": 2,
+      "reverse_degree": 4,
+      "HS_squared": "329345010703794681/79067456000000",
+      "match": true
+    },
+    {
+      "N": 2,
+      "reverse_degree": 5,
+      "HS_squared": "139541552462443801/21529600000000",
+      "match": true
+    },
+    {
+      "N": 2,
+      "reverse_degree": 6,
+      "HS_squared": "119158152097793542340481/12650792960000000000",
+      "match": true
+    },
+    {
+      "N": 3,
+      "reverse_degree": 0,
+      "HS_squared": "16236073/95033",
+      "match": true
+    },
+    {
+      "N": 3,
+      "reverse_degree": 1,
+      "HS_squared": "211068949/336400",
+      "match": true
+    },
+    {
+      "N": 3,
+      "reverse_degree": 2,
+      "HS_squared": "301897246875469/197668640000",
+      "match": true
+    },
+    {
+      "N": 3,
+      "reverse_degree": 3,
+      "HS_squared": "158606758778349/53824000000",
+      "match": true
+    },
+    {
+      "N": 3,
+      "reverse_degree": 4,
+      "HS_squared": "157709706719624343669/31626982400000000",
+      "match": true
+    },
+    {
+      "N": 3,
+      "reverse_degree": 5,
+      "HS_squared": "65924757009392886549/8611840000000000",
+      "match": true
+    },
+    {
+      "N": 3,
+      "reverse_degree": 6,
+      "HS_squared": "55568757683499546276827869/5060317184000000000000",
+      "match": true
+    }
+  ],
+  "relative_defect": "|p|^(2*N+2)*(1-z^2)/(1-|p|^4*z^2)",
+  "scope": "Exact all-N rank-two formula plus general fixed-rank projection theorem; no inference about a joint macroscopic rank limit."
+}
