@@ -1,0 +1,43 @@
+{
+  "status": "all interval-cover and exact rational tail checks passed",
+  "precision_bits": 192,
+  "nome_circle_radius": "19/20",
+  "sector_contour_ratio": "7/10",
+  "pressure_modes_explicit": [
+    1,
+    2,
+    3
+  ],
+  "uniform_pressure_cap": "8",
+  "angular_cells_tested": 1182,
+  "accepted_leaf_count": 623,
+  "accepted_leaf_depth_count": {
+    "7": 2,
+    "8": 26,
+    "9": 371,
+    "10": 146,
+    "11": 15,
+    "12": 19,
+    "13": 16,
+    "14": 28
+  },
+  "maximum_accepted_pressure_upper": "[7.98522918844536601505503045218420689131607095158272469496 +/- 3.06e-57]",
+  "mode_4_uniform_source_upper": 0.9583540603943074,
+  "complete_positive_source_sum_upper": 60.69499923861019,
+  "complete_positive_source_sum_cap": "62",
+  "index_linear_constant": "64",
+  "normalization_log_upper": 62.24601293948484,
+  "normalization_log_cap": "64",
+  "sector_quadratic_upper": 45.527337876408446,
+  "sector_quadratic_cap": "50",
+  "sector_euler_log_cap": "120",
+  "physical_log_circle_ratio_lower": 0.025176728586171312,
+  "physical_log_circle_ratio_cap": ">1/40",
+  "physical_cauchy_prefactor_cap": "41",
+  "nome_degree_factor": 348,
+  "exact_original_sector_limit": "12N",
+  "index_jet_error": "41 exp(64+64N-7N^2/10)",
+  "low_sector_fraction": "2/5",
+  "individual_low_sector_jet_error": "41 exp(120-7N^2/10)",
+  "scope": "Complete one-nome source; finite physical jet, no mark-radius assumption."
+}

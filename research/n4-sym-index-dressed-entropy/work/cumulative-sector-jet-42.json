@@ -1,0 +1,9 @@
+{
+  "rank": 2,
+  "physical_height_cutoff": 10,
+  "method": "exact integer plethystic recurrence and central projection",
+  "coefficient_z6_v0": -10,
+  "coefficient_z10_v0": 15,
+  "second_sector_onset": 16,
+  "same_angular_parity_opposite_sign": true
+}

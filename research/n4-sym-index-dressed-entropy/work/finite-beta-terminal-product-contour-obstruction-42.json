@@ -1,0 +1,28 @@
+{
+  "scope": "Existing interval CDF data certify two unequal-radius transverse points required by the product-contour obstruction.",
+  "node_sha256": "bc71bb9e1f6bd50548ec70d07b89d0b16e4f5f6a4c50c56cfa983cc641fe538d",
+  "cdf_sha256": "9e074062d88f39db941352780163180153e517c9191d121a136a486ea2e2f7fa",
+  "precision_bits": 128,
+  "threads": 1,
+  "positive_node_index": 164,
+  "positive_angle": "[0.699764504 +/- 3.99e-10] + [-0.712622070 +/- 7.33e-10]j",
+  "positive_argument_target_for_reflection": "[0.556872557 +/- 8.34e-10]",
+  "bracketing_node_indices": [
+    348,
+    349
+  ],
+  "bracketing_real_x": [
+    "[0.86047641763163212217139122985793746802 +/- 8.84e-39]",
+    "[0.85969385726107263300501627954346727436 +/- 8.03e-39]"
+  ],
+  "bracketing_angle": [
+    "[0.55763427 +/- 5.27e-9] + [-0.62740068 +/- 1.20e-9]j",
+    "[0.55672647 +/- 9.42e-10] + [-0.62668413 +/- 5.25e-9]j"
+  ],
+  "intermediate_point_imaginary_upper": "[-0.62461890085312484808921043718946335528 +/- 3.06e-39]",
+  "shifted_positive_point_radius_lower": "[2.0393315228290906149678257695089837550 +/- 1.83e-38]",
+  "reflected_intermediate_point_radius_upper": "[0.53546545506745644159273238070819456121 +/- 3.55e-39]",
+  "radial_separation_lower": "[1.5038660677616341733750933888007891938 +/- 3.36e-38]",
+  "angular_transversality_lower": "[0.46714573805704034947794411891663912684 +/- 2.75e-39]",
+  "passed": true
+}

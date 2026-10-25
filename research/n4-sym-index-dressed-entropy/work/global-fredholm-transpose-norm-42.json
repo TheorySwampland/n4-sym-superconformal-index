@@ -1,0 +1,16 @@
+{
+  "status": "passed; every assertion uses exact rational arithmetic",
+  "nome": "9/10-i/4",
+  "finite_mode_cutoff": 128,
+  "kernel_finite": 15.248436403123117,
+  "kernel_tail_upper": 4.09631287572399e-05,
+  "weight_finite": 0.5767675351095347,
+  "weight_tail_upper": 2.047713992487676e-05,
+  "combined_upper": 16.402053390750794,
+  "certified_constant": "16403/1000",
+  "rectangle_bound": "||Q'_(N^m)(p)||_Hall^2 <= |phi_m(p)/phi_infinity(p)|^2 exp((16403/1000)N^2), uniformly in m",
+  "leading_tail_start": "m>=10N",
+  "leading_area_rate_before_rounding": "-13/20000",
+  "minimal_monomial_bound": "128 exp(-m^2/2000), uniformly on |x|<=2/7",
+  "scope": "Rectangular projected norm and leading physical monomials; no new complete physical-sector or complete finite-jet bound."
+}

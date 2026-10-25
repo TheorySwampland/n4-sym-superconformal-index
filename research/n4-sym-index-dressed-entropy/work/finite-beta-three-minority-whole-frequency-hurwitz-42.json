@@ -1,0 +1,465 @@
+{
+  "batch": 42,
+  "physical_dimension": 8,
+  "relative_branches": 7,
+  "scope": "Every frequency 0<s<=1/4 and every |u|<=1; all seven branches wherever regular",
+  "transform": "(1+t)^49(1+h)^49 N(t/(4(1+t)),(1-h)/(1+h)); positive global primitive normalization",
+  "method": "Exact fraction-free polynomial Hurwitz recurrence; positive coefficients in t",
+  "leading_coefficient_and_minor_summary": [
+    {
+      "order": 0,
+      "degree": 49,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 50,
+      "maximum_coefficient_bits": 525
+    },
+    {
+      "order": 1,
+      "degree": 49,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 50,
+      "maximum_coefficient_bits": 529
+    },
+    {
+      "order": 2,
+      "degree": 98,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 99,
+      "maximum_coefficient_bits": 1063,
+      "seconds": 0.0026577090029604733
+    },
+    {
+      "order": 3,
+      "degree": 147,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 148,
+      "maximum_coefficient_bits": 1600,
+      "seconds": 0.005594916990958154
+    },
+    {
+      "order": 4,
+      "degree": 196,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 197,
+      "maximum_coefficient_bits": 2138,
+      "seconds": 0.04818708298262209
+    },
+    {
+      "order": 5,
+      "degree": 245,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 246,
+      "maximum_coefficient_bits": 2677,
+      "seconds": 0.12496716703753918
+    },
+    {
+      "order": 6,
+      "degree": 294,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 295,
+      "maximum_coefficient_bits": 3218,
+      "seconds": 0.23946283297846094
+    },
+    {
+      "order": 7,
+      "degree": 343,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 344,
+      "maximum_coefficient_bits": 3759,
+      "seconds": 0.37208758300403133
+    },
+    {
+      "order": 8,
+      "degree": 392,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 393,
+      "maximum_coefficient_bits": 4300,
+      "seconds": 0.5118237499846146
+    },
+    {
+      "order": 9,
+      "degree": 441,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 442,
+      "maximum_coefficient_bits": 4842,
+      "seconds": 0.7041074999724515
+    },
+    {
+      "order": 10,
+      "degree": 490,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 491,
+      "maximum_coefficient_bits": 5384,
+      "seconds": 0.9067225829930976
+    },
+    {
+      "order": 11,
+      "degree": 539,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 540,
+      "maximum_coefficient_bits": 5926,
+      "seconds": 1.1991084999754094
+    },
+    {
+      "order": 12,
+      "degree": 588,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 589,
+      "maximum_coefficient_bits": 6468,
+      "seconds": 1.4693541660089977
+    },
+    {
+      "order": 13,
+      "degree": 637,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 638,
+      "maximum_coefficient_bits": 7009,
+      "seconds": 1.7299032919690944
+    },
+    {
+      "order": 14,
+      "degree": 686,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 687,
+      "maximum_coefficient_bits": 7550,
+      "seconds": 1.9624482920044102
+    },
+    {
+      "order": 15,
+      "degree": 735,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 736,
+      "maximum_coefficient_bits": 8090,
+      "seconds": 2.285287500009872
+    },
+    {
+      "order": 16,
+      "degree": 784,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 785,
+      "maximum_coefficient_bits": 8630,
+      "seconds": 2.6362836659536697
+    },
+    {
+      "order": 17,
+      "degree": 833,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 834,
+      "maximum_coefficient_bits": 9168,
+      "seconds": 3.072508583019953
+    },
+    {
+      "order": 18,
+      "degree": 882,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 883,
+      "maximum_coefficient_bits": 9706,
+      "seconds": 3.342505540989805
+    },
+    {
+      "order": 19,
+      "degree": 931,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 932,
+      "maximum_coefficient_bits": 10242,
+      "seconds": 3.821977582992986
+    },
+    {
+      "order": 20,
+      "degree": 980,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 981,
+      "maximum_coefficient_bits": 10778,
+      "seconds": 4.0384461670182645
+    },
+    {
+      "order": 21,
+      "degree": 1029,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1030,
+      "maximum_coefficient_bits": 11312,
+      "seconds": 4.63791275001131
+    },
+    {
+      "order": 22,
+      "degree": 1078,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1079,
+      "maximum_coefficient_bits": 11844,
+      "seconds": 4.948406624956988
+    },
+    {
+      "order": 23,
+      "degree": 1127,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1128,
+      "maximum_coefficient_bits": 12376,
+      "seconds": 5.473796334001236
+    },
+    {
+      "order": 24,
+      "degree": 1176,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1177,
+      "maximum_coefficient_bits": 12905,
+      "seconds": 5.734358625020832
+    },
+    {
+      "order": 25,
+      "degree": 1225,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1226,
+      "maximum_coefficient_bits": 13433,
+      "seconds": 5.979604707972612
+    },
+    {
+      "order": 26,
+      "degree": 1274,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1275,
+      "maximum_coefficient_bits": 13958,
+      "seconds": 6.030951125023421
+    },
+    {
+      "order": 27,
+      "degree": 1323,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1324,
+      "maximum_coefficient_bits": 14482,
+      "seconds": 6.467205124965403
+    },
+    {
+      "order": 28,
+      "degree": 1372,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1373,
+      "maximum_coefficient_bits": 15004,
+      "seconds": 6.645890416984912
+    },
+    {
+      "order": 29,
+      "degree": 1421,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1422,
+      "maximum_coefficient_bits": 15523,
+      "seconds": 7.182020875043236
+    },
+    {
+      "order": 30,
+      "degree": 1470,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1471,
+      "maximum_coefficient_bits": 16040,
+      "seconds": 7.3244401249685325
+    },
+    {
+      "order": 31,
+      "degree": 1519,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1520,
+      "maximum_coefficient_bits": 16554,
+      "seconds": 7.885635540995281
+    },
+    {
+      "order": 32,
+      "degree": 1568,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1569,
+      "maximum_coefficient_bits": 17066,
+      "seconds": 7.731357124983333
+    },
+    {
+      "order": 33,
+      "degree": 1617,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1618,
+      "maximum_coefficient_bits": 17575,
+      "seconds": 8.321259958960582
+    },
+    {
+      "order": 34,
+      "degree": 1666,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1667,
+      "maximum_coefficient_bits": 18081,
+      "seconds": 8.04886645800434
+    },
+    {
+      "order": 35,
+      "degree": 1715,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1716,
+      "maximum_coefficient_bits": 18583,
+      "seconds": 8.480081790999975
+    },
+    {
+      "order": 36,
+      "degree": 1764,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1765,
+      "maximum_coefficient_bits": 19083,
+      "seconds": 7.989379916980397
+    },
+    {
+      "order": 37,
+      "degree": 1813,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1814,
+      "maximum_coefficient_bits": 19580,
+      "seconds": 8.358846125018317
+    },
+    {
+      "order": 38,
+      "degree": 1862,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1863,
+      "maximum_coefficient_bits": 20073,
+      "seconds": 7.684570749988779
+    },
+    {
+      "order": 39,
+      "degree": 1911,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1912,
+      "maximum_coefficient_bits": 20564,
+      "seconds": 8.10626712499652
+    },
+    {
+      "order": 40,
+      "degree": 1960,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 1961,
+      "maximum_coefficient_bits": 21051,
+      "seconds": 7.25996799999848
+    },
+    {
+      "order": 41,
+      "degree": 2009,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 2010,
+      "maximum_coefficient_bits": 21534,
+      "seconds": 7.71825912501663
+    },
+    {
+      "order": 42,
+      "degree": 2058,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 2059,
+      "maximum_coefficient_bits": 22014,
+      "seconds": 6.643658791028429
+    },
+    {
+      "order": 43,
+      "degree": 2107,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 2108,
+      "maximum_coefficient_bits": 22489,
+      "seconds": 6.902539667033125
+    },
+    {
+      "order": 44,
+      "degree": 2156,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 2157,
+      "maximum_coefficient_bits": 22961,
+      "seconds": 5.643122250039596
+    },
+    {
+      "order": 45,
+      "degree": 2205,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 2206,
+      "maximum_coefficient_bits": 23428,
+      "seconds": 5.704260082973633
+    },
+    {
+      "order": 46,
+      "degree": 2254,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 2255,
+      "maximum_coefficient_bits": 23891,
+      "seconds": 4.048708166985307
+    },
+    {
+      "order": 47,
+      "degree": 2303,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 2304,
+      "maximum_coefficient_bits": 24349,
+      "seconds": 3.926585416018497
+    },
+    {
+      "order": 48,
+      "degree": 2352,
+      "valuation": 0,
+      "negative_coefficients": 0,
+      "positive_coefficients": 2353,
+      "maximum_coefficient_bits": 24801,
+      "seconds": 2.148927625035867
+    },
+    {
+      "order": 49,
+      "degree": 2401,
+      "valuation": 1,
+      "negative_coefficients": 0,
+      "positive_coefficients": 2401,
+      "maximum_coefficient_bits": 25245,
+      "seconds": 2.0558268750319257
+    }
+  ],
+  "all_required_coefficients_nonnegative": true,
+  "each_required_polynomial_nonzero": true,
+  "last_minor_identity": "Delta_49=a_49 Delta_48 verified exactly up to positive common normalization",
+  "endpoint": "Every leading coefficient is positive; independently verified half-frequency certificate also available",
+  "input": "finite-beta-three-minority-whole-frequency-norm-42.json",
+  "stability_scan_used": false,
+  "seconds_sum_recurrence": 213.5561419139267
+}
