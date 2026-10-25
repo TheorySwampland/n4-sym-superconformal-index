@@ -1,0 +1,49 @@
+{
+  "status": "passed; exact rational inequalities and Arb covering certificates",
+  "physical_point": "p=9/10-i/4, x*=99i/350",
+  "neighborhood_radius": "1/1000000",
+  "complete_source": "both forward and reverse profiles, full complex self weight, determinant charge",
+  "local": {
+    "radius": "13/20",
+    "pressure_bound": "7/20",
+    "whole_circle_polynomial_upper": "[0.348535831831125123388258685575556047 +/- 4.97e-37]",
+    "polynomial_grid_upper": "[0.348485706000000000000000000000000000 +/- 1.75e-37]",
+    "polynomial_interpolation_error": "[5.012583112512338825868557555604742997e-5 +/- 3.26e-42]",
+    "coefficient_margin_minimum": 1.1031942901123887e-05,
+    "positive_source_sum_upper": 6.4304867924277564,
+    "tail_source_sum_upper": 0.06650083891858297,
+    "charge_log_lower": 0.8320268529021171,
+    "simplified_rate_upper": "-4317/500000",
+    "linear_cost": 16,
+    "aspect_upper": "13/10"
+  },
+  "outer_circle": {
+    "physical_circle_radius": "1/2",
+    "charge_radius": "7/10",
+    "mode_cutoff": 80,
+    "angle_cover_nodes_per_mode": 1024,
+    "pressure_bound": "8/3",
+    "pressure_ceiling": 2.538371906916667,
+    "positive_source_sum_upper": 10.23140533491036,
+    "tail_source_sum_upper": 0.06650084341035979,
+    "first_ten_source_ceilings": [
+      3.0840019204,
+      1.7314889955,
+      1.2658764663,
+      0.9643758311,
+      0.6648585728,
+      0.3802509771,
+      0.1303899019,
+      -0.0721892414,
+      -0.221839673,
+      -0.3180281522
+    ],
+    "jet_quadratic_rate_upper": "-24828121/5000000",
+    "full_jet_remainder": "(7/3) exp(-4N^2), m<=13N/10, N>=100, on |x|<=2/7"
+  },
+  "complete_sector_bound": "exp(16m-mN/125), m<=13N/10, uniformly on the physical neighborhood",
+  "large_rank_sector_bound": "exp(-mN/250), N>=4000",
+  "physical_jet_degree": "24N^2",
+  "new_jet_interval": "19N/25 < m <= 13N/10",
+  "scope": "Complete physical sectors and entire retained jets locally; no estimate for the remaining middle interval or entropy equality."
+}

@@ -1,0 +1,32 @@
+{
+  "arithmetic": "exact rational",
+  "radius": "19/20",
+  "new_mode_bound": {
+    "2": {
+      "decimal": 6.837608846403612,
+      "certified": true
+    },
+    "3": {
+      "decimal": 2.1127557483469075,
+      "certified": true
+    },
+    "4": {
+      "decimal": 0.9583540603943074,
+      "certified": true
+    }
+  },
+  "bath_pressure_decimal": 3.2897230059841087,
+  "bath_pressure_rational_upper": "79/24 < 33/10",
+  "fixed_first_mode_assumption": "Re(g) <= 3",
+  "mixed_pressure_upper": "53/10",
+  "native_cutoff": "348 N^2",
+  "scalar_quadratic_margin": "17/5",
+  "unit_probe_quadratic_margin": "7/5",
+  "inherited_batch_42_bound": {
+    "sum_positive_mode": "< 62",
+    "normalization": "< exp(64)",
+    "log_radius_ratio": "> 1/40",
+    "geometric_factor": "< 41"
+  },
+  "all_assertions_passed": true
+}
