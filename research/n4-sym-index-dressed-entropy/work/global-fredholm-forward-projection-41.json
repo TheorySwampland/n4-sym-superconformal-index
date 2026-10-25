@@ -1,0 +1,38 @@
+{
+  "status": "passed; rational mode bounds and Arb whole-circle polynomial certificates",
+  "physical_point": "p=9/10-i/4, x*=99i/350",
+  "neighborhood_radius": "1/1000000",
+  "forward_trace_radius": "81/100",
+  "beyond_uncompressed_spectral_barrier": true,
+  "mode_cutoff_for_certificate_only": 80,
+  "forward_source_sum_upper": 10.89630129856069,
+  "reverse_positive_source_sum_upper": 9.98848708578684,
+  "forward_tail_sum_upper": 1.221647758039474e-06,
+  "reverse_tail_sum_upper": 0.13300167783715391,
+  "polynomial_certificate": [
+    {
+      "label": "forward",
+      "pressure_bound": "1/20",
+      "minimum_coefficient_margin": 1.0397309586594984e-08,
+      "grid_upper_ball": "[0.0458215180000000000000000000000000000 +/- 2.14e-38]",
+      "interpolation_error_ball": "[2.7215442763193062391794957793764556316e-5 +/- 7.05e-43]",
+      "whole_circle_upper_ball": "[0.0458487334427631930623917949577937646 +/- 6.53e-38]"
+    },
+    {
+      "label": "reverse",
+      "pressure_bound": "279/200",
+      "minimum_coefficient_margin": 1.0004160853927009e-08,
+      "grid_upper_ball": "[1.392026995000000000000000000000000000 +/- 7.13e-37]",
+      "interpolation_error_ball": "[7.847250499472986780802816172367598540e-5 +/- 6.16e-42]",
+      "whole_circle_upper_ball": "[1.392105467504994729867808028161723676 +/- 7.38e-37]"
+    }
+  ],
+  "linear_cost": 25,
+  "aspect_upper": "19/25",
+  "rate_upper": "-4521/1250000",
+  "complete_sector_bound": "exp(25m-mN/300), m<=19N/25, uniformly on the physical neighborhood",
+  "large_rank_sector_bound": "exp(-mN/600), N>=15000",
+  "individual_full_jet_remainder": "(4/3) 2^128 exp(-6N^2), degree cutoff24N^2",
+  "jet_rate_before_rounding": "917/150",
+  "scope": "Complete physical sectors and complete finite jets locally; no full-sector-tail or entropy theorem."
+}

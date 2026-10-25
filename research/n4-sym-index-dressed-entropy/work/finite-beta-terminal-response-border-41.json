@@ -1,0 +1,20 @@
+{
+  "scope": "Explicit fixed-source and outer-residual bordered Jacobian bounds in the endpoint-density coefficient chart.",
+  "response_sha256": "6c2cdde94a00a1f3cfa1d09da87babcf7d764ef9eb241720de8960661d1d2fe8",
+  "precision_bits": 128,
+  "threads": 1,
+  "endpoint_response_norm_upper": "[12.471930645309592889295091985973148246 +/- 1.62e-37]",
+  "density_response_norm_upper": "[5.2692541819222523315915817495805572317 +/- 3.37e-38]",
+  "fixed_source_swap_scalar": "[-0.32480 +/- 5.83e-6] + [1.09676 +/- 2.74e-6]j",
+  "fixed_source_swap_modulus_lower": "[1.1438412853146149032345042922928210234 +/- 1.95e-38]",
+  "fixed_source_Jacobian_inverse_norm_upper": "[18.504222435697116563989262614603484545 +/- 3.12e-37]",
+  "outer_residual_endpoint_derivative": "[-0.6817 +/- 2.17e-5] + [-0.9506 +/- 1.13e-5]j",
+  "outer_residual_endpoint_derivative_modulus_lower": "[1.1697706682202864264112500956580349509 +/- 4.77e-38]",
+  "outer_residual_coefficient_functional_norm_upper": "[2.0319376164399687767488128290092590178 +/- 2.65e-38]",
+  "outer_residual_bordered_inverse_norm_upper": "[82.382167068459915222181917279296023253 +/- 3.41e-37]",
+  "outer_normalized_derivative": "[0.8648 +/- 2.52e-5] + [0.69936 +/- 9.35e-6]j",
+  "outer_normalized_derivative_real_lower": "[0.86480919548447830797197300276029399821 +/- 1.09e-39]",
+  "outer_symmetric_energy_Hessian": "[0.57531 +/- 5.44e-6] + [0.17060 +/- 6.22e-6]j",
+  "outer_symmetric_energy_Hessian_real_lower": "[0.57530456638011458962068850151498956179 +/- 2.78e-39]",
+  "passed": true
+}
