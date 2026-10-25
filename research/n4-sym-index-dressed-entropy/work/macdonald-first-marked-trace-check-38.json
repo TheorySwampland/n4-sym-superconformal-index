@@ -1,0 +1,32 @@
+{
+  "generic_complete_mark_partition_count": 435,
+  "generic_complete_mark_identity": true,
+  "candidate_checks": [
+    {
+      "rank": 2,
+      "nome": "1/2",
+      "through_degree": 8
+    },
+    {
+      "rank": 4,
+      "nome": "1/2",
+      "through_degree": 30
+    },
+    {
+      "rank": 6,
+      "nome": "1/2",
+      "through_degree": 28
+    },
+    {
+      "rank": 8,
+      "nome": "1/2",
+      "through_degree": 46
+    },
+    {
+      "rank": 4,
+      "nome": "1/3",
+      "through_degree": 17
+    }
+  ],
+  "status": "Exact finite checks; the all-rank candidate is not a theorem."
+}

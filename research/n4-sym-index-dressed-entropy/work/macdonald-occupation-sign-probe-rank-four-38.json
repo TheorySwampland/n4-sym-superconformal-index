@@ -1,0 +1,630 @@
+{
+  "rank": 4,
+  "depth": 1,
+  "nome": "0.5",
+  "precision": 140,
+  "h_exponent": 25,
+  "status": "Exploratory high-precision wall limits; not a proof.",
+  "degree": [
+    {
+      "d": 0,
+      "dimension": 1,
+      "positive": 0,
+      "negative": 0,
+      "zero": 1,
+      "alternating_trace": "0.0",
+      "ordinary_trace": "0.0",
+      "relative_approach_change": "1.7636684e-30",
+      "entry": [],
+      "wall_approach_stable": true
+    },
+    {
+      "d": 1,
+      "dimension": 1,
+      "positive": 0,
+      "negative": 0,
+      "zero": 1,
+      "alternating_trace": "-5.4869684499314128943758575673133451e-56",
+      "ordinary_trace": "5.4869684499314128943758575673133451e-56",
+      "relative_approach_change": "5.2910053e-30",
+      "entry": [],
+      "wall_approach_stable": true
+    },
+    {
+      "d": 2,
+      "dimension": 2,
+      "positive": 0,
+      "negative": 0,
+      "zero": 2,
+      "alternating_trace": "-1.3064210595074792605656806618655693e-55",
+      "ordinary_trace": "-4.4548958129205042785289694162845385e-55",
+      "relative_approach_change": "5.2028219e-29",
+      "entry": [],
+      "wall_approach_stable": true
+    },
+    {
+      "d": 3,
+      "dimension": 3,
+      "positive": 0,
+      "negative": 0,
+      "zero": 3,
+      "alternating_trace": "3.2397609249461101312953164101796533e-54",
+      "ordinary_trace": "3.8389182833627278071722513623286955e-54",
+      "relative_approach_change": "2.1858466e-28",
+      "entry": [],
+      "wall_approach_stable": true
+    },
+    {
+      "d": 4,
+      "dimension": 5,
+      "positive": 5,
+      "negative": 0,
+      "zero": 0,
+      "alternating_trace": "0.047164351851851851851851851851851852",
+      "ordinary_trace": "0.0061728395061728395061728395061728395",
+      "relative_approach_change": "4.7757552e-27",
+      "entry": [
+        {
+          "partition": [
+            4
+          ],
+          "alternating_value": "0.015070408950617283950617283950617284"
+        },
+        {
+          "partition": [
+            3,
+            1
+          ],
+          "alternating_value": "0.0060763888888888888888888888888888889"
+        },
+        {
+          "partition": [
+            2,
+            2
+          ],
+          "alternating_value": "0.020266685956790123456790123456790123"
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1
+          ],
+          "alternating_value": "0.0054253472222222222222222222222222222"
+        },
+        {
+          "partition": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "0.00032552083333333333333333333333333333"
+        }
+      ],
+      "wall_approach_stable": true
+    },
+    {
+      "d": 5,
+      "dimension": 7,
+      "positive": 7,
+      "negative": 0,
+      "zero": 0,
+      "alternating_trace": "0.43901909722222222222222222222222222",
+      "ordinary_trace": "-0.018518518518518518518518518518518519",
+      "relative_approach_change": "4.2815799e-26",
+      "entry": [
+        {
+          "partition": [
+            5
+          ],
+          "alternating_value": "0.044401041666666666666666666666666667"
+        },
+        {
+          "partition": [
+            4,
+            1
+          ],
+          "alternating_value": "0.10852502893518518518518518518518519"
+        },
+        {
+          "partition": [
+            3,
+            2
+          ],
+          "alternating_value": "0.056966145833333333333333333333333333"
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1
+          ],
+          "alternating_value": "0.056966145833333333333333333333333333"
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1
+          ],
+          "alternating_value": "0.12500904224537037037037037037037037"
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "0.044759114583333333333333333333333333"
+        },
+        {
+          "partition": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "0.002392578125"
+        }
+      ],
+      "wall_approach_stable": true
+    },
+    {
+      "d": 6,
+      "dimension": 11,
+      "positive": 11,
+      "negative": 0,
+      "zero": 0,
+      "alternating_trace": "11.582688319830246913580246913580247",
+      "ordinary_trace": "-0.084876543209876543209876543209876543",
+      "relative_approach_change": "4.2383e-25",
+      "entry": [
+        {
+          "partition": [
+            6
+          ],
+          "alternating_value": "1.4641816567001028806584362139917695"
+        },
+        {
+          "partition": [
+            5,
+            1
+          ],
+          "alternating_value": "1.2617296006944444444444444444444444"
+        },
+        {
+          "partition": [
+            4,
+            2
+          ],
+          "alternating_value": "2.5125302915219907407407407407407407"
+        },
+        {
+          "partition": [
+            4,
+            1,
+            1
+          ],
+          "alternating_value": "0.99574788411458333333333333333333333"
+        },
+        {
+          "partition": [
+            3,
+            3
+          ],
+          "alternating_value": "0.33629014756944444444444444444444444"
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1
+          ],
+          "alternating_value": "1.7706976996527777777777777777777778"
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "0.40388997395833333333333333333333333"
+        },
+        {
+          "partition": [
+            2,
+            2,
+            2
+          ],
+          "alternating_value": "1.3435014638390560699588477366255144"
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "alternating_value": "1.2238396538628472222222222222222222"
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "0.25965372721354166666666666666666667"
+        },
+        {
+          "partition": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "0.010626220703125"
+        }
+      ],
+      "wall_approach_stable": true
+    },
+    {
+      "d": 7,
+      "dimension": 15,
+      "positive": 15,
+      "negative": 0,
+      "zero": 0,
+      "alternating_trace": "154.25532136140046296296296296296296",
+      "ordinary_trace": "0.22222222222222222222222222222222222",
+      "relative_approach_change": "7.9627463e-25",
+      "entry": [
+        {
+          "partition": [
+            7
+          ],
+          "alternating_value": "11.840547107514880952380952380952381"
+        },
+        {
+          "partition": [
+            6,
+            1
+          ],
+          "alternating_value": "18.655301317756558641975308641975309"
+        },
+        {
+          "partition": [
+            5,
+            2
+          ],
+          "alternating_value": "14.04876708984375"
+        },
+        {
+          "partition": [
+            5,
+            1,
+            1
+          ],
+          "alternating_value": "11.828715006510416666666666666666667"
+        },
+        {
+          "partition": [
+            4,
+            3
+          ],
+          "alternating_value": "8.1063854076244212962962962962962963"
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1
+          ],
+          "alternating_value": "27.274493747287326388888888888888889"
+        },
+        {
+          "partition": [
+            4,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "6.3350236680772569444444444444444444"
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1
+          ],
+          "alternating_value": "5.76312255859375"
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2
+          ],
+          "alternating_value": "10.243323997214988425925925925925926"
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1
+          ],
+          "alternating_value": "16.828155517578125"
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "2.0504608154296875"
+        },
+        {
+          "partition": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "alternating_value": "12.151056454505449459876543209876543"
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "7.9806221856011284722222222222222222"
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "1.11408233642578125"
+        },
+        {
+          "partition": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "0.035264151436941964285714285714285714"
+        }
+      ],
+      "wall_approach_stable": true
+    },
+    {
+      "d": 8,
+      "dimension": 22,
+      "positive": 22,
+      "negative": 0,
+      "zero": 0,
+      "alternating_trace": "2797.2641801245418595679012345679018",
+      "ordinary_trace": "0.48148148148148148148148148148148148",
+      "relative_approach_change": "1.0689207e-24",
+      "entry": [
+        {
+          "partition": [
+            8
+          ],
+          "alternating_value": "211.25367628497841917438271604938276"
+        },
+        {
+          "partition": [
+            7,
+            1
+          ],
+          "alternating_value": "245.58553883386036706349206349206355"
+        },
+        {
+          "partition": [
+            6,
+            2
+          ],
+          "alternating_value": "273.2981631746017393261316872427984"
+        },
+        {
+          "partition": [
+            6,
+            1,
+            1
+          ],
+          "alternating_value": "171.715213634349681712962962962963"
+        },
+        {
+          "partition": [
+            5,
+            3
+          ],
+          "alternating_value": "102.12123955620659722222222222222224"
+        },
+        {
+          "partition": [
+            5,
+            2,
+            1
+          ],
+          "alternating_value": "300.64650641547309027777777777777784"
+        },
+        {
+          "partition": [
+            5,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "75.822063191731770833333333333333349"
+        },
+        {
+          "partition": [
+            4,
+            4
+          ],
+          "alternating_value": "73.280795403468756028163580246913593"
+        },
+        {
+          "partition": [
+            4,
+            3,
+            1
+          ],
+          "alternating_value": "164.23076968722873263888888888888893"
+        },
+        {
+          "partition": [
+            4,
+            2,
+            2
+          ],
+          "alternating_value": "222.02412316828598210841049382716052"
+        },
+        {
+          "partition": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "alternating_value": "247.25469737582736545138888888888894"
+        },
+        {
+          "partition": [
+            4,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "30.650791486104329427083333333333339"
+        },
+        {
+          "partition": [
+            3,
+            3,
+            2
+          ],
+          "alternating_value": "75.379710727267795138888888888888903"
+        },
+        {
+          "partition": [
+            3,
+            3,
+            1,
+            1
+          ],
+          "alternating_value": "55.662208557128906250000000000000012"
+        },
+        {
+          "partition": [
+            3,
+            2,
+            2,
+            1
+          ],
+          "alternating_value": "220.11459138658311631944444444444448"
+        },
+        {
+          "partition": [
+            3,
+            2,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "109.37010447184244791666666666666669"
+        },
+        {
+          "partition": [
+            3,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "8.1314277648925781250000000000000012"
+        },
+        {
+          "partition": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "alternating_value": "57.965624598318657266750257201646095"
+        },
+        {
+          "partition": [
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "alternating_value": "109.30744895228633174189814814814817"
+        },
+        {
+          "partition": [
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "39.541391531626383463541666666666672"
+        },
+        {
+          "partition": [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "3.8130044937133789062500000000000004"
+        },
+        {
+          "partition": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "alternating_value": "0.095089428765433175223214285714285722"
+        }
+      ],
+      "wall_approach_stable": true
+    }
+  ]
+}

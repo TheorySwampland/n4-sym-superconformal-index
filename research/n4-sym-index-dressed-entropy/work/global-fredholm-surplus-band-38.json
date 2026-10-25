@@ -1,0 +1,45 @@
+{
+  "status": "passed; every assertion uses exact integer/rational arithmetic",
+  "nome_modulus_squared": "349/400",
+  "physical_radius": "2/7",
+  "central_radius": "1/2",
+  "mode_cutoff": 32,
+  "log_s_upper": -0.06819626840511639,
+  "log_7_over_4_lower": 0.5596138124483465,
+  "broad_band": {
+    "surplus_radius": "1/40",
+    "aspect_upper": "1/2",
+    "surplus_fraction": "1/20",
+    "scalar_finite_bound": 0.8419157924998106,
+    "scalar_tail_bound": 4.233284430070357e-11,
+    "scalar_bound": 0.8419157925421434,
+    "simplified_rate_upper": "-4719/100000",
+    "sector_bound": "2^128 exp(-m N/25)",
+    "macroscopic_sum_bound": "2^128 exp(-N^2/250)/(1-exp(-N/25))"
+  },
+  "thin_band": {
+    "surplus_radius": "1/500",
+    "aspect_upper": "3/4",
+    "surplus_fraction": "1/200",
+    "scalar_finite_bound": 0.7768245068580589,
+    "scalar_tail_bound": 4.233284430070357e-11,
+    "scalar_bound": 0.7768245069003918,
+    "simplified_rate_upper": "-597/200000",
+    "sector_bound": "2^128 exp(-m N/400)",
+    "macroscopic_sum_bound": "2^128 exp(-N^2/4000)/(1-exp(-N/400))"
+  },
+  "complete_sector": {
+    "surplus_radius": "2/7",
+    "central_radius": "2/3",
+    "aspect_upper": "9/40",
+    "surplus_cutoff": "none",
+    "scalar_finite_bound": 3.64368564446925,
+    "scalar_tail_bound": 8.428454173367778e-07,
+    "scalar_bound": 3.6436864873146675,
+    "log_7_over_3_lower": 0.8472890351746032,
+    "simplified_rate_upper": "-82181/2000000",
+    "sector_absolute_coefficient_norm_bound": "2^128 exp(-m N/25)",
+    "macroscopic_sum_above_N_over_10": "2^128 exp(-N^2/250)/(1-exp(-N/25))"
+  },
+  "scope": "Every physical coefficient for m <= 9N/40; growing surplus bands up to m <= 3N/4; no bound on the rest of H_N."
+}

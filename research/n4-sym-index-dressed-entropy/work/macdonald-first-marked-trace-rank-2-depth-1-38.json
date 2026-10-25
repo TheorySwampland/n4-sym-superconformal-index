@@ -1,0 +1,19 @@
+{
+  "rank": 2,
+  "depth": 1,
+  "nome": "1/2",
+  "maximum_degree": 8,
+  "coefficient": [
+    "-1/6",
+    "1/2",
+    "4/3",
+    "-2",
+    "-8/3",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "pieri_term_count": 45,
+  "all_excess_poles_cancelled": true
+}
