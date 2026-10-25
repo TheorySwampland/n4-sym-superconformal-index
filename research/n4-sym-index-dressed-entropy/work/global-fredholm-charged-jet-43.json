@@ -1,0 +1,51 @@
+{
+  "status": "passed; every assertion uses exact rational arithmetic",
+  "nome": "9/10-i/4",
+  "auxiliary_physical_radius": "1/500",
+  "physical_disk_radius": "2/7",
+  "forward_spectral_bound": "4/3",
+  "reverse_spectral_bound": "1/375",
+  "charged_cauchy_radii": {
+    "a": "7/40",
+    "b": "32/1575",
+    "product": "4/1125"
+  },
+  "source_ceilings_modes_1_to_6": [
+    0.9992807657342546,
+    0.7630250916493192,
+    0.5629338987121992,
+    0.35672528055878133,
+    0.15252519216087257,
+    -0.03642159163963331
+  ],
+  "finite_partition_product_upper": 183818.12950834358,
+  "complete_positive_tail_upper": 0.19491324419359743,
+  "complete_partition_product_upper": 228320.89608060315,
+  "uniform_unitary_partition_bound": "2^18",
+  "forward_margins_modes_1_to_6": [
+    0.5223155455711157,
+    0.2297646669358421,
+    0.15829784450023648,
+    0.36711107430045054,
+    0.9266471737854686,
+    1.927279929139763
+  ],
+  "reverse_margins_modes_1_to_6": [
+    1.253754308510497,
+    1.4699253029180734,
+    1.6944315865226907,
+    2.001485407147698,
+    2.4880218975680126,
+    3.2785454790390567
+  ],
+  "forward_tail_upper": 6.0,
+  "reverse_tail_ratio_upper": 0.8873770555390028,
+  "charge_log_upper": 0.777888409015036,
+  "surplus_log_upper": 4.961845129926823,
+  "jet_area_rate_before_rounding": "-472541/200000",
+  "sector_interval": "ceil(43N/2) <= m <= 24N",
+  "complete_jet_degree": "24N^2",
+  "individual_coefficient_norm_bound": "2^37 exp(-2N^2)",
+  "entire_removed_window_bound": "2^39 N exp(-2N^2), uniformly on |x|<=2/7",
+  "scope": "Actual full-self sectors on an auxiliary disk and every retained physical coefficient in the specified macroscopic sector window; no full physical-sector-tail or entropy theorem."
+}

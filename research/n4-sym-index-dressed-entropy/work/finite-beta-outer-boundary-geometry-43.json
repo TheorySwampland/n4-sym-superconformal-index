@@ -1,0 +1,25 @@
+{
+  "scope": "Outward-rounded postprocessing only: exact boundary target, saved terminal derivatives, and a force-column branch point at a test endpoint.",
+  "input_sha256": {
+    "finite-beta-linear-endpoint-terminal-39.json": "8735f01e09ecf0c88123c77d0e1ab97895306e0ecaf67ea1677be5c2429d5939",
+    "finite-beta-terminal-response-41.json": "6c2cdde94a00a1f3cfa1d09da87babcf7d764ef9eb241720de8960661d1d2fe8"
+  },
+  "force_engine_sha256": "717e1d33513fa3562a7e59f4ee6fd45a7c1c56580786a01ee053a6de5b202e9c",
+  "precision_bits": 160,
+  "threads": 1,
+  "triangular_endpoint": "[0.62831853071795864769252867665590057684 +/- 2.12e-39] + [-0.81115573519472237939059215405958780999 +/- 7.44e-39]j",
+  "triangular_first_moment": "[1.0191992473306441018967097673712615508 +/- 7.37e-38] + [0.0863918546071527624342240569779973197 +/- 4.53e-38]j",
+  "triangular_stationary_source": "[3.36964768004822856606490525946534252 +/- 5.36e-36] + [1.738428809943534450527670785827597514 +/- 8.73e-37]j",
+  "terminal_reduced_action_endpoint_derivative": "[-0.004767 +/- 7.16e-7] + [-0.047933 +/- 3.60e-7]j",
+  "terminal_reduced_action_endpoint_derivative_modulus_lower": "[0.048169135936938668999102607204785562155031551615 +/- 2.25e-49]",
+  "terminal_physical_action_endpoint_derivative": "[-0.03417 +/- 3.12e-6] + [-0.00314 +/- 5.70e-6]j",
+  "test_endpoint_exact_decimal": [
+    "0.6865419267567425",
+    "-0.7739617771022639"
+  ],
+  "first_vector_force_branch_point": "[-0.0104508161837042457940739649894015904 +/- 4.17e-38] + [-0.06595735612547948391597787188366784007 +/- 9.27e-39]j",
+  "branch_point_ellipse_quadratic": "[0.733148005422992999982663434091066893 +/- 2.23e-37]",
+  "branch_point_ellipse_radius_upper": "[1.0681340046151972510395538654971942808730998036 +/- 3.30e-47]",
+  "branch_point_inside_coefficient_ellipse": true,
+  "passed": true
+}

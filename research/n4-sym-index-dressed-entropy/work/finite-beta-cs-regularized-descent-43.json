@@ -1,0 +1,142 @@
+{
+  "symbolic_real_part_identity": "passed",
+  "symbolic_fixed_level_endpoint_expansion": "passed",
+  "exact_source_bound": "4937/1024000",
+  "exact_source_bound_below": "1/200",
+  "exact_bare_bound": "-5/164",
+  "proved_complete_real_action_bound_divided_by_d_squared": "-1/40",
+  "quadrature_and_physical_value_status": "high-precision diagnostics, not interval certificates",
+  "decimal_precision": 65,
+  "source_mode_cutoff": 24,
+  "diagnostic": [
+    {
+      "d": "0.05",
+      "dilation": {
+        "real": "1.0",
+        "imag": "0.071473189463169272966745992722653348"
+      },
+      "density_identity_absolute_errors_diagnostic": {
+        "mass": "2.4035399467540571298247739392888781e-69",
+        "first_periodic_moment": "2.4079798203772064582225802170214702e-68",
+        "first_lifted_moment": "7.4389253356359679823235684400008515e-68",
+        "second_coordinate_moment": "5.9347298410998742171707764184762232e-67"
+      },
+      "bare_real_difference_divided_by_d_squared_diagnostic": "-0.044579881479522990532179865917322958",
+      "source": [
+        {
+          "physical_regulator": "0.0",
+          "source_value_diagnostic": {
+            "real": "-0.00000016967377232681263275382966161988195",
+            "imag": "-0.000000033608532762807833140306481753578626"
+          },
+          "analytic_omitted_mode_bound": "1.46922241261568e-40",
+          "complete_real_difference_divided_by_d_squared_diagnostic": "-0.04464775098845371558528139778197091"
+        },
+        {
+          "physical_regulator": "0.0081115573519472237939059215405958781",
+          "source_value_diagnostic": {
+            "real": "-0.00000016659468934737516053859224093901608",
+            "imag": "-0.000000026952285600861530229120674820712394"
+          },
+          "analytic_omitted_mode_bound": "1.46922241261568e-40",
+          "complete_real_difference_divided_by_d_squared_diagnostic": "-0.044646519355261940596395302813698564"
+        },
+        {
+          "physical_regulator": "0.20278893379868059484764803851489695",
+          "source_value_diagnostic": {
+            "real": "-0.000000072908333784396292311407105926173899",
+            "imag": "0.000000059469515158470600861966972975415926"
+          },
+          "analytic_omitted_mode_bound": "1.46922241261568e-40",
+          "complete_real_difference_divided_by_d_squared_diagnostic": "-0.044609044813036749049104428759693427"
+        }
+      ]
+    },
+    {
+      "d": "0.01",
+      "dilation": {
+        "real": "1.0",
+        "imag": "0.031857521061838353926274454831478874"
+      },
+      "density_identity_absolute_errors_diagnostic": {
+        "mass": "5.0345684566172337410380289182640819e-70",
+        "first_periodic_moment": "2.7438707608844938473552631451390009e-69",
+        "first_lifted_moment": "9.0687521575511546036424292910638028e-68",
+        "second_coordinate_moment": "1.1591269220898191830411672692336373e-68"
+      },
+      "bare_real_difference_divided_by_d_squared_diagnostic": "-0.064720479275989232041303929948167993",
+      "source": [
+        {
+          "physical_regulator": "0.0",
+          "source_value_diagnostic": {
+            "real": "-0.0000000065770086937067511073013007523034186",
+            "imag": "-0.0000000013744858820288877899133966989564994"
+          },
+          "analytic_omitted_mode_bound": "5.87688965046272e-42",
+          "complete_real_difference_divided_by_d_squared_diagnostic": "-0.064786249362926299552376942955691027"
+        },
+        {
+          "physical_regulator": "0.0081115573519472237939059215405958781",
+          "source_value_diagnostic": {
+            "real": "-0.0000000064597346792281684002497570317238587",
+            "imag": "-0.0000000011143754250291651017837105050068176"
+          },
+          "analytic_omitted_mode_bound": "5.87688965046272e-42",
+          "complete_real_difference_divided_by_d_squared_diagnostic": "-0.064785076622781513725306427518485231"
+        },
+        {
+          "physical_regulator": "0.20278893379868059484764803851489695",
+          "source_value_diagnostic": {
+            "real": "-0.000000002850079536228646624030845311735331",
+            "imag": "0.0000000022786971561107314408370671866434853"
+          },
+          "analytic_omitted_mode_bound": "5.87688965046272e-42",
+          "complete_real_difference_divided_by_d_squared_diagnostic": "-0.064748980071351518507544238401285346"
+        }
+      ]
+    },
+    {
+      "d": "0.001",
+      "dilation": {
+        "real": "1.0",
+        "imag": "0.010066681262065908659148003463580347"
+      },
+      "density_identity_absolute_errors_diagnostic": {
+        "mass": "5.4139518867751106556534012010561583e-71",
+        "first_periodic_moment": "9.8445136235838830151476089791174705e-71",
+        "first_lifted_moment": "1.0650464647391003379961692303575057e-66",
+        "second_coordinate_moment": "8.9023895379893396297490971911631517e-67"
+      },
+      "bare_real_difference_divided_by_d_squared_diagnostic": "-0.09382664116359266509797346745384867",
+      "source": [
+        {
+          "physical_regulator": "0.0",
+          "source_value_diagnostic": {
+            "real": "-6.5306306159676830102617510020843945e-11",
+            "imag": "-1.3808999884636732039073194673276422e-11"
+          },
+          "analytic_omitted_mode_bound": "5.87688965046272e-44",
+          "complete_real_difference_divided_by_d_squared_diagnostic": "-0.093891947469752341928076084963869514"
+        },
+        {
+          "physical_regulator": "0.0081115573519472237939059215405958781",
+          "source_value_diagnostic": {
+            "real": "-6.4146525724163783716852863922516633e-11",
+            "imag": "-1.1221527959522840748252301796424551e-11"
+          },
+          "analytic_omitted_mode_bound": "5.87688965046272e-44",
+          "complete_real_difference_divided_by_d_squared_diagnostic": "-0.093890787689316828881690320317771186"
+        },
+        {
+          "physical_regulator": "0.20278893379868059484764803851489695",
+          "source_value_diagnostic": {
+            "real": "-2.8353771235986535283220568294155299e-11",
+            "imag": "2.2567019555987313597882264884085622e-11"
+          },
+          "analytic_omitted_mode_bound": "5.87688965046272e-44",
+          "complete_real_difference_divided_by_d_squared_diagnostic": "-0.093854994934828651633256688022142825"
+        }
+      ]
+    }
+  ]
+}

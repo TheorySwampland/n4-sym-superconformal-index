@@ -1,0 +1,8 @@
+{
+  "rank": 2,
+  "depth": 1,
+  "index": "p**4*(p - 1)**2*(p**2 - p*v + p - v**2 - v + 1)/((p - v)**2*(p + v)*(p - v**2)*(v - 1)**2*(v + 1))",
+  "residue": "v**3*(v**2 + v + 1)",
+  "predicted": "v**3*(v**2 + v + 1)",
+  "status": "passed"
+}
