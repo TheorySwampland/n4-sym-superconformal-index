@@ -1,0 +1,66 @@
+{
+  "status": "Successful outward full-mode interval enclosure with absolute tiny-power and underflow budgets; one Taylor matrix witness, no radial scan.",
+  "computation_thread_limit": 1,
+  "radial_interval": [
+    0.0,
+    0.05
+  ],
+  "constant_phase": "atan(2/3)",
+  "matrix_order": 134,
+  "retained_mode": 128,
+  "jet_order": 6,
+  "physical_factor_count": 1361,
+  "tiny_power_threshold": 1e-200,
+  "discarded_tiny_power_count": 141,
+  "tiny_power_matrix_bound_per_factor": 1.1411775860009512e-113,
+  "floating_underflow_bound_per_factor": 1.139848861680304e-214,
+  "absolute_error_budget_per_factor": 1e-100,
+  "maximum_relative_error_of_retained_power": 2.2204460492503136e-16,
+  "reference_finite_top_upper": 0.2181556279395844,
+  "point_arithmetic_error": 1.8819873827380794e-11,
+  "point_adaptive_error": 3.9022747191352985e-14,
+  "finite_jet_variation_upper": 0.11149018036515537,
+  "weighted_jet_arithmetic_error": 3.546369840614358e-07,
+  "complex_control_radius": 0.15,
+  "complex_control_height_upper": 0.36105738233397816,
+  "complex_control_operator_norm_upper": 37.99337407247416,
+  "analytic_jet_remainder": 0.00016286597253305986,
+  "uniform_factor_outer_radius_upper": 0.9514493514786297,
+  "uniform_full_compression_tail": 0.010583718003894127,
+  "uniform_omitted_physical_factor_bound": 0.0002771910991460909,
+  "uniform_hermitian_operator_upper": 0.34066993801729717,
+  "rounded_uniform_hermitian_operator_upper": 0.35,
+  "all_shape_rate_from_47_scalar_linear_lemma": "E_c(rho) <= -(18/5) r^2 for 0 <= r <= 1/20",
+  "jet": [
+    {
+      "order": 1,
+      "coefficient_norm_upper": 4.1795726158641475,
+      "weighted_norm_upper": 0.1044893153966037
+    },
+    {
+      "order": 2,
+      "coefficient_norm_upper": 10.437072063455885,
+      "weighted_norm_upper": 0.006523170039659929
+    },
+    {
+      "order": 3,
+      "coefficient_norm_upper": 27.526613370386276,
+      "weighted_norm_upper": 0.00043010333391228566
+    },
+    {
+      "order": 4,
+      "coefficient_norm_upper": 110.00096551240308,
+      "weighted_norm_upper": 4.2969127153282466e-05
+    },
+    {
+      "order": 5,
+      "coefficient_norm_upper": 425.71745987578674,
+      "weighted_norm_upper": 4.157397069099481e-06
+    },
+    {
+      "order": 6,
+      "coefficient_norm_upper": 1904.9298210030631,
+      "weighted_norm_upper": 4.650707570808261e-07
+    }
+  ]
+}
