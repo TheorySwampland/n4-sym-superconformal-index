@@ -1,0 +1,33 @@
+{
+  "status": "Rational rank-one correction of the certified batch-48 Gram; positivity follows from its construction.",
+  "base_file": "one-nome-center-covariance-gram-48.json",
+  "direction_denominator": 100000000,
+  "direction_integer": [
+    0,
+    79656887,
+    -47077819,
+    31289920,
+    -18260231,
+    9633951,
+    -4395379,
+    1365069,
+    267170,
+    -1092153,
+    1417517,
+    -1471194,
+    1390781,
+    -1229198,
+    1054818,
+    -862247,
+    716327,
+    -562851,
+    432215,
+    -334567,
+    243806,
+    -167840,
+    113498,
+    -281
+  ],
+  "weight_numerator": 1,
+  "weight_denominator": 10
+}

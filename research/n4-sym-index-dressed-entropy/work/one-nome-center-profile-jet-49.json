@@ -1,0 +1,47 @@
+{
+  "status": "Outward Arb exact-profile point jet and uniform second-derivative enclosure.",
+  "precision_bits": 256,
+  "physical_radius_interval": [
+    "6999/10000",
+    "7001/10000"
+  ],
+  "center_point_arb": {
+    "real": "[0.6892955415832981161918006540748351657357176044361417371432530881879370769156 +/- 6.19e-77]",
+    "imaginary": "[0.121949400791425529375268578077619883886182938819430874075391500962750276704 +/- 6.50e-76]"
+  },
+  "center_first_derivative_point_arb": {
+    "real": "[1.070482525103925816168026110891150750708035138152339312378211810162209864286 +/- 5.28e-76]",
+    "imaginary": "[-0.31061105385628423969899133066708023053799577537514764606460617821496343446 +/- 4.22e-75]"
+  },
+  "center_second_derivative_point_arb": {
+    "real": "[-0.22012445665573638031336606323128342827562551364689755634133169253327010804 +/- 8.14e-75]",
+    "imaginary": "[-0.7435973951150368241697082413790409128894064601489833407688526989775871383 +/- 2.33e-74]"
+  },
+  "center_first_derivative_point_real_interval": [
+    1.0704825251039256,
+    1.070482525103926
+  ],
+  "center_first_derivative_point_imaginary_interval": [
+    -0.3106110538562843,
+    -0.3106110538562842
+  ],
+  "center_first_derivative_band_real_interval": [
+    1.070361036459644,
+    1.0706040788193152
+  ],
+  "center_first_derivative_band_imaginary_interval": [
+    -0.31108604367618686,
+    -0.31013634585979155
+  ],
+  "center_second_derivative_band_real_interval": [
+    -0.22150251457242123,
+    -0.21874715805279263
+  ],
+  "center_second_derivative_band_imaginary_interval": [
+    -0.7474118043953079,
+    -0.7397814047123411
+  ],
+  "center_second_derivative_norm_upper": 0.7795433094725014,
+  "center_path_taylor_remainder_coefficient_upper": 0.3897716547398887,
+  "scope": "For real |h|<=1/10000, c(7/10+h)=c0+c0_first*h+e with |e| bounded by the reported coefficient times h^2."
+}
