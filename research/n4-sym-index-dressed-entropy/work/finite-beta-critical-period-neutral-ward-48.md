@@ -233,8 +233,7 @@ Write \(A_{abc}=\partial_a\partial_b\partial_cA_N(r_N^*)\). Besides the cancella
 \]
 The linear force paired with the cubic correction to the exponential contributes
 \[
-\frac{\lambda^2}{6}
-u_0^a(\mathcal H_N)_{ad}A_{bce}
+\frac{\lambda^2}{6}u_0^a(\mathcal H_N)_{ad}A_{bce}
 \langle x_dx_bx_cx_e\rangle_{{\rm G},\lambda}
 =+\frac12u_0^aA_{abc}(\mathcal H_N^{-1})_{bc},
 \tag{26}
@@ -348,4 +347,4 @@ This disproves the required hypothesis for transferring the batch-47 logarithmic
 
 If an actual closed representative is decomposed into this disk and a complementary chain, the latter must instead carry the negative of (34), with every boundary and pole piece retained. For \(P(X)=X\), this can be a nonzero order-\(1/N\) current by (9). It is exactly the boundary current of the chosen small disk. Enlarging a quadratic descending disk changes its coefficient from one to \(1-q_d(\rho)\); its complete Gaussian period has zero coefficient. Thus it is not a fixed contact obstruction attached to the critical configuration.
 
-More generally, any completed descending period for which the current \(\iota_U\omega_N\) has vanishing flux at all its ends satisfies its Ward identity individually. If an end meets a pole or fails that decay condition, its actual boundary current remains. The local expansion proves cancellation to every saddle order before any other saddle is invoked. Neither this cancellation nor the small-disk boundary term determines an incidence coefficient or a scalar complementary index period.
+More generally, any completed descending period for which the current \(\iota_U\omega_N\) has vanishing flux at all its ends satisfies its Ward identity individually. If an end meets a pole or fails that decay condition, its actual boundary current remains. The local expansion proves cancellation to every saddle order before any other saddle is invoked. The companion [critical lift-current calculation](finite-beta-critical-lift-current-48.md) retains the compulsory side period of an actual single-particle lift surgery. Neither the local Ward cancellation nor the small-disk boundary term determines an incidence coefficient or a scalar complementary index period.
