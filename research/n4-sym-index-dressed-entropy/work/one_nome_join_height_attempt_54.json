@@ -1,0 +1,38 @@
+{
+  "status": "Unsuccessful whole-circle parameter certificate; no negative joining band proved",
+  "profile": "Actual batch-53 smooth join between the old phase and constant reference height",
+  "completed_scalar_certificate": "one_nome_join_gap_certificate_54.json",
+  "completed_operator_gap": "3/100 on the entire actual join [3/4,4/5]",
+  "final_attempt": {
+    "radial_interval_exact": ["0.75", "0.7505"],
+    "precision_bits": 192,
+    "computation_thread_limit": 1,
+    "reference_height_interval": [0.48235862304684946, 0.48239434288407806],
+    "constraint_b_interval": [0.4612655574751135, 0.4621803477589003],
+    "complete_kernel_norm_upper": 68.51992063500325,
+    "largest_quadratic_height_error": 0.00003602459213229795,
+    "largest_constant_interval_radius": 0.00012796646274182424,
+    "largest_midpoint_kernel_entry_radius": 1.7629895649474108e-47,
+    "accepted_half_circle_arcs_before_failure": 63,
+    "failed_half_circle_arc_numerator": 32291027,
+    "failed_half_circle_arc_denominator": 33554432,
+    "maximum_subdivision_depth": 20,
+    "failed_vertex_label": "1,2",
+    "failed_auxiliary_vertex": [0.5, 1.0],
+    "outward_rate_upper_on_failed_arc": -0.1412197142035418,
+    "proposed_vertex_target_approximate": -0.14122006946335377,
+    "interpretation": "The interval support bound misses a chosen target. This is not a physical lower bound or proof of positivity."
+  },
+  "implemented_structural_improvement": [
+    "Full stable gap extended from saved midpoint certificate without a new matrix run",
+    "Nonvector coefficients enclosed by midpoint value and a complete Dirichlet derivative disk",
+    "Finite quadratic enclosed by exact generator first derivative and complete second derivative norm using two extra modes",
+    "Complete vector operator norm from the exact hyperbolic image-disk radius",
+    "Physical power and logarithm differences factored before interval evaluation",
+    "Exact unit-circle phase arc for the moving centering function",
+    "Sharp auxiliary cell envelope evaluated by exact rational arithmetic"
+  ],
+  "unresolved": "Whole-height support-function enclosure on the actual join",
+  "successful_join_circle_certificate_files": [],
+  "worker_state": "No running computation at batch close"
+}

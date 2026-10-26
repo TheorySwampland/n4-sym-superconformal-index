@@ -1,0 +1,20 @@
+{
+  "status": "Passed scalar extension of saved full rank-one certificate to the actual join",
+  "precision_bits": 256,
+  "reference_height_interval": [
+    "241/500",
+    "49/100"
+  ],
+  "complete_derivative_norm_upper": "[61.23329641151423200548309296055995911336910389245339848410723102724597976091 +/- 4.53e-75]",
+  "maximum_reference_center_displacement": "[0.0023441346794270592465284859896719976646799614904773690016205880493731057263 +/- 3.20e-77]",
+  "saved_complete_midpoint_error_upper": "[1.569747698024591809371562017828264475438147915100500773277758526091929525137e-5 +/- 5.24e-82]",
+  "complete_stable_operator_upper": "[0.96355479113084725749215506487065622168489625022864603038511701015213728785 +/- 1.01e-75]",
+  "rounded_stable_operator_upper": "97/100",
+  "stable_gap_lower": "3/100",
+  "actual_join_radial_interval": [
+    "3/4",
+    "4/5"
+  ],
+  "actual_join_height_lower": "[0.4823586230469060493376468851473533763817327842150494850742543018153510045702 +/- 5.73e-77]",
+  "scope": "Full actual operator H(d)-6uu*, all physical modes and sources; no negative support-rate claim."
+}

@@ -1,0 +1,270 @@
+{
+  "status": "Complete exact-rational cover of [4/5,1) by successful outward circle Taylor patches.",
+  "target_radial_interval_exact": [
+    "4/5",
+    "1"
+  ],
+  "target_radial_interval_decimal": [
+    "0.8",
+    "1"
+  ],
+  "covered_union_exact": [
+    [
+      "4/5",
+      "1"
+    ]
+  ],
+  "full_target_covered": true,
+  "target_upper_endpoint_open": true,
+  "patch_count": 10,
+  "moment_order": 24,
+  "vertex_count_per_patch": 37,
+  "cell_count_per_patch": 25,
+  "localization_padding": "6/25",
+  "clean_vertex_rate_upper": "-5/32",
+  "clean_cell_rate_upper": "-1/32",
+  "terminal_clean_cell_rate_upper": "-1/8",
+  "new_patch_count": 4,
+  "new_accepted_half_circle_intervals": 1861,
+  "new_circle_interval_evaluations": 3594,
+  "new_elapsed_seconds": 250.03769395902054,
+  "global_largest_vertex_rate_upper": -0.1567947375923435,
+  "global_largest_cell_rate_upper": -0.03179473759234349,
+  "global_localization_clearance_lower": 0.2439750630790701,
+  "total_accepted_half_circle_intervals": 4573,
+  "total_circle_interval_evaluations": 8826,
+  "total_elapsed_seconds": 598.7739635849139,
+  "patch": [
+    {
+      "file": "one-nome-positive-moment-circle-taylor-54-r0p8-0p8125.json",
+      "radial_interval_decimal": [
+        "0.8",
+        "0.8125"
+      ],
+      "radial_interval_exact": [
+        "4/5",
+        "13/16"
+      ],
+      "vertex_count": 37,
+      "cell_count": 25,
+      "terminal_monotone_transfer": false,
+      "radial_upper_endpoint_open": false,
+      "largest_vertex_rate_upper": -0.156899007324418,
+      "largest_cell_rate_upper": -0.03189900732441799,
+      "accepted_half_circle_intervals": 551,
+      "circle_interval_evaluations": 1070,
+      "elapsed_seconds": 71.31679162499495,
+      "global_localization_clearance_lower": 0.2439750630790701,
+      "moment_order": 24,
+      "localization_padding": "6/25"
+    },
+    {
+      "file": "one-nome-positive-moment-circle-taylor-54-r0p8125-0p8375.json",
+      "radial_interval_decimal": [
+        "0.8125",
+        "0.8375"
+      ],
+      "radial_interval_exact": [
+        "13/16",
+        "67/80"
+      ],
+      "vertex_count": 37,
+      "cell_count": 25,
+      "terminal_monotone_transfer": false,
+      "radial_upper_endpoint_open": false,
+      "largest_vertex_rate_upper": -0.1567947375923435,
+      "largest_cell_rate_upper": -0.03179473759234349,
+      "accepted_half_circle_intervals": 493,
+      "circle_interval_evaluations": 954,
+      "elapsed_seconds": 68.3307990420144,
+      "global_localization_clearance_lower": 0.2439750630790701,
+      "moment_order": 24,
+      "localization_padding": "6/25"
+    },
+    {
+      "file": "one-nome-positive-moment-circle-taylor-54-r0p8375-0p85.json",
+      "radial_interval_decimal": [
+        "0.8375",
+        "0.85"
+      ],
+      "radial_interval_exact": [
+        "67/80",
+        "17/20"
+      ],
+      "vertex_count": 37,
+      "cell_count": 25,
+      "terminal_monotone_transfer": false,
+      "radial_upper_endpoint_open": false,
+      "largest_vertex_rate_upper": -0.16213081649690425,
+      "largest_cell_rate_upper": -0.037130816496904244,
+      "accepted_half_circle_intervals": 436,
+      "circle_interval_evaluations": 840,
+      "elapsed_seconds": 60.92117591702845,
+      "global_localization_clearance_lower": 0.2439750630790701,
+      "moment_order": 24,
+      "localization_padding": "6/25"
+    },
+    {
+      "file": "one-nome-positive-moment-circle-taylor-53-r0p85-0p8625.json",
+      "radial_interval_decimal": [
+        "0.85",
+        "0.8625"
+      ],
+      "radial_interval_exact": [
+        "17/20",
+        "69/80"
+      ],
+      "vertex_count": 37,
+      "cell_count": 25,
+      "terminal_monotone_transfer": false,
+      "radial_upper_endpoint_open": false,
+      "largest_vertex_rate_upper": -0.2500270542501679,
+      "largest_cell_rate_upper": -0.12502705425016788,
+      "accepted_half_circle_intervals": 545,
+      "circle_interval_evaluations": 1058,
+      "elapsed_seconds": 74.0203948749695,
+      "global_localization_clearance_lower": 0.2439750630790701,
+      "moment_order": 24,
+      "localization_padding": "6/25"
+    },
+    {
+      "file": "one-nome-positive-moment-circle-taylor-53-r0p8625-0p875.json",
+      "radial_interval_decimal": [
+        "0.8625",
+        "0.875"
+      ],
+      "radial_interval_exact": [
+        "69/80",
+        "7/8"
+      ],
+      "vertex_count": 37,
+      "cell_count": 25,
+      "terminal_monotone_transfer": false,
+      "radial_upper_endpoint_open": false,
+      "largest_vertex_rate_upper": -0.2542190452014301,
+      "largest_cell_rate_upper": -0.1292190452014301,
+      "accepted_half_circle_intervals": 455,
+      "circle_interval_evaluations": 878,
+      "elapsed_seconds": 57.2799994579982,
+      "global_localization_clearance_lower": 0.2439750630790701,
+      "moment_order": 24,
+      "localization_padding": "6/25"
+    },
+    {
+      "file": "one-nome-positive-moment-circle-taylor-53-r0p875-0p8875.json",
+      "radial_interval_decimal": [
+        "0.875",
+        "0.8875"
+      ],
+      "radial_interval_exact": [
+        "7/8",
+        "71/80"
+      ],
+      "vertex_count": 37,
+      "cell_count": 25,
+      "terminal_monotone_transfer": false,
+      "radial_upper_endpoint_open": false,
+      "largest_vertex_rate_upper": -0.2517075808669903,
+      "largest_cell_rate_upper": -0.12670758086699027,
+      "accepted_half_circle_intervals": 433,
+      "circle_interval_evaluations": 834,
+      "elapsed_seconds": 54.49558175000129,
+      "global_localization_clearance_lower": 0.2439750630790701,
+      "moment_order": 24,
+      "localization_padding": "6/25"
+    },
+    {
+      "file": "one-nome-positive-moment-circle-taylor-53-r0p8875-0p9125.json",
+      "radial_interval_decimal": [
+        "0.8875",
+        "0.9125"
+      ],
+      "radial_interval_exact": [
+        "71/80",
+        "73/80"
+      ],
+      "vertex_count": 37,
+      "cell_count": 25,
+      "terminal_monotone_transfer": false,
+      "radial_upper_endpoint_open": false,
+      "largest_vertex_rate_upper": -0.25021040554550084,
+      "largest_cell_rate_upper": -0.1252104055455008,
+      "accepted_half_circle_intervals": 473,
+      "circle_interval_evaluations": 914,
+      "elapsed_seconds": 61.93434708396671,
+      "global_localization_clearance_lower": 0.2439750630790701,
+      "moment_order": 24,
+      "localization_padding": "6/25"
+    },
+    {
+      "file": "one-nome-positive-moment-circle-taylor-53-r0p9125-0p925.json",
+      "radial_interval_decimal": [
+        "0.9125",
+        "0.925"
+      ],
+      "radial_interval_exact": [
+        "73/80",
+        "37/40"
+      ],
+      "vertex_count": 37,
+      "cell_count": 25,
+      "terminal_monotone_transfer": false,
+      "radial_upper_endpoint_open": false,
+      "largest_vertex_rate_upper": -0.2520962112702279,
+      "largest_cell_rate_upper": -0.12709621127022788,
+      "accepted_half_circle_intervals": 407,
+      "circle_interval_evaluations": 782,
+      "elapsed_seconds": 50.3933452499914,
+      "global_localization_clearance_lower": 0.2439750630790701,
+      "moment_order": 24,
+      "localization_padding": "6/25"
+    },
+    {
+      "file": "one-nome-positive-moment-circle-taylor-53-r0p925-0p95.json",
+      "radial_interval_decimal": [
+        "0.925",
+        "0.95"
+      ],
+      "radial_interval_exact": [
+        "37/40",
+        "19/20"
+      ],
+      "vertex_count": 37,
+      "cell_count": 25,
+      "terminal_monotone_transfer": false,
+      "radial_upper_endpoint_open": false,
+      "largest_vertex_rate_upper": -0.25203361943901065,
+      "largest_cell_rate_upper": -0.12703361943901062,
+      "accepted_half_circle_intervals": 399,
+      "circle_interval_evaluations": 766,
+      "elapsed_seconds": 50.612601208966225,
+      "global_localization_clearance_lower": 0.2439750630790701,
+      "moment_order": 24,
+      "localization_padding": "6/25"
+    },
+    {
+      "file": "one-nome-positive-moment-circle-taylor-54-r0p95-1.json",
+      "radial_interval_decimal": [
+        "0.95",
+        "1"
+      ],
+      "radial_interval_exact": [
+        "19/20",
+        "1"
+      ],
+      "vertex_count": 37,
+      "cell_count": 25,
+      "terminal_monotone_transfer": true,
+      "radial_upper_endpoint_open": true,
+      "largest_vertex_rate_upper": -0.268243915531079,
+      "largest_cell_rate_upper": -0.14324391553107899,
+      "accepted_half_circle_intervals": 381,
+      "circle_interval_evaluations": 730,
+      "elapsed_seconds": 49.46892737498274,
+      "global_localization_clearance_lower": 0.2439750630790701,
+      "moment_order": 24,
+      "localization_padding": "6/25"
+    }
+  ],
+  "scope": "Aggregation of existing successful outputs only; no physical coefficient, circle, or interval certificate was rerun."
+}

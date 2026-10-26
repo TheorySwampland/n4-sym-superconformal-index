@@ -1,0 +1,139 @@
+{
+  "status": "New actual-path interval assessments; not a connected cover.",
+  "case": [
+    {
+      "cell": {
+        "center_radius": "0.4499",
+        "point_vector_row_tail_upper": 4.85996673472366e-05,
+        "point_omitted_p_operator_upper": 7.367121902226429e-07,
+        "point_vector_nystrom_error_upper": 0.00870918630916344,
+        "point_remaining_mode_tail_upper": 0.00021173487119541742,
+        "point_remaining_source_tail_upper": 1.3896506848644595e-10,
+        "point_linear_error_upper": 2.6768999510522073e-05,
+        "point_scalar_upper": -0.7211422635166037,
+        "point_linear_norm_upper": 0.44062259550077465,
+        "vector_block_LDL_pivot_lower": 0.004211075511727562,
+        "vector_block_gap_rational": "43260/1000000",
+        "point_seconds": 0.6403057500137947,
+        "radial_center": "0.4499",
+        "radial_half_width": "0.0001",
+        "path_displacement_upper": 0.00011097981743525721,
+        "complex_control_radius": "0.020523432778609",
+        "complex_control_height_upper": 0.49375164563244783,
+        "Harnack_factor_lower": 0.9892432279884814,
+        "remaining_derivative_upper": 60.21396654751324,
+        "linear_derivative_upper": 28.907465709705143,
+        "scalar_derivative_upper": 8.215150828466292,
+        "complete_upper_operator_error": 0.015509806622428787,
+        "scalar_infinite_tail_gap_lower": 0.4844901933775694,
+        "complete_gap_rational": "184/1000",
+        "finite_LDL_pivot_lower": 0.09895686060389824,
+        "finite_resolvent_quadratic_upper": 0.30189115422110296,
+        "complete_source_error_upper": 0.0032349142664948034,
+        "complete_resolvent_upper": 0.31023525215855374,
+        "complete_scalar_upper": -0.7202305475774557,
+        "complete_rate_upper": -0.40999529541889007,
+        "negative": true,
+        "left": "0.4498",
+        "right": "0.45",
+        "actual_phase_interval": [
+          0.3916165400721787,
+          0.39161654007217883
+        ],
+        "actual_center_real_interval": [
+          0.41583953849741306,
+          0.4158395384974132
+        ],
+        "actual_center_imaginary_interval": [
+          0.171719213317143,
+          0.17171921331714304
+        ],
+        "path_speed_upper": 1.109798174351454,
+        "path_height_upper": 0.43062806319809566,
+        "phase_family": "exact psi45",
+        "quadratic_rate_lower": 2.0246681255253827
+      },
+      "point": {
+        "center_radius": "0.4499",
+        "point_vector_row_tail_upper": 4.85996673472366e-05,
+        "point_omitted_p_operator_upper": 7.367121902226429e-07,
+        "point_vector_nystrom_error_upper": 0.00870918630916344,
+        "point_remaining_mode_tail_upper": 0.00021173487119541742,
+        "point_remaining_source_tail_upper": 1.3896506848644595e-10,
+        "point_linear_error_upper": 2.6768999510522073e-05,
+        "point_scalar_upper": -0.7211422635166037,
+        "point_linear_norm_upper": 0.44062259550077465,
+        "vector_block_LDL_pivot_lower": 0.004211075511727562,
+        "vector_block_gap_rational": "43260/1000000",
+        "point_seconds": 0.6403057500137947
+      }
+    },
+    {
+      "cell": {
+        "center_radius": "0.3650",
+        "point_vector_row_tail_upper": 2.46118107300547e-08,
+        "point_omitted_p_operator_upper": 7.375863871333164e-07,
+        "point_vector_nystrom_error_upper": 0.00013327531138941762,
+        "point_remaining_mode_tail_upper": 0.00018387607586075136,
+        "point_remaining_source_tail_upper": 1.673963858172977e-10,
+        "point_linear_error_upper": 2.0201592169292963e-05,
+        "point_scalar_upper": -0.653565265776398,
+        "point_linear_norm_upper": 0.5483477253013345,
+        "vector_block_LDL_pivot_lower": 0.009363465076780805,
+        "vector_block_gap_rational": "42259/1000000",
+        "point_seconds": 0.6174214170314372,
+        "radial_center": "0.3650",
+        "radial_half_width": "0.0001",
+        "path_displacement_upper": 0.0007701175816429499,
+        "complex_control_radius": "0.022521433939234",
+        "complex_control_height_upper": 0.4938476836497654,
+        "Harnack_factor_lower": 0.9338715086495917,
+        "remaining_derivative_upper": 63.964293505141576,
+        "linear_derivative_upper": 22.716346778139318,
+        "scalar_derivative_upper": 6.383813393822033,
+        "complete_upper_operator_error": 0.04956836528504959,
+        "scalar_infinite_tail_gap_lower": 0.45043163471495035,
+        "complete_gap_rational": "429/1000",
+        "finite_LDL_pivot_lower": 0.021429009497494444,
+        "finite_resolvent_quadratic_upper": 0.24612785085689798,
+        "complete_source_error_upper": 0.01751445963671256,
+        "complete_resolvent_upper": 0.27337541878194327,
+        "complete_scalar_upper": -0.6486489788438878,
+        "complete_rate_upper": -0.3752735600619447,
+        "negative": true,
+        "left": "0.3649",
+        "right": "0.3651",
+        "actual_phase_interval": [
+          0.5389191352647119,
+          0.5389191352647121
+        ],
+        "actual_center_real_interval": [
+          0.31326632047091596,
+          0.31326632047091607
+        ],
+        "actual_center_imaginary_interval": [
+          0.18732114792145954,
+          0.1873211479214596
+        ],
+        "path_speed_upper": 7.701175816357137,
+        "path_height_upper": 0.4673372023567897,
+        "phase_family": "exact psi47 exp(-1/t) blend",
+        "quadratic_rate_lower": 2.8152975431662077
+      },
+      "point": {
+        "center_radius": "0.3650",
+        "point_vector_row_tail_upper": 2.46118107300547e-08,
+        "point_omitted_p_operator_upper": 7.375863871333164e-07,
+        "point_vector_nystrom_error_upper": 0.00013327531138941762,
+        "point_remaining_mode_tail_upper": 0.00018387607586075136,
+        "point_remaining_source_tail_upper": 1.673963858172977e-10,
+        "point_linear_error_upper": 2.0201592169292963e-05,
+        "point_scalar_upper": -0.653565265776398,
+        "point_linear_norm_upper": 0.5483477253013345,
+        "vector_block_LDL_pivot_lower": 0.009363465076780805,
+        "vector_block_gap_rational": "42259/1000000",
+        "point_seconds": 0.6174214170314372
+      }
+    }
+  ]
+}
