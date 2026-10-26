@@ -1,0 +1,59 @@
+{
+  "status": "Floating complete analytic support-circle discovery; circle intervals and physical tails not yet certified.",
+  "angle_count": 4096,
+  "p_factor_cutoff": 260,
+  "source_cutoff": 100,
+  "case": [
+    {
+      "label": "transported_uniform",
+      "zeta": [
+        2.317883443199222,
+        0.0
+      ],
+      "finite_action": -0.5181063904513832,
+      "complete_sampled_support": 0.2082804068101068,
+      "lambda": [
+        -0.19302093251800553,
+        -1.0014254176385047e-14
+      ],
+      "sampled_complete_rate": -0.501817146900978,
+      "maximum_angle": 3.50514610031869,
+      "finite_quadratic": 0.04559191818469479,
+      "scalar": -0.7556894718957796
+    },
+    {
+      "label": "opposite_real",
+      "zeta": [
+        0.1867040195992316,
+        0.0
+      ],
+      "finite_action": -0.8305754720809349,
+      "complete_sampled_support": 1.3612764668579085,
+      "lambda": [
+        -0.7538278635409321,
+        1.02961119135658e-13
+      ],
+      "sampled_complete_rate": -0.7685459496366591,
+      "maximum_angle": 6.16200082493662,
+      "finite_quadratic": 2.2556676111333216,
+      "scalar": -4.385490027627889
+    },
+    {
+      "label": "imaginary",
+      "zeta": [
+        2.2827107225859935,
+        0.22514564851268032
+      ],
+      "finite_action": -0.5227782636544169,
+      "complete_sampled_support": 0.22104732670378618,
+      "lambda": [
+        -0.20096684281490657,
+        -0.005659676475023858
+      ],
+      "sampled_complete_rate": -0.5031121510019878,
+      "maximum_angle": 6.05308818899674,
+      "finite_quadratic": 0.06840407678513297,
+      "scalar": -0.7925635544909069
+    }
+  ]
+}

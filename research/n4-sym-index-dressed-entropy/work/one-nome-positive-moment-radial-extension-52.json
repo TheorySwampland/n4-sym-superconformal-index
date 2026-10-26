@@ -1,0 +1,34 @@
+{
+  "status": "Passed outward complete physical-action radial derivative bound. Combined with the actual point rate -1/8, it proves band rate -1/10.",
+  "precision_bits": 256,
+  "computation_thread_limit": 1,
+  "point_radius": "9/10",
+  "complex_control_rectangle_half_width": "1/1000000",
+  "p_factor_cutoff": 180,
+  "nonvector_source_cutoff": 80,
+  "control_center_modulus_upper": 0.9000010509043933,
+  "control_image_outer_upper": 1.6021492850748746,
+  "smallest_nested_map_clearance_lower": 0.005800381099106743,
+  "haar_derivative_upper": 29.473999776266602,
+  "finite_vector_derivative_upper": 178849.43399731725,
+  "omitted_vector_derivative_upper": 0.008484607504215093,
+  "complete_nonvector_derivative_upper": 5895.745772441631,
+  "complete_complex_center_derivative_upper": 184774.6622541434,
+  "radial_half_width": "1/10000000",
+  "radial_interval_exact": [
+    "8999999/10000000",
+    "9000001/10000000"
+  ],
+  "radial_rate_loss_upper": 0.020578912017441213,
+  "clean_radial_rate_loss": "1/40",
+  "clean_final_rate": "-1/10",
+  "attempt": [
+    {
+      "radial_half_width": "1/10000000",
+      "center_speed_upper": 1.1137301925702519,
+      "center_displacement_upper": 1.1137301925702528e-07,
+      "rate_loss_upper": 0.020578912017441213
+    }
+  ],
+  "pointwise_comparison": "J_N(c(r)) <= exp(N^2 L |c(r)-c(9/10)|) J_N(c(9/10)); the same positive centered coarea measure is used on both sides."
+}
