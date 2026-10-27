@@ -1,0 +1,303 @@
+{
+  "status": "Passed outward vector-zero intersection certificates.",
+  "precision_bits": 256,
+  "case": [
+    {
+      "name": "gravity_matrix_endpoint_box",
+      "description": "Every endpoint in this explicit box intersects a retained p^2 vector-zero surface. The box surrounds an unresolved finite-matrix root; no existence of an actual saddle in the box is asserted.",
+      "vector_factor": 2,
+      "p_interval": {
+        "real": [
+          0.8947380129262453,
+          0.8947380129262456
+        ],
+        "imaginary": [
+          -0.2974115895986058,
+          -0.2974115895986057
+        ]
+      },
+      "endpoint_d_interval": {
+        "real": [
+          0.1025932663999997,
+          0.10259346640000029
+        ],
+        "imaginary": [
+          -0.03844093970000029,
+          -0.03844073969999971
+        ]
+      },
+      "quadratic_discriminant_interval": [
+        0.000302397982517326,
+        0.00033568823408250284
+      ],
+      "intersection": [
+        {
+          "quadratic_root_sign": 1,
+          "midpoint_interval": [
+            0.4681121120229363,
+            0.4789885533973575
+          ],
+          "half_difference_squared_interval": [
+            0.07731864602813025,
+            0.09891638754909389
+          ],
+          "t_interval": [
+            0.7461744169413577,
+            0.7934983112209012
+          ],
+          "s_interval": [
+            0.1536023541993927,
+            0.20092624847893606
+          ],
+          "distance_to_parameter_boundary_lower": 0.20650168877909889
+        }
+      ]
+    },
+    {
+      "name": "strong_phase_exact_first_mode_cut",
+      "description": "The exactly specified pure-first-mode branch at the selected physical phase already intersects the p vector-zero surface of the full source. This is a geometric obstruction to a protected bath perturbation, not a pure-model rank test.",
+      "vector_factor": 1,
+      "p_interval": {
+        "real": [
+          0.9381627054643876,
+          0.9381627054643878
+        ],
+        "imaginary": [
+          -0.09413024741556848,
+          -0.09413024741556845
+        ]
+      },
+      "endpoint_d_interval": {
+        "real": [
+          0.019595571555099566,
+          0.019595571555099573
+        ],
+        "imaginary": [
+          -0.033903728068829166,
+          -0.03390372806882915
+        ]
+      },
+      "quadratic_discriminant_interval": [
+        7.3331347273445734e-06,
+        7.333134727344575e-06
+      ],
+      "intersection": [
+        {
+          "quadratic_root_sign": -1,
+          "midpoint_interval": [
+            -0.004582372595583514,
+            -0.0045823725955835126
+          ],
+          "half_difference_squared_interval": [
+            0.16378040888838472,
+            0.16378040888838477
+          ],
+          "t_interval": [
+            0.40011555041414076,
+            0.4001155504141409
+          ],
+          "s_interval": [
+            -0.4092802956053079,
+            -0.40928029560530776
+          ],
+          "distance_to_parameter_boundary_lower": 0.590719704394692
+        }
+      ]
+    }
+  ],
+  "strong_phase_local_jump": {
+    "status": "Isolated transverse nonzero-density vector contact certified.",
+    "outer_t_interval": [
+      0.40011555041414076,
+      0.4001155504141409
+    ],
+    "inner_s_interval": [
+      -0.4092802956053079,
+      -0.40928029560530776
+    ],
+    "pole_derivative_interval": {
+      "real": [
+        1.5267482422560437,
+        1.526748242256044
+      ],
+      "imaginary": [
+        0.01068035206957556,
+        0.010680352069575563
+      ]
+    },
+    "transversality_imaginary_interval": [
+      0.01068035206957556,
+      0.010680352069575563
+    ],
+    "pure_density_numerator_interval": [
+      0.590719704394692,
+      0.5907197043946922
+    ],
+    "whole_cut_radius_interval": [
+      1.22190583284724,
+      1.2219058328472405
+    ],
+    "all_factors_from_seven_zero_free_ratio": [
+      0.9891185262024341,
+      0.9891185262024343
+    ],
+    "other_retained_pole_exclusion": [
+      {
+        "factor": 1,
+        "branch_sign": -1,
+        "inner_parameter_interval": {
+          "real": [
+            0.8699393985685608,
+            0.8699393985685611
+          ],
+          "imaginary": [
+            -0.0016426614317341286,
+            -0.0016426614317341282
+          ]
+        }
+      },
+      {
+        "factor": 2,
+        "branch_sign": -1,
+        "inner_parameter_interval": {
+          "real": [
+            0.9971342615014857,
+            0.9971342615014859
+          ],
+          "imaginary": [
+            0.0006040860773054039,
+            0.0006040860773054041
+          ]
+        }
+      },
+      {
+        "factor": 2,
+        "branch_sign": 1,
+        "inner_parameter_interval": {
+          "real": [
+            -1.5529484133275495,
+            -1.552948413327549
+          ],
+          "imaginary": [
+            -0.01115458625458982,
+            -0.011154586254589817
+          ]
+        }
+      },
+      {
+        "factor": 3,
+        "branch_sign": -1,
+        "inner_parameter_interval": {
+          "real": [
+            0.7808408948276003,
+            0.7808408948276006
+          ],
+          "imaginary": [
+            0.008220310448654526,
+            0.00822031044865453
+          ]
+        }
+      },
+      {
+        "factor": 3,
+        "branch_sign": 1,
+        "inner_parameter_interval": {
+          "real": [
+            -3.0232692560738843,
+            -3.0232692560738834
+          ],
+          "imaginary": [
+            -0.04683097451941901,
+            -0.046830974519419
+          ]
+        }
+      },
+      {
+        "factor": 4,
+        "branch_sign": -1,
+        "inner_parameter_interval": {
+          "real": [
+            0.2223860296707503,
+            0.22238602967075036
+          ],
+          "imaginary": [
+            0.018614288290898343,
+            0.01861428829089835
+          ]
+        }
+      },
+      {
+        "factor": 4,
+        "branch_sign": 1,
+        "inner_parameter_interval": {
+          "real": [
+            -4.8101962576303885,
+            -4.810196257630387
+          ],
+          "imaginary": [
+            -0.12407460220471152,
+            -0.12407460220471149
+          ]
+        }
+      },
+      {
+        "factor": 5,
+        "branch_sign": -1,
+        "inner_parameter_interval": {
+          "real": [
+            -0.6746958568185789,
+            -0.6746958568185787
+          ],
+          "imaginary": [
+            0.02515506645913865,
+            0.025155066459138658
+          ]
+        }
+      },
+      {
+        "factor": 5,
+        "branch_sign": 1,
+        "inner_parameter_interval": {
+          "real": [
+            -6.901121298731403,
+            -6.901121298731401
+          ],
+          "imaginary": [
+            -0.263379452952469,
+            -0.2633794529524689
+          ]
+        }
+      },
+      {
+        "factor": 6,
+        "branch_sign": -1,
+        "inner_parameter_interval": {
+          "real": [
+            -1.9046077581739578,
+            -1.9046077581739573
+          ],
+          "imaginary": [
+            0.017257416675337315,
+            0.017257416675337322
+          ]
+        }
+      },
+      {
+        "factor": 6,
+        "branch_sign": 1,
+        "inner_parameter_interval": {
+          "real": [
+            -9.280716419056423,
+            -9.28071641905642
+          ],
+          "imaginary": [
+            -0.48840569790555755,
+            -0.48840569790555743
+          ]
+        }
+      }
+    ],
+    "implication": "The isolated-contact jump lemma applies to the ordinary reference force: an analytic-density bath perturbation omitting inherited sheet/contact terms cannot satisfy stationarity on both sides. This is not an obstruction to the original finite-rank integrand."
+  },
+  "method": "Set r=(t+s)/2 and h=(t-s)/2. The exact equation D_v=0 is h^2=k*r^2+2*k*(1-d)/d*r+k*((1-d)/d)^2-(1-v)^2/(4*v*d^2), k=((1-v)/(1+v))^2. Solve its imaginary-part quadratic by outward arithmetic; the positive real h^2 and interior t,s bounds give actual zeros for every enclosed parameter value."
+}

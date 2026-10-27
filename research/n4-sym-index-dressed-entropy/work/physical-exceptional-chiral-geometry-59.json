@@ -1,0 +1,51 @@
+{
+  "status": "Passed outward physical exceptional point and complete perturbation-tail certificate",
+  "precision_bits": 192,
+  "chemical_scale": "1",
+  "p_phase_exact": "-2*pi/25",
+  "total_chiral_phase_exact": "-pi/5",
+  "chiral_trace_exact": "(1+9*i)/10",
+  "chiral_cubic_exact": "w^3-((1+9*i)/10)*w^2+((1-9*i)/10)*w-1",
+  "deltoid_discriminant_exact": "-24079/2500",
+  "trace_modulus_squared_exact": "41/50",
+  "first_mode_enclosure": "[1.4770035254822102466366986385208062941374861979750539823 +/- 2.43e-56] + [3.8053339883058419111656290965931754691076878323379857157 +/- 5.21e-56]j",
+  "strict_real_first_mode_lower": "147/100 > 11/8",
+  "barycentric_weight_enclosures": [
+    "[0.355555555555555555555555555555555555555555555555555555555 +/- 5.79e-58]",
+    "[0.495427302979109951574966856372809458916502747603260285028 +/- 4.29e-58]",
+    "[0.149017141465334492869477588071634985527941696841184159417 +/- 5.33e-58]"
+  ],
+  "closest_equal_phase_cusp_distance_enclosure": "[2.33312297566245558317324603908988961642044273173143289143 +/- 4.55e-57]",
+  "complete_chiral_ratio_constants": [
+    {
+      "pair_log_modulus_spread_exact": "0",
+      "retained_modes": 128,
+      "complete_constant_enclosure": "[13.61512156807252758721854634153777730618789419017902774 +/- 2.77e-54]",
+      "higher_mode_constant_enclosure": "[4.31533538027027789977741560705987316488263307024220263 +/- 5.86e-54]",
+      "omitted_tail_upper_enclosure": "[1.9407808164566134598133163675645815274396661284372057822e-54 +/- 8.82e-110]"
+    },
+    {
+      "pair_log_modulus_spread_exact": "1/4",
+      "retained_modes": 128,
+      "complete_constant_enclosure": "[20.439030253658936554654952596527614702936 +/- 4.35e-40]",
+      "higher_mode_constant_enclosure": "[8.497868418759250019637867246332297324540 +/- 1.94e-40]",
+      "omitted_tail_upper_enclosure": "[2.363141984318020231151428252123971868529302082466815728e-40 +/- 6.07e-95]"
+    },
+    {
+      "pair_log_modulus_spread_exact": "1/2",
+      "retained_modes": 128,
+      "complete_constant_enclosure": "[34.1441683521066155731952957 +/- 1.90e-26]",
+      "higher_mode_constant_enclosure": "[18.8114130513137898899055838 +/- 4.11e-26]",
+      "omitted_tail_upper_enclosure": "[3.228966729509291175092343360910479032208380812938149545e-26 +/- 4.31e-81]"
+    },
+    {
+      "pair_log_modulus_spread_exact": "3/4",
+      "retained_modes": 128,
+      "complete_constant_enclosure": "[76.62143358466 +/- 4.75e-12]",
+      "higher_mode_constant_enclosure": "[56.93378607059 +/- 6.44e-12]",
+      "omitted_tail_upper_enclosure": "[5.911850346129252521582909235531437797154877067140504784e-12 +/- 8.65e-67]"
+    }
+  ],
+  "elapsed_seconds": 0.004454833979252726,
+  "scope": "Physical phase geometry and analytic chiral-ratio bounds only. No signed index pressure, cycle incidence, or coefficient-window conclusion is inferred."
+}

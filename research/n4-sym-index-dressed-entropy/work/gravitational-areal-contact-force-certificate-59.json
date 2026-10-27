@@ -1,0 +1,321 @@
+{
+  "status": "Exact rational central contact pattern passed",
+  "input_a_bounds": [
+    "-6601/1000",
+    "-6599/1000"
+  ],
+  "input_b_bounds": [
+    "4719/10000",
+    "4721/10000"
+  ],
+  "central_rectangle_half_width": [
+    "1/12",
+    "1/40"
+  ],
+  "included_divisor": [
+    {
+      "label": "vector origin",
+      "signed_order": 2,
+      "x_enclosure": [
+        "0",
+        "0"
+      ],
+      "y_enclosure": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "label": "vector 1:21 +",
+      "signed_order": 1,
+      "x_enclosure": [
+        "197/1000",
+        "203/1000"
+      ],
+      "y_enclosure": [
+        "4157/10000",
+        "4163/10000"
+      ]
+    },
+    {
+      "label": "vector 1:21 -",
+      "signed_order": 1,
+      "x_enclosure": [
+        "-203/1000",
+        "-197/1000"
+      ],
+      "y_enclosure": [
+        "-4163/10000",
+        "-4157/10000"
+      ]
+    },
+    {
+      "label": "chiral pole 7:0 +",
+      "signed_order": -3,
+      "x_enclosure": [
+        "-401/1000",
+        "-399/1000"
+      ],
+      "y_enclosure": [
+        "-4721/10000",
+        "-4719/10000"
+      ]
+    },
+    {
+      "label": "chiral pole 7:0 -",
+      "signed_order": -3,
+      "x_enclosure": [
+        "399/1000",
+        "401/1000"
+      ],
+      "y_enclosure": [
+        "4719/10000",
+        "4721/10000"
+      ]
+    }
+  ],
+  "excluded_divisor": [
+    {
+      "label": "vector 1:20 +",
+      "signed_order": 1,
+      "x_enclosure": [
+        "-803/1000",
+        "-797/1000"
+      ],
+      "y_enclosure": [
+        "4157/10000",
+        "4163/10000"
+      ]
+    },
+    {
+      "label": "vector 1:20 -",
+      "signed_order": 1,
+      "x_enclosure": [
+        "797/1000",
+        "803/1000"
+      ],
+      "y_enclosure": [
+        "-4163/10000",
+        "-4157/10000"
+      ]
+    },
+    {
+      "label": "vector 2:41 +",
+      "signed_order": 1,
+      "x_enclosure": [
+        "-303/500",
+        "-297/500"
+      ],
+      "y_enclosure": [
+        "4157/5000",
+        "4163/5000"
+      ]
+    },
+    {
+      "label": "vector 2:41 -",
+      "signed_order": 1,
+      "x_enclosure": [
+        "297/500",
+        "303/500"
+      ],
+      "y_enclosure": [
+        "-4163/5000",
+        "-4157/5000"
+      ]
+    },
+    {
+      "label": "vector 2:42 +",
+      "signed_order": 1,
+      "x_enclosure": [
+        "197/500",
+        "203/500"
+      ],
+      "y_enclosure": [
+        "4157/5000",
+        "4163/5000"
+      ]
+    },
+    {
+      "label": "vector 2:42 -",
+      "signed_order": 1,
+      "x_enclosure": [
+        "-203/500",
+        "-197/500"
+      ],
+      "y_enclosure": [
+        "-4163/5000",
+        "-4157/5000"
+      ]
+    },
+    {
+      "label": "chiral pole 6:0 +",
+      "signed_order": -3,
+      "x_enclosure": [
+        "599/1000",
+        "601/1000"
+      ],
+      "y_enclosure": [
+        "-4721/10000",
+        "-4719/10000"
+      ]
+    },
+    {
+      "label": "chiral pole 6:0 -",
+      "signed_order": -3,
+      "x_enclosure": [
+        "-601/1000",
+        "-599/1000"
+      ],
+      "y_enclosure": [
+        "4719/10000",
+        "4721/10000"
+      ]
+    },
+    {
+      "label": "chiral pole 27:-1 +",
+      "signed_order": -3,
+      "x_enclosure": [
+        "99/250",
+        "101/250"
+      ],
+      "y_enclosure": [
+        "-2221/2500",
+        "-2219/2500"
+      ]
+    },
+    {
+      "label": "chiral pole 27:-1 -",
+      "signed_order": -3,
+      "x_enclosure": [
+        "-101/250",
+        "-99/250"
+      ],
+      "y_enclosure": [
+        "2219/2500",
+        "2221/2500"
+      ]
+    },
+    {
+      "label": "chiral pole 28:-1 +",
+      "signed_order": -3,
+      "x_enclosure": [
+        "-151/250",
+        "-149/250"
+      ],
+      "y_enclosure": [
+        "-2221/2500",
+        "-2219/2500"
+      ]
+    },
+    {
+      "label": "chiral pole 28:-1 -",
+      "signed_order": -3,
+      "x_enclosure": [
+        "149/250",
+        "151/250"
+      ],
+      "y_enclosure": [
+        "2219/2500",
+        "2221/2500"
+      ]
+    },
+    {
+      "label": "chiral zero 13 +",
+      "signed_order": 3,
+      "x_enclosure": [
+        "-101/500",
+        "-99/500"
+      ],
+      "y_enclosure": [
+        "4719/5000",
+        "4721/5000"
+      ]
+    },
+    {
+      "label": "chiral zero 13 -",
+      "signed_order": 3,
+      "x_enclosure": [
+        "99/500",
+        "101/500"
+      ],
+      "y_enclosure": [
+        "-4721/5000",
+        "-4719/5000"
+      ]
+    },
+    {
+      "label": "chiral zero 14 +",
+      "signed_order": 3,
+      "x_enclosure": [
+        "399/500",
+        "401/500"
+      ],
+      "y_enclosure": [
+        "4719/5000",
+        "4721/5000"
+      ]
+    },
+    {
+      "label": "chiral zero 14 -",
+      "signed_order": 3,
+      "x_enclosure": [
+        "-401/500",
+        "-399/500"
+      ],
+      "y_enclosure": [
+        "-4721/5000",
+        "-4719/5000"
+      ]
+    }
+  ],
+  "minimum_coordinate_clearance": "29/10000",
+  "full_force_dbar_multiplier_pi_over_area": -2,
+  "half_haar_removed_multiplier_pi_over_area": 2,
+  "reduced_force_dbar_multiplier_pi_over_area": -4,
+  "reduced_force_positive_boundary_integral": "-pi*i/15",
+  "horizontal_row_tiling_count": 10,
+  "positive_y_cut_affine_in_b": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "1/2",
+      "-1"
+    ],
+    [
+      "3/2",
+      "-3"
+    ],
+    [
+      "-5/2",
+      "6"
+    ],
+    [
+      "-3/2",
+      "4"
+    ],
+    [
+      "-1/2",
+      "2"
+    ],
+    [
+      "1/2",
+      "0"
+    ]
+  ],
+  "whole_square_contact_defect_band_value": [
+    -4,
+    -1,
+    -2,
+    -1,
+    -4,
+    -1
+  ],
+  "whole_square_uniform_defect_integral": "-2",
+  "any_nonnegative_mass_one_density_defect_range_in_pi_units": [
+    -4,
+    -1
+  ],
+  "scope": "Continuum force convolution only; no index pressure or finite-rank contact limit."
+}

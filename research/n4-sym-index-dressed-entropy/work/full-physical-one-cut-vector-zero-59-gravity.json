@@ -1,0 +1,285 @@
+{
+  "scope": "Exact quadratic reduction of straight-cut vector-zero test, evaluated in float64 at numerical endpoint proposals; not a saddle or interval certificate.",
+  "phase": "gravity",
+  "source_file": "full-physical-one-cut-discovery-59-gravity-j24-q64.json",
+  "case": [
+    {
+      "bath_coupling": 0.0,
+      "endpoint_d": [
+        0.07588727316931301,
+        -0.0688440962866072
+      ],
+      "tested_n": 8,
+      "interior_vector_zero": []
+    },
+    {
+      "bath_coupling": 0.1,
+      "endpoint_d": [
+        0.09534088386355258,
+        -0.05181836674982075
+      ],
+      "tested_n": 5,
+      "interior_vector_zero": []
+    },
+    {
+      "bath_coupling": 0.2,
+      "endpoint_d": [
+        0.10331141636266071,
+        -0.03872627832228044
+      ],
+      "tested_n": 4,
+      "interior_vector_zero": [
+        {
+          "n": 1,
+          "midpoint": 0.721203056092459,
+          "half_difference": 0.27589857349505637,
+          "t": 0.9971016295875155,
+          "s": 0.4453044825974027,
+          "h_squared_imag_residual": 0.0
+        },
+        {
+          "n": 2,
+          "midpoint": 0.4839548610336918,
+          "half_difference": 0.2715831750172824,
+          "t": 0.7555380360509742,
+          "s": 0.21237168601640938,
+          "h_squared_imag_residual": 1.734723475976807e-18
+        }
+      ]
+    },
+    {
+      "bath_coupling": 0.30000000000000004,
+      "endpoint_d": [
+        0.10261863077123547,
+        -0.03842662427410351
+      ],
+      "tested_n": 4,
+      "interior_vector_zero": [
+        {
+          "n": 1,
+          "midpoint": 0.7020016942835154,
+          "half_difference": 0.2923246913953172,
+          "t": 0.9943263856788327,
+          "s": 0.40967700288819825,
+          "h_squared_imag_residual": -8.673617379884035e-19
+        },
+        {
+          "n": 2,
+          "midpoint": 0.4639726133426554,
+          "half_difference": 0.3272537238230875,
+          "t": 0.7912263371657429,
+          "s": 0.1367188895195679,
+          "h_squared_imag_residual": 1.3010426069826053e-18
+        }
+      ]
+    },
+    {
+      "bath_coupling": 0.4,
+      "endpoint_d": [
+        0.1026362129211692,
+        -0.03844202691360857
+      ],
+      "tested_n": 4,
+      "interior_vector_zero": [
+        {
+          "n": 1,
+          "midpoint": 0.7058740536730196,
+          "half_difference": 0.28912631660651755,
+          "t": 0.9950003702795371,
+          "s": 0.41674773706650203,
+          "h_squared_imag_residual": 8.673617379884035e-19
+        },
+        {
+          "n": 2,
+          "midpoint": 0.46770464253678146,
+          "half_difference": 0.31611486265919614,
+          "t": 0.7838195051959775,
+          "s": 0.15158977987758532,
+          "h_squared_imag_residual": 1.0842021724855044e-18
+        }
+      ]
+    },
+    {
+      "bath_coupling": 0.5,
+      "endpoint_d": [
+        0.10262758862505034,
+        -0.03846619678817957
+      ],
+      "tested_n": 4,
+      "interior_vector_zero": [
+        {
+          "n": 1,
+          "midpoint": 0.717721417332379,
+          "half_difference": 0.27913578121365823,
+          "t": 0.9968571985460373,
+          "s": 0.4385856361187208,
+          "h_squared_imag_residual": 0.0
+        },
+        {
+          "n": 2,
+          "midpoint": 0.4789693511601507,
+          "half_difference": 0.2788865139048046,
+          "t": 0.7578558650649554,
+          "s": 0.2000828372553461,
+          "h_squared_imag_residual": 6.505213034913027e-19
+        }
+      ]
+    },
+    {
+      "bath_coupling": 0.6,
+      "endpoint_d": [
+        0.10260131830954593,
+        -0.03847231773958836
+      ],
+      "tested_n": 4,
+      "interior_vector_zero": [
+        {
+          "n": 1,
+          "midpoint": 0.7245692449883577,
+          "half_difference": 0.2731952223664297,
+          "t": 0.9977644673547874,
+          "s": 0.45137402262192805,
+          "h_squared_imag_residual": 0.0
+        },
+        {
+          "n": 2,
+          "midpoint": 0.4854281057822817,
+          "half_difference": 0.25471999072195783,
+          "t": 0.7401480965042395,
+          "s": 0.23070811506032385,
+          "h_squared_imag_residual": 6.505213034913027e-19
+        }
+      ]
+    },
+    {
+      "bath_coupling": 0.7,
+      "endpoint_d": [
+        0.1025853801359696,
+        -0.03845818203953798
+      ],
+      "tested_n": 4,
+      "interior_vector_zero": [
+        {
+          "n": 1,
+          "midpoint": 0.7209893445773814,
+          "half_difference": 0.2763274445875177,
+          "t": 0.9973167891648991,
+          "s": 0.4446618999898637,
+          "h_squared_imag_residual": -8.673617379884035e-19
+        },
+        {
+          "n": 2,
+          "midpoint": 0.4819786727354801,
+          "half_difference": 0.267424945382536,
+          "t": 0.7494036181180161,
+          "s": 0.21455372735294415,
+          "h_squared_imag_residual": -4.336808689942018e-19
+        }
+      ]
+    },
+    {
+      "bath_coupling": 0.7999999999999999,
+      "endpoint_d": [
+        0.10258300428282453,
+        -0.03844772722433112
+      ],
+      "tested_n": 4,
+      "interior_vector_zero": [
+        {
+          "n": 1,
+          "midpoint": 0.716836151379832,
+          "half_difference": 0.2799114862641742,
+          "t": 0.9967476376440063,
+          "s": 0.4369246651156578,
+          "h_squared_imag_residual": -8.673617379884035e-19
+        },
+        {
+          "n": 2,
+          "midpoint": 0.47801645874773335,
+          "half_difference": 0.281550219415528,
+          "t": 0.7595666781632613,
+          "s": 0.19646623933220536,
+          "h_squared_imag_residual": -1.734723475976807e-18
+        }
+      ]
+    },
+    {
+      "bath_coupling": 0.8999999999999999,
+      "endpoint_d": [
+        0.10258668470544371,
+        -0.038443174301265065
+      ],
+      "tested_n": 4,
+      "interior_vector_zero": [
+        {
+          "n": 1,
+          "midpoint": 0.7142741541964904,
+          "half_difference": 0.2820971392017939,
+          "t": 0.9963712933982843,
+          "s": 0.4321770149946965,
+          "h_squared_imag_residual": -8.673617379884035e-19
+        },
+        {
+          "n": 2,
+          "midpoint": 0.47558492664733304,
+          "half_difference": 0.289950261248272,
+          "t": 0.765535187895605,
+          "s": 0.18563466539906104,
+          "h_squared_imag_residual": 2.168404344971009e-19
+        }
+      ]
+    },
+    {
+      "bath_coupling": 0.9999999999999999,
+      "endpoint_d": [
+        0.10259336642601319,
+        -0.038440839731947896
+      ],
+      "tested_n": 4,
+      "interior_vector_zero": [
+        {
+          "n": 1,
+          "midpoint": 0.712195017540073,
+          "half_difference": 0.283856538467921,
+          "t": 0.996051556007994,
+          "s": 0.42833847907215195,
+          "h_squared_imag_residual": 0.0
+        },
+        {
+          "n": 2,
+          "midpoint": 0.47362075081206134,
+          "half_difference": 0.29661251282623685,
+          "t": 0.7702332636382982,
+          "s": 0.1770082379858245,
+          "h_squared_imag_residual": 1.5178830414797062e-18
+        }
+      ]
+    },
+    {
+      "bath_coupling": 1.0,
+      "endpoint_d": [
+        0.10259336642599648,
+        -0.03844083973198993
+      ],
+      "tested_n": 4,
+      "interior_vector_zero": [
+        {
+          "n": 1,
+          "midpoint": 0.7121950175607347,
+          "half_difference": 0.28385653845047515,
+          "t": 0.9960515560112098,
+          "s": 0.4283384791102595,
+          "h_squared_imag_residual": 0.0
+        },
+        {
+          "n": 2,
+          "midpoint": 0.4736207508319341,
+          "half_difference": 0.2966125127603189,
+          "t": 0.7702332635922531,
+          "s": 0.1770082380716152,
+          "h_squared_imag_residual": -4.336808689942018e-19
+        }
+      ]
+    }
+  ]
+}

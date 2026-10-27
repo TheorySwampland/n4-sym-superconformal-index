@@ -1,0 +1,346 @@
+{
+  "scope": "Full correlated source one-cut numerical discovery with exact rational vector kernel and analytic physical cutoff-tail formulas. Matrix, quadrature, root, branch unwrapping and density tails are not certified. Straight-cut vector-zero intersections are rejected using the exact quadratic test evaluated numerically. No positive filling, original-cycle incidence or signed pressure claimed.",
+  "phase": "strong",
+  "f1": [
+    6.64177717820003,
+    11.05040715508383
+  ],
+  "degree": 24,
+  "quadrature": 64,
+  "p_cutoff": 480,
+  "source_cutoff": 80,
+  "computation_thread_limit": 1,
+  "kernel_evaluations": 112,
+  "reached_full_physical_source": false,
+  "accepted": [
+    {
+      "bath_coupling": 0.0,
+      "endpoint_d": [
+        0.019595571555099577,
+        -0.033903728068829124
+      ],
+      "soft_edge_residual": 4.535234828301728e-16,
+      "matrix_condition_number": 1.0095381519416446,
+      "sampled_vector_denominator_ratio_min": 0.0005618353747664398,
+      "whole_straight_cut_radius_formula": 1.2219058328472412,
+      "chiral_geometric_ratio": 0.5492638212545095,
+      "analytic_kernel_tail_formula_value": 2.2041861024507724e-11,
+      "analytic_action_tail_formula_value": 1.346653881491147e-11,
+      "last_four_density_coefficients_max": 7.970847353563158e-17,
+      "coefficients": [
+        [
+          0.5000000000000001,
+          -4.5102810375396984e-17
+        ],
+        [
+          -2.4681380907752077e-18,
+          -2.4073719436814156e-18
+        ],
+        [
+          -8.697757735368495e-18,
+          1.6830431088206327e-18
+        ],
+        [
+          -3.7289803512002535e-17,
+          1.0389025129033072e-18
+        ],
+        [
+          1.1426299358733345e-17,
+          -2.803353672147427e-18
+        ],
+        [
+          -3.09676729986255e-17,
+          1.2870423664250077e-18
+        ],
+        [
+          -4.9444070665423324e-17,
+          8.5097876069653875e-19
+        ],
+        [
+          8.434494461780637e-17,
+          1.1260544856076207e-18
+        ],
+        [
+          -6.43318167611172e-17,
+          -5.325875359866897e-19
+        ],
+        [
+          -6.377594770447467e-17,
+          -8.30780141953124e-19
+        ],
+        [
+          9.084091639515526e-17,
+          -6.067306386085703e-19
+        ],
+        [
+          -2.87723890154066e-17,
+          2.6673777705392076e-19
+        ],
+        [
+          -6.710463880244417e-17,
+          3.3679735799986207e-19
+        ],
+        [
+          7.522777261791118e-18,
+          1.189325265326416e-18
+        ],
+        [
+          1.1922058002379696e-16,
+          -2.9266195635676476e-19
+        ],
+        [
+          1.13968551655531e-16,
+          -6.250771343413314e-19
+        ],
+        [
+          -4.82325102303528e-17,
+          1.3233905842740575e-18
+        ],
+        [
+          -3.605099406730796e-17,
+          1.1573443073561424e-18
+        ],
+        [
+          9.761670845017996e-17,
+          5.030034649595982e-19
+        ],
+        [
+          4.1970654260301036e-17,
+          1.9292731185702617e-18
+        ],
+        [
+          3.69839785660543e-17,
+          6.27161287353103e-20
+        ],
+        [
+          7.015509518761852e-18,
+          -1.1695451530643148e-18
+        ],
+        [
+          7.970802251761191e-17,
+          2.6814121718512703e-19
+        ],
+        [
+          1.450925002478607e-17,
+          -1.260232762606022e-18
+        ]
+      ],
+      "straight_cut_vector_zero": [
+        {
+          "factor": 1,
+          "t": 0.4001155504142994,
+          "s": -0.409280295605065
+        },
+        {
+          "factor": 2,
+          "t": 0.702874661138484,
+          "s": -0.8778016890429372
+        }
+      ],
+      "candidate_action": [
+        4.269318543410165,
+        10.531364282866619
+      ],
+      "action_parts": {
+        "haar": [
+          -1.87005892519774,
+          -0.5233638538287231
+        ],
+        "vector": [
+          -6.151279711129487,
+          10.545300754186936
+        ],
+        "nonvector": [
+          9.344104999996627,
+          4.271373759732598
+        ],
+        "moment_one": [
+          0.9902022142224502,
+          0.01695186403441456
+        ],
+        "quadrature_density_variation": 1.0
+      }
+    }
+  ],
+  "failed_attempt": [
+    {
+      "coupling": 0.1,
+      "endpoint_attempt": [
+        0.019196108807740035,
+        -0.03394082566016951
+      ],
+      "residual": 8.048158954710914e-11,
+      "root_message": "The solution converged.",
+      "straight_cut_vector_zero": [
+        {
+          "factor": 1,
+          "t": 0.8070081863855678,
+          "s": 0.27085576315889887
+        },
+        {
+          "factor": 2,
+          "t": 0.9611398053899475,
+          "s": -0.05333225418621679
+        },
+        {
+          "factor": 3,
+          "t": 0.9946905598799982,
+          "s": -0.3710849504969585
+        },
+        {
+          "factor": 4,
+          "t": 0.8543815535491672,
+          "s": -0.630251360815167
+        },
+        {
+          "factor": 5,
+          "t": 0.4091089544401208,
+          "s": -0.7012391727928207
+        }
+      ]
+    },
+    {
+      "coupling": 0.05,
+      "endpoint_attempt": [
+        0.01927101191474582,
+        -0.033919320899008905
+      ],
+      "residual": 2.3800382596453608e-11,
+      "root_message": "The solution converged.",
+      "straight_cut_vector_zero": [
+        {
+          "factor": 1,
+          "t": 0.7274227864802305,
+          "s": 0.12323794956474948
+        },
+        {
+          "factor": 2,
+          "t": 0.91931061157754,
+          "s": -0.23788253218206412
+        },
+        {
+          "factor": 3,
+          "t": 0.9994966761495003,
+          "s": -0.6009070555144578
+        },
+        {
+          "factor": 4,
+          "t": 0.9275692175342094,
+          "s": -0.926565876564833
+        },
+        {
+          "factor": 6,
+          "t": -0.15818933600601986,
+          "s": -0.9866703436781821
+        }
+      ]
+    },
+    {
+      "coupling": 0.025,
+      "endpoint_attempt": [
+        0.01928163462315076,
+        -0.03391117728455053
+      ],
+      "residual": 1.8869818880260398e-11,
+      "root_message": "The solution converged.",
+      "straight_cut_vector_zero": [
+        {
+          "factor": 1,
+          "t": 0.7130727030507897,
+          "s": 0.09770484971010679
+        },
+        {
+          "factor": 2,
+          "t": 0.9110777652733293,
+          "s": -0.2694105187347924
+        },
+        {
+          "factor": 3,
+          "t": 0.998578518300056,
+          "s": -0.639547561169094
+        },
+        {
+          "factor": 4,
+          "t": 0.93664637873339,
+          "s": -0.9749223232784671
+        }
+      ]
+    },
+    {
+      "coupling": 0.0125,
+      "endpoint_attempt": [
+        0.019327857363619007,
+        -0.03390588366575366
+      ],
+      "residual": 5.359958496670636e-13,
+      "root_message": "The solution converged.",
+      "straight_cut_vector_zero": [
+        {
+          "factor": 1,
+          "t": 0.6663063502415127,
+          "s": 0.016585734848094225
+        },
+        {
+          "factor": 2,
+          "t": 0.8830858957674006,
+          "s": -0.36880464847232597
+        },
+        {
+          "factor": 3,
+          "t": 0.9928242736120498,
+          "s": -0.7603520183484009
+        }
+      ]
+    },
+    {
+      "coupling": 0.00625,
+      "endpoint_attempt": [
+        0.019385745857399574,
+        -0.033884503993917334
+      ],
+      "residual": 8.6272873292901e-13,
+      "root_message": "The solution converged.",
+      "straight_cut_vector_zero": [
+        {
+          "factor": 1,
+          "t": 0.5981984053063742,
+          "s": -0.09757196615481528
+        },
+        {
+          "factor": 2,
+          "t": 0.839891203065739,
+          "s": -0.507233880376048
+        },
+        {
+          "factor": 3,
+          "t": 0.9784945476672662,
+          "s": -0.9265843192054546
+        }
+      ]
+    },
+    {
+      "coupling": 0.003125,
+      "endpoint_attempt": [
+        0.01945384013082587,
+        -0.033886536596774354
+      ],
+      "residual": 2.2811129317049956e-16,
+      "root_message": "The solution converged.",
+      "straight_cut_vector_zero": [
+        {
+          "factor": 1,
+          "t": 0.5322269381239282,
+          "s": -0.20417113562569147
+        },
+        {
+          "factor": 2,
+          "t": 0.7958326319816857,
+          "s": -0.6350228950835812
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 2.511889000015799,
+  "admissible_contributing_saddle_established": false,
+  "assessment": "No protected bath step accepted. The exact pure-first-mode seed cut already intersects the physical p vector-zero surface, as outward-certified separately."
+}
