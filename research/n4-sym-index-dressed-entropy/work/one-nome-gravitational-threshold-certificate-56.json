@@ -1,0 +1,46 @@
+{
+  "status": "Passed outward scalar root and original-charge witness certificate",
+  "precision_bits": 256,
+  "bisections": 160,
+  "spin_constant_exact": "2*sqrt(50)/17",
+  "stationary_polynomial": "16*x^4+4*c*x^3-8*x^2-3*c*x-2",
+  "derivative_factorization": "(4*x^2-1)*(16*x+3*c)",
+  "unique_root_interval_exact": [
+    "1217583377869904783783909628178421499076792987433/1461501637330902918203684832716283019655932542976",
+    "2435166755739809567567819256356842998153585974867/2923003274661805836407369665432566039311865085952"
+  ],
+  "left_polynomial_value": "[-7.175649821635924963171279757e-48 +/- 5.14e-76]",
+  "right_polynomial_value": "[2.441097688448793683040992280e-48 +/- 7.96e-76]",
+  "root_enclosure": "[0.833104354295176285033089731049512617074318281723 +/- 6.40e-49]",
+  "minimum_cost_ratio_enclosure": "[5.93453205314904477722109768757342598124337957920 +/- 8.37e-48]",
+  "critical_scale_enclosure": "[1.05874991505784109574892454294809111135216132877 +/- 3.23e-48]",
+  "critical_scale_formula": "2*pi/minimum_cost_ratio",
+  "core_exact": [
+    "1",
+    "1",
+    "1",
+    "183/37",
+    "1/5"
+  ],
+  "core_A_exact": "79/185",
+  "core_P_exact": "553/370",
+  "strict_positive_dressing_exact": [
+    "1/100",
+    "1/100",
+    "1/100",
+    "1/100",
+    "1/100"
+  ],
+  "original_index_charge_exact": [
+    "61/50",
+    "61/50",
+    "61/50",
+    "878/185"
+  ],
+  "chemical_scale_for_witness": "1",
+  "entropy_enclosure": "[4.105892266160937855560163710391676236285707917718633287674156284693028468352 +/- 3.57e-76]",
+  "dressed_cost_exact": "2440/629+3/50",
+  "positive_pressure_gap_enclosure": "[0.166718975222941035210402184159561768877122862074754114383218287872678706826 +/- 2.39e-76]",
+  "positive_pressure_gap_clean_lower": "4/25",
+  "scope": "New gravitational comparison only. No index integral, phase cover, coefficient-window asymptotic, or conjecture conclusion is inferred."
+}
