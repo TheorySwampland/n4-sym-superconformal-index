@@ -1,0 +1,240 @@
+{
+  "status": "Failed whole-height enclosure attempts retained for the numerical method history.",
+  "witness": "one-nome-reference-kappa-discovery-55-r0p65-j24.json",
+  "case": [
+    {
+      "radial_interval_exact": [
+        "0.6",
+        "0.75"
+      ],
+      "physical_box": {
+        "stage": "physical_box_ready",
+        "radii": [
+          "0.6",
+          "0.75"
+        ],
+        "height_interval": [
+          0.46576389219390285,
+          0.48897846578748033
+        ],
+        "a_interval": [
+          0.5589976264751468,
+          0.7266513645305253
+        ],
+        "b_interval": [
+          -0.7266513645305253,
+          -0.5589976264751468
+        ],
+        "largest_constant_radius": 1.8616330772638323,
+        "largest_support_tail": 1.8190093499821277e-06,
+        "operator_tail": 7.716760368489565e-07,
+        "elapsed_seconds": 0.4030815420555882
+      },
+      "failure": "AssertionError: (131071, 131072, 12, 1.0474429527652782, '0,1')",
+      "interpretation": "Interval enclosure exhausted angular depth12; no physical sign or negative interval is asserted.",
+      "method": "Sequential complex nonvector power jets in height balls, before binary-power stabilization.",
+      "vertex_target": "-3/16"
+    },
+    {
+      "radial_interval_exact": [
+        "0.6",
+        "0.625"
+      ],
+      "physical_box": {
+        "stage": "physical_box_ready",
+        "radii": [
+          "0.6",
+          "0.625"
+        ],
+        "height_interval": [
+          0.4657638922080865,
+          0.4695041622480846
+        ],
+        "a_interval": [
+          0.5620484005670509,
+          0.5901289397337456
+        ],
+        "b_interval": [
+          -0.5901289397337456,
+          -0.5620484005670509
+        ],
+        "largest_constant_radius": 0.22801936767064038,
+        "largest_support_tail": 1.7719648124250909e-06,
+        "operator_tail": 7.587062167180145e-07,
+        "elapsed_seconds": 0.37922637502197176
+      },
+      "failure": "AssertionError: (103125, 131072, 12, -0.1874847964169212, '1,1')",
+      "interpretation": "Interval enclosure exhausted angular depth12; no physical sign or negative interval is asserted.",
+      "method": "Sequential complex nonvector power jets in height balls, before binary-power stabilization.",
+      "vertex_target": "-3/16"
+    },
+    {
+      "radial_interval_exact": [
+        "0.6",
+        "0.6125"
+      ],
+      "physical_box": {
+        "stage": "physical_box_ready",
+        "radii": [
+          "0.6",
+          "0.6125"
+        ],
+        "height_interval": [
+          0.4657638922099241,
+          0.46769255222263306
+        ],
+        "a_interval": [
+          0.5623270173546531,
+          0.5763890242833785
+        ],
+        "b_interval": [
+          -0.5763890242833785,
+          -0.5623270173546531
+        ],
+        "largest_constant_radius": 0.11483369127381594,
+        "largest_support_tail": 1.7677005583934965e-06,
+        "operator_tail": 7.575389980112591e-07,
+        "elapsed_seconds": 0.3488764590001665
+      },
+      "failure": "AssertionError: (57048, 131072, 12, -0.1874806906732184, '1,1')",
+      "interpretation": "Interval enclosure exhausted angular depth12; no physical sign or negative interval is asserted.",
+      "method": "Sequential complex nonvector power jets in height balls, before binary-power stabilization.",
+      "vertex_target": "-3/16"
+    },
+    {
+      "radial_interval_exact": [
+        "0.6",
+        "0.625"
+      ],
+      "method": "Binary nonvector powers; sequential factored p powers; direct height boxes",
+      "vertex_target": "-3/16",
+      "physical_box": {
+        "stage": "physical_box_ready",
+        "radii": [
+          "0.6",
+          "0.625"
+        ],
+        "height_interval": [
+          0.4657638922080865,
+          0.4695041622480846
+        ],
+        "a_interval": [
+          0.5620484005670509,
+          0.5901289397337456
+        ],
+        "b_interval": [
+          -0.5901289397337456,
+          -0.5620484005670509
+        ],
+        "largest_constant_radius": 0.22801936767064038,
+        "largest_support_tail": 1.7719648124250909e-06,
+        "operator_tail": 7.587062167180145e-07,
+        "elapsed_seconds": 0.3371000000042841
+      },
+      "failure": "AssertionError: (102812, 131072, 12, -0.18749365473029636, '1,1')",
+      "interpretation": "Interval enclosure exhausted angular depth12; no physical sign or negative interval is asserted."
+    },
+    {
+      "radial_interval_exact": [
+        "0.6",
+        "0.625"
+      ],
+      "method": "Binary nonvector powers and doubling factored p powers; direct height boxes",
+      "vertex_target": "-3/16",
+      "physical_box": {
+        "stage": "physical_box_ready",
+        "radii": [
+          "0.6",
+          "0.625"
+        ],
+        "height_interval": [
+          0.4657638922080865,
+          0.4695041622480846
+        ],
+        "a_interval": [
+          0.5620484005670509,
+          0.5901289397337456
+        ],
+        "b_interval": [
+          -0.5901289397337456,
+          -0.5620484005670509
+        ],
+        "largest_constant_radius": 0.22801936767064038,
+        "largest_support_tail": 1.7719648124250909e-06,
+        "operator_tail": 7.587062167180145e-07,
+        "elapsed_seconds": 0.33538441703421995
+      },
+      "failure": "AssertionError: (64117, 131072, 12, -0.1874934535129942, '1,1')",
+      "interpretation": "Interval enclosure exhausted angular depth12; no physical sign or negative interval is asserted."
+    },
+    {
+      "radial_interval_exact": [
+        "0.6",
+        "0.6125"
+      ],
+      "method": "Binary nonvector powers and doubling factored p powers; direct height boxes",
+      "vertex_target": "-3/16",
+      "physical_box": {
+        "stage": "physical_box_ready",
+        "radii": [
+          "0.6",
+          "0.6125"
+        ],
+        "height_interval": [
+          0.4657638922099241,
+          0.46769255222263306
+        ],
+        "a_interval": [
+          0.5623270173546531,
+          0.5763890242833785
+        ],
+        "b_interval": [
+          -0.5763890242833785,
+          -0.5623270173546531
+        ],
+        "largest_constant_radius": 0.11483369127381594,
+        "largest_support_tail": 1.7677005583934965e-06,
+        "operator_tail": 7.575389980112591e-07,
+        "elapsed_seconds": 0.3533364580362104
+      },
+      "failure": "AssertionError: (9988, 131072, 12, -0.18749610413338536, '1,1')",
+      "interpretation": "Interval enclosure exhausted angular depth12; no physical sign or negative interval is asserted."
+    },
+    {
+      "radial_interval_exact": [
+        "0.675",
+        "0.75"
+      ],
+      "method": "Combined retained first-t-derivative Taylor bound over a broad remaining box",
+      "vertex_target": "-9/64",
+      "physical_box": {
+        "stage": "physical_box_ready",
+        "radii": [
+          "0.675",
+          "0.75"
+        ],
+        "height_interval": [
+          0.4756968104462987,
+          0.4889784657840767
+        ],
+        "a_interval": [
+          0.6419770806572871,
+          0.7257000895227779
+        ],
+        "b_interval": [
+          -0.7257000895227779,
+          -0.6419770806572871
+        ],
+        "largest_constant_radius": 7.600790923399562e-74,
+        "height_taylor_radius": 0.003461600281298161,
+        "largest_constant_t_radius": 44.294553756713874,
+        "largest_support_tail": 1.8165429114896011e-06,
+        "operator_tail": 7.709920280313383e-07,
+        "elapsed_seconds": 1.1065993750235066
+      },
+      "failure": "AssertionError: (38781, 131072, 12, -0.1406219829242861, '4,2')",
+      "interpretation": "Interval enclosure exhausted angular depth12; no physical sign or negative interval is asserted."
+    }
+  ],
+  "successful_adjustment": "Sufficient vertex target -9/64, adjoining compact panels, stabilized powers, and combined retained height Taylor bounds; see the separate successful certificate files."
+}

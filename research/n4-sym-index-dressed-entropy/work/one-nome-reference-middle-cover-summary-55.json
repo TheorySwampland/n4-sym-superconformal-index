@@ -1,0 +1,192 @@
+{
+  "status": "Complete exact-rational actual psi54 support cover of [3/5,3/4].",
+  "target_radial_interval_exact": [
+    "3/5",
+    "3/4"
+  ],
+  "covered_union_exact": [
+    [
+      "3/5",
+      "3/4"
+    ]
+  ],
+  "full_target_covered": true,
+  "profile": "psi54, unchanged",
+  "patch_count": 9,
+  "clean_vertex_rate_upper": "-9/64",
+  "clean_cell_rate_upper": "-1/64",
+  "actual_total_variation": "C*N^6*exp(-N^2/64), N>=3, complete trace-form normalization",
+  "moment_order": 24,
+  "vertex_count_per_patch": 37,
+  "cell_count_per_patch": 25,
+  "global_largest_vertex_rate_upper": -0.14158591886486377,
+  "global_largest_cell_rate_upper": -0.016585918864863766,
+  "total_accepted_half_circle_intervals": 1008,
+  "total_circle_interval_evaluations": 1728,
+  "total_elapsed_seconds": 205.33175874891458,
+  "patch": [
+    {
+      "file": "one-nome-reference-middle-circle-55-r0p6-0p6125.json",
+      "radial_interval_exact": [
+        "3/5",
+        "49/80"
+      ],
+      "radial_interval_decimal": [
+        "0.6",
+        "0.6125"
+      ],
+      "certificate_script": "one-nome-reference-middle-circle-55.py",
+      "height_method": "Direct complete retained height box",
+      "largest_vertex_rate_upper": -0.14215086735054164,
+      "largest_cell_rate_upper": -0.017150867350541634,
+      "accepted_half_circle_intervals": 129,
+      "circle_interval_evaluations": 226,
+      "elapsed_seconds": 23.23087662499165
+    },
+    {
+      "file": "one-nome-reference-middle-circle-55-r0p6125-0p625.json",
+      "radial_interval_exact": [
+        "49/80",
+        "5/8"
+      ],
+      "radial_interval_decimal": [
+        "0.6125",
+        "0.625"
+      ],
+      "certificate_script": "one-nome-reference-middle-circle-55.py",
+      "height_method": "Direct complete retained height box",
+      "largest_vertex_rate_upper": -0.14158591886486377,
+      "largest_cell_rate_upper": -0.016585918864863766,
+      "accepted_half_circle_intervals": 116,
+      "circle_interval_evaluations": 200,
+      "elapsed_seconds": 26.45506004197523
+    },
+    {
+      "file": "one-nome-reference-middle-circle-55-r0p625-0p6375.json",
+      "radial_interval_exact": [
+        "5/8",
+        "51/80"
+      ],
+      "radial_interval_decimal": [
+        "0.625",
+        "0.6375"
+      ],
+      "certificate_script": "one-nome-reference-middle-circle-55.py",
+      "height_method": "Direct complete retained height box",
+      "largest_vertex_rate_upper": -0.1443489434683034,
+      "largest_cell_rate_upper": -0.0193489434683034,
+      "accepted_half_circle_intervals": 110,
+      "circle_interval_evaluations": 188,
+      "elapsed_seconds": 18.739712207985576
+    },
+    {
+      "file": "one-nome-reference-middle-circle-55-r0p6375-0p65.json",
+      "radial_interval_exact": [
+        "51/80",
+        "13/20"
+      ],
+      "radial_interval_decimal": [
+        "0.6375",
+        "0.65"
+      ],
+      "certificate_script": "one-nome-reference-middle-circle-55.py",
+      "height_method": "Direct complete retained height box",
+      "largest_vertex_rate_upper": -0.15582265119982816,
+      "largest_cell_rate_upper": -0.030822651199828157,
+      "accepted_half_circle_intervals": 106,
+      "circle_interval_evaluations": 180,
+      "elapsed_seconds": 17.80901437497232
+    },
+    {
+      "file": "one-nome-reference-middle-circle-55-r0p65-0p6625.json",
+      "radial_interval_exact": [
+        "13/20",
+        "53/80"
+      ],
+      "radial_interval_decimal": [
+        "0.65",
+        "0.6625"
+      ],
+      "certificate_script": "one-nome-reference-middle-circle-55.py",
+      "height_method": "Direct complete retained height box",
+      "largest_vertex_rate_upper": -0.1802729990240122,
+      "largest_cell_rate_upper": -0.05527299902401219,
+      "accepted_half_circle_intervals": 106,
+      "circle_interval_evaluations": 180,
+      "elapsed_seconds": 19.759835291013587
+    },
+    {
+      "file": "one-nome-reference-middle-circle-55-r0p6625-0p675.json",
+      "radial_interval_exact": [
+        "53/80",
+        "27/40"
+      ],
+      "radial_interval_decimal": [
+        "0.6625",
+        "0.675"
+      ],
+      "certificate_script": "one-nome-reference-middle-circle-55.py",
+      "height_method": "Direct complete retained height box",
+      "largest_vertex_rate_upper": -0.15779380793287787,
+      "largest_cell_rate_upper": -0.03279380793287786,
+      "accepted_half_circle_intervals": 105,
+      "circle_interval_evaluations": 178,
+      "elapsed_seconds": 18.90944162500091
+    },
+    {
+      "file": "one-nome-reference-middle-circle-55-r0p675-0p71.json",
+      "radial_interval_exact": [
+        "27/40",
+        "71/100"
+      ],
+      "radial_interval_decimal": [
+        "0.675",
+        "0.71"
+      ],
+      "certificate_script": "one-nome-reference-middle-height-taylor-55.py",
+      "height_method": "Combined retained first t derivative plus uniform complete value tails",
+      "largest_vertex_rate_upper": -0.18695393419268222,
+      "largest_cell_rate_upper": -0.06195393419268221,
+      "accepted_half_circle_intervals": 105,
+      "circle_interval_evaluations": 178,
+      "elapsed_seconds": 24.10193241602974
+    },
+    {
+      "file": "one-nome-reference-middle-circle-55-r0p71-0p73.json",
+      "radial_interval_exact": [
+        "71/100",
+        "73/100"
+      ],
+      "radial_interval_decimal": [
+        "0.71",
+        "0.73"
+      ],
+      "certificate_script": "one-nome-reference-middle-height-taylor-55.py",
+      "height_method": "Combined retained first t derivative plus uniform complete value tails",
+      "largest_vertex_rate_upper": -0.14874079061795958,
+      "largest_cell_rate_upper": -0.02374079061795958,
+      "accepted_half_circle_intervals": 125,
+      "circle_interval_evaluations": 218,
+      "elapsed_seconds": 30.726362583984155
+    },
+    {
+      "file": "one-nome-reference-middle-circle-55-r0p73-0p75.json",
+      "radial_interval_exact": [
+        "73/100",
+        "3/4"
+      ],
+      "radial_interval_decimal": [
+        "0.73",
+        "0.75"
+      ],
+      "certificate_script": "one-nome-reference-middle-height-taylor-55.py",
+      "height_method": "Combined retained first t derivative plus uniform complete value tails",
+      "largest_vertex_rate_upper": -0.15510338269728263,
+      "largest_cell_rate_upper": -0.03010338269728263,
+      "accepted_half_circle_intervals": 106,
+      "circle_interval_evaluations": 180,
+      "elapsed_seconds": 25.59952358296141
+    }
+  ],
+  "scope": "Aggregation of saved successful outputs only; no old physical or angular certificate rerun."
+}
