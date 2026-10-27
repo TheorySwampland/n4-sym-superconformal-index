@@ -1,0 +1,189 @@
+{
+  "scope": "Finite bounded positive five-panel construction with one exact polynomial-parameter Cauchy current; floating-point discovery, not an existence certificate.",
+  "tau": 122.0,
+  "source_record": "full-physical-positive-cubic-panel-63.json",
+  "physical_vector_strength": 1,
+  "exact_logarithmic_vector_pole_pairs": 2,
+  "remaining_close_vector_factors": 6,
+  "all_far_vector_factors_summed_geometrically": true,
+  "analytic_source_orders": 96,
+  "initial": {
+    "c": [
+      0.003445274986143104,
+      0.007846800592413536
+    ],
+    "upper_contact": [
+      [
+        0.02596648971973925,
+        0.04215319940758647
+      ],
+      [
+        0.032857039692025455,
+        0.05784680059241354
+      ]
+    ],
+    "endpoint": [
+      0.06414597997192122,
+      0.12903266961777127
+    ],
+    "tangent_angle": 0.02404651512951695,
+    "contact_amplitude": 29.402347645035103,
+    "independent_panel_mass": [
+      0.4317649479430238,
+      0.049955574570390814,
+      0.2341619514580973
+    ],
+    "total_mass": 1.0,
+    "mass_quadrature_error": 2.1094237467877974e-15,
+    "sampled_unfolded_radius": 1.0686210600575368,
+    "chiral_ratio": 0.4201002846882323,
+    "far_vector_ratio": 0.6725535194515287,
+    "force_max": 23.216172289939305,
+    "force_rms": 8.936657251793994
+  },
+  "parameter": [
+    0.3336988730575907,
+    0.7972885752179149,
+    0.6020661321862878,
+    1.3154288925896924,
+    0.02838547810893776,
+    0.07994655721140041,
+    -0.07827919330991709,
+    -1.5534621380325275,
+    0.3811546457935259,
+    -0.6804443454794354,
+    -0.3627594403016736,
+    0.022243568873683166,
+    -0.007962250830036653,
+    0.044625815381596545,
+    -0.1368078597653598,
+    -0.3669124469355108,
+    -0.012749428963949904,
+    0.040094300946306644,
+    -0.029653935518584255,
+    0.07022469637806325,
+    0.006060433011552071,
+    0.025569220356027444,
+    -0.22938567081556413,
+    -0.43472467484370075,
+    -0.07115025340970971,
+    -0.28759490122813075,
+    1.0461338824248891,
+    1.1544121111814167,
+    -0.6804027425853396,
+    -0.6278822259476885,
+    1.565225463134229,
+    0.4891542127982853
+  ],
+  "final": {
+    "c": [
+      0.0033369887305759074,
+      0.007972885752179148
+    ],
+    "upper_contact": [
+      [
+        0.026074775975306445,
+        0.04202711424782085
+      ],
+      [
+        0.03274875343645826,
+        0.057972885752179154
+      ]
+    ],
+    "endpoint": [
+      0.06020661321862878,
+      0.13154288925896926
+    ],
+    "tangent_angle": 0.02838547810893776,
+    "contact_amplitude": 32.49687526020558,
+    "independent_panel_mass": [
+      0.43287018444981923,
+      0.04950668707148197,
+      0.23405822070360843
+    ],
+    "total_mass": 1.0,
+    "mass_quadrature_error": 2.6645352591003757e-15,
+    "sampled_unfolded_radius": 1.0639179223374016,
+    "chiral_ratio": 0.4164105920218005,
+    "far_vector_ratio": 0.666646558949598,
+    "force_max": 21.402360585432707,
+    "force_rms": 6.036247265684721
+  },
+  "doubled_regular_quadrature": {
+    "c": [
+      0.0033369887305759074,
+      0.007972885752179148
+    ],
+    "upper_contact": [
+      [
+        0.026074775975306445,
+        0.04202711424782085
+      ],
+      [
+        0.03274875343645826,
+        0.057972885752179154
+      ]
+    ],
+    "endpoint": [
+      0.06020661321862878,
+      0.13154288925896926
+    ],
+    "tangent_angle": 0.02838547810893776,
+    "contact_amplitude": 32.49687526020558,
+    "independent_panel_mass": [
+      0.43287018444981923,
+      0.04950668707148197,
+      0.23405822070360843
+    ],
+    "total_mass": 1.0,
+    "mass_quadrature_error": 3.3306690738754696e-16,
+    "sampled_unfolded_radius": 1.0639108198919054,
+    "chiral_ratio": 0.41640503233791903,
+    "far_vector_ratio": 0.6666376582535076,
+    "force_max": 21.40236058543221,
+    "force_rms": 6.036247265684606
+  },
+  "regular_quadrature_change_max": 6.006949678322214e-13,
+  "independent_dense_force": {
+    "c": [
+      0.0033369887305759074,
+      0.007972885752179148
+    ],
+    "upper_contact": [
+      [
+        0.026074775975306445,
+        0.04202711424782085
+      ],
+      [
+        0.03274875343645826,
+        0.057972885752179154
+      ]
+    ],
+    "endpoint": [
+      0.06020661321862878,
+      0.13154288925896926
+    ],
+    "tangent_angle": 0.02838547810893776,
+    "contact_amplitude": 32.49687526020558,
+    "independent_panel_mass": [
+      0.43287018444981923,
+      0.04950668707148197,
+      0.23405822070360843
+    ],
+    "total_mass": 1.0,
+    "mass_quadrature_error": 3.3306690738754696e-16,
+    "sampled_unfolded_radius": 1.0639108198919054,
+    "chiral_ratio": 0.41640503233791903,
+    "far_vector_ratio": 0.6666376582535076,
+    "force_max": 94.95485335228177,
+    "force_rms": 28.447894491004362
+  },
+  "solver_message": "`xtol` termination condition is satisfied.",
+  "evaluations": 511,
+  "elapsed_seconds": 34.970046291011386,
+  "collocation_force_resolved": false,
+  "dense_force_resolved": false,
+  "positive_current_solution_established": false,
+  "physical_tau_zero_reached": false,
+  "incidence_established": false
+}

@@ -1,0 +1,69 @@
+{
+  "status": "Explicit free dual parameters with floating discovery diagnostics; the outward certificate is in one-nome-low-trace-certificate-63.json",
+  "reference_moments": [
+    0.10184697642014691,
+    0.013344867753887012,
+    0.0068309790247343015,
+    0.0015476569926667766,
+    -8.703677069051908e-05,
+    -0.0008149348161288626,
+    -0.0008232756644333771,
+    -0.0005120431328168516,
+    -0.0001921400275928207,
+    8.484558048645702e-07,
+    6.454083938306132e-05,
+    5.337668477852593e-05,
+    2.239798738785627e-05,
+    1.5844359215390784e-06,
+    -4.225336072829207e-06,
+    -2.5387987218173123e-06,
+    -5.366198473677673e-07,
+    3.101688788936618e-07,
+    1.93204311947088e-06,
+    5.89436936522845e-06,
+    1.0507235941512212e-05,
+    8.848342208247998e-06,
+    -8.28672195234466e-06
+  ],
+  "power_rule": "u_k(r)=u_k(0.4)*(r/0.4)^k for k=2..24, u1=r",
+  "records": [
+    {
+      "r": 0,
+      "family_fourier_upper_160_no_tail": 0.0028503877564461594,
+      "potential_high_mode_absolute_sum": 0.0,
+      "gershgorin_lower": 0.9071330169774474
+    },
+    {
+      "r": 0.1,
+      "family_fourier_upper_160_no_tail": 0.01766874635982564,
+      "potential_high_mode_absolute_sum": 0.00020066332378102197,
+      "gershgorin_lower": 0.8808200800256191
+    },
+    {
+      "r": 0.2,
+      "family_fourier_upper_160_no_tail": 0.0626301995978731,
+      "potential_high_mode_absolute_sum": 0.0007178658794264624,
+      "gershgorin_lower": 0.8480562539828618
+    },
+    {
+      "r": 0.3,
+      "family_fourier_upper_160_no_tail": 0.13913669809527238,
+      "potential_high_mode_absolute_sum": 0.0010468824213891279,
+      "gershgorin_lower": 0.8073512085907354
+    },
+    {
+      "r": 0.35,
+      "family_fourier_upper_160_no_tail": 0.19017684534527268,
+      "potential_high_mode_absolute_sum": 0.0009920436427067318,
+      "gershgorin_lower": 0.7834657294994539
+    },
+    {
+      "r": 0.4,
+      "family_fourier_upper_160_no_tail": 0.25005868160422934,
+      "potential_high_mode_absolute_sum": 4.595415486936085e-06,
+      "gershgorin_lower": 0.7568799976520624
+    }
+  ],
+  "discovery_feature_scope": "The floating records below used m = 0,...,40 and n = -1,0,1, modulo opposite frequency pairs. The final outward certificate retains only m = 1,...,12 and n = 0; it uses the same free reference moments.",
+  "final_certificate": "one-nome-low-trace-certificate-63.json"
+}

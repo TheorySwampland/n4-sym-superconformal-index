@@ -1,6 +1,6 @@
 # Full even-chain bound at macroscopic normal width
 
-Batch 62, starting from 8d73475. The actual even forward-chain current has a subquadratic joint coefficient bound for every component population, including \(c=\Theta(N)\), throughout every prescribed \(O(N)\) normal packet. The full colored bath, original Ward carrier, complete source, inherited continuation, and single \(SU\) quotient are retained.
+Batch 62, starting from 8d73475. The actual even forward-chain current on the terminating slice \(u=p^2\) has a subquadratic joint coefficient bound for every component population, including \(c=\Theta(N)\), throughout every prescribed \(O(N)\) normal packet. The full colored bath, original Ward carrier, entire transverse \(z\) source on that slice, inherited continuation, and single \(SU\) quotient are retained. Scope clarified in batch 63: this theorem does not include an independent \(u\) source; the [independent-source defect](macdonald-independent-flavor-chain-pressure-63.md) explains why that extension cannot hold term by term.
 
 For the original chain lengths \(k_1,\ldots,k_c\in2\mathbb N\), \(\sum_i k_i=N\), the result is
 
@@ -25,7 +25,7 @@ The [entry](../ENTRY.md) was read in full. The style-markdown skill is used. The
 Keep
 
 \[
-\tau=-e^\nu,\qquad q=-e^\nu z,\qquad
+u=p^2,\qquad \tau=-e^\nu,\qquad q=-e^\nu z,\qquad
 h=1-e^{2\nu},\qquad
 Z_{i,a}=\tau^aX_i,\quad 0\le a<k_i.
 \tag{2}

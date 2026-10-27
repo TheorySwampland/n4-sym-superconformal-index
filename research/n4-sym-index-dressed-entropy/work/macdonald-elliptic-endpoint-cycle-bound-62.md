@@ -1,6 +1,6 @@
 # Complete elliptic endpoint-cycle bound
 
-Batch 62, starting from 8d73475. The endpoint part of the full chain determinant has an exact scalar cycle expansion whose finite normal and source jets cost \(\exp(O(N\log N))\), uniformly for a macroscopic chain population and macroscopic normal width. Its normalized connected cumulants satisfy the same bound. This is a quantitative signed determinant calculation; it does not estimate its entries independently.
+Batch 62, starting from 8d73475. The endpoint part of the full chain determinant on the terminating slice \(u=p^2\) has an exact scalar cycle expansion whose finite normal and transverse \(z\) source jets cost \(\exp(O(N\log N))\), uniformly for a macroscopic chain population and macroscopic normal width. Its normalized connected cumulants satisfy the same bound. This is a quantitative signed determinant calculation; it does not estimate its entries independently. The slice restriction is stated explicitly here in batch 63; an independent \(u\) source is not part of this theorem.
 
 The leading connected coefficient also has a closed all-rank formula. For the endpoint reference with scalar pair factor \(\tau^{-\beta k_i k_j}\),
 
@@ -14,7 +14,7 @@ The leading connected coefficient also has a closed all-rank formula. For the en
 \tag{1}
 \]
 
-It is independent of the full source. The complete forward-chain bath has \(\beta=3\) in this reference, together with additional colored dressing. The original current is separated exactly into the bounded reference and that full colored remainder below. No assertion that the remainder vanishes, or that its leading effect is determined by the two-chain case, is made.
+It is independent of the full transverse \(z\) source on \(u=p^2\). The complete forward-chain bath has \(\beta=3\) in this reference, together with additional colored dressing. The original current is separated exactly into the bounded reference and that full colored remainder below. No assertion that the remainder vanishes, or that its leading effect is determined by the two-chain case, is made.
 
 The [entry](../ENTRY.md) was read in full. The style-markdown skill is used. The starting identity is the [finite-parameter chain determinant](macdonald-chain-determinant-transfer-60.md). The [complete connected-current recursion](macdonald-giant-chain-elliptic-recursion-61.md) remains available for the full colored remainder; it has no unresolved inner period. No numerical calculation, old rerun, or independent review was used.
 
@@ -23,7 +23,7 @@ The [entry](../ENTRY.md) was read in full. The style-markdown skill is used. The
 Let \(B\) contain \(s\) original even chains of lengths \(k_i\), with total length \(n\). Put
 
 \[
-\tau=-e^\nu,\qquad q=-e^\nu z,\qquad h=1-e^{2\nu},
+u=p^2,\qquad \tau=-e^\nu,\qquad q=-e^\nu z,\qquad h=1-e^{2\nu},
 \qquad W_i=\tau^{k_i}X_i,\qquad Q=(q;q)_\infty.
 \tag{2}
 \]

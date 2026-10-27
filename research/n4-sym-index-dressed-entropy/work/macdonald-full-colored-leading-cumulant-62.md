@@ -1,6 +1,6 @@
 # Full colored leading scalar cumulant
 
-Batch 62, starting from `8d73475`. The actual scalar connected current of an arbitrary labeled block of even forward chains has an explicit, nonzero leading normal coefficient. The formula includes the full colored completion and the complete transverse source. It applies when the chain population is proportional to the physical length.
+Batch 62, starting from `8d73475`. The actual scalar connected current of an arbitrary labeled block of even forward chains on the terminating slice \(u=p^2\) has an explicit, nonzero leading normal coefficient. The formula includes the full colored completion and the complete transverse \(z\) source on that slice. It applies when the chain population is proportional to the physical length. The slice restriction is stated explicitly here in batch 63; the formula does not assert independence of an additional independent \(u\) source.
 
 For lengths \(k_1,\ldots,k_s\in2\mathbb N\), total length \(n=\sum_i k_i\), and the original inherited scalar period,
 
@@ -16,7 +16,7 @@ For lengths \(k_1,\ldots,k_s\in2\mathbb N\), total length \(n=\sum_i k_i\), and 
 \tag{1}
 \]
 
-The right side is independent of \(p\) and the full source. It has logarithm \(O(n\log n)\), uniformly for all even length partitions. The companion [macroscopic bound](macdonald-full-even-chain-macroscopic-bound-62.md) controls the full finite normal packet; the [elliptic endpoint cycle bound](macdonald-elliptic-endpoint-cycle-bound-62.md) supplies its endpoint estimate. No assertion about higher connected normal coefficients is needed for (1).
+The right side is independent of \(p\) and the transverse \(z\) source on \(u=p^2\). It has logarithm \(O(n\log n)\), uniformly for all even length partitions. The companion [macroscopic bound](macdonald-full-even-chain-macroscopic-bound-62.md) controls the full finite normal packet; the [elliptic endpoint cycle bound](macdonald-elliptic-endpoint-cycle-bound-62.md) supplies its endpoint estimate. No assertion about higher connected normal coefficients is needed for (1).
 
 The [entry](../ENTRY.md) was read in full. The style-markdown skill is used. The proof uses the exact color factorization from the [chain determinant note](macdonald-chain-determinant-transfer-60.md), an actual continuation of the original root period, and a finite signed graph expansion. No numerical calculation, old rerun, or independent review was used.
 
@@ -25,7 +25,7 @@ The [entry](../ENTRY.md) was read in full. The style-markdown skill is used. The
 Keep
 
 \[
-\tau=-e^\nu,\qquad q=-e^\nu z,\qquad h=1-e^{2\nu},
+u=p^2,\qquad \tau=-e^\nu,\qquad q=-e^\nu z,\qquad h=1-e^{2\nu},
 \qquad W_i=\tau^{k_i}X_i,
 \tag{2}
 \]

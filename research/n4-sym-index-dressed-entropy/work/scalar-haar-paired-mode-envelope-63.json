@@ -1,0 +1,20 @@
+{
+  "precision_bits": 192,
+  "radius": "7/20",
+  "retained_modes": 16,
+  "transverse_density": 6,
+  "partial_envelope": "[1.8343789159543905815432265262646834451035066121226965876 +/- 3.45e-56]",
+  "tail_upper_expression": "[1.6893026817891567507392831833879174662916823176249372265e-16 +/- 4.46e-72]",
+  "complete_envelope_upper_expression": "[1.8343789159543907504734947051803585190318249509144432168 +/- 2.93e-56]",
+  "benchmark_rate_upper_expression": "[8.1333116629464568804527197013765247952689263113574454670 +/- 6.86e-56]",
+  "proposed_entropy": "[6.08366801396041784542944115544690857493251359476048200170 +/- 3.20e-57]",
+  "checks": {
+    "positive_tail": true,
+    "tail_below_1_690e_minus_16": true,
+    "complete_envelope_below_1_834378916": true,
+    "benchmark_upper_below_8_133311663": true,
+    "rounded_upper_above_proposed_entropy": true
+  },
+  "all_checks_pass": true,
+  "scope": "Upper envelope only; no phase optimization or equality claim."
+}

@@ -1,0 +1,79 @@
+{
+  "source_record": "full-physical-positive-cubic-cauchy-63.json",
+  "scope": "Finite author check of new represented polynomial current. No endpoint solve, old rerun, or root-existence claim.",
+  "panel": [
+    {
+      "panel": 0,
+      "separated_positive_quadrature_difference_max": 1.7842860217900216e-12,
+      "inversion_difference_max": 0.0,
+      "current_bank_jump": [
+        {
+          "epsilon": 0.0001,
+          "relative_jump_error": 0.00046547818105509325
+        },
+        {
+          "epsilon": 1e-06,
+          "relative_jump_error": 4.656058035983932e-06
+        },
+        {
+          "epsilon": 1e-07,
+          "relative_jump_error": 4.656065665330301e-07
+        }
+      ],
+      "bernstein_real_logarithm_bound": 0.14215437913716364
+    },
+    {
+      "panel": 1,
+      "separated_positive_quadrature_difference_max": 7.147114615142827e-15,
+      "inversion_difference_max": 0.0,
+      "current_bank_jump": [
+        {
+          "epsilon": 0.0001,
+          "relative_jump_error": 0.000678993301422278
+        },
+        {
+          "epsilon": 1e-06,
+          "relative_jump_error": 6.802724802776008e-06
+        },
+        {
+          "epsilon": 1e-07,
+          "relative_jump_error": 6.802840858260213e-07
+        }
+      ],
+      "bernstein_real_logarithm_bound": 0.05359026557174588
+    },
+    {
+      "panel": 2,
+      "separated_positive_quadrature_difference_max": 1.1005216983536194e-14,
+      "inversion_difference_max": 0.0,
+      "current_bank_jump": [
+        {
+          "epsilon": 0.0001,
+          "relative_jump_error": 0.00034223352380227814
+        },
+        {
+          "epsilon": 1e-06,
+          "relative_jump_error": 3.422909577935947e-06
+        },
+        {
+          "epsilon": 1e-07,
+          "relative_jump_error": 3.4229148512596943e-07
+        }
+      ],
+      "bernstein_real_logarithm_bound": 0.14454127275805484
+    }
+  ],
+  "middle_inversion_error": 5.624128965454259e-11,
+  "contact_constraint_error": 0.0,
+  "positive_mass_sum_error": 0.0,
+  "bernstein_unfolded_radius_bound": 1.1555093850388742,
+  "analytic_source_tail_ratios": [
+    0.4911933431383103,
+    0.18069993258085412,
+    0.07050342949188267,
+    0.7863689307042423
+  ],
+  "complete_omitted_force_tail_bound": 7.056156242820626e-10,
+  "tail_scope": "Bernstein range bound is exact rational arithmetic on stored binary-float polynomial coefficients. Exponential and geometric-tail evaluation uses ordinary floating point; this is not an outward existence certificate.",
+  "positive_current_saddle_established": false
+}
