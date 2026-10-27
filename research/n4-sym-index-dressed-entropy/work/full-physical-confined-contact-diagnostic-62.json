@@ -1,0 +1,18 @@
+{
+  "tau": 128,
+  "scope": "One-dimensional p-contact diagnostic for the unresolved finite polynomial; interpolation is not an outward geometry certificate.",
+  "angular_interval": [
+    -0.1121417776990542,
+    0.1121417776990542
+  ],
+  "p_shift_contact_function_range": [
+    0.0030285620996587242,
+    0.015069412037202065
+  ],
+  "sampled_max_abs_derivative": 0.6516147986177394,
+  "contact": [],
+  "mass_inverse_residual": 2.781176329865e-16,
+  "source_record": "full-physical-confined-continuation-refined-62.json",
+  "source_section": "stopped tau=128, degree=48",
+  "superseded_by_resolved_degree96_record": "full-physical-common-current-continuation-62.json"
+}

@@ -1,0 +1,16 @@
+{
+  "batch": 62,
+  "rank": 3,
+  "parameters": {"x": "1/3", "y": "1/5"},
+  "arithmetic": "exact rational, Python standard-library fractions.Fraction",
+  "method": "27 edge choices; one integer triangle flow; finite middle plus two exact geometric tails; finite ordered-cluster Taylor flows",
+  "scope": "one bounded four-case diagnostic, run before the general proof",
+  "record": "Preserved from the original inline execution; the saved script was not rerun.",
+  "approximate_wall_time_seconds": 0.2,
+  "results": [
+    {"charge": [1, -1, 0], "difference": "0", "passed": true},
+    {"charge": [1, 1, -2], "difference": "0", "passed": true},
+    {"charge": [2, -2, 0], "difference": "0", "passed": true},
+    {"charge": [2, 1, -3], "difference": "0", "passed": true}
+  ]
+}

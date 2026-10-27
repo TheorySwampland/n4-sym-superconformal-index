@@ -1,0 +1,72 @@
+{
+  "status": "bounded floating discovery only; no continuum or interval claim",
+  "initial": {
+    "eta": 1e-05,
+    "energy": 0.7185050127339778,
+    "force_amplitude": -3.2695075156631166,
+    "dissipation": 5.344839697488802,
+    "directional_curvature": -1.5114302230552283,
+    "Q": -8.07835225616994
+  },
+  "cone_boundary_samples": [
+    {
+      "slope": -0.04,
+      "sampled_B3": 179.71498558240074,
+      "maximizer_theta": 0.3242451890393274
+    },
+    {
+      "slope": 0.0,
+      "sampled_B3": 327.19452483256026,
+      "maximizer_theta": 0.3234781986453846
+    },
+    {
+      "slope": 0.04,
+      "sampled_B3": 687.0994098025841,
+      "maximizer_theta": 0.3230947034484132
+    }
+  ],
+  "grid": 8192,
+  "vector_head": 512,
+  "fast_head": 32,
+  "trial_time": 0.01,
+  "reference_margin_for_k_one_quarter": 6.742142331797739,
+  "sampled_third_derivative_cost": 120.070577620356,
+  "sampled_averaged_third_bound": 81.65973917529824,
+  "sampled_averaged_third_cost": 14.270034162775376,
+  "elapsed_seconds": 0.6115625840029679,
+  "previous_discovery": {
+    "status": "bounded floating discovery only; no continuum or interval claim",
+    "initial": {
+      "eta": 0.001,
+      "energy": 0.7253839472282303,
+      "force_amplitude": -3.266109956887342,
+      "dissipation": 5.333737125239318,
+      "directional_curvature": -0.9764066560333129,
+      "Q": -5.207896430615658
+    },
+    "cone_boundary_samples": [
+      {
+        "slope": -0.004,
+        "sampled_B3": 306.5138442095301,
+        "maximizer_theta": 0.3234781986453846
+      },
+      {
+        "slope": 0.0,
+        "sampled_B3": 327.1945243938517,
+        "maximizer_theta": 0.3234781986453846
+      },
+      {
+        "slope": 0.004,
+        "sampled_B3": 349.75412071610907,
+        "maximizer_theta": 0.3234781986453846
+      }
+    ],
+    "grid": 8192,
+    "vector_head": 512,
+    "fast_head": 32,
+    "trial_time": 0.001,
+    "reference_margin_for_k_one_quarter": 3.8744621493058284,
+    "sampled_third_derivative_cost": 6.09291681850568,
+    "elapsed_seconds": 0.6095389170222916
+  }
+}
