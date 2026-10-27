@@ -1,0 +1,49 @@
+{
+  "status": "Passed exact canonical-curve elimination, Sturm count, and outward physical-branch exclusion",
+  "precision_bits": 192,
+  "turning_resultant_coefficients_descending": [
+    230400000000,
+    -2202624000000,
+    -16419102720000,
+    -14818398720000,
+    -4272557120000,
+    1708133344000,
+    1058378112000,
+    168411744400,
+    13590620641
+  ],
+  "positive_resultant_root_count": 2,
+  "first_root_interval_exact": [
+    "5143/12500",
+    "8229/20000"
+  ],
+  "second_root_interval_exact": [
+    "735407023/50000000",
+    "45962939/3125000"
+  ],
+  "first_interval_root_count": 1,
+  "second_interval_root_count": 1,
+  "scale_derivative_at_2_over_5": "[0.010214212426470029513056973545969114104876206709423797 +/- 2.02e-55]",
+  "scale_derivative_at_1_over_2": "[-0.0549626560965854785228745364206973114651150244711625081 +/- 5.60e-56]",
+  "scale_derivative_on_second_interval": "[-0.014258 +/- 4.67e-7]",
+  "wall_core_exact": [
+    "8",
+    "8",
+    "8",
+    "256",
+    "128/17"
+  ],
+  "wall_A_exact": "1024/17",
+  "wall_scale_exact": "68*pi*sqrt(17)/1361",
+  "wall_scale_enclosure": "[0.6471800494873129858251253620817758372569481372340797668 +/- 1.47e-56]",
+  "wall_scale_derivative_enclosure": "[-0.0290162690792881673866573886726901214829333748985410747 +/- 3.14e-56]",
+  "wall_additive_potential_exact": [
+    "400/1361 + 34*sqrt(17)*I/1361",
+    "-33/2722 + 2*sqrt(17)*I/1361",
+    "-289/2722 + 100*sqrt(17)*I/1361"
+  ],
+  "wall_formal_action_exact": "16352*sqrt(17)*pi/23137 + 8576*I*pi/1361",
+  "wall_formal_pressure_enclosure": "[9.1545745408447594673118078899318326045204290138855297118 +/- 4.58e-56]",
+  "elapsed_seconds": 0.2688713339739479,
+  "scope": "Original gravitational comparison and basic holomorphic-chamber boundary only. No index integral, cycle incidence, or signed coefficient asymptotic is evaluated."
+}

@@ -1,0 +1,38 @@
+{
+  "kind": "non-certified pointwise identity diagnostic; no rank limit",
+  "decimal_precision": 90,
+  "gravity_phi_real": "9.1545745408447594673118078899318326045204290138855",
+  "gravity_phi_imaginary": "19.795957823061033661319345815580467843405528853079",
+  "dual_small_nome_t": "9.9141946217228817927263739170523994516003472191364e-46",
+  "arithmetic_discrepancy": {
+    "r1122_equals_t2": "8.1946204840037164861e-89",
+    "cubic_difference": "8.282092794669091764e-90"
+  },
+  "point": [
+    {
+      "u": "0.013",
+      "relative_discrepancy": "2.3198349597422455403e-89",
+      "log_abs_physical_pair": "26.7164896498243755907877819096"
+    },
+    {
+      "u": "0.1",
+      "relative_discrepancy": "1.892156623470224912e-89",
+      "log_abs_physical_pair": "30.7805283058159729273394375617"
+    },
+    {
+      "u": "0.499",
+      "relative_discrepancy": "3.3216962996666626412e-88",
+      "log_abs_physical_pair": "-46.9531431081861738399435105366"
+    },
+    {
+      "u": "0.501",
+      "relative_discrepancy": "4.0706019358972332408e-88",
+      "log_abs_physical_pair": "-46.9531431081861738399435105366"
+    },
+    {
+      "u": "(0.17 + 0.003j)",
+      "relative_discrepancy": "1.5592103613976178044e-89",
+      "log_abs_physical_pair": "25.5810142979580881040530252239"
+    }
+  ]
+}
