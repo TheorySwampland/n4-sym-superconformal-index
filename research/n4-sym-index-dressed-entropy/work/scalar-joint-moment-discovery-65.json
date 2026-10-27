@@ -1,0 +1,105 @@
+{
+  "status": "floating discovery only; no upper or outward certificate",
+  "density": "exp(kappa cos(theta))/(2 pi I0(kappa))",
+  "mode_cutoff": 96,
+  "scope": "Located values in the actual joint moment variational problem. No conclusion about its radial infimum or the signed index follows.",
+  "records": [
+    {
+      "t": 0.35,
+      "angles_a_b_c_d": [
+        0.6896154359727504,
+        6.336327393603538e-09,
+        1.1618288440175748,
+        3.141592644505476
+      ],
+      "kappa": 3.530959524114404,
+      "first_moment": 0.842704582623418,
+      "located_joint_energy": 0.7185431391887378,
+      "benchmark_expression_at_trial": 7.017475886180804,
+      "omitted_complete_energy_tail_bound_float": 1.9176169000196544e-258,
+      "differential_evolution_evaluations": 4560,
+      "local_refinement_evaluations": 487
+    },
+    {
+      "t": 0.4,
+      "angles_a_b_c_d": [
+        0.6086413845555546,
+        -5.257281896135557e-10,
+        1.1565177431975981,
+        -3.141592678335588
+      ],
+      "kappa": 3.932413686431061,
+      "first_moment": 0.8608727374258721,
+      "located_joint_energy": 1.1249741030064557,
+      "benchmark_expression_at_trial": 6.6227184942513855,
+      "omitted_complete_energy_tail_bound_float": 2.3115728955703516e-249,
+      "differential_evolution_evaluations": 3800,
+      "local_refinement_evaluations": 519
+    },
+    {
+      "t": 0.45,
+      "angles_a_b_c_d": [
+        0.533294771850263,
+        9.64337602551127e-10,
+        1.1542533232247638,
+        -3.1415926718557
+      ],
+      "kappa": 4.501084201709268,
+      "first_moment": 0.8803631539057623,
+      "located_joint_energy": 1.7319579525276103,
+      "benchmark_expression_at_trial": 6.52300412983424,
+      "omitted_complete_energy_tail_bound_float": 5.7114952319473196e-238,
+      "differential_evolution_evaluations": 4040,
+      "local_refinement_evaluations": 517
+    },
+    {
+      "t": 0.5,
+      "angles_a_b_c_d": [
+        -2.6786183656436844,
+        3.1415926572846136,
+        -1.9895092593496857,
+        2.3538442161261938e-08
+      ],
+      "kappa": 5.342965941690303,
+      "first_moment": 0.9007723571158316,
+      "located_joint_energy": 2.6430376876904593,
+      "benchmark_expression_at_trial": 6.801920771050131,
+      "omitted_complete_energy_tail_bound_float": 1.6795861163430736e-223,
+      "differential_evolution_evaluations": 3200,
+      "local_refinement_evaluations": 570
+    },
+    {
+      "t": 0.55,
+      "angles_a_b_c_d": [
+        -0.39745183241206306,
+        1.0762780563167636e-09,
+        -1.1479859161180586,
+        3.141592666442861
+      ],
+      "kappa": 6.651538662740959,
+      "first_moment": 0.9214222367386539,
+      "located_joint_energy": 4.028631326716186,
+      "benchmark_expression_at_trial": 7.615653331249909,
+      "omitted_complete_energy_tail_bound_float": 5.285270265773011e-205,
+      "differential_evolution_evaluations": 4600,
+      "local_refinement_evaluations": 503
+    },
+    {
+      "t": 0.6,
+      "angles_a_b_c_d": [
+        -2.80502246995841,
+        -3.1415926570006287,
+        -2.0010738494762927,
+        2.48849481193405e-07
+      ],
+      "kappa": 8.705595228296165,
+      "first_moment": 0.9406807313873834,
+      "located_joint_energy": 6.181919244292528,
+      "benchmark_expression_at_trial": 9.246872986888473,
+      "omitted_complete_energy_tail_bound_float": 2.995359465082841e-182,
+      "differential_evolution_evaluations": 3240,
+      "local_refinement_evaluations": 365
+    }
+  ],
+  "elapsed_seconds": 1.6086752080009319
+}
