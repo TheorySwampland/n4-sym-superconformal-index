@@ -1,0 +1,67 @@
+{
+  "status": "floating discovery only; no lower certificate",
+  "exact_phase_decimals": {
+    "alpha": "0.3209109977740863",
+    "equal_beta": "-1.6732632256093569"
+  },
+  "drive": "2/5",
+  "density": "exp(kappa cos(theta))/(2 pi I0(kappa))",
+  "grid": 512,
+  "p_vector_head": 192,
+  "fast_source_head": 64,
+  "records": [
+    {
+      "kappa": 1.0,
+      "first_moment": 0.4463899658965345,
+      "shape_height": 0.1785559863586138,
+      "haar_real": -0.2051154473277508,
+      "haar_increment": 0.009468651617323688,
+      "p_vector_bath": -0.2359017560184814,
+      "fast_source": 0.7391387525619381,
+      "sampled_complete_energy": 0.30759020083302957,
+      "p_vector_tail_bound_float": 0.0002935884813346093,
+      "fast_source_tail_bound_float": 2.9982347239373264e-18,
+      "minimum_sampled_vector_factor": 0.002786946922149972
+    },
+    {
+      "kappa": 2.0,
+      "first_moment": 0.6977746579640081,
+      "shape_height": 0.2791098631856032,
+      "haar_real": -0.5355902762825964,
+      "haar_increment": 0.028181151160118625,
+      "p_vector_bath": -0.17903366953144173,
+      "fast_source": 1.829489444089096,
+      "sampled_complete_energy": 1.1430466494351768,
+      "p_vector_tail_bound_float": 0.00035898857129370643,
+      "fast_source_tail_bound_float": 1.8930028850893996e-12,
+      "minimum_sampled_vector_factor": 0.0007433965498866679
+    },
+    {
+      "kappa": 4.0,
+      "first_moment": 0.8635226110245507,
+      "shape_height": 0.34540904440982034,
+      "haar_real": -0.9405409421136048,
+      "haar_increment": 0.049659458814506036,
+      "p_vector_bath": 0.06913133489601055,
+      "fast_source": 2.7988844408865066,
+      "sampled_complete_energy": 1.9771342924834183,
+      "p_vector_tail_bound_float": 0.00040989122656478707,
+      "fast_source_tail_bound_float": 1.406972491713361e-08,
+      "minimum_sampled_vector_factor": 0.0009418309578305519
+    },
+    {
+      "kappa": 8.0,
+      "first_moment": 0.9352354935294387,
+      "shape_height": 0.3740941974117755,
+      "haar_real": -1.3109111814853287,
+      "haar_increment": 0.061760381498511645,
+      "p_vector_bath": 0.1473959547500531,
+      "fast_source": 3.251240989062237,
+      "sampled_complete_energy": 2.1494861438254733,
+      "p_vector_tail_bound_float": 0.00043409504685674647,
+      "fast_source_tail_bound_float": 6.999422997258614e-07,
+      "minimum_sampled_vector_factor": 0.0014546310656196762
+    }
+  ],
+  "elapsed_seconds": 1.3606052080285735
+}

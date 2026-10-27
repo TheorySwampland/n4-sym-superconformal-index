@@ -1,0 +1,19 @@
+{
+  "precision_bits": 192,
+  "exact_lower_endpoint": "0.17733632129767128",
+  "exact_upper_endpoint": "0.17733632129767131",
+  "polynomial_at_lower": "[-1.8856400855145736755210830314295654400000e-16 +/- 3.25e-57]",
+  "polynomial_at_upper": "[3.1928681830055789929602298612112727300000e-16 +/- 3.04e-57]",
+  "root_enclosure": "[0.1773363212976713 +/- 2.01e-17]",
+  "envelope_floor_enclosure": "[7.28537149392365 +/- 4.05e-15]",
+  "gravitational_benchmark_enclosure": "[6.08366801396041784542944115544690857493251359476048200170 +/- 3.20e-57]",
+  "floor_minus_gravity_enclosure": "[1.201703479963236 +/- 8.16e-16]",
+  "checks": {
+    "lower_endpoint_negative": true,
+    "upper_endpoint_positive": true,
+    "root_inside_unit_interval": true,
+    "floor_above_7_28537149": true,
+    "floor_above_gravitational_benchmark": true
+  },
+  "scope": "Lower bound on the positive-part Haar upper envelope; not an index lower bound."
+}
