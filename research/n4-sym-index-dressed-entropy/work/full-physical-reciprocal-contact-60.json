@@ -1,0 +1,212 @@
+{
+  "status": "Passed new reciprocal-neighborhood and tangent certificates.",
+  "precision_bits": 256,
+  "input_certificate": "full-physical-one-cut-vector-zero-59.json",
+  "scope": "The existing exact strong-seed contact is isolated at BOTH outer points. Its logarithmic tangent ratio has strictly positive real part and angle below 0.01 radians, excluding the perpendicular positive power-contact geometry. No saddle or pressure is asserted.",
+  "new_outer_parameter_interval": [
+    -0.4092802956053081,
+    -0.4092802956053077
+  ],
+  "reciprocal_contact": {
+    "factor": 1,
+    "branch_sign": -1,
+    "inner_parameter_interval": {
+      "real": [
+        0.4001155504141276,
+        0.40011555041415486
+      ],
+      "imaginary": [
+        -1.6130267783012952e-14,
+        1.507790952271018e-14
+      ]
+    }
+  },
+  "other_retained_pole_exclusion": [
+    {
+      "factor": 1,
+      "branch_sign": 1,
+      "inner_parameter_interval": {
+        "real": [
+          -1.5529484133275644,
+          -1.5529484133275364
+        ],
+        "imaginary": [
+          -0.011154586254604639,
+          -0.011154586254572893
+        ]
+      }
+    },
+    {
+      "factor": 2,
+      "branch_sign": -1,
+      "inner_parameter_interval": {
+        "real": [
+          0.8699393985685275,
+          0.8699393985685953
+        ],
+        "imaginary": [
+          -0.0016426614317708514,
+          -0.001642661431698387
+        ]
+      }
+    },
+    {
+      "factor": 2,
+      "branch_sign": 1,
+      "inner_parameter_interval": {
+        "real": [
+          -3.0232692560739194,
+          -3.023269256073853
+        ],
+        "imaginary": [
+          -0.04683097451945172,
+          -0.04683097451938114
+        ]
+      }
+    },
+    {
+      "factor": 3,
+      "branch_sign": -1,
+      "inner_parameter_interval": {
+        "real": [
+          0.9971342615014254,
+          0.9971342615015462
+        ],
+        "imaginary": [
+          0.0006040860772433414,
+          0.0006040860773677084
+        ]
+      }
+    },
+    {
+      "factor": 3,
+      "branch_sign": 1,
+      "inner_parameter_interval": {
+        "real": [
+          -4.81019625763045,
+          -4.810196257630334
+        ],
+        "imaginary": [
+          -0.12407460220476568,
+          -0.12407460220464832
+        ]
+      }
+    },
+    {
+      "factor": 4,
+      "branch_sign": -1,
+      "inner_parameter_interval": {
+        "real": [
+          0.7808408948275061,
+          0.7808408948276926
+        ],
+        "imaginary": [
+          0.008220310448561615,
+          0.008220310448750044
+        ]
+      }
+    },
+    {
+      "factor": 4,
+      "branch_sign": 1,
+      "inner_parameter_interval": {
+        "real": [
+          -6.901121298731495,
+          -6.901121298731323
+        ],
+        "imaginary": [
+          -0.2633794529525487,
+          -0.2633794529523757
+        ]
+      }
+    },
+    {
+      "factor": 5,
+      "branch_sign": -1,
+      "inner_parameter_interval": {
+        "real": [
+          0.22238602967061907,
+          0.22238602967087628
+        ],
+        "imaginary": [
+          0.018614288290772555,
+          0.018614288291030193
+        ]
+      }
+    },
+    {
+      "factor": 5,
+      "branch_sign": 1,
+      "inner_parameter_interval": {
+        "real": [
+          -9.28071641905655,
+          -9.280716419056315
+        ],
+        "imaginary": [
+          -0.488405697905664,
+          -0.48840569790543265
+        ]
+      }
+    },
+    {
+      "factor": 6,
+      "branch_sign": -1,
+      "inner_parameter_interval": {
+        "real": [
+          -0.6746958568187434,
+          -0.6746958568184237
+        ],
+        "imaginary": [
+          0.02515506645898445,
+          0.025155066459303353
+        ]
+      }
+    },
+    {
+      "factor": 6,
+      "branch_sign": 1,
+      "inner_parameter_interval": {
+        "real": [
+          -11.930756129418297,
+          -11.930756129418011
+        ],
+        "imaginary": [
+          -0.825644642302758,
+          -0.8256446423024771
+        ]
+      }
+    }
+  ],
+  "all_factors_from_seven_zero_free_ratio": [
+    0.9891185262024338,
+    0.9891185262024345
+  ],
+  "logarithmic_tangent_ratio_interval": {
+    "real": [
+      1.5267482422560432,
+      1.5267482422560443
+    ],
+    "imaginary": [
+      0.010680352069575556,
+      0.010680352069575565
+    ]
+  },
+  "logarithmic_tangent_angle_radian_interval": [
+    0.006995375896337471,
+    0.006995375896337479
+  ],
+  "reciprocal_pole_derivative_interval": {
+    "real": [
+      0.6549547841867349,
+      0.6549547841867355
+    ],
+    "imaginary": [
+      -0.004581729646815008,
+      -0.0045817296468150005
+    ]
+  },
+  "perpendicularity_condition_real_part": [
+    1.5267482422560432,
+    1.5267482422560443
+  ]
+}
