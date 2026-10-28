@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "method": "Exact Fraction arithmetic, alternating Machin bounds, positive atanh log bounds, integer square roots",
+  "target": [
+    {
+      "radius": "21/100",
+      "parameter": "151/150",
+      "first_charge": "1",
+      "second_and_third_charge": "45451/6750000",
+      "scalar_onset": "3442951/6750000",
+      "certified_strict_gap": "33/500000",
+      "gap_decimal_for_orientation": [
+        6.627635494415953e-05,
+        6.627635494415954e-05
+      ],
+      "exact_checks": "PASS"
+    },
+    {
+      "radius": "2/9",
+      "parameter": "23/22",
+      "first_charge": "1",
+      "second_and_third_charge": "1035/21296",
+      "scalar_onset": "12167/21296",
+      "certified_strict_gap": "191/62500",
+      "gap_decimal_for_orientation": [
+        0.0030569221877123267,
+        0.0030569221877123267
+      ],
+      "exact_checks": "PASS"
+    },
+    {
+      "radius": "3/13",
+      "parameter": "43/40",
+      "first_charge": "1",
+      "second_and_third_charge": "10707/128000",
+      "scalar_onset": "79507/128000",
+      "certified_strict_gap": "391/50000",
+      "gap_decimal_for_orientation": [
+        0.007823139919517968,
+        0.007823139919517968
+      ],
+      "exact_checks": "PASS"
+    },
+    {
+      "radius": "7/30",
+      "parameter": "27/25",
+      "first_charge": "1",
+      "second_and_third_charge": "1404/15625",
+      "scalar_onset": "19683/31250",
+      "certified_strict_gap": "971/100000",
+      "gap_decimal_for_orientation": [
+        0.009714793782768159,
+        0.009714793782768159
+      ],
+      "exact_checks": "PASS"
+    },
+    {
+      "radius": "1/4",
+      "parameter": "17/15",
+      "first_charge": "1",
+      "second_and_third_charge": "544/3375",
+      "scalar_onset": "4913/6750",
+      "certified_strict_gap": "27/1000",
+      "gap_decimal_for_orientation": [
+        0.027007286766983957,
+        0.027007286766983957
+      ],
+      "exact_checks": "PASS"
+    },
+    {
+      "radius": "3/10",
+      "parameter": "21/16",
+      "first_charge": "3/2",
+      "second_and_third_charge": "3885/8192",
+      "scalar_onset": "9261/8192",
+      "certified_strict_gap": "137/1000",
+      "gap_decimal_for_orientation": [
+        0.13742869684026537,
+        0.13742869684026537
+      ],
+      "exact_checks": "PASS"
+    }
+  ],
+  "good_set_allowance": "PASS",
+  "scope": "Gravitational comparison and conditional Cauchy tolerance only; no signed-index pressure estimate"
+}
