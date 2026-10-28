@@ -1,8 +1,24 @@
 # Research report
 
-Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. Four analytic batches now give common signed-current remainders, shape and gauge-sector exclusions, a collision-cohomology rate transfer, and complete trace reductions. No new equality region or interior counterexample is established. The new derivations await independent review.
+Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. Five analytic batches now give common signed-current remainders, shape and gauge-sector exclusions, a complete small-collision entropy bound, and signed trace and Bethe-current reductions. No new equality region or interior counterexample is established. The new derivations await independent review.
 
 ## Current continuation
+
+The [fifth continuation](fifth-continuation.md) evaluates the complete contribution visible on scalar collision blocks of size \(M_N=o(N)\). Its total dimension through quadratic physical charge is \(\exp[o(N^2)]\), so removing it preserves both original local rates and every fixed-strength Gaussian rate. The [restriction theorem](../work/torsion-collision-entropy.md) includes all normal orders, internal nilpotent directions, and gluing contributions. It uses polynomial cohomology maps rather than Euler sums of localized patches.
+
+At the benchmark, blocks of size at most \(\lfloor N/180\rfloor\) have local error
+
+\[
+4+\frac{121}{72}\zeta(3)<6.026
+\]
+
+and Gaussian error below \(6.07\) for \(\kappa\ge4\). The remaining original entropy is therefore carried by a signed cohomology subspace supported on a scalar collision of larger multiplicity. Its signed entropy is still unevaluated.
+
+Two Bethe calculations keep the complete physical numerator. The [regulated fifth-root current](../work/regulated-bethe-current.md) has explicit normal density and tangent equations; its rank-ten leading shape-residue sum cancels with a specified common orientation. The [cyclic normal quotient](../work/cyclic-bethe-pressure.md) has size \(\exp[O(N\log N)]\), and all six ramification boundaries are controlled. Specified cyclic periods with subquadratic winding complexity have zero added-one quadratic rate. Neither calculation identifies those orientation or winding assignments with the original contour; incidence differences, caps, and zero-mode conversion remain.
+
+The [uniform scalar-phase test](../work/scalar-phase-uniformity.md) gives a direct sufficient condition for a counterexample: at transverse radius \(t=1/4\), a complete signed pressure below \(203/25000\) would contradict the prescribed entropy at \(\alpha=(1,33/125,33/125,0)\). A quantitative phase-completion theorem can fill exceptional scalar sets of length \(o(1/N)\). The required signed estimate on the good set is not proved. The [actual-parameter Macdonald reduction](../work/scalar-uniform-projection.md) supplies another concrete small-radius operator target, whose complete nonnormal product trace remains unbounded by the argument.
+
+The [physical Wick equation](../work/wick-toda-pressure.md) also has a quantitative limitation: its canonical bilinear identity cancels at fixed union spectrum for every symmetric bath. Two legal orbit measures with identical first-field data have different bath pressures, and a macroscopic cross-contraction section is exponentially insufficient. These are obstructions to the stated closures, not lower bounds for the signed Haar integral.
 
 The [fourth continuation](fourth-continuation.md) constructs one exact signed current at \(\alpha_*=(5,3,3,0)\) with the retained phase region, a bounded analytic gauge filter, and
 
@@ -24,7 +40,7 @@ On the balanced fifth-root box, the [full-bath theorem](../work/integrable-signe
 
 The new [Bethe spectrum](../work/bethe-spectrum.md) and [cyclic lift](../work/residue-noncancellation.md) contain extensive continuous components. Their normal data and complete numerators are explicit, but global physical contour weights and four-charge extraction remain missing. The averaged physical bath also requires a Wick cross-contraction equation rather than the ordinary scalar Toda equation.
 
-The strongest evaluated upper bound for the complete benchmark coefficient array remains \(8.133312\); no matching benchmark window lower bound is established. The [fourth source map](../work/fourth-source.md) records the exact scope and dependencies. The [third continuation](third-continuation.md) preserves the complete shape, wrapping-edge, and gauge-sector bounds and the quantitative obstructions to several positive-estimator and contour methods. The [second continuation](second-continuation.md) records the earlier Gaussian, source, singlet, phase, and rank reductions.
+The strongest evaluated upper bound for the complete benchmark coefficient array remains \(8.133312\); no matching benchmark window lower bound is established. The [fifth source map](../work/fifth-source.md) and [fourth source map](../work/fourth-source.md) record the exact scope and dependencies. The [third continuation](third-continuation.md) preserves the complete shape, wrapping-edge, and gauge-sector bounds and the quantitative obstructions to several positive-estimator and contour methods. The [second continuation](second-continuation.md) records the earlier Gaussian, source, singlet, phase, and rank reductions.
 
 ## Main result
 
@@ -137,10 +153,11 @@ None of these batches improves the evaluated upper bound for the complete benchm
 
 The most direct remaining target is a complete signed remainder in one of the controlled phase, shape, wrapping, or singlet representations. It must retain the original four-charge extraction and the cancellations still present in that representation.
 
-Two specific directions remain available:
+Three specific directions remain available:
 
+* Bound the complete signed scalar-phase pressure at a transverse radius above \(e^{-\pi/2}\). The fifth continuation gives fixed interior counterexample targets and the precise uniformity needed to use them.
 * Estimate the completed common current or regulated Bethe component with its global incidence and contact terms. Boundary families and isolated residues do not yet give that contribution.
-* Evaluate a finite-density signed amplitude in the scalar-localized Gram, Wick-bath, singlet, or collision-torsion representation. The available positive kernels, remote-charge anchors, and transport identities leave this cancellation unresolved.
+* Evaluate a finite-density signed amplitude in the scalar-localized Gram, singlet, or macroscopic collision-torsion representation. The complete small-collision contribution has now been removed; the available positive kernels and transport identities leave the surviving cancellation unresolved.
 
 The geometric majorization theorem gives an additional test of any proposed asymptotic. A proved violation by the actual coefficient envelope would refute the universal equality; no such violation has been found.
 

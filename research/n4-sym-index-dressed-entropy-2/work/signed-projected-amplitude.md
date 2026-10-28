@@ -154,7 +154,7 @@ Indeed,
  \log |(x;x)_\infty^{-1}|
  =\operatorname{Re}\sum_{k\ge1}\frac{x^k}{k(1-x^k)}.
 \]
-For \(k=5j\), the summand is \(1/[5j(e^{5\delta j}-1)]\). The difference from \(1/(25\delta j^2)\) is nonnegative and at most
+For \(k=5j\), the summand is \(1/[5j(e^{5\delta j}-1)]\). The difference \(1/(25\delta j^2)-1/[5j(e^{5\delta j}-1)]\) is nonnegative and at most
 \[
  \frac1{5j}\min\{1,(5\delta j)^{-1}\}.
 \]
