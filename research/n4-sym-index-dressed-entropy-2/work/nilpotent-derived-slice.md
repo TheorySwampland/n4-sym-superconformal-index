@@ -1,0 +1,394 @@
+# Complete nilpotent-slice restriction image
+
+Date: 2026-10-28. Seventh analytic batch. Status: exact restriction-image theorem and evaluated entropy bound, awaiting independent review. The entry and current report were read. No numerical calculation, report edit, or commit was performed.
+
+The original cohomology visible under restriction to a full Slodowy slice has zero quadratic entropy whenever the nilpotent centralizer dimension is \(o(N^2/\log N)\). Every scalar normal order, every derivative mode, and the nonlinear differential are retained. This includes the principal nilpotent slice at every rank. The theorem bounds an actual common image of the original cohomology; it does not identify that image with the complete contribution of a nilpotent orbit or with the derived gauge quotient of the slice.
+
+The distinction concerning gauge descent is essential. A nilpotent stabilizer is usually nonreductive and does not preserve the chosen Slodowy slice. No replacement by its reductive Levi, no finite-\(W\)-algebra formula, and no localized Euler sum enter the proof.
+
+## Slice and integer charge
+
+Use the original polynomial coefficient algebra \(S_N\), its constant-group invariant subcomplex \(C_N=S_N^{SL_N}\), and \(H_N=H(C_N)\). The zero-derivative first scalar \(\Phi=\phi^1(0)\) is closed. Every other coefficient letter has positive transverse degree
+
+\[
+D=a_2+a_3+a_4
+=r+s+\lvert I\cap\{2,3\}\rvert\ge1.
+\tag{1}
+\]
+
+Fix a nilpotent \(\mathfrak{sl}_2\)-triple \((e,h,f)\), of Jordan type \(\lambda\vdash N\), and put
+
+\[
+\mathcal S_e=e+\mathfrak g^f,\qquad
+c_\lambda=\dim\mathfrak g^e=\dim\mathfrak g^f
+=\sum_j(\lambda'_j)^2-1,
+\qquad \mathfrak g=\mathfrak{sl}_N.
+\tag{2}
+\]
+
+The affine slice in (2) and its positive Kazhdan grading are classical. The Hamiltonian-reduction statement associated with this slice is given in [Gan–Ginzburg, arXiv:math/0105225v3, Lemma 2.1 and Section 4](https://arxiv.org/html/math/0105225v3). That reduction uses a specified unipotent group and moment-map condition; it is not the original constant \(SL_N\) gauge quotient. Only the elementary linear description (2) is needed below.
+
+An integer version of the compensated scalar action is convenient. In a Jordan block of size \(a\), choose basis vectors \(v_{a,r}\), \(0\le r<a\), with \(e\) lowering \(r\) and \(f\) raising \(r\), up to nonzero coefficients. Let
+
+\[
+\gamma(t)v_{a,r}=t^{-r}v_{a,r}.
+\tag{3}
+\]
+
+Conjugation by \(\gamma(t)\) gives \(e\) weight one. Combine the original scalar action \(x_1\mapsto t x_1\) with conjugation by \(\gamma(t)^{-1}\). This fixes \(e\) and preserves \(\mathcal S_e\). Although \(\gamma(t)\) is written in \(GL_N\), its conjugation acts on traceless matrices and fixes every original \(SL_N\)-invariant polynomial; there is no additional abelian field.
+
+For an entry mapping \(v_{b,s}\) to \(v_{a,r}\), the compensated \(x_1\)-degree of a letter with original \(x_1\)-degree \(q\) is
+
+\[
+q+r-s.
+\tag{4}
+\]
+
+All original coefficient letters have \(q\ge0\), while \(|r-s|\le N-1\). Thus a product of positive-\(D\) letters has compensated scalar degree at least
+
+\[
+-(N-1)D.
+\tag{5}
+\]
+
+The slice coordinates have strictly positive integer scalar degrees. An intertwiner in \(\operatorname{Hom}(\mathbb C^b,\mathbb C^a)\) commuting with \(f\) is determined by the image of a cyclic vector. Its independent shifts are
+
+\[
+\max(0,a-b)\le r-s\le a-1.
+\]
+
+Consequently its \(\Phi\)-coordinate weights are
+
+\[
+w=1+r-s\in
+\{\max(1,a-b+1),\ldots,a\}.
+\tag{6}
+\]
+
+Removing the one trace coordinate leaves exactly \(c_\lambda\) weights \(w_\nu\), all satisfying
+
+\[
+1\le w_\nu\le N.
+\tag{7}
+\]
+
+On the original invariant domain the compensating conjugation acts trivially. Restriction therefore preserves all four original integer charges, even though individual target letters can have negative \(x_1\)-degree.
+
+## Actual polynomial restriction
+
+Set \(\Phi=e+s\), with \(s\in\mathfrak g^f\), and leave every positive-\(D\) coefficient matrix unprojected. This defines
+
+\[
+B_{N,\lambda}
+=
+\mathbb C[\mathfrak g^f]\otimes
+\operatorname{Sym}_{\rm s}
+\bigl(\text{all original positive-\(D\) coefficient letters}\bigr).
+\tag{8}
+\]
+
+Its differential is the original full component differential with \(\Phi\) replaced by \(e+s\). Since \(Q\Phi=0\), the defining ideal of this substitution is \(Q\)-stable. Hence restriction is an actual charge-preserving dg map
+
+\[
+\boxed{
+\rho_\lambda^{\mathcal S}:C_N\longrightarrow B_{N,\lambda}.}
+\tag{9}
+\]
+
+No residual gauge projection has been applied to the target. This is allowed because the object estimated below is the image of the map from the original invariant cohomology. It is not a claim that the unprojected target equals the original gauge-theory sector.
+
+For comparison, let \(B_{N,\lambda}^{(0)}\) be the target obtained by setting \(s=0\). It has the complete nonlinear fibre differential \(Q_e\). Filter (8) by powers of the ideal generated by \(s\). The differential preserves this filtration, and its associated graded differential is \(Q_e\). Therefore the first cohomology page is
+
+\[
+E_1
+=
+\mathbb C[\mathfrak g^f]\otimes H(B_{N,\lambda}^{(0)}).
+\tag{10}
+\]
+
+This spectral sequence is finite in every original charge. Indeed, at fixed \(D\) there are at most \(D\) positive-\(D\) factors. By (5), a target monomial of total scalar charge \(a_1\) has scalar-coordinate weight at most
+
+\[
+a_1+(N-1)D.
+\tag{11}
+\]
+
+Every coordinate in (7) has weight at least one, so (11) also bounds its ordinary \(s\)-degree. A negative right side means that the corresponding charge piece is zero. Only finitely many derivative modes occur at fixed \(D\), and the cohomological degrees of the remaining monomials are bounded. Thus the filtration and its spectral sequence are finite charge by charge.
+
+In particular, completing (8) in \(s\) adds no new vector to any fixed original-charge piece. The completed formal slice and the polynomial slice have identical homogeneous pieces in the completion used here. There is no exchange of an infinite Euler sum with cohomology.
+
+It follows directly from (10) that
+
+\[
+\boxed{
+\dim H(B_{N,\lambda})_a
+\le
+\sum_{\mu\in\mathbb Z_{\ge0}^{c_\lambda}}
+\dim H(B_{N,\lambda}^{(0)})_
+{a-(\sum_\nu w_\nu\mu_\nu)e_1}.}
+\tag{12}
+\]
+
+The full nonlinear terms are present on both sides: the fibre cohomology on the right already includes \(Q_e\), while the \(s\)-dependent terms act on subsequent pages. No claim of collapse or formality is made.
+
+## Complete fibre majorant
+
+The finite positive-letter filtration of the fibre contracts the image of \(\operatorname{ad}_e\). Its surviving linear alphabet has the kernel and cokernel of \(\operatorname{ad}_e\), each of dimension \(c_\lambda\), with all four original transverse families retained. The explicit fibre derivation is recorded in [nilpotent-local-algebra.md](nilpotent-local-algebra.md). The argument only bounds cohomology by its first page; transferred nonlinear brackets need not vanish.
+
+At common transverse modulus \(t\), the complete ordinary one-family count is
+
+\[
+\frac{(2t+t^2)+(2t-t^2)}{(1-t)^2}
+=\frac{4t}{(1-t)^2}.
+\tag{13}
+\]
+
+The first numerator counts the two scalar and one fermion families; the second counts every positive derivative-current ghost. Kernel and cokernel together give the ordinary generator majorant
+
+\[
+\frac{8c_\lambda t}{(1-t)^2}.
+\tag{14}
+\]
+
+Replacing exterior generators by polynomial generators is used only for an upper bound. Every surviving generator also satisfies (5). Define
+
+\[
+F(t)=8\sum_{m\ge1}\frac{t^m}{m(1-t^m)^2},
+\qquad 0<t<1.
+\tag{15}
+\]
+
+For every \(\beta>0\),
+
+\[
+F(e^{-\beta})
+\le\frac{8\zeta(3)}{\beta^2},
+\tag{16}
+\]
+
+because \(e^{-u}/(1-e^{-u})^2=(4\sinh^2(u/2))^{-1}\le u^{-2}\).
+
+For \(0<r<1\) and \(t\,r^{-(N-1)}<1\), (5), (14), and the fibre filtration therefore imply
+
+\[
+\sum_a\dim H(B_{N,\lambda}^{(0)})_a\,r^{a_1}t^{D(a)}
+\le
+\exp\!\left[c_\lambda F\!\left(t r^{-(N-1)}\right)\right].
+\tag{17}
+\]
+
+This includes all derivative modes and the entire scalar Laurent tail of the fibre. Combining (12), (17), and (7) gives the complete slice estimate
+
+\[
+\boxed{
+\sum_a\dim H(B_{N,\lambda})_a\,r^{a_1}t^{D(a)}
+\le
+\prod_{\nu=1}^{c_\lambda}(1-r^{w_\nu})^{-1}
+\exp\!\left[c_\lambda F\!\left(t r^{-(N-1)}\right)\right]
+\le
+(1-r)^{-c_\lambda}
+\exp\!\left[c_\lambda F\!\left(t r^{-(N-1)}\right)\right].}
+\tag{18}
+\]
+
+In (18), juxtaposition denotes multiplication. The scalar factor and the source exponential are both retained.
+
+## Exact target Euler character
+
+The complete target also has a finite-charge Euler identity. Let \(A_\lambda(x)\) be the compensated character of \(\ker\operatorname{ad}_e\), and let \(B_\lambda(x)\) be \(x\) times that of the cokernel. The latter is the slice-coordinate character. The kernel–image–cokernel identity gives
+
+\[
+B_\lambda-A_\lambda=(x-1)\chi_{\rm adj}^{\rm comp},
+\qquad
+B_\lambda=\sum_{\nu=1}^{c_\lambda}x^{w_\nu}.
+\tag{18a}
+\]
+
+Put
+\(\mathcal C=(1-u)(1-v)/[(1-p)(1-q)]\), with the original relation \(pq=xuv\). The complete fibre virtual alphabet is
+\((B_\lambda-A_\lambda)(\mathcal C-1)\). Adding the scalar slice coordinates gives
+
+\[
+\boxed{
+\operatorname{sch}H(B_{N,\lambda})
+=
+\operatorname{PE}\!\left[
+A_\lambda+(B_\lambda-A_\lambda)\mathcal C
+\right].}
+\tag{18b}
+\]
+
+This also follows directly from the cochain alphabet
+\(B_\lambda+\chi_{\rm adj}^{\rm comp}(f-x)\). Its \(D=0\) part is \(B_\lambda\), with positive scalar weights; all other terms satisfy (5). Thus its plethystic series has exactly the finite charge interpretation already proved. Nonlinear differentials do not change this Euler character. For a principal nilpotent,
+
+\[
+A_{(N)}=\sum_{r=1}^{N-1}x^{-r},
+\qquad
+B_{(N)}=\sum_{r=2}^{N}x^r.
+\tag{18c}
+\]
+
+Equation (18b) is the signed character of the entire unprojected target, not of the image in (20). Cancellations in a quotient of its cohomology do not determine cancellations in that image. The image estimate therefore continues to use the dimension bound (18).
+
+## One common signed image
+
+Let \(\Lambda_N\) be any set of Jordan partitions, and assume
+
+\[
+\max_{\lambda\in\Lambda_N}c_\lambda\le m_N.
+\tag{19}
+\]
+
+Define the actual common image and its kernel by
+
+\[
+\begin{aligned}
+V_N^{\mathcal S}
+&=
+\operatorname{im}\left[
+H_N\longrightarrow
+\bigoplus_{\lambda\in\Lambda_N}H(B_{N,\lambda})
+\right],\\
+K_N^{\mathcal S}
+&=
+\bigcap_{\lambda\in\Lambda_N}
+\ker H(\rho_\lambda^{\mathcal S}).
+\end{aligned}
+\tag{20}
+\]
+
+These are finite-graded supervector spaces in the original completion. Their exact sequence gives
+
+\[
+\boxed{
+c_N(a)=k_N^{\mathcal S}(a)+v_N^{\mathcal S}(a).}
+\tag{21}
+\]
+
+The common image retains all overlap relations. Its direct-sum embedding is used only to majorize its dimension. There are at most \(2^{N-1}\) integer partitions, so (18) gives
+
+\[
+\boxed{
+\sum_a |v_N^{\mathcal S}(a)|r^{a_1}t^{D(a)}
+\le
+2^{N-1}(1-r)^{-m_N}
+\exp\!\left[m_NF\!\left(t r^{-(N-1)}\right)\right].}
+\tag{22}
+\]
+
+This is a bound on an actual signed error array in (21). It applies through all integer ranks and includes every normal order of every selected slice.
+
+## Original local and Gaussian rate
+
+Put \(n=N^2\) and choose \(r_N=e^{-1/n}\). For each fixed \(t<1\), the argument of \(F\) in (22) tends to \(t\). Consequently
+
+\[
+m_N=o(N^2/\log N)
+\quad\Longrightarrow\quad
+\log\sum_a |v_N^{\mathcal S}(a)|r_N^{a_1}t^{D(a)}
+=o(N^2).
+\tag{23}
+\]
+
+For any fixed original local window, its Cauchy weight contributes
+\(\beta D(\alpha)N^2+o(N^2)\), where \(\beta=-\log t\). The scalar regulator costs only \(O_\alpha(1)\). Taking \(N\to\infty\), then shrinking the window, and finally letting \(\beta\downarrow0\) proves
+
+\[
+\boxed{
+m_N=o(N^2/\log N)
+\quad\Longrightarrow\quad
+s_+^{V^{\mathcal S}}(\alpha)=s_-^{V^{\mathcal S}}(\alpha)=0.}
+\tag{24}
+\]
+
+The same conclusion holds for the full four-charge Gaussian at every fixed \(\kappa>0\). With
+\(w_N=(N^{-2},\beta,\beta,\beta)\), completing the square gives
+
+\[
+\sup_a\left\{
+w_N\cdot a-\frac{\kappa}{N^2}|a-N^2\alpha|_2^2
+\right\}
+=N^2\left[
+w_N\cdot\alpha+\frac{|w_N|_2^2}{4\kappa}
+\right].
+\tag{25}
+\]
+
+Apply (22) to the complete weighted \(\ell^1\) sum and bound the Gaussian \(\ell^2\) norm by its \(\ell^1\) norm. Equations (23)–(25), followed by \(\beta\downarrow0\), yield
+
+\[
+\boxed{
+\lim_{N\to\infty}G^{V^{\mathcal S}}_{N,\kappa}(\alpha)=0.}
+\tag{26}
+\]
+
+No Gaussian charge tail has been truncated. The ordinary triangle inequality applied to (21), with the added coordinate one, now proves
+
+\[
+\boxed{
+s_\pm(\alpha)=s_\pm^{K^{\mathcal S}}(\alpha),\qquad
+G_{N,\kappa}(\alpha)-G^{K^{\mathcal S}}_{N,\kappa}(\alpha)\longrightarrow0.}
+\tag{27}
+\]
+
+Thus the complete original entropy target can be placed in the intersection of the kernels of every selected full-slice restriction.
+
+A quantitative choice is also available. For \(m_N\ge1\), set
+\(\delta_N=m_N/N^2\), \(\beta_N=\delta_N^{1/3}\). For \(N\ge8\),
+\(\beta_N-(N-1)/N^2\ge\beta_N/2\). Equations (16) and (22) then give
+
+\[
+\frac1{N^2}\log
+\sum_a|v_N^{\mathcal S}(a)|
+e^{-a_1/N^2-\beta_ND(a)}
+\le
+\frac{\log2}{N}
++\delta_N\log(2N^2)
++32\zeta(3)\delta_N^{1/3}.
+\tag{28}
+\]
+
+The local window adds
+\(\lvert D(\alpha)\rvert\delta_N^{1/3}+O_\alpha(N^{-2})\);
+the full Gaussian additionally costs
+\(3\delta_N^{2/3}/(4\kappa)+O_{\alpha,\kappa}(N^{-2})\).
+For the principal nilpotent partition, \(c_\lambda=N-1\), this is an \(O_{\alpha,\kappa}(N^{-1/3})\) normalized error, with a smaller \(O(\log N/N)\) scalar factor.
+
+## Gauge-stabilizer limit
+
+The theorem does not replace the actual nilpotent gauge quotient by a fixed-centralizer quotient. This would be false already for \(\mathfrak{sl}_2\). Write
+
+\[
+\Phi=e+c f
+=
+\begin{pmatrix}0&1\\c&0\end{pmatrix}.
+\tag{29}
+\]
+
+The centralizer of \(e\) does not preserve this slice: conjugation by \(\exp(ae)\) produces an \(h\)-component whenever \(ac\ne0\). The actual stabilizer family over the regular slice is
+
+\[
+J_c
+=
+\{a\mathbf1+b\Phi:a^2-cb^2=1\}.
+\tag{30}
+\]
+
+Its connected fibre at \(c=0\) is additive, while a nonzero fibre is multiplicative. Consequently the regular quotient has varying stabilizer \(J\), not a constant additive stabilizer acting on the slice. This exact matrix calculation suffices to exclude that substitution; no general slice theorem is invoked.
+
+The formal change of variable
+
+\[
+\ell(b)
+=\frac{\operatorname{arsinh}(\sqrt c\,b)}{\sqrt c}
+=b-\frac{cb^3}{6}+\cdots
+\tag{31}
+\]
+
+linearizes the identity component of the formal group (30). Every term in (31) has the same compensated scalar weight when \(c\) has weight two and \(b\) weight minus one. Thus formal gauge descent can involve infinitely many terms at one charge, even though the matter-slice filtration in (11) is finite. This is one concrete reason not to infer the full gauge quotient from its Lie centralizer or from a scalar depth estimate alone.
+
+Equations (9)–(27) avoid that issue: the domain retains the exact original gauge invariance, and the target is deliberately left unprojected. The image is therefore a well-defined signed quotient with a proved upper bound. Its kernel can contain additional classes whose restriction becomes exact after gauge projection is forgotten. No claim that this kernel is precisely support on shorter Jordan blocks is justified.
+
+The remaining entropy is the signed coefficient rate of that exact kernel, potentially intersected with the previously controlled collision, normal-order, and flavor kernels. The present theorem removes every chosen low-centralizer full-slice image with subquadratic error; it does not evaluate the entropy of the complete macroscopic collision stratum.
+
+There is a further unresolved possibility for the principal slice: its restriction image might annihilate the entire existing discriminant-torsion subspace. A sufficient condition would be a free model over the Kostant invariant base for the complete double-jet target, making discriminant multiplication injective on its cohomology. Commutativity of the regular centralizer and the zero-mode Morse–Bott calculation do not by themselves prove that statement for every derivative-current coupling in the present completion. No new nonzero quotient of the existing torsion remainder is asserted here.

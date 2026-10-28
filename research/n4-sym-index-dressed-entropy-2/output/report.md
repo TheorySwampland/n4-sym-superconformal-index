@@ -1,48 +1,49 @@
 # Research report
 
-Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. Six analytic batches now give an exact collision/flavor remainder, complete scalar-pressure reductions, and signed trace and Bethe-current estimates. No new equality region or interior counterexample is established. The new derivations await independent review.
+Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. Seven analytic batches now isolate complete Gaussian/phase and multirow remainders, evaluate signed phase amplitudes, and constrain macroscopic collision cohomology. No new equality region or interior counterexample is established. The new derivations await independent review.
 
 ## Current continuation
 
-The [sixth continuation](sixth-continuation.md) combines three restrictions in one actual subspace of the full signed cohomology. At the benchmark \(\alpha_*=(5,3,3,0)\), the retained subspace has:
-
-* Support on a joint three-scalar eigenvalue point of multiplicity greater than \(\lfloor N/14\rfloor\), including arbitrary nilpotent thickness.
-* Closed representatives with more than \(N^2/10\) off-block factors for every partition of Levi color dimension at most \(N^2/24\).
-* Effective flavor determinant depth greater than \(\delta N^2\), for a sufficiently small fixed \(\delta>0\).
-
-The [collision theorem](../work/macroscopic-collision-geometry.md) and [flavor projection](../work/signed-character-lower.md) control the exact common quotient. Its coefficient error is below \(6.071\), and its entire four-charge Gaussian error below \(6.082\) for \(\kappa\ge16\), both below
+The [seventh continuation](seventh-continuation.md) gives a more precise direct test at
 
 \[
-S_*=\frac{\pi\sqrt{15}}2=6.0836680139\ldots.
+\alpha_\star=(1,544/3375,544/3375,0),\qquad
+\widehat s_{\rm dress}(\alpha_\star)=\frac{8\pi\sqrt2}{75}.
 \]
 
-Thus the benchmark equality is equivalent to the corresponding assertion for this retained signed subspace. No entropy estimate for that subspace at the benchmark is known. A local rectangular-multiplicity lower bound does survive inside the corresponding supported sector at an inherited ordinary-core density; it neither moves that density nor extends the equality region.
+For a new coefficient upper bound, any scalar radius \(r_N\to1\) is legal. The seventh batch uses \(r_N=e^{-1/\log(N+e)}\) and transverse radius \(t=1/4\). Its scalar Cauchy cost vanishes, without requiring equality with the pressure on the old torus. The [sharp gravitational allowance](../work/scalar-pressure-tolerance.md) exceeds \(0.027\) after the transverse Cauchy cost. A complete signed upper pressure below this value would be a counterexample; no such bound has been established.
 
-The [full-pressure reduction](../work/giant-small-source-pressure.md) gives a second concrete advance. On the complete four-phase torus, replacing the scalar regulator \(e^{-\tau/N^2}\) by \(e^{-\tau_N/N^2}\), with \(1\ll\tau_N\ll N\), changes neither pressure limit. The complete wrapping kernel and stable contribution then have subquadratic norm. At the small-radius test points, taking \(\tau_N=\sqrt N\) and retaining fewer than \(4N^{7/4}\) wraps leaves an all-source tail with upper rate at most \(-8/3\). The retained trace still contains a same-rank defect term; the reduction does not evaluate it.
-
-The [sharp gravitational optimization](../work/scalar-pressure-tolerance.md) determines the largest gap available to a scalar-boundary Cauchy estimate. If \(h=\alpha_2+\alpha_3+\alpha_4\) and \(0<\beta<\pi/2\), then
+The [common Gaussian/phase remainder](../work/gaussian-phase-remainder.md) retains only fields
 
 \[
-\sup_{\alpha\in\mathscr D}
-[\widehat s_{\rm dress}(\alpha)-\beta h]
-=\frac{\beta}{2}(s_\beta-1)^2(s_\beta+1),
-\qquad
-s_\beta=\frac{\sqrt{4+3\pi^2/\beta^2}-1}{3}.
+N/200<W_0<10N,\qquad
+W_0=\sum_{m\ge1}\sqrt{|h_m|/m}\,|Z_m|,
 \]
 
-For \(\beta\ge\pi/2\), the supremum is zero and unattained in the interior. In particular, complete signed pressure below \(0.027\) at \(t=1/4\), or below \(0.003056\) at \(t=2/9\), would refute the proposed equality at explicit fixed interior charges. These are conditional tests, not index bounds. The [phase-completion theorem](../work/scalar-uniformity-cover.md) specifies the uniform good-set estimate needed to use them; that estimate remains missing.
+outside three controlled phase regions: the flavor tube \(|\arg u+\arg v|_{\mathbb T}\le1/25\), the unit-root arc \(|\arg x|\le1/200\), and the antipodal arc \(|\arg x-\pi|_{\mathbb T}\le9/[1600\log(N+e)]\). Here \(f_m=x^m+(1-x^m)h_m\) is the complete physical source. Every overlap is accounted for in one exact signed integral.
 
-The [constructive trace](../work/constructive-scalar-pressure.md) keeps the full source in an exact boundary-commutator determinant. A physical moving-phase calculation rules out a rank-independent summable absolute cumulant majorant reaching the physical source. It does not rule out a rank-dependent subquadratic operator estimate or a signed resummation. The remaining Gaussian resolvent average is unevaluated.
+Its discarded raw pressure is at most \(12/625\). After original four-charge extraction, the error lies below gravity by more than \(39/5000\); the entire Gaussian error has gap greater than \(621/320000\) for \(\kappa\ge256\). The equality test at \(\alpha_\star\) is therefore unchanged when restricted to this remainder. Its signed macroscopic-field contribution is still unevaluated.
 
-The [Macdonald pressure estimate](../work/macdonald-product-pressure.md) controls a fixed phase tube: at \(t=2/9\), the full signed pressure is below \(0.0021\) whenever \(|\arg u+\arg v|_{\mathbb T}\le1/50\), with all other phases free. This portion lies below the small-charge comparison. The complete one-row trace also has subquadratic growth. The complementary transverse phases and multirow trace remain uncontrolled.
+A separate [multirow remainder](../work/multirow-signed-pressure.md) sums all source orders and symmetric degrees before discarding rows \(\ell(\lambda)\le N/14\). Their complete pressure is at most \(5/196\). Together with the flavor tube and the antipodal arc, this gives one retained high-row current with coefficient gap greater than \(73/49000\), including full Gaussian transfer for \(\kappa\ge1024\). No intersection of the row cutoff with the Gaussian-field cutoff has been proved or assumed.
 
-The [complex unit-root amplitude](../work/small-source-signed-saddle.md) evaluates \(D_N(e^{-z/N^2})I_N=1+z\mathcal H/N+O(N^{-2})\), uniformly on compact subsets of \(\operatorname{Re}z>0\) and over all transverse phases. This is an actual nonzero signed amplitude on a shrinking scalar-phase domain. Separately, [exact rational-root control](../work/rational-phase-pressure.md) reaches denominators \(d=o(N)\), with the rank-zero SU convention retained; the surrounding regulated arcs remain unbounded.
+The [complete antipodal amplitude](../work/quarter-root-signed-amplitude.md) is an evaluated signed result rather than a selected-saddle estimate. If \(x=-e^{-\delta_N+i\eta}\), \(\delta_N\to0\), \(N\delta_N^2\to\infty\), and \(|\eta|\le9\delta_N/1600\), then
 
-The [original cyclic-cap calculation](../work/cyclic-original-current.md) converts the moving-orbit simple caps with their conormal signs and zero-mode normalization. Their puncture and handle basis amplitudes have size \(\exp[O(N\log N)]\). Anchor-orbit excess currents, original winding coefficients, and the independent fourth-charge extraction still prevent a full component bound.
+\[
+D_N(x)I_N
+=e^{-G}\prod_{m\ge1}(1-h_m)^{-1}[1+o(1)]
+\]
 
-Earlier representations retain separate, useful controls. The [fourth continuation](fourth-continuation.md) gives one exact current with the retained phase region, an analytic gauge filter, complete source degree \(D>2N^2/5\), insertion count \(r>N^2/10\), and endpoint mass greater than \(N^2/16+2N\). Its coefficient error is below \(145/24\), and Gaussian error below \(6.065\) for \(\kappa\ge16\). No identification of this current with the cohomological remainder is assumed. The [fifth continuation](fifth-continuation.md) records the complete small-collision proof, regulated Bethe normal data, specified cyclic periods, and the limitations of Wick–Toda closure. Their original-contour and full signed-pressure gaps remain explicit.
+uniformly over every transverse phase at \(t\le1/4\). It retains all modes and rare Gaussian fields, and gives eventual nonvanishing and zero arc pressure. On the entire scalar circle, the [central Gaussian contribution](../work/gaussian-boundary-pressure.md) has the same nonzero stable amplitude. Outside the controlled arcs, its macroscopic-field complement can still dominate or cancel it.
 
-The strongest evaluated upper bound for the complete benchmark coefficient array remains \(8.133312\); no matching benchmark window lower bound is established. The [sixth source map](../work/sixth-source.md) records current dependencies and scope. The [third continuation](third-continuation.md) preserves the shape, wrapping-edge, and gauge-sector exclusions; the [second continuation](second-continuation.md) preserves the earlier Gaussian, source, singlet, phase, and rank reductions.
+The [rational-cycle source theorem](../work/rational-jet-pressure.md) controls a complete intermediate Gaussian expression uniformly over the scalar circle using cycle length \(O((\log N)^{1/3})\). The missing step is comparison with the original single canonical coefficient. The [physical comparison tests](../work/canonical-cycle-comparison.md) disprove two stronger pointwise envelopes on actual macroscopic fields. A larger Gaussian budget works at the antipodal scalar, but its generic complex-phase version remains open. These failures do not give a lower bound for the Gaussian-averaged index.
+
+The cohomological route also becomes more restrictive. The [nilpotent theorem](../work/nilpotent-collision-pressure.md) removes the complete restriction image on slices of centralizer dimension \(o(N^2/\log N)\), with zero local and full Gaussian rate, retaining every normal order and the original charges. A separate fixed-fraction fibre image has a subgravity benchmark bound. Their exact intersection with the previous collision/normal/flavor remainder preserves the benchmark error caps \(6.071\) locally and \(6.082\) for \(\kappa\ge16\). A local slice Euler series is not identified with the original restriction-image character.
+
+The [parity theorem](../work/collision-parity-pressure.md) proves that exponentially many even and odd classes survive at the same exact charge and rectangular flavor label in the retained collision subspace. Both populations survive the zero-rate, flavor-invariant nilpotent-slice intersection. This establishes exponential absolute cancellation, not a gap between unsigned and signed entropy exponents. Translation-generated subspaces at new angular-dressed densities still have uncontrolled complements.
+
+Other routes give precise limitations and further signed amplitudes. The [full angular-fibre calculation](../work/small-charge-contour.md) rules out angular-only contour changes followed by gauge modulus at both small-charge targets. The [modular calculation](../work/modular-signed-pressure.md) evaluates complete deformed gauge cycles and their signed contact sum near the positive scalar root; the retained modular residual can have quadratic rate despite small dual nomes. The [unequal-flavor character theorem](../work/unequal-flavor-signed-asymptotic.md) evaluates long-row signed multiplicities within the inherited ordinary and high-density dressed region, without extending the original-index equality region.
+
+The strongest evaluated upper bound for the complete benchmark array at \((5,3,3,0)\) remains \(8.133312\), compared with \(\pi\sqrt{15}/2=6.083668\ldots\). No new benchmark lower rate or interior counterexample is established. The [seventh source map](../work/seventh-source.md) records current dependencies and exact scope. The [sixth continuation](sixth-continuation.md) preserves the earlier collision/flavor, regulator, phase, and Bethe-cap results; the preceding continuation records retain the other exact currents and exclusions.
 
 ## Exact coefficient target
 
@@ -157,10 +158,10 @@ The most direct remaining target is a complete signed remainder in one of the co
 
 Three specific directions remain available:
 
-* Bound the complete signed scalar-phase pressure at a transverse radius above \(e^{-\pi/2}\). The sixth continuation gives sharp gravitational allowances, stronger legal scalar regulation, and a finite wrapping target; the required signed trace estimate is still missing.
+* Bound the complete signed scalar-phase pressure at a transverse radius above \(e^{-\pi/2}\). The seventh continuation reduces this to explicit signed macroscopic-field or high-row phase complements; the generic complex canonical comparison is still missing.
 * Estimate the completed common current or regulated Bethe component with its global incidence and contact terms. Boundary families and isolated residues do not yet give that contribution.
-* Evaluate the retained collision/flavor Euler coefficients at a new intensive density. The surviving subspace now has simultaneous geometric support, normal-order, and flavor-depth constraints; the available positive bounds leave its even–odd cancellation unresolved.
+* Evaluate the retained collision/flavor Euler coefficients at a new intensive density. The surviving subspace has collision, normal-order, flavor-depth, and nilpotent restriction constraints. Its demonstrated even–odd overlap prevents a general parity-purity shortcut.
 
 The geometric majorization theorem gives an additional test of any proposed asymptotic. A proved violation by the actual coefficient envelope would refute the universal equality; no such violation has been found.
 
-The [original source record](../work/source.md) fixes the input authority, and the [sixth source record](../work/sixth-source.md) records the current derivations and dependencies. The goal remains active because neither an affirmative proof throughout \(\mathscr D\) nor a controlled failure at one fixed interior point has been established.
+The [original source record](../work/source.md) fixes the input authority, and the [seventh source record](../work/seventh-source.md) records the current derivations and dependencies. The goal remains active because neither an affirmative proof throughout \(\mathscr D\) nor a controlled failure at one fixed interior point has been established.
