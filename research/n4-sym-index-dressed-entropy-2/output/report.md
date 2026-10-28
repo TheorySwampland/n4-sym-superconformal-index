@@ -1,30 +1,30 @@
 # Research report
 
-Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. Three analytic batches now give complete shape and gauge-sector exclusions at the dressed benchmark, signed source and singlet reductions, complete trace bounds, and necessary macroscopic cancellation. No new equality region or interior counterexample is established. The new derivations await independent review.
+Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. Four analytic batches now give common signed-current remainders, shape and gauge-sector exclusions, a collision-cohomology rate transfer, and complete trace reductions. No new equality region or interior counterexample is established. The new derivations await independent review.
 
 ## Current continuation
 
-The [third continuation](third-continuation.md) gives a new complete-source reduction at \(\alpha_*=(5,3,3,0)\). For a Hall–Littlewood shape \(\lambda\), set \(D=|\lambda|\) and \(M_\lambda=D!/\prod_i\lambda_i!\). The [shape theorem](../work/fifth-root-nonresonant.md) removes
+The [fourth continuation](fourth-continuation.md) constructs one exact signed current at \(\alpha_*=(5,3,3,0)\) with the retained phase region, a bounded analytic gauge filter, and
 
 \[
-D\le73N^2/100,\qquad\text{or}\qquad M_\lambda\le e^{3N^2},
+D>2N^2/5,\qquad r>N^2/10,\qquad
+\mathfrak c(\nu)>N^2/16+2N.
 \]
 
-and additionally removes \(D\le7N^2/5\) inside its specified fixed fifth-root phase box. The complete coefficient error is below \(6.06\), and its full Gaussian error is below \(6.0787\) for \(\kappa\ge2\), both below the comparison \(\pi\sqrt{15}/2=6.083668\ldots\). The overlap is controlled for this combined construction. Its remaining signed array has not been evaluated.
+Here \(D\) is the complete pair-source degree, \(r\) the regular-source insertion count, and \(\mathfrak c(\nu)=\sum_j(\nu'_j)^2\) the endpoint mass of a scalar-string partition. The [common-current proof](../work/phase-current-filter.md) controls every overlap: its coefficient error is below \(145/24\), and its entire Gaussian error below \(6.065\) for \(\kappa\ge16\), both below \(S_*=\pi\sqrt{15}/2=6.083668\ldots\). The remaining signed current is unevaluated.
 
-Several further reductions concern actual parts of the original coefficient problem:
+The [restored contact estimate](../work/signed-contact-assembly.md) includes every partition containing a string of length at least \(3N/4\), with arbitrary spectators. A separate [shape/scalar remainder](../work/phase-shape-assembly.md) raises the globally removable complete degree to \(31N^2/40\), while retaining the small-\(M_\lambda\) and specified fifth-root-box cuts, where \(M_\lambda=|\lambda|!/\prod_i\lambda_i!\). Its coefficient error is below \(6.073442\). It is not identified with the analytic-filter current: the latter has no hard matching mask or individual permutation-dimension selection.
 
-* The [projected-wrapping edge](../work/projected-wrapping-pressure.md) has local rate \(O_\alpha(\sqrt\eta)\). Removing it recovers both original rates as \(\eta\downarrow0\), with a complete Gaussian estimate as well.
-* The [phase and matching analysis](../work/retained-phase-pressure.md) extends the earlier phase cover by excluding eigenvalue configurations close to scalar-translation invariance and by requiring \(\mathcal E_1|z_1|^2>3/2\) in its remainder.
-* In a separate fixed four-phase neighborhood of the formal fifth-root point, the [first-trace theorem](../work/unstable-mode-trace.md) excludes both \(|\operatorname{Tr}U|/N\le2/3\) and \(|\operatorname{Tr}U|/N\ge49/50\), with coefficient cap \(6.0830344111\ldots\). Its intermediate gauge sector remains.
+Two further exact targets now retain the full original observable:
 
-These constructions are not automatically one common remainder. In particular, the global shape bound does not control its array on an arbitrary restricted phase contour. The new shape theorem justifies its own phase-box overlap; the old [phase-cover remainder](../work/phase-cover.md) and the wrapping-edge remainder retain their separate transfers.
+* In the [cohomological reduction](../work/signed-cohomology-complex.md), the Cartan image has at most \(\exp[O_K(N^{5/3})]\) total dimension through grade \(KN^2\). Both original local rates therefore equal the signed Euler rates of the restriction kernel, with the same full-Gaussian transfer. The cited discriminant theorem identifies this kernel as collision torsion; no quantum survival of individual classical classes is assumed.
+* The [scalar-localized Gram assembly](../work/scalar-green-pressure.md) sums the complete Green trace before scalar extraction. A scalar prefix \(a_1\le A\) uses only scalar Schur degrees at most \(A\), with controlled Gaussian tails. The physical source and complete character sums keep their signs.
 
-The batch also resolves several candidate estimates. [Complete scalar/Haar action bounds](../work/contact-action.md) remove the previous uncontrolled singular cost, but microscopic orbit configurations still freeze the specified repaired graph and leave its total variation above gravity. The published [quadratic charge-response estimator](../work/radius-response.md) remains above \(6.10327079\) over every radius and allowed step on the full phase torus; exact path-integrated flow and estimates restricted to the retained region are not excluded. Small root-equivariant product graphs have a separate surviving local-minimum witness.
+On the balanced fifth-root box, the [full-bath theorem](../work/integrable-signed-trace.md) removes weighted bath degree \(B=\sum_{m\ge2}(m-1)k_m>4N^2\) with coefficient cap \(6.0030344111\ldots\), retaining the first mode and SU factor. It applies after the earlier intermediate-trace gauge restriction. Its radius differs from the common-current radius, so no further intersection is inferred.
 
-On the lower-bound side, the [actual localized singlet norm](../work/singlet-pressure.md) has a positive bound at weak localization from remote established charges, but that bound becomes zero before the required strong-localization limit. Complete character transport, determinant towers, isolated large blocks, and zero-free continuation have quantified limitations recorded in the third report. The earlier [macroscopic flavor-singlet lower bound](../work/flavor-asymptotic.md) stays inside the inherited ordinary-core region.
+The new [Bethe spectrum](../work/bethe-spectrum.md) and [cyclic lift](../work/residue-noncancellation.md) contain extensive continuous components. Their normal data and complete numerators are explicit, but global physical contour weights and four-charge extraction remain missing. The averaged physical bath also requires a Wick cross-contraction equation rather than the ordinary scalar Toda equation.
 
-The strongest evaluated upper bound for the complete benchmark coefficient array remains \(8.133312\); no matching benchmark lower bound is established. The [third source map](../work/third-source.md) records the new proof dependencies, scope, and finite arithmetic certificates. The [second continuation](second-continuation.md) and [its source record](../work/continuation-source.md) retain the preceding exact Gaussian, source, singlet, phase, and rank reductions.
+The strongest evaluated upper bound for the complete benchmark coefficient array remains \(8.133312\); no matching benchmark window lower bound is established. The [fourth source map](../work/fourth-source.md) records the exact scope and dependencies. The [third continuation](third-continuation.md) preserves the complete shape, wrapping-edge, and gauge-sector bounds and the quantitative obstructions to several positive-estimator and contour methods. The [second continuation](second-continuation.md) records the earlier Gaussian, source, singlet, phase, and rank reductions.
 
 ## Main result
 
@@ -139,8 +139,8 @@ The most direct remaining target is a complete signed remainder in one of the co
 
 Two specific directions remain available:
 
-* Obtain a signed estimate that handles microscopic scalar contacts and the intermediate gauge sector. The available one-step charge penalties, specified repaired graph, and small equivariant product graphs have explicit obstructions; complete residue assembly or another contour mechanism remains open.
-* Establish a lower amplitude at finite intensive charge in the completed low-mode, shape, or singlet assembly. The remote-charge Gaussian anchor and the presently controlled flavor transport do not reach that lower rate.
+* Estimate the completed common current or regulated Bethe component with its global incidence and contact terms. Boundary families and isolated residues do not yet give that contribution.
+* Evaluate a finite-density signed amplitude in the scalar-localized Gram, Wick-bath, singlet, or collision-torsion representation. The available positive kernels, remote-charge anchors, and transport identities leave this cancellation unresolved.
 
 The geometric majorization theorem gives an additional test of any proposed asymptotic. A proved violation by the actual coefficient envelope would refute the universal equality; no such violation has been found.
 
