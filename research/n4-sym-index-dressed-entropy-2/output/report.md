@@ -1,49 +1,73 @@
 # Research report
 
-Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. Seven analytic batches now isolate complete Gaussian/phase and multirow remainders, evaluate signed phase amplitudes, and constrain macroscopic collision cohomology. No new equality region or interior counterexample is established. The new derivations await independent review.
+Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. Eight analytic batches now give three controlled signed remainders, evaluated nonreal-phase amplitudes, and exact cohomological descent with its remaining correction. No new equality region or interior counterexample is established. The new derivations await independent review.
 
 ## Current continuation
 
-The [seventh continuation](seventh-continuation.md) gives a more precise direct test at
+The [eighth continuation](eighth-continuation.md) advances the direct test at
 
 \[
 \alpha_\star=(1,544/3375,544/3375,0),\qquad
-\widehat s_{\rm dress}(\alpha_\star)=\frac{8\pi\sqrt2}{75}.
+S_\star=\widehat s_{\rm dress}(\alpha_\star)
+=\frac{8\pi\sqrt2}{75}.
 \]
 
-For a new coefficient upper bound, any scalar radius \(r_N\to1\) is legal. The seventh batch uses \(r_N=e^{-1/\log(N+e)}\) and transverse radius \(t=1/4\). Its scalar Cauchy cost vanishes, without requiring equality with the pressure on the old torus. The [sharp gravitational allowance](../work/scalar-pressure-tolerance.md) exceeds \(0.027\) after the transverse Cauchy cost. A complete signed upper pressure below this value would be a counterexample; no such bound has been established.
+Any scalar radius \(r_N\to1\) is legal for a new coefficient upper bound. At \(r_N=e^{-1/\log(N+e)}\) and transverse radius \(t=1/4\), the scalar Cauchy cost vanishes and the [remaining gravitational allowance](../work/scalar-pressure-tolerance.md) exceeds \(0.027\). A complete signed pressure below that allowance would refute the proposition. No such complete bound has been proved.
 
-The [common Gaussian/phase remainder](../work/gaussian-phase-remainder.md) retains only fields
+There is now a finite target for the original localized singlet norm. The [singlet theorem](../work/singlet-localized-pressure.md) retains ordinary Schur diagrams \(\lambda\) and cycle partitions \(\nu\) satisfying
+
+\[
+j\le3N^2,\quad N<D\le3N^2/2,\quad
+\ell(\lambda)>N,\quad f^\lambda>e^{7N^2/15},
+\]
+\[
+\sum_m\nu_m>N^2/25,\qquad
+\nu_1+\nu_2+\nu_3>N^2/200.
+\]
+
+Here \(j\) is the original physical grade, \(D=|\lambda|=|\nu|\), and \(f^\lambda\) is a symmetric-group dimension. The complete error has local and four-charge Gaussian rate at most \(7/15\), with \(S_\star-7/15>1/150\), for \(\kappa\ge4096\). Omitting the last short-cycle restriction gives the same cap already for \(\kappa\ge256\). The proof keeps the two independent gauge singlet integrals and every physical mode. Its finite signed remainder is unevaluated; it is not a diagonal replica trace.
+
+A different [joint Gaussian remainder](../work/joint-gaussian-remainder.md) retains
 
 \[
 N/200<W_0<10N,\qquad
-W_0=\sum_{m\ge1}\sqrt{|h_m|/m}\,|Z_m|,
+\sum_{m=1}^{11}\frac{|h_m|}{m}
+\left|\frac{\operatorname{Tr}U^m}{N}\right|^2
+>\frac1{7\,680\,000},
 \]
 
-outside three controlled phase regions: the flavor tube \(|\arg u+\arg v|_{\mathbb T}\le1/25\), the unit-root arc \(|\arg x|\le1/200\), and the antipodal arc \(|\arg x-\pi|_{\mathbb T}\le9/[1600\log(N+e)]\). Here \(f_m=x^m+(1-x^m)h_m\) is the complete physical source. Every overlap is accounted for in one exact signed integral.
+outside the controlled phase union. Here \(f_m=x^m+(1-x^m)h_m\), and \(W_0=\sum_m\sqrt{|h_m|/m}|Z_m|\). The phase union now includes four full-circle Schur bands and larger quarter-root domains, in addition to the previous flavor, unit-root, and antipodal regions. The discarded raw cap remains \(12/625\). Its coefficient gap below \(S_\star\) is greater than \(39/5000\); its complete Gaussian gap exceeds \(621/320000\) for \(\kappa\ge256\).
 
-Its discarded raw pressure is at most \(12/625\). After original four-charge extraction, the error lies below gravity by more than \(39/5000\); the entire Gaussian error has gap greater than \(621/320000\) for \(\kappa\ge256\). The equality test at \(\alpha_\star\) is therefore unchanged when restricted to this remainder. Its signed macroscopic-field contribution is still unevaluated.
+These new exclusions use an exact [radial-mask identity](../work/integrated-canonical-exterior.md): signed asymmetric and balanced Gaussian averages agree for every bounded function of the original Gaussian radii. It does not assert a samplewise or absolute-integral identity. The full source, phase dependence, gauge moments, and all overlaps remain in the original current. No singlet or Macdonald row cutoff is inserted into this remainder.
 
-A separate [multirow remainder](../work/multirow-signed-pressure.md) sums all source orders and symmetric degrees before discarding rows \(\ell(\lambda)\le N/14\). Their complete pressure is at most \(5/196\). Together with the flavor tube and the antipodal arc, this gives one retained high-row current with coefficient gap greater than \(73/49000\), including full Gaussian transfer for \(\kappa\ge1024\). No intersection of the row cutoff with the Gaussian-field cutoff has been proved or assumed.
+The [nonreal-root amplitude](../work/nonreal-root-amplitude.md) evaluates the complete signed index on quarter-root arcs. Put \(\omega=\pm i\), \(x=\omega e^{-\delta_N+i\eta}\), \(\delta_N=1/\log(N+e)\), and \(|\eta|\le\delta_N/4\). On every fixed boundary-source margin
 
-The [complete antipodal amplitude](../work/quarter-root-signed-amplitude.md) is an evaluated signed result rather than a selected-saddle estimate. If \(x=-e^{-\delta_N+i\eta}\), \(\delta_N\to0\), \(N\delta_N^2\to\infty\), and \(|\eta|\le9\delta_N/1600\), then
+\[
+\operatorname{Re}g_1(\omega,u,v,p)\le1-\epsilon,
+\qquad g_m=f_m-x^m,
+\]
+
+the full amplitude is
 
 \[
 D_N(x)I_N
-=e^{-G}\prod_{m\ge1}(1-h_m)^{-1}[1+o(1)]
+=e^{-G}\prod_{m\ge1}(1-h_m)^{-1}
+\left[1+O(e^{-c_\epsilon\sqrt N/\log(N+e)})\right].
 \]
 
-uniformly over every transverse phase at \(t\le1/4\). It retains all modes and rare Gaussian fields, and gives eventual nonvanishing and zero arc pressure. On the entire scalar circle, the [central Gaussian contribution](../work/gaussian-boundary-pressure.md) has the same nonzero stable amplitude. Outside the controlled arcs, its macroscopic-field complement can still dominate or cancel it.
+This retains all modes, every allowed transverse phase, and the full signed integral. It reaches beyond the earlier absolute Gaussian criterion and gives eventual nonvanishing. A separate fixed-width half-torus estimate is included in the common current. The quarter-root phases with an unstable first-mode real part still lack a signed estimate.
 
-The [rational-cycle source theorem](../work/rational-jet-pressure.md) controls a complete intermediate Gaussian expression uniformly over the scalar circle using cycle length \(O((\log N)^{1/3})\). The missing step is comparison with the original single canonical coefficient. The [physical comparison tests](../work/canonical-cycle-comparison.md) disprove two stronger pointwise envelopes on actual macroscopic fields. A larger Gaussian budget works at the antipodal scalar, but its generic complex-phase version remains open. These failures do not give a lower bound for the Gaussian-averaged index.
+The [row resummation](../work/signed-row-resummation.md) gives a third, separate current. It keeps Macdonald rows longer than \(N/14\), and auxiliary source channels with fewer than \(O(N^2/\log N)\) boxes outside a specified hook with logarithmically many rows and columns. Its error cap remains \(5/196\), with coefficient gap greater than \(73/49000\) and Gaussian transfer for \(\kappa\ge1024\). The finite-rank inverse insertion in its signed vertex representation remains uncontrolled. These Macdonald shapes are not the forbidden ordinary Schur diagrams in the singlet target above.
 
-The cohomological route also becomes more restrictive. The [nilpotent theorem](../work/nilpotent-collision-pressure.md) removes the complete restriction image on slices of centralizer dimension \(o(N^2/\log N)\), with zero local and full Gaussian rate, retaining every normal order and the original charges. A separate fixed-fraction fibre image has a subgravity benchmark bound. Their exact intersection with the previous collision/normal/flavor remainder preserves the benchmark error caps \(6.071\) locally and \(6.082\) for \(\kappa\ge16\). A local slice Euler series is not identified with the original restriction-image character.
+The [centralizer descent](../work/centralizer-signed-descent.md) now identifies the original cochain complex with ordinary invariants of the **full** principal-slice complex under its varying centralizer. A finite Gauss-law complex yields an explicit nonzero auxiliary factor of zero local and Gaussian rate. Its higher-cohomology correction therefore carries the original entropy exactly, but remains unevaluated. Contracting the slice before taking ordinary invariants is not valid; the actual family has an exponential obstruction to that interchange.
 
-The [parity theorem](../work/collision-parity-pressure.md) proves that exponentially many even and odd classes survive at the same exact charge and rectangular flavor label in the retained collision subspace. Both populations survive the zero-rate, flavor-invariant nilpotent-slice intersection. This establishes exponential absolute cancellation, not a gap between unsigned and signed entropy exponents. Translation-generated subspaces at new angular-dressed densities still have uncontrolled complements.
+Within the collision/normal sector, the [scalar-divisor construction](../work/scalar-divisor-signed-entropy.md) retains all quotient, annihilator, and torsion terms. At \(|x_2|=1/4\), its complete two-channel assembly loses at most a factor \(7/3\) in the global weighted coefficient norm. This is not an unknown-density local entropy identity. Its evaluated local divisor-channel rates remain within the inherited high-density ordinary and dressed region.
 
-Other routes give precise limitations and further signed amplitudes. The [full angular-fibre calculation](../work/small-charge-contour.md) rules out angular-only contour changes followed by gauge modulus at both small-charge targets. The [modular calculation](../work/modular-signed-pressure.md) evaluates complete deformed gauge cycles and their signed contact sum near the positive scalar root; the retained modular residual can have quadratic rate despite small dual nomes. The [unequal-flavor character theorem](../work/unequal-flavor-signed-asymptotic.md) evaluates long-row signed multiplicities within the inherited ordinary and high-density dressed region, without extending the original-index equality region.
+The [completed transverse period](../work/coupled-charge-contour.md) shows that even after all three transverse integrations are performed with their signs, subsequent gauge and scalar-phase modulus exceeds gravity at both small-charge targets. Scalar extraction and signed gauge cancellation remain essential. A prospective high-frequency repair of scalar stationarity is recorded separately; no complete scalar-period or index theorem follows from it.
 
-The strongest evaluated upper bound for the complete benchmark array at \((5,3,3,0)\) remains \(8.133312\), compared with \(\pi\sqrt{15}/2=6.083668\ldots\). No new benchmark lower rate or interior counterexample is established. The [seventh source map](../work/seventh-source.md) records current dependencies and exact scope. The [sixth continuation](sixth-continuation.md) preserves the earlier collision/flavor, regulator, phase, and Bethe-cap results; the preceding continuation records retain the other exact currents and exclusions.
+At the original benchmark \((5,3,3,0)\), the [moderate-density calculation](../work/moderate-density-index.md) removes an actual fifth-root exterior string family \(\sum_a(\ell_a\bmod5)\le N/5\), including all sufficiently large deficits, with polynomial-filter gap greater than \(9/25\). The complementary current is still uncontrolled.
+
+The complete benchmark upper bound remains \(8.133312\), compared with \(\pi\sqrt{15}/2=6.083668\ldots\). No new full-index equality region, benchmark lower rate, or interior counterexample is established. The [eighth source map](../work/eighth-source.md) records the exact scope and dependencies; the [seventh continuation](seventh-continuation.md) preserves the preceding phase, parity, and Gaussian results.
 
 ## Exact coefficient target
 
@@ -158,10 +182,10 @@ The most direct remaining target is a complete signed remainder in one of the co
 
 Three specific directions remain available:
 
-* Bound the complete signed scalar-phase pressure at a transverse radius above \(e^{-\pi/2}\). The seventh continuation reduces this to explicit signed macroscopic-field or high-row phase complements; the generic complex canonical comparison is still missing.
+* Bound the complete signed scalar-phase pressure at a transverse radius above \(e^{-\pi/2}\). The eighth continuation gives three separate targets: the joint phase/field/gauge current, the row/channel current, and the finite original singlet array. Each retains an unevaluated signed complement.
 * Estimate the completed common current or regulated Bethe component with its global incidence and contact terms. Boundary families and isolated residues do not yet give that contribution.
-* Evaluate the retained collision/flavor Euler coefficients at a new intensive density. The surviving subspace has collision, normal-order, flavor-depth, and nilpotent restriction constraints. Its demonstrated even–odd overlap prevents a general parity-purity shortcut.
+* Evaluate the retained collision/flavor Euler coefficients at a new intensive density. The exact ordinary-centralizer and scalar-divisor constructions now retain the required corrections. Their local Euler factors and global norm comparisons do not yet evaluate the original entropy at a new density.
 
 The geometric majorization theorem gives an additional test of any proposed asymptotic. A proved violation by the actual coefficient envelope would refute the universal equality; no such violation has been found.
 
-The [original source record](../work/source.md) fixes the input authority, and the [seventh source record](../work/seventh-source.md) records the current derivations and dependencies. The goal remains active because neither an affirmative proof throughout \(\mathscr D\) nor a controlled failure at one fixed interior point has been established.
+The [original source record](../work/source.md) fixes the input authority, and the [eighth source record](../work/eighth-source.md) records the current derivations and dependencies. The goal remains active because neither an affirmative proof throughout \(\mathscr D\) nor a controlled failure at one fixed interior point has been established.
