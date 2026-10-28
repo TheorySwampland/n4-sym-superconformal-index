@@ -1,0 +1,162 @@
+{
+  "N": 4,
+  "tensor_power": 3,
+  "prime": 1000003,
+  "representation_dimension": 4096,
+  "generic_zero_weight_dimension": 256,
+  "middle_differential_rank_mod_prime": 7680,
+  "generic_upper_bound_for_middle_rank": 7680,
+  "status": "no_jump_certified_by_semicontinuity",
+  "graded_rank": [
+    {
+      "degree": -6,
+      "domain": 0,
+      "codomain": 0,
+      "rank_mod_prime": 0
+    },
+    {
+      "degree": -5,
+      "domain": 0,
+      "codomain": 1,
+      "rank_mod_prime": 0
+    },
+    {
+      "degree": -4,
+      "domain": 0,
+      "codomain": 7,
+      "rank_mod_prime": 0
+    },
+    {
+      "degree": -3,
+      "domain": 1,
+      "codomain": 28,
+      "rank_mod_prime": 1
+    },
+    {
+      "degree": -2,
+      "domain": 7,
+      "codomain": 83,
+      "rank_mod_prime": 7
+    },
+    {
+      "degree": -1,
+      "domain": 28,
+      "codomain": 197,
+      "rank_mod_prime": 28
+    },
+    {
+      "degree": 0,
+      "domain": 83,
+      "codomain": 392,
+      "rank_mod_prime": 82
+    },
+    {
+      "degree": 1,
+      "domain": 197,
+      "codomain": 672,
+      "rank_mod_prime": 191
+    },
+    {
+      "degree": 2,
+      "domain": 392,
+      "codomain": 1008,
+      "rank_mod_prime": 371
+    },
+    {
+      "degree": 3,
+      "domain": 672,
+      "codomain": 1338,
+      "rank_mod_prime": 615
+    },
+    {
+      "degree": 4,
+      "domain": 1008,
+      "codomain": 1582,
+      "rank_mod_prime": 878
+    },
+    {
+      "degree": 5,
+      "domain": 1338,
+      "codomain": 1672,
+      "rank_mod_prime": 1085
+    },
+    {
+      "degree": 6,
+      "domain": 1582,
+      "codomain": 1582,
+      "rank_mod_prime": 1164
+    },
+    {
+      "degree": 7,
+      "domain": 1672,
+      "codomain": 1338,
+      "rank_mod_prime": 1085
+    },
+    {
+      "degree": 8,
+      "domain": 1582,
+      "codomain": 1008,
+      "rank_mod_prime": 878
+    },
+    {
+      "degree": 9,
+      "domain": 1338,
+      "codomain": 672,
+      "rank_mod_prime": 615
+    },
+    {
+      "degree": 10,
+      "domain": 1008,
+      "codomain": 392,
+      "rank_mod_prime": 371
+    },
+    {
+      "degree": 11,
+      "domain": 672,
+      "codomain": 197,
+      "rank_mod_prime": 191
+    },
+    {
+      "degree": 12,
+      "domain": 392,
+      "codomain": 83,
+      "rank_mod_prime": 82
+    },
+    {
+      "degree": 13,
+      "domain": 197,
+      "codomain": 28,
+      "rank_mod_prime": 28
+    },
+    {
+      "degree": 14,
+      "domain": 83,
+      "codomain": 7,
+      "rank_mod_prime": 7
+    },
+    {
+      "degree": 15,
+      "domain": 28,
+      "codomain": 1,
+      "rank_mod_prime": 1
+    },
+    {
+      "degree": 16,
+      "domain": 7,
+      "codomain": 0,
+      "rank_mod_prime": 0
+    },
+    {
+      "degree": 17,
+      "domain": 1,
+      "codomain": 0,
+      "rank_mod_prime": 0
+    },
+    {
+      "degree": 18,
+      "domain": 0,
+      "codomain": 0,
+      "rank_mod_prime": 0
+    }
+  ]
+}

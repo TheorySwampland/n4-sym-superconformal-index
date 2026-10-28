@@ -1,0 +1,23 @@
+{
+  "representation": "Sym^4(Lambda^2 C^4)",
+  "dimension": 126,
+  "zero_weight_dimension": 6,
+  "exact_rational_differential_rank": [
+    120,
+    240,
+    120
+  ],
+  "principal_betti": [
+    6,
+    18,
+    18,
+    6
+  ],
+  "generic_betti": [
+    6,
+    18,
+    18,
+    6
+  ],
+  "status": "no_jump"
+}
