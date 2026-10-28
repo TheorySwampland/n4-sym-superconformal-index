@@ -1,29 +1,30 @@
 # Research report
 
-Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. Two analytic batches now give exact phase exclusions at the dressed benchmark, signed source and singlet reductions, complete trace bounds, and necessary macroscopic cancellation. No new equality region or interior counterexample is established. The new derivations await independent review.
+Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. Three analytic batches now give complete shape and gauge-sector exclusions at the dressed benchmark, signed source and singlet reductions, complete trace bounds, and necessary macroscopic cancellation. No new equality region or interior counterexample is established. The new derivations await independent review.
 
 ## Current continuation
 
-The [second continuation](second-continuation.md) reduces the original benchmark \(\alpha_*=(5,3,3,0)\) to the explicit remaining phase region
+The [third continuation](third-continuation.md) gives a new complete-source reduction at \(\alpha_*=(5,3,3,0)\). For a Hall–Littlewood shape \(\lambda\), set \(D=|\lambda|\) and \(M_\lambda=D!/\prod_i\lambda_i!\). The [shape theorem](../work/fifth-root-nonresonant.md) removes
 
 \[
-\mathcal E_1>3/2,\qquad
-\operatorname{dist}(\theta,2\pi\mathbb Z)>1/6,\qquad
-\operatorname{dist}(\theta,\pi+2\pi\mathbb Z)>1/100.
+D\le73N^2/100,\qquad\text{or}\qquad M_\lambda\le e^{3N^2},
 \]
 
-Here \(\mathcal E_1=\operatorname{Re}(f_1-1)\) on the boundary scalar circle with transverse radius \(1/2\). The [phase-cover proof](../work/phase-cover.md) gives the exact mixed-radius coefficient decomposition and a discarded upper rate strictly below \(\pi\sqrt{15}/2\). Both original rates equal the proposed entropy if and only if both rates of the remaining signed array do. The remainder is nonempty and its rate is unevaluated.
+and additionally removes \(D\le7N^2/5\) inside its specified fixed fifth-root phase box. The complete coefficient error is below \(6.06\), and its full Gaussian error is below \(6.0787\) for \(\kappa\ge2\), both below the comparison \(\pi\sqrt{15}/2=6.083668\ldots\). The overlap is controlled for this combined construction. Its remaining signed array has not been evaluated.
 
-The same batch provides several tools for that remaining problem:
+Several further reductions concern actual parts of the original coefficient problem:
 
-* [A legal charge-response contour](../work/contour-flow.md) gives an upper functional with an explicit penalty for mismatch with the extracted transverse charges. An [exact surviving witness](../work/charge-residual-witness.md) has zero charge mismatch at transverse radius \(1/2\), so that functional still exceeds gravity there by more than \(109/5600\). Its gauge imaginary force is nonzero; other radii and combined deformations remain open.
-* [A retained regular-source jet](../work/signed-remainder.md) has arbitrarily negative exponential error in the original windows and full four-charge Gaussian norm. Its normalized insertion family has a [fixed antipodal-arc bound](../work/inserted-head.md) uniform over every transverse phase.
-* [Gauge heat compression](../work/singlet-compression.md) approximates the actual singlet norm with exponentially small leakage. The [remaining heat assembly](../work/heat-singlet-asymptotic.md) reduces to finitely many fixed Wilson-character degrees at each positive heat strength; its singlet branch still needs a lower estimate.
-* [Exact wrapping resummation](../work/giant-graviton-assembly.md) retains only \(O(N)\) projected terms on a quadratic scalar prefix. [Rank transport](../work/rank-structure.md) proves actual exponential cancellation between macroscopic rank layers, using the pinned coefficient bounds.
+* The [projected-wrapping edge](../work/projected-wrapping-pressure.md) has local rate \(O_\alpha(\sqrt\eta)\). Removing it recovers both original rates as \(\eta\downarrow0\), with a complete Gaussian estimate as well.
+* The [phase and matching analysis](../work/retained-phase-pressure.md) extends the earlier phase cover by excluding eigenvalue configurations close to scalar-translation invariance and by requiring \(\mathcal E_1|z_1|^2>3/2\) in its remainder.
+* In a separate fixed four-phase neighborhood of the formal fifth-root point, the [first-trace theorem](../work/unstable-mode-trace.md) excludes both \(|\operatorname{Tr}U|/N\le2/3\) and \(|\operatorname{Tr}U|/N\ge49/50\), with coefficient cap \(6.0830344111\ldots\). Its intermediate gauge sector remains.
 
-A [macroscopic flavor-singlet lower bound](../work/flavor-asymptotic.md) is also obtained inside the previously proved ordinary-core region. It uses the inherited full-contour theorem and does not enlarge that region. Complex trace, cubic and fifth-root, flavor, cohomological, and noncancellation results are summarized with their scope in the continuation report and its [source map](../work/continuation-source.md).
+These constructions are not automatically one common remainder. In particular, the global shape bound does not control its array on an arbitrary restricted phase contour. The new shape theorem justifies its own phase-box overlap; the old [phase-cover remainder](../work/phase-cover.md) and the wrapping-edge remainder retain their separate transfers.
 
-The strongest evaluated complete benchmark coefficient upper bound remains \(8.133312\); there is still no matching benchmark lower bound. The present phase exclusions concern actual pieces of the original coefficient integral, while the unevaluated upper functionals and positive auxiliary norms remain distinct from a solution.
+The batch also resolves several candidate estimates. [Complete scalar/Haar action bounds](../work/contact-action.md) remove the previous uncontrolled singular cost, but microscopic orbit configurations still freeze the specified repaired graph and leave its total variation above gravity. The published [quadratic charge-response estimator](../work/radius-response.md) remains above \(6.10327079\) over every radius and allowed step on the full phase torus; exact path-integrated flow and estimates restricted to the retained region are not excluded. Small root-equivariant product graphs have a separate surviving local-minimum witness.
+
+On the lower-bound side, the [actual localized singlet norm](../work/singlet-pressure.md) has a positive bound at weak localization from remote established charges, but that bound becomes zero before the required strong-localization limit. Complete character transport, determinant towers, isolated large blocks, and zero-free continuation have quantified limitations recorded in the third report. The earlier [macroscopic flavor-singlet lower bound](../work/flavor-asymptotic.md) stays inside the inherited ordinary-core region.
+
+The strongest evaluated upper bound for the complete benchmark coefficient array remains \(8.133312\); no matching benchmark lower bound is established. The [third source map](../work/third-source.md) records the new proof dependencies, scope, and finite arithmetic certificates. The [second continuation](second-continuation.md) and [its source record](../work/continuation-source.md) retain the preceding exact Gaussian, source, singlet, phase, and rank reductions.
 
 ## Main result
 
@@ -130,16 +131,16 @@ At \(\alpha_*=(5,3,3,0)\), the fixed comparison is
 
 The old unit records a complete original coefficient upper rate below \(8.133312\), together with ordinary-core and high-density scalar-dressed equality regions. Those results are inherited, not re-established in this batch. The pinned cache proves that even the optimized original-integrand modulus estimator remains above \(6.15327079\) at this benchmark. That is a lower bound on an upper estimator, not a lower bound on the index.
 
-No result in this batch improves the numerical coefficient upper bound, supplies a benchmark lower bound, or extends the established equality region. The new tools keep the signed operation explicit rather than identifying an auxiliary positive quantity with the desired rate.
+None of these batches improves the evaluated upper bound for the complete benchmark coefficient array, supplies a benchmark window lower bound, or extends the established equality region. The new bounds concern precisely specified contributions or equivalent remainders.
 
 ## Continuation
 
-The most direct remaining target is the fully localized norm of the complete extensive-source trace on nonreal scalar phases, after the controlled unit arc is removed. It must retain the singlet projection, every macroscopic rank contribution, and the original four-charge extraction. A contributing saddle with a large action, a large occupation term, or a positive replica trace alone does not suffice.
+The most direct remaining target is a complete signed remainder in one of the controlled phase, shape, wrapping, or singlet representations. It must retain the original four-charge extraction and the cancellations still present in that representation.
 
 Two specific directions remain available:
 
-* Control the remaining phase region using gauge-force information, a different transverse radius, or a signed trace estimate. The exact zero-charge-response witness excludes relying on the transverse charge penalty alone at radius \(1/2\).
-* Evaluate the completed low-mode insertion or singlet assembly with its proved signed remainder, retaining the necessary macroscopic rank and wrapping cancellations.
+* Obtain a signed estimate that handles microscopic scalar contacts and the intermediate gauge sector. The available one-step charge penalties, specified repaired graph, and small equivariant product graphs have explicit obstructions; complete residue assembly or another contour mechanism remains open.
+* Establish a lower amplitude at finite intensive charge in the completed low-mode, shape, or singlet assembly. The remote-charge Gaussian anchor and the presently controlled flavor transport do not reach that lower rate.
 
 The geometric majorization theorem gives an additional test of any proposed asymptotic. A proved violation by the actual coefficient envelope would refute the universal equality; no such violation has been found.
 

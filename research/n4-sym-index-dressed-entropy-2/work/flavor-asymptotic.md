@@ -199,9 +199,8 @@ m_N((k,k,k),0)
 ={}&\frac{2NL^{-5}}{(2\pi)^2}
 e^{3b_ek+LP}|B_\beta|\\
 &\times\left[
-\cos\Phi_{N,k}
-O\!\left(\frac{\varepsilon_\beta}{\kappa_{\mathrm{fl}}(\beta)}\right)
-o_\beta(1)\right],
+\cos\Phi_{N,k} + O\!\left(\frac{\varepsilon_\beta}{\kappa_{\mathrm{fl}}(\beta)}\right)
++ o_\beta(1)\right],
 \end{aligned}
 \tag{16}
 \]

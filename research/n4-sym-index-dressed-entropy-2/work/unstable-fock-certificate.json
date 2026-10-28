@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "precision_bits": 256,
+  "beta": "[0.8111557351947223793905921540595878099910018126347309335602011225398071721832 +/- 2.71e-77]",
+  "formal_pressure": "[1.216733602792083569085888231089381714986502718952096400340301683809710758275 +/- 2.67e-76]",
+  "gravitational_benchmark": "[6.083668013960417845429441155446908574932513594760482001701508419048553791374 +/- 2.33e-76]",
+  "phase_width": "1/100000000",
+  "regulator_cap": "1/10000000000",
+  "source_radius_cap": "9/20",
+  "finite_head_for_phase_continuity": 32,
+  "coefficient": {
+    "1": {
+      "boundary_coefficient": "[2.73515294233726976560943265430036532280210991682626717632957096897421012051 +/- 5.26e-75]",
+      "certified_boundary_cap": "3419/1250",
+      "phase_and_regulator_allowance": "45951/20000000000",
+      "uniform_physical_cap": "342/125"
+    },
+    "2": {
+      "boundary_coefficient": "[-2.46011119151371478410002670538561749554176516878550477205862129200643464174 +/- 5.30e-75]",
+      "certified_boundary_cap": "-24601/10000",
+      "phase_and_regulator_allowance": "415803/200000000000",
+      "uniform_physical_cap": "-123/50"
+    },
+    "3": {
+      "boundary_coefficient": "[-1.49742328972633679306645128906624039733387494615410343996693264959077380250 +/- 5.46e-75]",
+      "certified_boundary_cap": "-7487/5000",
+      "phase_and_regulator_allowance": "11361321/8000000000000",
+      "uniform_physical_cap": "-1497/1000"
+    },
+    "4": {
+      "boundary_coefficient": "[-0.733929663224595018032911199152460081960249466063811544024029084160753066286 +/- 8.88e-76]",
+      "certified_boundary_cap": "-7339/10000",
+      "phase_and_regulator_allowance": "34981563/40000000000000",
+      "uniform_physical_cap": "-183/250"
+    }
+  },
+  "complete_rest_allowance": "1770321518082553077911415939201803529/3930163511296000000000000000000000000000000",
+  "uniform_rest_cap": "1/1000000",
+  "low_trace_rate": "152/125",
+  "high_trace_rate": "2916089/2500000",
+  "high_trace_derivative_at_endpoint": "-375939/25000",
+  "high_trace_second_derivative": "-104211/500",
+  "uniform_discarded_pressure_cap": "12161/10000",
+  "pressure_gap": "[0.0006336027920835690858882310893817149865027189520964003403016838097107582748 +/- 8.23e-77]",
+  "coefficient_upper_cap": "[6.083034411168334276343552924357526859946010875808385601361206735238843033099 +/- 3.50e-76]",
+  "degree_two_trial_energy_lower": "41299/32000",
+  "degree_two_trial_energy_gap": "[0.0738601472079164309141117689106182850134972810479035996596983161902892417252 +/- 7.38e-77]",
+  "conditional_conjugate_branch": [
+    {
+      "x_interval": [
+        "0",
+        "3/4"
+      ],
+      "field_interval": [
+        "0",
+        "207/200"
+      ],
+      "A": "69/100",
+      "B": "0",
+      "C": "0",
+      "formula": "(L+B)^2/(4*A)-C"
+    },
+    {
+      "x_interval": [
+        "3/4",
+        "8/9"
+      ],
+      "field_interval": [
+        "207/200",
+        "502/75"
+      ],
+      "A": "2037/100",
+      "B": "738/25",
+      "C": "1107/100",
+      "formula": "(L+B)^2/(4*A)-C"
+    },
+    {
+      "x_interval": [
+        "8/9",
+        "15/16"
+      ],
+      "field_interval": [
+        "502/75",
+        "100827/8000"
+      ],
+      "A": "60789/1000",
+      "B": "12672/125",
+      "C": "21503/500",
+      "formula": "(L+B)^2/(4*A)-C"
+    },
+    {
+      "x_interval": [
+        "15/16",
+        "1"
+      ],
+      "field_interval": [
+        "100827/8000",
+        "13029/500"
+      ],
+      "A": "107637/1000",
+      "B": "23652/125",
+      "C": "84181/1000",
+      "formula": "(L+B)^2/(4*A)-C"
+    }
+  ],
+  "conditional_terminal_cost": "1301/500",
+  "scope": "Finite arithmetic certificate only. The complete old higher-mode remainder inequality is imported, not rerun or independently reviewed."
+}
