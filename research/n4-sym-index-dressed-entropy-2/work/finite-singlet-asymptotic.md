@@ -69,7 +69,7 @@ Thus the cancellation across ordinary degrees is an evaluated feature of this in
 The remaining work addressed the complete cross-degree source rather than adding another label restriction. Scalar branching and the exact rational source factorization give a convergent signed-hook resummation with the original rank wall retained. Its natural absolute-hook comparison still fails on a strict physical family: the original full index has zero pressure, whereas that comparison has pressure at least
 
 \[
-8\sum_{m\ {m odd}}\frac{(1/4)^m}{m(1+(1/4)^m)^2}
+8\sum_{m\ {\rm odd}}\frac{(1/4)^m}{m(1+(1/4)^m)^2}
 >\frac{32}{25}.
 \tag{7}
 \]
@@ -350,7 +350,7 @@ The entire positive gauge model (23) has the evaluated pressure
 \[
 \boxed{
 \lim_N\frac1n\log\widetilde Z_N
-=A(t):=8\sum_{m\ {m odd}}
+=A(t):=8\sum_{m\ {\rm odd}}
 \frac{t^m}{m(1+t^m)^2}.}
 \tag{24}
 \]

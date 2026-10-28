@@ -1,0 +1,222 @@
+# First-field radial current
+
+Date: 2026-10-28. Eleventh analytic batch. **The radial integral of the actual first Gaussian field has an exact Bessel form and a completed endpoint/saddle decomposition. Its Laplace transform changes only the first gauge letter and retains the complete scalar and higher-source bath.** The radial contour has no omitted contact. The remaining gauge amplitude, including its canonical finite-rank wall, is not evaluated by these identities. The quantitative outer-annulus deletion is completed by the [native-bath estimate](first-field-native-bath.md), which uses this same original radial current. The new derivation awaits independent review.
+
+The unit entry, authoritative problem and input record, tenth continuation, and complete [higher-return functional](higher-return-functional.md) were read. The Markdown style skill is applied. No return-angle mask is introduced, no scalar gauge contour is moved, and no unrestricted Fredholm series is averaged termwise.
+
+## Original finite-rank current
+
+Retain
+\[
+x=ir,\qquad r=e^{-\delta},\qquad
+u=v=it,\qquad p=te^{-i\pi/4},\qquad q=rp,
+\qquad t\in\{1/4,2/9\},
+\]
+\[
+h_m=1-\frac{(1-u^m)(1-v^m)}{(1-p^m)(1-q^m)},\qquad
+h_m^{(\lambda)}=
+\begin{cases}\lambda h_m,&m\text{ odd},\\h_m,&m\text{ even},\end{cases}
+\qquad f_m^{(\lambda)}=x^m+(1-x^m)h_m^{(\lambda)}.
+\tag{1}
+\]
+The marker domain is \(\Omega_*=[0,11/10]+i[-1/20,1/2]\). Put
+\[
+g=(1-x)\lambda h_1,\qquad
+\mathcal K_N=\frac{(x;x)_N}{Z_\lambda},\qquad
+Z_\lambda=\prod_{m\ge1}(1-h_m^{(\lambda)})^{-1}.
+\tag{2}
+\]
+For \(U\in U(N)\), write \(T=|\operatorname{Tr}U|\) and retain the full bath
+\[
+\mathcal B_N(U)
+=\exp\left[xT^2+
+\sum_{m\ge2}\frac{f_m^{(\lambda)}}m
+|\operatorname{Tr}U^m|^2\right].
+\tag{3}
+\]
+For \(0\le A<B\le\infty\), let \(H_N[A,B]\) mean the original radial restriction \(A<|Z_1|^2\le B\) of the complete canonically projected Gaussian current. Equations (C2)–(C3) of the functional companion give
+\[
+\boxed{
+H_N[A,B]
+=\mathcal K_N\int_{U(N)}\mathcal B_N(U)
+\int_A^B e^{-y}I_0(2\sqrt{gy}\,T)\,dy\,dU.
+}
+\tag{4}
+\]
+Here \(I_0(2\sqrt z)=\sum_{k\ge0}z^k/(k!)^2\), so (4) is independent of every square-root choice. To obtain it, write the first field as \(z=\sqrt y e^{i\varphi}\) in the original Hubbard integral. Its angular integral keeps equal powers of the two first-mode legs and gives the displayed entire Bessel function. All higher Gaussian modes have already been integrated with their original signs. The finite-rank gauge integral and the radial integral are absolutely convergent at each fixed \(N\) and strict \(\delta>0\).
+
+The normalization is the inherited one,
+\[
+H_N(\lambda)=e^G D_N I_N^{(\lambda)}/Z_\lambda,
+\qquad
+G=\sum_{m\ge1}\frac{(1-x^m)h_m}{m},\qquad
+D_N=\prod_{j=2}^N(1-x^j).
+\tag{5}
+\]
+Thus the original unmarked \(SU(N)\) singlet subtraction is retained. Equation (4) is a fixed-rank identity for the canonically extracted object; it does not replace the canonical coefficient by a grand-canonical determinant.
+
+## Completed radial contour
+
+Fix \(b^2=g\) and use the angular representation
+\[
+I_0(2bsT)=\frac1{2\pi}\int_0^{2\pi}e^{2bsT\cos\theta}\,d\theta.
+\]
+For \(L\ge0\), define the full radial tail at fixed gauge trace by
+\[
+F_L(T)=\int_L^\infty 2s e^{-s^2}I_0(2bsT)\,ds.
+\tag{6}
+\]
+Set \(c_\theta=bT\cos\theta\). Integration of the derivative of \(e^{-s^2+2c_\theta s}\), followed by the translation \(v=s-c_\theta\), gives the exact identity
+\[
+\boxed{
+F_L(T)=\frac1{2\pi}\int_0^{2\pi}
+\left[
+e^{-L^2+2Lc_\theta}
++\sqrt\pi c_\theta e^{c_\theta^2}
+\operatorname{erfc}(L-c_\theta)
+\right]d\theta.
+}
+\tag{7}
+\]
+The translated Gaussian integral runs horizontally from \(L-c_\theta\) to \(+\infty-c_\theta\). Moving its remote endpoint to the positive real axis is legitimate because the integrand is entire and the remote vertical side tends to zero. This completes the radial contour deformation: there is no dropped pole, corner, or residue in (7).
+
+Choose the sign of \(b\) so that \(a=\operatorname{Re}b\ge0\). If \(L>aT\), every translated endpoint has positive real part. The elementary estimate
+\[
+|\operatorname{erfc}(w)|
+\le\frac{e^{-\operatorname{Re}(w^2)}}{\sqrt\pi\operatorname{Re}w},
+\qquad \operatorname{Re}w>0,
+\tag{8}
+\]
+follows directly by bounding the same horizontal Gaussian ray. Since
+\(\operatorname{Re}(c_\theta^2)-\operatorname{Re}(L-c_\theta)^2=-L^2+2L\operatorname{Re}c_\theta\), (7) gives the completed endpoint bound
+\[
+\boxed{
+|F_L(T)|
+\le\left(1+\frac{|b|T}{L-aT}\right)
+e^{-L^2}I_0(2aLT),\qquad L>aT.
+}
+\tag{9}
+\]
+In particular, it holds uniformly over the entire gauge group whenever \(L>aN\). The bound estimates the signed radial integral itself, after the radial contour has been completed. It still leaves the full gauge bath in (4).
+
+There is also an explicit radial saddle term when \(a>0\) and \(aT>L\). Split the angular integral according to \(\operatorname{Re}(L-c_\theta)<0\), and use \(\operatorname{erfc}(w)=2-\operatorname{erfc}(-w)\) there. The part generated by the number \(2\) is exactly
+\[
+\boxed{
+S_L(T)=\mathbf1_{\{aT>L\}}\,
+e^{gT^2}
+\operatorname{erf}\!\left(
+b\sqrt{T^2-L^2/a^2}\right).
+}
+\tag{10}
+\]
+Indeed, the relevant cap is \(|\theta|<\arccos(L/(aT))\), and the substitution \(v=\sin\theta\) evaluates its integral. Equations (7) and (10), with the remaining reflected error functions retained, form an exact saddle-plus-endpoint decomposition. At the dividing set one may use either error-function identity; their sum is unchanged.
+
+The term (10) explains the limitation of a radial steepest-path argument by itself. After gauge integration it is an error-function insertion in the original physical gauge measure, because \(\mathcal B_Ne^{gT^2}\) has the full first letter \(f_1^{(\lambda)}=x+g\). It is not a known nonzero amplitude and it cannot be discarded as a Gaussian tail. Its trace threshold and smoothing do not remove the finite-rank wall or any scalar contact of the gauge integral.
+
+## Laplace interface
+
+Introduce the exact first-letter family
+\[
+\mathcal Z_N(\zeta)
+=\int_{U(N)}
+\exp\left[
+\zeta T^2+
+\sum_{m\ge2}\frac{f_m^{(\lambda)}}m
+|\operatorname{Tr}U^m|^2
+\right]dU.
+\tag{11}
+\]
+At every finite rank it is entire in \(\zeta\). Only the first letter varies; in particular, the scalar sequence \(x^m\), every higher source, and their complete gauge dependence remain present.
+
+Termwise integration of the entire Bessel series, justified first for large positive real \(s\) and then by holomorphy on \(\operatorname{Re}s>-1\), gives
+\[
+\boxed{
+\int_0^\infty e^{-sy}
+\left[e^{-y}\int\mathcal B_N(U)
+I_0(2\sqrt{gy}\,T)\,dU\right]dy
+=\frac1{1+s}\,
+\mathcal Z_N\!\left(x+\frac g{1+s}\right).
+}
+\tag{12}
+\]
+For a finite annulus \(0<A<B<\infty\), inversion and integration in \(y\) give
+\[
+\boxed{
+H_N[A,B]
+=\frac{\mathcal K_N}{2\pi i}
+\int_{c-i\infty}^{c+i\infty}
+\frac{e^{sB}-e^{sA}}{s(1+s)}
+\mathcal Z_N\!\left(x+\frac g{1+s}\right)ds,
+\qquad c>-1.
+}
+\tag{13}
+\]
+The apparent singularity at \(s=0\) is removable. Along the vertical contour the integrated kernel is \(O(|s|^{-2})\), while the entire gauge factor tends to \(\mathcal Z_N(x)\), so (13) is absolutely convergent at each fixed rank. The pole or essential singularity at \(s=-1\) is the only finite singularity of this transformed integrand. No new physical scalar pole is created by this Laplace parameter.
+
+For the infinite radial tail, take \(-1<c<0\). The corresponding exact formula is
+\[
+\boxed{
+H_N[A,\infty]
+=-\frac{\mathcal K_N}{2\pi i}
+\int_{c-i\infty}^{c+i\infty}
+\frac{e^{sA}}{s(1+s)}
+\mathcal Z_N\!\left(x+\frac g{1+s}\right)ds.
+}
+\tag{14}
+\]
+Shifting this line to \(c'>0\) crosses the pole at \(s=0\) and produces
+\[
+H_N[A,\infty]
+=H_N(\lambda)
+-\frac{\mathcal K_N}{2\pi i}
+\int_{c'-i\infty}^{c'+i\infty}
+\frac{e^{sA}}{s(1+s)}
+\mathcal Z_N\!\left(x+\frac g{1+s}\right)ds.
+\tag{15}
+\]
+The residue is the complete original normalized gauge current \(\mathcal K_N\mathcal Z_N(x+g)\), not a stable reference. A contour taken to the other side of \(s=-1\) must likewise include that singularity's full essential residue. For the finite annulus, this residue is precisely the corresponding Bessel current in (4).
+
+## Stable comparison disk
+
+The inherited higher-bath estimate gives
+\[
+a_m=\max(0,\operatorname{Re}f_m^{(\lambda)})<1,
+\qquad
+\prod_{m\ge2}(1-a_m)^{-1}
+\le e^{\pi^2/(3\delta)}.
+\tag{16}
+\]
+Consequently the elementary positive character comparison controls (11) with subquadratic cost whenever \(\operatorname{Re}\zeta<1\), with a fixed margin or a subexponentially small margin. Since \(\operatorname{Re}x=0\), its stable region in the Laplace plane is
+\[
+\operatorname{Re}\frac g{1+s}<1
+\quad\Longleftrightarrow\quad
+\left|1+s-\frac g2\right|>\frac{|g|}{2}.
+\tag{17}
+\]
+The excluded disk is tangent to the singular point \(s=-1\). Its rightmost real coordinate is
+\[
+\frac{|g|+\operatorname{Re}g}{2}-1=a^2-1.
+\tag{18}
+\]
+A vertical stable line therefore starts to the right of this value. On such a line the radial factor \(e^{sy}\) restores the cost \(e^{(a^2-1)y}\). A stable change of Gaussian precision has not removed that cost. Attempting to pass the disk on its left instead either retains the singular point as a boundary obstruction or crosses it and adds the exact current described after (15).
+
+This is a limitation of this direct stable comparison, not a theorem excluding sharper signed gauge estimates. In particular, the native-bath companion improves the real comparison by retaining the negative second mode and the moment relation between the first and second traces.
+
+## Complete annulus consequence
+
+Let \(J=\lfloor N\delta/40\rfloor\) and \(\delta_N=1/\log(N+e)\). The actual higher-return annulus is obtained from (4) by subtracting only the canonically projected orders \(0\le n\le J\) on the same original radial mask. These are finitely many exact integrals. Their Gaussian estimate is supplied by the functional and native-bath companions; no interchange of an unrestricted averaged return series is needed.
+
+The endpoint estimate (9) applies to every retained gauge configuration and can be combined with the complete native-bath bound before its gauge integral. This completes a nonempty fixed portion of the original bounded annulus. The companion retains \(\operatorname{Re}f_2\le-7/6\) and \(|\operatorname{Tr}U^2|/N\ge(2T^2/N^2-1)_+\), and proves
+\[
+\boxed{
+\sup_{\lambda\in\Omega_*}
+|\mathscr R_{N,J}^{\{|Z_1|>7N/4\}}(\lambda)|
+\le e^{-N^2/60},\qquad
+|\mathscr R_{N,J}^{\{|Z_1|>25N/16\}}(1)|
+\le e^{-N^2/60}.
+}
+\tag{19}
+\]
+These hold through every sufficiently large integer rank for both allowed \(t\). The remaining carrier is therefore \(N\sqrt{\delta_N}<|Z_1|\le7N/4\) uniformly on \(\Omega_*\), and \(N\sqrt{\delta_N}<|Z_1|\le25N/16\) at the physical marker. Both boundaries exceed the corresponding maximum real radial saddle location, so the deleted exterior lies entirely in the endpoint regime of (9). The quantitative conclusion uses the original radial Gaussian precision throughout.
+
+The remaining annulus still carries the saddle insertion (10) and its exact endpoint complement. Equations (12)–(18) do not evaluate their signed gauge sum. There is no full unstable pressure, nonzero full amplitude, original four-charge coefficient-window estimate, or counterexample to the universal entropy equality in this record.

@@ -204,7 +204,7 @@ For odd \(m\ge3\), \(|\lambda|<5/4\) on (4), and therefore
 \(|v_m^{(\lambda)}|\le(320/27)t^m\). Their complete weighted sum is at most
 
 \[
-\frac{320}{27}\sum_{\substack{m\ge3\\m\ {m odd}}}\frac{q^m}{m}
+\frac{320}{27}\sum_{\substack{m\ge3\\m\ {\rm odd}}}\frac{q^m}{m}
 \le\frac{320}{81}\frac{q^3}{1-q^2}<\frac7{100}.
 \tag{16}
 \]
@@ -314,10 +314,10 @@ The proved pointwise boundary caps in (9) give a fully explicit harmonic upper e
 
 \[
 \boxed{
-\int_{\partial\Omega_*}q_t(\lambda),d\omega_1
+\int_{\partial\Omega_*}q_t(\lambda)\,d\omega_1
 =A_t-1+
 \int_{\partial\Omega_*\cap\{\ell_t\le0\}}
-[-\ell_t(\lambda)],d\omega_1
+[-\ell_t(\lambda)]\,d\omega_1
 \ge A_t-1.}
 \tag{25}
 \]

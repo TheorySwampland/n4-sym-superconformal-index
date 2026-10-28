@@ -177,12 +177,12 @@ Whenever these analytic fields are defined, the actual coefficient satisfies
 To prove this, split \(V_\xi\) into its odd and even Fourier modes. Taking the real part in the positive measure (2), the even contribution costs at most
 
 \[
-\exp\left[2N\sum_{m\ {m even}}\sqrt{|g_m|/m}|\xi_m|\right]
+\exp\left[2N\sum_{m\ {\rm even}}\sqrt{|g_m|/m}|\xi_m|\right]
 \le e^{NY_2},
 \tag{13d}
 \]
 
-because its coefficient in (13b) contains \(r^{-m}(1+r^m)\ge1\). Apply (9)–(11) only to the remaining odd coherent field. Its bound is \((1+r)\exp\sum_{m\ {m odd}}\kappa(h_m)|\xi_m|^2\). For odd \(m\), \(b_{2,m}(-r)=(1+r^{-m})/2\ge1\), so \(\kappa(b_{2,m}h_m)=b_{2,m}\kappa(h_m)\ge\kappa(h_m)\). Every even coefficient of \(\mathcal M_2\) is nonnegative. These observations prove (13c).
+because its coefficient in (13b) contains \(r^{-m}(1+r^m)\ge1\). Apply (9)–(11) only to the remaining odd coherent field. Its bound is \((1+r)\exp\sum_{m\ {\rm odd}}\kappa(h_m)|\xi_m|^2\). For odd \(m\), \(b_{2,m}(-r)=(1+r^{-m})/2\ge1\), so \(\kappa(b_{2,m}h_m)=b_{2,m}\kappa(h_m)\ge\kappa(h_m)\). Every even coefficient of \(\mathcal M_2\) is nonnegative. These observations prove (13c).
 
 Equation (13c) retains the entire resonant source in the orbital factor; it does not replace it by zero. For the slow regulator (13), the complete half-variance Gaussian theorem in [rational-jet-pressure.md](rational-jet-pressure.md) then gives zero quadratic pressure directly. Thus the desired comparison to the completed cycle expression is established for the two-cycle at its negative real center. The positivity used here is unavailable at a generic complex scalar phase.
 

@@ -346,7 +346,7 @@ For \(m=N-2\) and sufficiently large \(N\), (23) dominates both rank-\(N\) choic
 It remains nonzero after inverting \(gDW\). Let \(u\) be the central coordinate that translates the two spectators by \(u,-u\), leaving the rank-\(m\) block mean fixed. The leading scalar profile in this coordinate is
 
 \[
-\underbrace{0,\ldots,0}_{m\ {m entries}},\ u,-u.
+\underbrace{0,\ldots,0}_{m\ {\rm entries}},\ u,-u.
 \]
 
 Its leading terms are
