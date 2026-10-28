@@ -1,6 +1,29 @@
 # Research report
 
-Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. The first analytic batch gives a sharper formulation of the signed lower-bound target, a removable scalar phase arc, a geometric majorization theorem, and explicit limits on two prospective shortcuts. The new derivations await independent review.
+Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. Two analytic batches now give exact phase exclusions at the dressed benchmark, signed source and singlet reductions, complete trace bounds, and necessary macroscopic cancellation. No new equality region or interior counterexample is established. The new derivations await independent review.
+
+## Current continuation
+
+The [second continuation](second-continuation.md) reduces the original benchmark \(\alpha_*=(5,3,3,0)\) to the explicit remaining phase region
+
+\[
+\mathcal E_1>3/2,\qquad
+\operatorname{dist}(\theta,2\pi\mathbb Z)>1/6,\qquad
+\operatorname{dist}(\theta,\pi+2\pi\mathbb Z)>1/100.
+\]
+
+Here \(\mathcal E_1=\operatorname{Re}(f_1-1)\) on the boundary scalar circle with transverse radius \(1/2\). The [phase-cover proof](../work/phase-cover.md) gives the exact mixed-radius coefficient decomposition and a discarded upper rate strictly below \(\pi\sqrt{15}/2\). Both original rates equal the proposed entropy if and only if both rates of the remaining signed array do. The remainder is nonempty and its rate is unevaluated.
+
+The same batch provides several tools for that remaining problem:
+
+* [A legal charge-response contour](../work/contour-flow.md) gives an upper functional with an explicit penalty for mismatch with the extracted transverse charges. An [exact surviving witness](../work/charge-residual-witness.md) has zero charge mismatch at transverse radius \(1/2\), so that functional still exceeds gravity there by more than \(109/5600\). Its gauge imaginary force is nonzero; other radii and combined deformations remain open.
+* [A retained regular-source jet](../work/signed-remainder.md) has arbitrarily negative exponential error in the original windows and full four-charge Gaussian norm. Its normalized insertion family has a [fixed antipodal-arc bound](../work/inserted-head.md) uniform over every transverse phase.
+* [Gauge heat compression](../work/singlet-compression.md) approximates the actual singlet norm with exponentially small leakage. The [remaining heat assembly](../work/heat-singlet-asymptotic.md) reduces to finitely many fixed Wilson-character degrees at each positive heat strength; its singlet branch still needs a lower estimate.
+* [Exact wrapping resummation](../work/giant-graviton-assembly.md) retains only \(O(N)\) projected terms on a quadratic scalar prefix. [Rank transport](../work/rank-structure.md) proves actual exponential cancellation between macroscopic rank layers, using the pinned coefficient bounds.
+
+A [macroscopic flavor-singlet lower bound](../work/flavor-asymptotic.md) is also obtained inside the previously proved ordinary-core region. It uses the inherited full-contour theorem and does not enlarge that region. Complex trace, cubic and fifth-root, flavor, cohomological, and noncancellation results are summarized with their scope in the continuation report and its [source map](../work/continuation-source.md).
+
+The strongest evaluated complete benchmark coefficient upper bound remains \(8.133312\); there is still no matching benchmark lower bound. The present phase exclusions concern actual pieces of the original coefficient integral, while the unevaluated upper functionals and positive auxiliary norms remain distinct from a solution.
 
 ## Main result
 
@@ -54,7 +77,7 @@ The same note gives a positive Hall–Littlewood rank operator and an exact occu
 
 uniformly in rank. Consecutive even/odd factors in its exact eigenvalues prove this bound.
 
-At the antipodal regulator \(x=-e^{-\tau/N^2}\), an explicit open domain of three independent complex transverse variables then has raw signed upper pressure at most zero. The complete source terms of order at least \(\varepsilon N^2\) have upper rate at most \(-\varepsilon\log w_0<0\), including arbitrary selections of macroscopic rank layers. The domain is centered on a Schur specialization but includes independent perturbations away from it. The estimate fixes the scalar phase and does not yet cover a scalar phase arc. Actual pointwise raw pressure zero is established only at the positive-activity center; neighboring complex zeros remain allowed.
+At the antipodal regulator \(x=-e^{-\tau/N^2}\), an explicit open domain of three independent complex transverse variables then has raw signed upper pressure at most zero. The complete source terms of order at least \(\varepsilon N^2\) have upper rate at most \(-\varepsilon\log w_0<0\), including arbitrary selections of macroscopic rank layers. The domain is centered on a Schur specialization but includes independent perturbations away from it. This first-batch estimate fixes the scalar phase. The second batch adds fixed-arc bounds and [uniform nonzero antipodal limits](../work/cohomological-assembly.md) for the complete normalized index on a larger stated transverse domain, establishing raw pressure zero there through both rank parities.
 
 ## Geometric restriction
 
@@ -115,8 +138,8 @@ The most direct remaining target is the fully localized norm of the complete ext
 
 Two specific directions remain available:
 
-* Extend the antipodal Hall–Littlewood control to a useful scalar phase region and the physically relevant nonreal phases, or find another signed representation that keeps the full rank trace bounded sharply enough.
-* Use the logarithmic mode and root-neighborhood restrictions to construct a contour estimate with a controlled signed remainder; the present action estimate alone does not supply this.
+* Control the remaining phase region using gauge-force information, a different transverse radius, or a signed trace estimate. The exact zero-charge-response witness excludes relying on the transverse charge penalty alone at radius \(1/2\).
+* Evaluate the completed low-mode insertion or singlet assembly with its proved signed remainder, retaining the necessary macroscopic rank and wrapping cancellations.
 
 The geometric majorization theorem gives an additional test of any proposed asymptotic. A proved violation by the actual coefficient envelope would refute the universal equality; no such violation has been found.
 
