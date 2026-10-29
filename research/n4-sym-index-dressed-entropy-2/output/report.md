@@ -1,6 +1,6 @@
 # Research report
 
-Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. The fifteenth batch identifies the original supporting index with its complete proper Bethe trace and bounds the entire three-coset continuous contribution at zero upper quadratic pressure. Other nonstandard components and the complete signed coefficient rates remain unknown. The existing original upper ceilings are unchanged. New derivations await independent review.
+Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. The sixteenth batch bounds the full source tubes and regular hard modes of the retained genus-two families, and proves a complete ordinary packet bound under explicit normal-anchor and end hypotheses. Mixed and exceptional currents remain unresolved. It also closes the tested strict positive-mass strategy through an actual electric-defect estimate. No improved original coefficient ceiling or required lower rate has been obtained. New derivations await independent review.
 
 ## Completion requirement
 
@@ -18,6 +18,52 @@ The immediate missing estimates are the whole remaining nonstandard proper trace
 Further work is prioritized by the estimate it can supply for these gaps. A reformulation is extended only when it yields a bound or asymptotic unavailable in the earlier forms. Closed subcases and recorded obstructions remain inputs. A round producing only reformulations triggers a route reassessment rather than automatic reuse of its allocation.
 
 ## Current continuation
+
+The [sixteenth continuation](sixteenth-continuation.md) is organized around named missing estimates rather than another round of representations. The proposed whole remaining-trace ceiling, unconditional complete genus-two contribution bound, and original signed Gaussian ceiling \(7/10\) have not been obtained. The [source record](../work/sixteenth-source.md) distinguishes achieved estimates, unverified hypotheses, and failed mechanisms. The [remaining-trace assessment](../work/remaining-trace-estimate.md) is final: its tested norm strategy is stopped.
+
+The [constrained-volume test](../tmp/trace-constrained-volume.md) constructs actual polynomial-size boxes outside the rank-\(N\) basic packet, near three coincident copies of the rank-\(N/3\) basic grid. With the complete dynamic source, vector zeros, original normalization and canonical volume retained, their squared source mass has rate \(2P_0\). Thus subtracting only the basic packet cannot give a strict positive-mass gap below that rate. This is not a lower bound for the signed trace.
+
+A separate [local branch estimate](../tmp/trace-limiting-action.md) proves that every fixed odd-\(k\) replicated basic center, \(k\ge3\), has nontranslation Bethe eigenvalues of order \(N\) and a common polynomial target chart. Its complete ordered local trace germ vanishes to order \((k-1)N\) at the physical target. This particular ordinary sector can therefore be removed exactly at that target, eliminating the preceding norm witness. Singular or rank-drop sectors are not covered, and no bound for the full projected mass or remaining trace follows.
+
+The [electric-wheel estimate](../tmp/trace-contact-action.md) supplies a stronger limitation through all sufficiently large ranks. An actual resolved input tube inside the polynomial target neighborhood has nonzero source and squared canonical mass at least \(\exp[2P_0N^2-o(N^2)]\). It survives the proved replicated-vector-sector removal. Only one opening width is exponentially small in \(N\); the full source, every hard mode and original normalization remain. Thus that projection does not restore the strict positive-mass gap. The two-variable soft determinant, complete proper packet and its signed value are still unknown; nonzero source at this point is not a nonzero physical packet theorem.
+
+The [new joint hard-spectrum estimate](../tmp/genus-two-joint-hard-estimate.md) closes the previously uncontrolled radius regime at the unchanged selected phase. An enlarged set \(J_H\), with \(|J_H|\le T\), retains every mode below the stronger threshold \(\exp[-C\{Y+\log(NT)\}]\). All previously constructed genus-two balanced nodes lie inside the resulting common hard graph, where the complete hard residue density satisfies
+\[
+\sup|\mathcal A_{H,J_H}|\le|\mathcal Z_H|e^{o(N^2)}.
+\]
+Every retained soft equation remains. This does not confine the entire elliptic families to the node chart or bound their joint proper current.
+
+The [regular hard-transport theorem](../tmp/genus-two-hard-transport-estimate.md) extends control across the regular curve and around complete end groups without assuming the unknown normal constant is nonzero. An anchored characteristic coefficient lies in a two-dimensional elliptic function space; its controlled second jet yields an actual large hard minor. At most \(3T\) directions remain, with hard density at most \(|\mathcal Z_H|e^{CN\overline P}\) and inverse/transition logarithms \(O(N\overline P)=o(N^2)\), where \(\overline P=P+O(T\log N)\). This does not extend the ordinary hard graph through every end interior.
+
+The separate [genus-two anchor](../tmp/genus-two-anchor-estimate.md) bounds the actual leading-density constant by
+\[
+|C_Z/C_F|\le|\mathcal Z_H|e^{o(N^2)}
+\]
+under an explicit separation condition on the selected spectrum. A [weighted character-chain estimate](../tmp/genus-two-normal-constant-estimate.md) gives a weaker sufficient condition while retaining the full normal product. Neither condition has been verified on an actual infinite-rank subfamily. These are conditional estimates, not a completed packet theorem.
+
+The [complete source estimate](../tmp/genus-two-source-estimate.md) controls the pole-normalized source along the elliptic family and the actual gamma/theta units in its resolved contact boxes without dividing by a normal determinant. Two near-standard values determine its elliptic root with total cost \(e^{CN\{Y+\log(NT)\}}\). The [end estimate](../tmp/genus-two-end-estimate.md) retains every independent opening and both simultaneous-contact profiles. Combining it with the regular region gives the [whole resolved tube norm](../tmp/genus-two-tube-source-estimate.md)
+\[
+\|\omega_N\|_{L^2(\mathcal U_{H,\chi}\cap A^{-1}(\mathcal Y_N))}
+\le|\mathcal Z_H|e^{CN\{Y+\log(NT)\}}
+=|\mathcal Z_H|e^{o(N^2)}.
+\]
+All finite deck, Weyl, reference and period lifts remain. This bounds an actual source integral without a normal inverse. Containment of a complete proper preimage in these tubes is not proved, so it is not an unconditional current bound.
+
+The [completed first-jet estimate](../tmp/genus-two-jet-estimate.md) and [whole-level theorem](../tmp/genus-two-level-estimate.md) do give a complete physical packet estimate under the quantitative normal anchor and separated ordinary-end hypotheses:
+\[
+|\mathfrak P_{\Gamma,N}|\le|\mathcal Z_H|e^{o(N^2)}.
+\]
+The full level is selected by coarea, and exact row/level transgressions cancel before estimation. The vector-end rank statement applies only after the complete Weyl zero-target current pushforward retains both input and equation Jacobians for every kernel copy. It is not a rank statement about the original ordered map or an equality of different nonzero-target deformations. No nonempty infinite-rank collection satisfying these hypotheses has been established. Merged ends, interacting soft modes and larger excess remain outside this conditional packet theorem.
+
+At an allowed simultaneous \((1,2,2)\) contact, the resolved physical equations can retain one independent projective ratio curve per kernel copy, giving corank at least \(M=N/d\). If \(M\gg T\), an ordinary graph retaining only \(O(T)\) directions cannot cover that chart. Its source factor \(\prod_hv_h^3\) is not by itself a zero-current theorem. Infinite-rank occurrence at the selected families has not been established or excluded. The [genus-two assessment](../work/genus-two-packet-estimate.md) keeps this conditional end boundary and the unevaluated physical cross-coupling separate from the proved estimates.
+
+The [Green endpoint tests](../work/green-endpoint-estimate.md) show that the proposed uniform conditioning, spectral and heat gains fail. The actual centered Green weight is exponentially close to one on a zero-cost scalar-conditioned box across every required layer; a source-supported true-Casimir complement retains zero quadratic pressure; and the complete heat tail has norm \(1-O(e^{-cN^2})\) within the physical degree budget. None estimates the entire signed source. The \(7/10\) target is unmet and these extensions are stopped.
+
+Fresh structural and direct-coefficient searches were reassessed within the round. Exact chamber symmetries preserve the gravitational comparison as well as the coefficient rates, so they give no mismatch. The [asymmetric boundary test](../work/direct-signed-estimate.md) supplies a fixed interior gravity witness at \((2,3,\delta,3)\), but the proposed \(O(\delta\log(1/\delta))\) original ceiling is unproved. An actual normalized one-box Macdonald insertion has growth \(\exp[\pi^2/(8\beta)+o(\beta^{-1})]\); the attempted polynomial insertion-norm improvement is therefore stopped. Complete signed thermal cancellation remains unknown.
+
+All original bounds stated below are unchanged and above gravity. The active work must estimate complete currents; the stopped comparisons are not restarted merely by changing their representation.
+
+## Previous continuation
 
 The [fifteenth continuation](fifteenth-continuation.md) gives an exact complete proper-trace formula for the original index on the common equal-nome supporting family:
 \[
