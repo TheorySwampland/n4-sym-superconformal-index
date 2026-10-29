@@ -243,6 +243,8 @@ produce the rational constants displayed there.
 
 The same proof permits any original-gauge multiplier \(\chi_N(U)\) that is independent of the physical fugacities, invariant under common gauge rotation, and satisfies \(|\chi_N|\le1\). At fixed \(U\) it does not change the complete period identity (14), and it commutes with the partition (15). After that exact identity, the pointwise energy estimate simply uses \(|\chi_N|\le1\). No unweighted signed asymptotic or positive-coefficient inference is involved.
 
+This extension also applies to the single-radius bound (5): its joint-mode and Haar estimates are pointwise on the original gauge cycle. Thus the same weighted arrays have cap \(4/25+4479072/76184115875+2B\log6+3\log^26/(4\kappa)\), and the smaller target's whole neutral band and completed exterior inherit the sharper ceiling \(337/1000\) for \(\kappa\ge4096\).
+
 Thus (18) and the resulting local and full Gaussian bounds apply unchanged to the actual finite neutral-band multiplier
 
 \[

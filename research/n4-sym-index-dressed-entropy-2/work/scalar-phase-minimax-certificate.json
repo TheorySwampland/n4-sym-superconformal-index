@@ -1,0 +1,97 @@
+{
+  "kind": "fixed_exact_symbolic_certificate",
+  "scalar_real_part": {
+    "numerator": 9722113,
+    "denominator": 17850625
+  },
+  "scalar_imaginary_part": {
+    "numerator": 14970816,
+    "denominator": 17850625
+  },
+  "k": {
+    "numerator": 1,
+    "denominator": 8
+  },
+  "lambda": {
+    "numerator": 4096,
+    "denominator": 4225
+  },
+  "lambda_times_k": {
+    "numerator": 512,
+    "denominator": 4225
+  },
+  "identity": {
+    "scalar_modulus_one": true,
+    "flavor_modulus_t": true,
+    "nome_modulus_t": true,
+    "physical_balance": true,
+    "complete_density_energy": true,
+    "global_tangent_remainder": true,
+    "strict_endpoint_p": true,
+    "strict_endpoint_p_derivative": true,
+    "strict_endpoint_numerator": true
+  },
+  "energy_factorization": "254016*(t + 8)*(8*t - 1)*(t**2 + 1)/(17850625*(t - 1)**2*(t + 1)**2)",
+  "tangent_remainder_factorization": "-64*(8*t - 1)**2*(4225*t**3 + 32*t**2 - 12415*t - 2048)/(17850625*(t - 1)**2*(t + 1)**2)",
+  "positive_polynomial_lower": "2048 + 8158*t, for 0 <= t <= 1",
+  "strict_endpoint_numerator_imaginary_part": {
+    "numerator": 64012032,
+    "denominator": 17850625
+  },
+  "target": {
+    "main": {
+      "H": {
+        "numerator": 1088,
+        "denominator": 3375
+      },
+      "lambda_over_H": {
+        "numerator": 8640,
+        "denominator": 2873
+      },
+      "log_lower_using_e_less_than_3": 1,
+      "barrier_rational_lower": {
+        "numerator": 298624,
+        "denominator": 570375
+      },
+      "gravity_rational_upper": {
+        "numerator": 352,
+        "denominator": 735
+      },
+      "gap_above_gravity_upper": {
+        "numerator": 1247776,
+        "denominator": 27948375
+      },
+      "gap_after_1_over_50": {
+        "numerator": 1377617,
+        "denominator": 55896750
+      }
+    },
+    "smaller": {
+      "H": {
+        "numerator": 1035,
+        "denominator": 10648
+      },
+      "lambda_over_H": {
+        "numerator": 43614208,
+        "denominator": 4372875
+      },
+      "log_lower_using_e_less_than_3": 2,
+      "barrier_rational_lower": {
+        "numerator": 7666849,
+        "denominator": 44987800
+      },
+      "gravity_rational_upper": {
+        "numerator": 23,
+        "denominator": 154
+      },
+      "gap_above_gravity_upper": {
+        "numerator": 6635243,
+        "denominator": 314914600
+      },
+      "gap_after_1_over_50": {
+        "numerator": 336951,
+        "denominator": 314914600
+      }
+    }
+  }
+}
