@@ -87,7 +87,7 @@ where $C(n)\le2^{8n+51}n^{2n}$. There is no residual radical-extension independe
 Apply this with the fixed logarithms
 
 \[
-\ell_1=\log4,qquad\ell_2=\log(-1)=i\pi,
+\ell_1=\log4,\qquad\ell_2=\log(-1)=i\pi,
 \]
 
 and, for any positive rational $r$,

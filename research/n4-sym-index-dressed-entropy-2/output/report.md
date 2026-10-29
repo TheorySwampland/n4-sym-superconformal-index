@@ -1,66 +1,73 @@
 # Research report
 
-Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. Twelve analytic batches now include a complete original amplitude on a new phase region, sharper exact coefficient carriers, and broad spectral and derived-sector estimates. The retained signed rates remain unknown. No new original equality region or interior counterexample is established. The new derivations await independent review.
+Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. Thirteen analytic batches now evaluate the complete isolated standard Bethe sum on one legal all-rank regulator, establish complete original amplitudes on specified phase regions, and construct exact original coefficient carriers. The remaining signed rates and original Bethe-cycle incidence are unknown. No new original equality region or interior counterexample is established. The new derivations await independent review.
 
 ## Current continuation
 
-The [twelfth continuation](twelfth-continuation.md) evaluates the complete original index on an open strict physical region crossing the first-mode comparison boundary \(\operatorname{Re}f_1=1\). The [weak-strength theorem](../work/weak-strength-pressure.md) gives
+The [thirteenth continuation](thirteenth-continuation.md) closes the isolated standard Bethe determinant problem on one common physical regulator through every sufficiently large integer rank. Choose a prime \(Q\asymp\log^2N\), \(Q\nmid N\), keep the original nome and all radii, and shift the equal-flavor phase by \(1/Q+t_N\), where one much smaller real \(t_N\) is selected for all labels. The [common-regulator theorem](../work/soft-regulator-pressure.md) proves
+\[
+\max_H\log^+|\mathscr D_H|^{-1}
+\le C\left(N\log^9N+\frac{N^2}{\log N}\right)
+=o(N^2).
+\]
+The rational shift removes the formerly exceptional deep wall. The complete cusp anchor and an actual elliptic pole residue for every soft eigenvalue then control the common perturbation. All hard modes, soft modes, shear data, and exact normalization factors remain.
+
+The complete numerator and basic amplitude are uniform under every vanishing real equal-flavor shift. Consequently, the absolute sum of all nonbasic standard residues has zero upper quadratic pressure, and
+\[
+\lim_{N\to\infty}\frac1{N^2}
+\log\left|\sum_{H\ {\rm standard}}\mathcal B_H\right|
+=P_0,\qquad P_0\simeq0.0270078920178706.
+\]
+This evaluates the complete standard sum. The original cycle's incidence coefficients, its full nonstandard and continuous contributions, and the independent four-charge extraction remain unresolved.
+
+The [transported-cycle theorem](../work/transported-bethe-pressure.md) evaluates assigned wheel packets as zero through all ranks and gives a coupled rank-four cancellation with every remaining equation retained. It also identifies why the ordinary and generalized Bethe formulas cited in the record do not establish basic incidence \(+1\) for the original cycle. A [separate coupled theorem](../work/coupled-soft-pressure.md) bounds a complete three-root packet when the only soft modes are one inverse order-three pair on a compact quotient shape. The full gamma source and its period correction remain; the two branch contributions cancel the standard residue's singular divergence. Additional soft modes, exterior currents, and global incidence are outside that theorem. Its structural gradient countermodel is not a physical Bethe sequence or an entropy counterexample.
+
+The [maximizing-root theorem](../work/maximizing-root-pressure.md) gives a global original coefficient carrier. Write
+\[
+f_m=x^m+(1-x^m)h_m,\qquad
+g_m=(1-x^m)h_m,\qquad
+A=e^{-\sum_mg_m/m}\prod_{m\ge1}(1-h_m)^{-1},
+\quad D_N=\prod_{j=2}^N(1-x^j).
+\]
+The exact subtraction
+\[
+U_N=I_N-\frac{A}{D_N}
+\]
+preserves both lower and upper original local pressures at every fixed target, and every fixed-strength full Gaussian pressure. The complete reference array \(A/D_N\) has zero added-one quadratic pressure: its Cauchy estimate holds at each fixed positive transverse decay, which is sent to zero only after the rank limit. Every phase, scalar root, analytic term, and charge tail remains in \(U_N\).
+
+At the excluded maximizing fifth-root phase and normal scale \(\delta=\tau/N^2\), this subtraction is the difference of two entire signed returns with the same evaluated leading amplitude. Their common rate \(\pi^2/(150\tau)\), when greater than \(7/4\), cancels exactly. A bound on a fixed inward radial interval for \(U_N\) controls the whole scalar-normal maximum with \(O(N^2/\log N)\) loss. The complete regular canonical coefficient-array maximum, taken through ranks \(n\le N\), has the same pressure as the corresponding radial maximum. No individual coefficient equality or principal-part lower bound follows, and the signed rate of \(U_N\) is still unknown.
+
+The [original-amplitude theorem](../work/original-phase-continuation.md) now covers a neighborhood of the entire closed stable set on every fixed strict physical torus, including simultaneous critical modes:
 \[
 I_N(X)=G_0(X)+O(e^{-cN}),\qquad
 G_0=e^{-\sum_{m\ge1}f_m/m}
-\prod_{m\ge1}(1-f_m)^{-1}\ne0,
+\prod_{m\ge1}(1-f_m)^{-1}\ne0.
 \]
-with every source mode, auxiliary Gaussian region, and original SU term included. A near-unit fixed torus then supplies an original phase-current gap greater than \(1/400\) below gravity at both small targets, and a complete Gaussian gap greater than \(1/800\) for \(\kappa\ge2048\). The exact outside-phase current remains. This fixed-radius patch is not inserted into a different slow-radius decomposition without a contour bridge.
-
-At a separate common reference with \(f_1=1-i\), the same work evaluates the complete moderate-center disk, its exterior, and the entire higher-filter complement. The original amplitude and the newly constructed disk use that same reference; no overlap with the earlier rational witness is assumed.
-
-The [neutral-band theorem](../work/neutral-band-pressure.md) strengthens the original equality-test transfer at
+Every source mode, auxiliary region, and original SU term is included. At the two small targets
 \[
 \alpha=(1,B,B,0),\qquad
-B\in\{1035/21296,\;544/3375\}.
+B\in\{1035/21296,\;544/3375\},\qquad
+S=\widehat s_{\rm dress}(\alpha),
 \]
-Writing \(S=\widehat s_{\rm dress}(\alpha)\), the complete packet through
+the optimized neutral-band torus admits removal of the whole phase region
 \[
-\kappa_B^\star N^2,\qquad
-\kappa_B^\star=\frac{3\Lambda S^3}{2560(1+2B)^2},
+\Delta_B=\sum_{m\ge1}\frac{(\operatorname{Re}f_m-1)_+}{m}\le S/2.
 \]
-has original local-window upper rate at most \(S/2\). The entire closed external phase region \(\operatorname{Re}f_m\le1\) for every mode, including its critical boundary, has contribution at most \(S/3\) on the optimized torus.
-
-The original test therefore remains in one exact band
+Its complete original local cap is \(5S/6\); its full Gaussian cap is \(11S/12\) for \(\kappa\ge1\). The remaining explicitly nonempty strongly unstable phase set still carries the neutral degrees
 \[
-\kappa_B^\star N^2<k\le\Theta N^2
+\kappa_B^\star N^2<k\le\Theta N^2,\qquad
+\kappa_B^\star=\frac{3\Lambda S^3}{2560(1+2B)^2}.
 \]
-on an explicitly nonempty finite-mode unstable phase set. Every physical mode remains in the integrand. Without the phase restriction, the complete finite band has an evaluated negative ordinary pressure at a positive physical endpoint. That endpoint lies in the removed stable region; the unstable-phase four-charge rate remains unknown.
 
-The [singlet-boundary theorem](../work/singlet-boundary-asymptotic.md) supplies another exact carrier at \(\alpha_\star=(1,544/3375,544/3375,0)\): the complete scalar determinant-pole packet equals the original array on all sufficiently small target windows. Its entire outer auxiliary current has transverse grade \(H\ge N^2\), so it is exactly absent locally; its full ordinary Gaussian norm rate is below \(-590\) for \(\kappa\ge4096\). All repeated scalar poles, transverse returns, physical phases, gauge configurations, and the derivative background remain. The scalar packet's own signed rate is unestimated.
+On a different near-unit torus, the [unstable-band theorem](../work/unstable-neutral-pressure.md) evaluates the entire actual neutral band on an unstable original-amplitude patch. Every higher-mode occupation is resummed. The complete band has the negative of the low prefix's exponentially growing amplitude, and their coherent sum is \(G_0+O(e^{-cN})\). This patch's band contribution has a local gap greater than \(3/1600\) below gravity and a full Gaussian gap greater than \(1/800\) for \(\kappa\ge4096\). An exact whole-band Cauchy identity retains the outside current and relates the two tori. Individual external-phase masks are not transported between them.
 
-The [native radial theorem](../work/native-signed-annulus.md) now removes the first auxiliary field completely from a retained physical-slice contribution. It proves a nonzero radial amplitude and an explicit cancellation gap, then leaves the original-gauge trace band
-\[
-\delta_N^{1/4}N<|\operatorname{Tr}U|<9N/10
-\quad(t=1/4),
-\]
-with upper endpoint \(4N/5\) at \(t=2/9\). The exact original-gauge interface permits intersection with the completed odd-source marker wedge. This single gauge current has zero-rate complete error and the original slice pressure, but its signed value is unknown. A separate evaluated quartet conditional/radial packet is restricted to \(4\mid N\).
+The complete scalar determinant-pole packet remains exactly equal to the original coefficient array on sufficiently small windows about \((1,544/3375,544/3375,0)\). The [scalar-packet theorem](../work/scalar-pole-asymptotic.md) now evaluates its nonzero zero-pressure amplitude on a conjugate-flavor family. A fixed band in the full four-phase torus, containing unstable points, also has original local and Gaussian gaps greater than \(1/40\) for \(\kappa\ge4096\). Its estimate accepts the unmasked neutral-band gauge weight; it does not justify intersecting an external-phase mask from another torus. The complete packet outside that band is unevaluated.
 
-For the [contact remainder](../work/unfiltered-defect-current.md), complete original-mask estimates give a different exact joint carrier,
-\[
-N/13<|Z_1|<4N,\qquad
-N^2/4<k\le128N^2.
-\]
-Here \(k\) is the first-mode Poisson insertion, not the all-mode neutral degree. The construction covers both quarter-root arcs and all transverse phases, with the common discarded raw cap \(12/625\) unchanged.
+The [contact theorem](../work/singleton-contact-pressure.md) retains every scalar contact and completes the mixed scalar integral, including singleton centers. On an explicit phase set containing both native neighborhoods, it reduces the original index to one signed saddle with more than \(N/12\) singleton centers and the complete finite middle Poisson packet. The common discarded raw cap remains \(12/625\). All Gaussian fields in this saddle are completed. The full current outside that phase set remains, and hard radial or trace masks are not carried through this unmasked saddle completion.
 
-On a smaller transverse phase box on the positive-quarter arc, a complete non-clock contour also evaluates the whole no-singleton family at cap \(4/243\), with native cap \(3/200\). Its field sign uses the actual restricted prefix arcs. The parent retains every singleton-containing history inside that box and its full older carrier outside. A later child extension is preserved as exploratory and is not used in these caps.
+The separate [native-gauge theorem](../work/native-gauge-pressure.md) preserves the previously obtained original trace-band/wedge current with zero-rate error. A whole-current energy estimate narrows its measure class and supplies a uniform first-harmonic force bound. Explicit positive-energy configurations still concentrate on neutral quartets, so a fixed pole-free deformation is not justified. A complete four-step canonical reference has a nonzero evaluated amplitude, but the full contact correction and correlated canonical extraction remain. The native signed pressure is unknown; the positive contact-endpoint cap \(191/14400\) is not a zero-pressure equivalence.
 
-The Bethe estimates now cover most spectral directions. The [growing-cusp theorem](../work/growing-cusp-determinant.md) gives uniform subquadratic inverse cost in sufficiently deep cusps, including all nondistinguished exact walls. A stated stronger prime-selection rule also controls a growing distinguished-wall family. The distinguished real wall at larger layer count remains.
-
-Across the entire transition range \(Y\le576Q\log(N+e)\), the [compact-spectrum theorem](../work/compact-bethe-spectrum.md) controls the product of every hard mode with inverse cost \(O(N\log^7N)\); fixed compact shapes improve to \(O(N\log^4N)\). At most \(144Q=O(\log^2N)\) actual zero-distance factors remain. Their coupled soft determinant/current is unbounded at the required scale. Frozen one-row cluster estimates do not multiply into a full coupled-cluster theorem.
-
-The [completed Bethe-cycle theorem](../work/completed-bethe-cycle.md) separately evaluates an original rank-three root/branch cancellation and bounds a complete area-averaged spatial-cell current near every nonbasic standard configuration. It does not control tracked physical root clusters: their transport caps remain in the exact exterior current. Basic incidence and the complete supporting index are still unevaluated.
-
-At the benchmark, the [unstable root-regular theorem](../work/unstable-root-regular.md) controls the full fifth-root regular factor and principal part on a transverse cube with \(\operatorname{Re}f_1>5/2\). The complete raw cap is \(124/125\); its original local gap below gravity exceeds \(26/125\), and its full Gaussian gap exceeds \(3/40\) for \(\kappa\ge4\). Every normal jet and source mode remains. The improved cap below \(7/4\) on the maximizing cube is still insufficient, and all remaining phases, roots, and polynomial contributions are retained.
-
-The [macroscopic collision theorem](../work/macroscopic-torsion-asymptotic.md) evaluates full derived punctual scalar sectors, the moment-incidence sector and its complete complement, and a macroscopic block gluing cone at the known entropy \(S(b)\). Every Tor group and cross-resultant thickness remains. The block-gluing assembly also has an evaluated exponential cancellation. These sector rates are proved on inherited strict ordinary-core densities; they do not enlarge the original-index equality region or identify separate reflected and canonical-torsion rates.
-
-The complete small-target Gaussian upper cap remains below \(81/100\), still above \(8\pi\sqrt2/75\). The complete benchmark cap remains below \(8.133312\), compared with \(\pi\sqrt{15}/2=6.083668\ldots\). No new full-index equality region, benchmark lower rate, or interior counterexample is established. The [twelfth source map](../work/twelfth-source.md) records the exact scope and dependencies; the [eleventh continuation](eleventh-continuation.md) preserves the preceding results.
+The [twelfth continuation](twelfth-continuation.md) retains the earlier phase, derived-collision, and gluing results. In particular, the full derived-sector rates on inherited strict ordinary-core densities do not enlarge the original-index equality region. The complete small-target Gaussian upper cap remains below \(81/100\), still above \(8\pi\sqrt2/75\). The complete benchmark cap remains below \(8.133312\), compared with \(\pi\sqrt{15}/2=6.083668\ldots\). No new complete-index equality region, benchmark lower rate, or interior counterexample is established. The [thirteenth source map](../work/thirteenth-source.md) records each new result's scope and dependency.
 
 ## Exact coefficient target
 
@@ -175,11 +182,11 @@ The most direct remaining target is a complete signed remainder in one of the co
 
 Four specific directions remain available:
 
-* Evaluate the unstable-phase neutral-insertion band or the complete scalar determinant-pole packet at the original small target.
-* Estimate the retained original-gauge trace/wedge current or the singleton-containing contact current, preserving their distinct contour and mask scope.
-* Control the remaining soft Bethe factors, distinguished large-layer wall, and complete original-cycle incidence. Hard-spectrum and frozen-row estimates alone do not settle their coupled current.
-* Evaluate the maximizing root-regular phase or the macroscopic derived collision residual outside the inherited ordinary-core family.
+* Evaluate the remaining strongly unstable neutral-band current or the complete scalar determinant-pole packet outside its controlled phase band, with the original four-charge extraction.
+* Estimate the completed large-singleton saddle and its outside-phase current, or the native gauge current's full contact correction, preserving their distinct contour and mask scope.
+* Determine original Bethe-cycle incidence and the complete nonstandard/continuous contribution on the common regulator. The standard sum is now evaluated; its relation to the original index remains to be proved.
+* Estimate the global carrier \(U_N=I_N-A/D_N\) on the maximizing root's fixed inward interval, or develop the derived collision residual outside the inherited ordinary-core family.
 
 The geometric majorization theorem gives an additional test of any proposed asymptotic. A proved violation by the actual coefficient envelope would refute the universal equality; no such violation has been found.
 
-The [original source record](../work/source.md) fixes the input authority, and the [twelfth source record](../work/twelfth-source.md) records the current derivations and dependencies. The goal remains active because neither an affirmative proof throughout \(\mathscr D\) nor a controlled failure at one fixed interior point has been established.
+The [original source record](../work/source.md) fixes the input authority, and the [thirteenth source record](../work/thirteenth-source.md) records the current derivations and dependencies. The goal remains active because neither an affirmative proof throughout \(\mathscr D\) nor a controlled failure at one fixed interior point has been established.

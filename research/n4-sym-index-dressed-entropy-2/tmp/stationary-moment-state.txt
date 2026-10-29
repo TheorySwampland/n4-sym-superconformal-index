@@ -1,0 +1,64 @@
+SUPERSEDED RECOVERY CHECKPOINT
+
+This checkpoint is superseded by [scalar-pole-asymptotic.md](../work/scalar-pole-asymptotic.md). The completed companion is [scalar-pole-completion.md](../work/scalar-pole-completion.md). All active or pending statements below are retained only as recovery history.
+
+Agent /root/phase_cover/stationary_moment. Parent /root/phase_cover.
+Current THIRTEENTH task baseline 5ef911a, no final artifact yet.
+Own work/scalar-pole-completion.md (NOT WRITTEN).
+Goal: actual COMPLETE scalar determinant-pole packet, now exact original coefficients at α=(1,544/3375,544/3375,0), n=N²,S=8π√2/75. Need source-specific signed full-packet asymptotic or completed entire scalar-pole family with controlled complement. All modes, frozen Af background, exact SU, original 4-charge Gaussian. NOT repackage old Taylor p-contact, outer support, generic norm obstruction, isolated diagonal residue, partial phase values. Unit/tmp only, no AGENTS2/reports/commits/scans/unchanged review/delegation.
+ENTRY fully and output/twelfth-continuation.md read this turn. Current context ID 01a183c7-c531-7b10-90a5-84e3953e2309. Notes/history backend fails, hence this temporary recovery state. Self Lacia/user Owner. Python uv.
+Parent expects early direction (sent twice, below). Continue research; no new result claiming endpoint yet.
+
+Main input read: work/singlet-boundary-asymptotic.md.
+f=1−(1−x)(1−u)(1−v)/((1−p)(1−q)), q=xuv/p.
+A=p+q−pq, L=(1−p)(1−q)f=x+u+v−xu−xv−uv−p−q+2pq, f=Af+L.
+E=PE[−f]=(1−x)e^(−G), G=Σg_m/m, g=f−x.
+W=U⊗U⁻¹ dimension n. H_N=PE[Af W] COMPLETE derivative background, frozen physical endpoint.
+New λ marks ONLY L, distinct from ordinary marker and RH odd marker:
+R_N(λ)=det(1−λxuW)det(1−λxvW)det(1−λuvW)det(1−λpW)det(1−λqW) /
+[det(1−λxW)det(1−λuW)det(1−λvW)det(1−λpqW)^2].
+I_N=E∫ H_N R_N(1) dU.
+Slow torus |x|=r=e^(−1/log(N+e)), |u|=|v|=|p|=1/4,qmodr/4.
+λ inner radius (1+r⁻¹)/2, outer radius2 crosses precisely COMPLETE scalar family λ=(x U_i/U_j)⁻¹, including diagonal/repeated/confluent. S_sc = MINUS complete residue current. O=E∫H ∮|λ|2 R/(λ−1). I=S_sc+O.
+Whole outer O support H(a)=a2+a3+a4≥n and w=a1−2H≤1−2n; Gaussian norm ordinary rate<−590 κ≥4096. Thus original c(a)=s_sc(a) exactly in small target windows, same full added-one Gaussian rates. Complete non-scalar determinant-pole family also known window0/Gaussian<−35. DO NOT repackage these as new.
+Original full Gaussian cap<81/100 still above gravity.
+
+Current direction: full transverse extraction BEFORE scalar residue resolution; source-specific finite scalar polynomial, then gauge-correlated convolution.
+Read work/scalar-window-filter.md section Exact transverse polynomial degree (near line342):
+P_{N,L}(U;x)=[u^L v^L p^0] expΣ g_m χ_m(U)/m, χ_m=|TrU^m|²−1.
+EXACT deg_x P≤3L. Q=(1−x)P degree≤3L+1.
+Original pre-gauge coefficient C_N(U;(A,L,L,0))=Σ_{j=0}^{3L+1} Q_j(U) h_{A−j}[W].
+h_d[W]=Σ_{κ⊢d,ellκ≤N}|sκ(U)|²≥0.
+For A≈n,L≈bn, all scalar indices A−j≥(1−3b)n−O(1)≈.516n.
+Gauge-integrated full sum still signed. Separate positive norms in j lose correlation. Full scalar packet equals this convolution at H=2L<n after transverse/gauge completion (outer absent).
+
+NEW observation, sent parent but no proof note yet:
+Top intrinsic scalar coefficient is uniquely from complete bosonic g letters xp and xq.
+Saved monomial g_m charges: m(j+ε,a+j,b+j,i−j), a,b∈{0,1},i,j≥0,ε∈{0,1}.
+Equality in 2dx≤3(du+dv)+2dp forces ε=1,a=b=0,i+j=1: precisely +xp,+xq.
+Thus [x^{3L}]P_{N,L}(U;x)=χ_{Sym^L(adj)}(U)^2, with ALL Adams modes of those bosonic letters.
+Top Q coefficient=−that.
+Complete top scalar-convolution packet=−∫h_{A−3L−1}[W] χ_{Sym^Ladj}(U)^2 dU.
+Magnitude positive but NO evaluated rate / controlled complement; do not promote it to full index lower bound.
+Potential linked positive 3-bosonic model has scalar d≈.516n,two L≈.161n,total≈.839n. Identity-cycle allowed rank-wall rate via GWW could be positive >gravity, but not full packet and not desired route; avoid isolated positive contribution.
+
+Potential obstacles / dead ends considered:
+- All scalar residue sum is a divided-difference/Cauchy convolution; large fixed-U scalar degree A>3L does not imply gauge-integrated quasipolynomial stabilization. Harmonic/Kostant numerator degree can O(NH), known cubic onset in work/long-row-character-asymptotic.md. Don't repackage as generic obstruction.
+- Isolated diagonal λ residue cannot be separated through gauge collisions; user forbids it.
+- No full signed scalar-packet pressure found yet.
+- Gauge h_d positivity alone insufficient; its source numerator remains signed. Green/Kostka completion is existing route, not a new asymptotic.
+- Current only potentially new concrete formula is the top scalar coefficient xp/xq square; parent has been told scope.
+
+Messages sent parent:
+1 Direction full transverse extraction, exact deg≤3L, full signed convolution with d≥(1−3b)n; testing complete gauge Cauchy/Schur resummation, no separate positive bounds.
+2 Top coefficient xp/xq gives Sym^Ladj square, complete signed gauge packet but no controlled complement/rate. Asked if any parallel exact identity helps whole convolution.
+
+Earlier owned artifacts (now baseline/committed by parent), must not repackage:
+work/singlet-heat-pressure.md: j>3n full original Gaussian tail rate<−1/4 κ≥256.
+work/singlet-short-resummation.md: signed scalar/hook completion, full physical abs-hook countercomparison pressure>32/25 vs original0.
+work/singlet-degree-continuation.md: actual real-marker cap, initialz≤51/80 subgravity, endpoint<.81, robust P/Q cancellation.
+work/singlet-marker-sector.md: support D≥ell−k(H), scalar-fixed normalization, actual continued Schur-line pressure, exact Gaussian tilt, positive rectangle current, Jacobi norm obstruction.
+work/singlet-joint-sector.md: complete K=n/2 Taylor p-contact exact window0 and full Gaussian<−28.
+Parent main work/singlet-sector-functional.md: f=Af+L, all Af/pf/qf/pqf support w≤0, background with SU w≤1, Gaussian<−35. Distinct frozen L-marker λ current above.
+
+No subagents allowed. Tools exec_command/apply_patch via functions.exec; style-markdown already applied, * bullets, no prose hardwrap. Need commentary≤60s ongoing. Tools notes and history currently fail. Keep all work within research/n4-sym-index-dressed-entropy-2 or tmp. Don't modify sharedreports or commit.
