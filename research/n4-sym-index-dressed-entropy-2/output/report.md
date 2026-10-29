@@ -1,6 +1,6 @@
 # Research report
 
-Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. The sixteenth batch bounds the full source tubes and regular hard modes of the retained genus-two families, and proves a complete ordinary packet bound under explicit normal-anchor and end hypotheses. Mixed and exceptional currents remain unresolved. It also closes the tested strict positive-mass strategy through an actual electric-defect estimate. No improved original coefficient ceiling or required lower rate has been obtained. New derivations await independent review.
+Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. The seventeenth batch extends the conditional packet theorem to the simultaneous \((1,2,2)\) end, supplies physical polar lower anchors for quartic cross-normal functions, and closes a proposed sharp slab estimator through an exact norm floor. The full nonlinear normal factor, other mixed currents and original signed coefficient rates remain uncontrolled. No original ceiling or required lower rate has improved. New derivations await independent review.
 
 ## Completion requirement
 
@@ -18,6 +18,36 @@ The immediate missing estimates are the whole remaining nonstandard proper trace
 Further work is prioritized by the estimate it can supply for these gaps. A reformulation is extended only when it yields a bound or asymptotic unavailable in the earlier forms. Closed subcases and recorded obstructions remain inputs. A round producing only reformulations triggers a route reassessment rather than automatic reuse of its allocation.
 
 ## Current continuation
+
+The [seventeenth continuation](seventeenth-continuation.md) addresses the unverified normal and end hypotheses of the conditional packet theorem, and tests a new coefficient comparison. The [source record](../work/seventeenth-source.md) keeps the original whole-current targets distinct from intermediate estimates.
+
+The [physical polar-anchor theorem](../work/physical-normal-anchor.md) proves nonzero actual Laurent coefficients and original-flavour torus degrees \(48N\), \(28N\), and \(32N\) for the cross determinant and oriented quartic detunings. At one explicitly refined common phase, all five admitted functions satisfy
+\[
+\log|f(\alpha_*+t'_N)|
+\ge-CN\{E_N+\log N\}=-o(N^2).
+\]
+The exact character-kernel count classifies pole failure; every pair with a character order exceeding six has an admissible pole when both mixed exchange channels are hard. Retained channels remain in the joint system. The established analytic regulator, source and standard-spectrum bounds are preserved, but no lower bound at the old phase is asserted. These finite-jet estimates do not control the nonlinear remainder or the degree of \(C_F(\alpha,\rho_s(\alpha))\); the full normal-anchor hypothesis remains open.
+
+The [sharp slab test](../work/sharp-slab-estimate.md) gives an exact interior gravitational witness at \(\alpha_\delta=(2,3,\delta,3)\), \(0<\delta\le1/20\), and the complete comparison
+\[
+\pi\sqrt{2+1/300}\,\sqrt\delta
+<\widehat s_{\rm dress}(\alpha_\delta)
+\le2\pi\sqrt{5\delta/7}.
+\]
+A new central normalized Macdonald corner forces \(\log Q\ge\pi^2/[2(\beta+\eta)]-O(\log(1/(\beta+\eta)))\). Even after optimizing the radii, the tested complete degree-block estimator has canonical cost at least \(2\pi\sqrt\delta-O(\delta\log(1/\delta))\), above actual gravity. This closes that sharp-constant method; it is not a lower bound on the index or the full signed thermal sum.
+
+The [simultaneous-end theorem](../work/simultaneous-contact-current.md) removes the separated-end hypothesis for the actual \((1,2,2)\) profile while retaining the full quantitative normal anchor. Exact analytic division, the complete original-target pushforward, and every product-Weyl sheet replace the apparent \(M=N/d\) ratio excess by an analytic reduced potential with one tangent kernel. The adjugate has the explicit factor \(4^{-M}\); no increase of the original resolved-map rank is asserted.
+
+The complete ramification budget and physical lift clearance give a new curvature lower bound. This controls the actual endpoint normal inverse and full dynamic-source first jet without separating the contact and branch values. The whole-level, coarea and transgression operations then prove
+\[
+|\mathfrak P_{\Gamma,N}|
+\le(\mathfrak A_\Gamma+|\mathcal Z_H|)
+e^{CS_H+CN\log N}(1+d)^C(1+\ell_\mu)^{1/2}
+=|\mathcal Z_H|e^{o(N^2)}.
+\]
+This is the complete physical zero-target packet, not a truncated radial model. The distinct \((3,1,1)\) profile, larger excess, and actual infinite-rank realization of the full normal anchor remain open. The quartic polar estimates above do not discharge that remaining hypothesis.
+
+## Sixteenth continuation
 
 The [sixteenth continuation](sixteenth-continuation.md) is organized around named missing estimates rather than another round of representations. The proposed whole remaining-trace ceiling, unconditional complete genus-two contribution bound, and original signed Gaussian ceiling \(7/10\) have not been obtained. The [source record](../work/sixteenth-source.md) distinguishes achieved estimates, unverified hypotheses, and failed mechanisms. The [remaining-trace assessment](../work/remaining-trace-estimate.md) is final: its tested norm strategy is stopped.
 
@@ -63,7 +93,7 @@ Fresh structural and direct-coefficient searches were reassessed within the roun
 
 All original bounds stated below are unchanged and above gravity. The active work must estimate complete currents; the stopped comparisons are not restarted merely by changing their representation.
 
-## Previous continuation
+## Fifteenth continuation
 
 The [fifteenth continuation](fifteenth-continuation.md) gives an exact complete proper-trace formula for the original index on the common equal-nome supporting family:
 \[
