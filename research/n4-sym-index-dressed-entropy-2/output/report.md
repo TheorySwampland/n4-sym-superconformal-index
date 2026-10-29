@@ -1,6 +1,6 @@
 # Research report
 
-Date: 2026-10-28. Status: **active; the universal dressed coefficient-window entropy equality remains unresolved**. The seventeenth batch extends the conditional packet theorem to the simultaneous \((1,2,2)\) end, supplies physical polar lower anchors for quartic cross-normal functions, and closes a proposed sharp slab estimator through an exact norm floor. The full nonlinear normal factor, other mixed currents and original signed coefficient rates remain uncontrolled. No original ceiling or required lower rate has improved. New derivations await independent review.
+Date: 2026-10-28. Status: **the universal dressed coefficient-window entropy equality remains unresolved**. The seventeenth batch extends the conditional packet theorem to the simultaneous \((1,2,2)\) end and supplies physical polar lower anchors for quartic cross-normal functions. The bounded eighteenth follow-up controls the triple-contact partial source and cubic tangent coordinate, but does not prove its complete packet bound. The full nonlinear normal factor, other mixed currents and original signed coefficient rates remain uncontrolled. No original ceiling or required lower rate has improved. New derivations await independent review.
 
 ## Completion requirement
 
@@ -18,6 +18,18 @@ The immediate missing estimates are the whole remaining nonstandard proper trace
 Further work is prioritized by the estimate it can supply for these gaps. A reformulation is extended only when it yields a bound or asymptotic unavailable in the earlier forms. Closed subcases and recorded obstructions remain inputs. A round producing only reformulations triggers a route reassessment rather than automatic reuse of its allocation.
 
 ## Current continuation
+
+The [bounded triple-contact record](../work/triple-contact-current.md) stops at Owner's weekly-quota threshold. It retains every kernel copy and every actual finite-target row. The endpoint units cancel exactly against the partial target Jacobian, giving
+\[
+\left|g/J_{\rm partial}\right|
+\le|\mathcal Z_H|e^{CNP+CN\log N}
+=|\mathcal Z_H|e^{o(N^2)}.
+\]
+The source's existing third-root jet also gives two-sided \(e^{\pm CP}\) control of the cubic tangent coordinate in the inherited base parameter. Under the unchanged full normal anchor, the transformed adjugate has the explicit factor \(\prod_h\sigma_{h,0}/27\) and one tangent kernel.
+
+These are partial-source, coordinate and transformed-rank results. The complete \(S_3^M\) original zero-target current projector and completed normal-jet bound remain unproved. No complete \((3,1,1)\) packet estimate or original coefficient bound follows. The [closing coordination](../tmp/eighteenth-coordination.md) records the bounded outcome and stopping instruction.
+
+## Seventeenth continuation
 
 The [seventeenth continuation](seventeenth-continuation.md) addresses the unverified normal and end hypotheses of the conditional packet theorem, and tests a new coefficient comparison. The [source record](../work/seventeenth-source.md) keeps the original whole-current targets distinct from intermediate estimates.
 

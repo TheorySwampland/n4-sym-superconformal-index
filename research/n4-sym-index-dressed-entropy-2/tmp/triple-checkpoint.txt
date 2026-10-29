@@ -1,0 +1,11 @@
+Eighteenth bounded batch, baseline609ebb4, soft_regulator. FROZEN at Owner's weekly quota threshold99%used (~1%remaining), announced by root at2026-10-29T06:47:27.336Z. Root handles commit/sync/goal pause and final agent audit. No further branch or lemma is active here.
+
+Saved parent work/triple-contact-current.md; companions tmp/triple-adjugate.md and tmp/triple-partial-current.md. All three pass raw-byte, whitespace, display-balance, and local-link checks. No independent mathematical review; new derivations await review. ENTRY reread full; no AGENTS2, scans, unchanged-proof checks, report/git changes.
+
+Achieved actual partial-source estimate for(3,1,1): lower row A0_h=U_h u_h/e3_h^2, source H productDelta_h^2/u_h. Actual partial J=(producte3_h^-2)detC, C=diagU(I+B), B_hk=u_h partial_uk logU_h. EXACT g/J=H product(Delta_h^2/A0_h)/det(I+B); old root-box control gives <=|Z_H|exp(CNP+CNlogN)=|Z_H|exp(o(N^2)) with ALL endpoint U values cancelled. Physical opening analytic u=e3^2W; all remaining rows/dynamic source extend in full normal directions.
+
+All-M opening plus full algebraic S3 input/gradient determinant scalar K3=productu_h/Delta_h^2. Cubic discriminant Delta_h^2/e3_h^2 -> -27; after opening normal determinant(-1)^M, normal scalar F_u product(sigma_h0/27). Under SAME full normal anchor, analytic reduced map has exactly one tangent kernel. Zeroth source/normal ratio remains C_Z/C_F, no separate inverse sigma product. Existing source third-root jet gives e3_A=-Q_A/(Qzzz/6), hence exp(-CP)<=|e3_h'(bc)|<=exp(CP) in unchanged inherited b.
+
+OPEN: full original-target S3^M zero-target current projector, all6^M sheets/target jets/faces; completed normal/onejet estimate controlling or cancelling actual opening normalization. No full(3,1,1) packet bound or whole-level extension claimed. Prior(1,2,2) theorem unchanged.
+
+Children endpoint_discrepancy and endpoint_weyl_current both completed and stopped after freezing their two artifacts. endpoint_target_jet was not reactivated in this batch. Parent now reports frozen partial outcome to root/synthesis and stops.
