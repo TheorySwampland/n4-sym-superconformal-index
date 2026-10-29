@@ -1,0 +1,132 @@
+{
+  "kind": "fixed_exact_rational_certificate",
+  "transverse_radius": {
+    "numerator": 1,
+    "denominator": 6
+  },
+  "scalar_interval": [
+    {
+      "numerator": 7,
+      "denominator": 50
+    },
+    {
+      "numerator": 6,
+      "denominator": 25
+    }
+  ],
+  "P_degree": 6,
+  "P_coefficients_descending": [
+    {
+      "numerator": -3894,
+      "denominator": 125
+    },
+    {
+      "numerator": -23074541961,
+      "denominator": 196000000
+    },
+    {
+      "numerator": 2695165401,
+      "denominator": 30012500
+    },
+    {
+      "numerator": 225730898489,
+      "denominator": 2401000000
+    },
+    {
+      "numerator": -820688041,
+      "denominator": 15006250
+    },
+    {
+      "numerator": 497938039,
+      "denominator": 49000000
+    },
+    {
+      "numerator": -18688,
+      "denominator": 30625
+    }
+  ],
+  "Bernstein_common_denominator": 18007500000000000000,
+  "Bernstein_integer_numerator": [
+    476311011242102022,
+    814387479789136197,
+    1055792579183233672,
+    1308139133684274072,
+    1678827918795958272,
+    2270729014532030272,
+    3177302189042499072
+  ],
+  "Bernstein_lower_bound": {
+    "numerator": 1,
+    "denominator": 50
+  },
+  "positive_margin": {
+    "A_squared_minus_64_times_37_over_625": {
+      "numerator": 2009,
+      "denominator": 1000000
+    },
+    "small_interval_a_over_s_positive": {
+      "numerator": 30873621,
+      "denominator": 30625000
+    },
+    "small_interval_a_minus_4d_over_s_lower": {
+      "numerator": 28682973,
+      "denominator": 245000000
+    },
+    "small_interval_quadratic_gap": {
+      "numerator": 42328987,
+      "denominator": 480200000
+    },
+    "middle_interval_d_over_s_lower": {
+      "numerator": 203914,
+      "denominator": 765625
+    },
+    "upper_real_coordinate_active_through_R": {
+      "numerator": 736,
+      "denominator": 765625
+    },
+    "middle_scalar_v_squared_margin": {
+      "numerator": 8639,
+      "denominator": 6250000
+    },
+    "middle_moment_gap_to_3_over_20": {
+      "numerator": 111183,
+      "denominator": 18820900
+    },
+    "large_scalar_a_minus_squared_minus_4B_squared": {
+      "numerator": 33,
+      "denominator": 1225
+    },
+    "full_tail_gap_to_1_over_16000": {
+      "numerator": 36151711,
+      "denominator": 9751566832000
+    },
+    "exp_9_over_5_taylor6_minus_6": {
+      "numerator": 42629,
+      "denominator": 1250000
+    },
+    "main_global_gap_to_741_over_1000": {
+      "numerator": 2383,
+      "denominator": 30720000
+    },
+    "smaller_target_gap_to_337_over_1000": {
+      "numerator": 3766643,
+      "denominator": 2725888000
+    },
+    "main_radial_cost_lower_above_gravity_upper": {
+      "numerator": 256,
+      "denominator": 55125
+    }
+  },
+  "complete_tail_upper": {
+    "numerator": 4479072,
+    "denominator": 76184115875
+  },
+  "main_global_rational_upper": {
+    "numerator": 22761137,
+    "denominator": 30720000
+  },
+  "smaller_target_global_rational_upper": {
+    "numerator": 914857613,
+    "denominator": 2725888000
+  }
+}
