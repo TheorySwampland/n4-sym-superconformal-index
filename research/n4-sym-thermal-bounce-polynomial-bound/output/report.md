@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-01 UTC, including five exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
+Research date: 2026-11-01 UTC, including six exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
 
 ## Target and scope
 
@@ -192,11 +192,32 @@ A formal toroidal T/S-duality chain and eleven-dimensional lift maps the classic
 
 If a correctly matched reflected response had a uniformly integrable full-core limit, the local frequency/momentum rescaling would give the candidate prefactor $\epsilon^{-3}=N^{3/4}\asymp c_N^{3/8}$. Uniform integrability, outer matching, and the complementary remainder are still unproved.
 
+The [two-scale smoothing example](../work/two-scale-smoothing.md) identifies a further joint-limit issue. The entire family
+
+\[
+I_g(w)=\int_0^\infty E^3e^{-gE^2/2-iwE}\,dE
+\]
+
+has center value $2/g^2$ and width $\sqrt g$, yet for $\delta\gg\sqrt g$,
+
+\[
+I_g(i\delta)\sim\sqrt{2\pi}\,\delta^3g^{-7/2}
+e^{\delta^2/(2g)}.
+\]
+
+Thus $g=N^{-2}$ and a displacement $\delta=N^{-\alpha}$, $0<\alpha<1$, give superpolynomial growth in this direction, while the opposite direction is bounded by $6/\delta^4$. This is not an SYM construction or a determination of its displacement. It proves that polynomial widths and a polynomial center amplitude do not suffice at the original fixed point. An actual sector, shift, and remainder estimate must accompany them. Recent self-force work for real bulk-cone rays does not fill this gap; its stated controlled analysis excludes the high-curvature higher-dimensional bounce.
+
 ### Thermal fluctuation
 
 The [thermal-fluctuation analysis](../work/thermal-fluctuation.md) tests an independent smoothing mechanism. Under ordinary extensive plasma thermodynamics, a global microcanonical-temperature fluctuation in the canonical ensemble has fractional width $C_V^{-1/2}\sim[c_N(R/\beta)^3]^{-1/2}$. It disappears in the prescribed sphere-to-flat limit at each fixed rank. Even a prescribed Gaussian finite-part average of a quartic pole scales as $C_V^2$, leaving a coefficient that diverges as $(R/\beta)^6$. Global canonical averaging therefore cannot provide a standalone volume-uniform regulator in this formulation.
 
 Local fluctuations survive the flat limit, but their continued influence functional contains a bilinear noise contraction $J\mathcal N J$, not the positive form $J^*\mathcal N J$. Its real part has no fixed sign. In the simple temperature-rescaling model the bounce shift produces a pure phase, rather than Gaussian damping, for real frequency. This does not exclude a controlled oscillatory estimate. It identifies the missing response kernel, continuation prescription, and all-cumulant remainder that would be needed to obtain one.
+
+### D3 configuration
+
+The [D3 analysis](../work/d3-escape.md) tests a possible nonperturbative enhancement mechanism. The leading neutral probe potential rises from the horizon to an escape density $\pi^2NT^4/4$. Homogeneous escape therefore costs an action of order $NV_3T^3$; replacing it by a bare $e^{-aN}$ factor would omit the volume suppression relevant to the required flat limit.
+
+For a source-free real radial graph localized in the three boundary directions, the same DBI-plus-Wess–Zumino action has a strictly positive spatial-dilation derivative whenever that variation is admissible at the horizon cap. Thus this restricted ansatz has no nontrivial localized finite-action stationary bubble. It does not exclude complex embeddings with insertions, internal motion, flux, topology change, or backreaction. Charge selection and the sub-string size of a charge-three giant further limit a direct macroscopic-brane interpretation of the probe. No actual superpolynomial brane contribution has been identified.
 
 ### Full phase space
 
@@ -228,14 +249,31 @@ The [midpoint analysis](../work/midpoint-bound.md) isolates the other term in th
 
 There is a restricted polynomial result. In a positive bosonic regulator, conditioning on the gauge field and the other five scalars makes one real scalar exactly Gaussian with covariance bounded by its quadratic kinetic covariance. A fixed smeared cubic consequently has a coarse $O(N^3)$ moment bound under a uniform smeared-covariance assumption. The full fermionic weight destroys that conditional Gaussian structure, and the point-field covariance diverges in the ultraviolet. No estimate for the local renormalized SYM midpoint follows without controlling both transfers.
 
+A different [regulated Hamiltonian argument](../work/regulated-midpoint.md) now includes fermions. For the specified finite-mode class with positive scalar confinement, nonnegative commutator quartic, and scalar-linear Yukawa interaction, a lower oscillator comparison and logarithmic partition estimates control fixed energy moments polynomially in rank. Weighted eigenfunction identities then control the cubic insertion. Compact gauge links and Gauss projection can be included under the stated assumptions, without Pfaffian positivity.
+
+This is a genuine regulated extension, but not a continuum bound. Its constants depend on confinement, mode count, and point evaluation. An exact free-cubic calculation shows why subtracting the coincident norm does not repair it: full vacuum Wick-ordering leaves a value $27$ times smaller than the actual separated midpoint correlator, so using that finite part as the positive upper bound would be false. The next estimate must retain noncoincident kernels and control renormalization and the flat limit together.
+
+### Heavy-state comparison
+
+The [heavy-state calculation](../work/heavy-state-bound.md) gives a valid positive HHLL comparison along the selected branch, but with a severe cost. In the sphere-to-flat limit it multiplies a physical Euclidean value by approximately
+
+\[
+(4+2\sqrt2)^{\Delta_H},\qquad
+\Delta_H\asymp c_N(R/\beta)^4.
+\]
+
+This is a limitation of that comparison, not a lower bound or an optimality theorem. Summing it thermally would also replace $\beta$ by $\beta-R\log(4+2\sqrt2)$ in an upper estimate, which fails in the high-temperature sphere regime.
+
+An exact free-adjoint example shows why symmetry and energy density do not suffice to choose a thermal representative: normalized, homogeneous, gauge-invariant and R-singlet heavy primaries can have a cubic two-point function diverging in the same fixed-density flat limit where the canonical free correlator stays finite. The example is not the interacting sequence and does not disprove ETH there. A useful ETH input must control typical-state errors, unbounded local insertions, and the chosen continuation uniformly, rather than only normalize an arbitrary heavy primary.
+
 ## Next research step
 
 The primary direction is to estimate the anomalous-dimension-weighted thermal mass $\mathcal W_N$, or a more cancellation-preserving bound on the same branch difference. The Riesz and transport criteria remain useful when cancellation is not centered at an even dimension. The dimension-eight analysis supplies a conditional low-sector mechanism, and the all-twist calculation supplies a uniform retained vacuum ingredient. The unresolved dynamical gap is control of connected thermal coincidence data and of complete matter-dependent sectors with growing stress number, including their exact remainders. Positive filtered norms or a vacuum cross-species norm do not determine those joint thermal products.
 
-The midpoint leg requires a continuum thermal estimate for the actual local composite, retaining the fermionic measure and the cancellations of renormalization. Bounds on smeared bosonic polynomials and unstable cubic-source derivatives cannot substitute for it. Any commutator-based proof must also respect removal of the ultraviolet regulator before the selected continuation.
+The midpoint leg now has a polynomial finite-regulator Hamiltonian bound including fermions, but still needs a continuum thermal estimate for the actual local composite. A subtraction of a positive coincident norm does not preserve that estimate. Typical-state replacement and source convexity do not remove this uniformity task. Any commutator-based proof must also respect removal of the ultraviolet regulator before the selected continuation.
 
 The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. Extending a purely supergravity estimate through that range would require a bound on complete resonant heavy packets, not merely on isolated Konishi coefficients. The remaining tail must also be bounded; neither a polynomial crossover scale nor a finite set of blocks supplies this.
 
-The string route now has a full Kasner core asymptotic and its first surviving correction, but still needs an actual corrected response with the thermal external state, vertex, and complex cycle. The formal Milne relation does not bypass those tasks. An arbitrarily chosen inner contour would change the model rather than fill the gap, and a physical-strip expansion alone cannot replace the required continued remainder estimate.
+The string route now has a full Kasner core asymptotic and its first surviving correction, but still needs an actual corrected response with the thermal external state, vertex, and complex cycle. The formal Milne relation does not bypass those tasks. The two-scale example also requires tracking the displaced center and Stokes sector at the original point; a polynomial width alone is insufficient. The simplest real D3 bubble ansatz supplies no alternative saddle. An arbitrarily chosen inner contour or an unquantified physical-strip expansion would not fill these gaps.
 
 The fundamental unresolved quantity is therefore a rank-uniform bound on the exact thermal overlaps or on their continued sum. The exploration has isolated the branch-sensitive coefficient norm, connected cancellation estimates to actual vacuum data, and derived both the candidate oscillator connection and the corrected core asymptotic. It has not determined the truth value of the proposition.

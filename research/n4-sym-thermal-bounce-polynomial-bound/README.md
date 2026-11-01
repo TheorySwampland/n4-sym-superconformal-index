@@ -1,6 +1,6 @@
 # Research status
 
-Status as of 2026-11-01 UTC: **active; proposition unresolved**. The entry and full authoritative problem have been read, and five exploration batches have been recorded. There is no claimed proof or SYM counterexample.
+Status as of 2026-11-01 UTC: **active; proposition unresolved**. The entry and full authoritative problem have been read, and six exploration batches have been recorded. There is no claimed proof or SYM counterexample.
 
 Start with the [report](output/report.md). The research objective and resource boundary remain in [ENTRY.md](ENTRY.md); the input authority is recorded in [input/README.md](input/README.md).
 
@@ -29,7 +29,11 @@ Start with the [report](output/report.md). The research objective and resource b
 | [String-scale core](work/string-scale-core.md) | Full Kasner scaling, surviving type-II correction, and the formal Milne duality connection |
 | [Monodromy operator](work/monodromy-operator.md) | Exact filtered norm inequalities and a coherent-state obstruction to fixed positive-norm filtering |
 | [Commutator bound](work/commutator-bound.md) | Density-split and OTOC limitations, with an explicit ultraviolet/continuation noncommutation example |
-| [Midpoint bound](work/midpoint-bound.md) | Cubic-source instability and a restricted bosonic moment bound; fermionic and local-composite transfer remain open |
+| [Midpoint bound](work/midpoint-bound.md) | Cubic-source instability and the initial conditional-Gaussian bosonic moment bound |
+| [Regulated midpoint](work/regulated-midpoint.md) | Polynomial finite-regulator Hamiltonian bound including fermions; explicit failure of a naive UV-subtraction repair |
+| [Heavy-state bound](work/heavy-state-bound.md) | Quantitative HHLL positivity cost and a neutral nonthermal free-primary family |
+| [D3 escape](work/d3-escape.md) | Extensive homogeneous escape cost and absence of a real localized radial bubble within the stated probe ansatz |
+| [Two-scale smoothing](work/two-scale-smoothing.md) | Exact Gaussian example showing why a polynomial displacement and width do not fix growth at the original point |
 
 ## Resume
 
@@ -42,6 +46,9 @@ Start with the [report](output/report.md). The research objective and resource b
 * The full string-scale Kasner asymptotic has a nonzero surviving type-II correction. Its formal toroidal Milne duality is not a global completion of the actual background or probe.
 * Thermal inversion continues an angular variable, not the target radius; its KK positivity domain, low-spin arcs, and Mellin tail require additional estimates. Minimal-twist resummation also misses relevant lower-spin and matter-dependent data.
 * A positive ultraviolet regulator cannot be continued first and then removed without a new theorem; the free cubic example explicitly fails that interchange. A real bottom-component cubic source is unstable, so its free-energy convexity is not an available midpoint argument.
+* A new Hamiltonian argument does include fermions at a fixed stable regulator. Its continuum and flat-limit constants remain uncontrolled, and subtracting the coincident positive norm is demonstrably invalid.
+* The positive HHLL comparison is valid on the inherited path but exponentially expensive in total heavy dimension. Arbitrary neutral heavy primaries are not thermal representatives.
+* Polynomial smoothing scales alone do not bound the original bounce point. The actual displacement and Stokes sector matter. Homogeneous D3 escape is volume suppressed, and the restricted real radial probe has no admissible localized stationary bubble.
 * Global energy averaging loses its smoothing width in the required flat limit. Local fluctuations need a calculated continued response kernel and a cumulant remainder; real-time covariance positivity alone does not give damping.
 * Retain exact dimension grouping and the specified continuation path. The integer-dimension resonance makes sharp sector splits and noninteger monodromy shortcuts unreliable.
 * Preserve the spectral construction as an obstruction to generic arguments, not as a counterexample to the selected gauge theory.
