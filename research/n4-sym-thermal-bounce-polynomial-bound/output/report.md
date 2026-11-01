@@ -1,6 +1,6 @@
-# Initial exploration report
+# Exploration report
 
-Research date: 2026-11-01 UTC. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
+Research date: 2026-11-01 UTC, including the initial exploration and its first continuation. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
 
 ## Target and scope
 
@@ -84,10 +84,71 @@ The projected norm route admits a useful conditional obstruction. If thermal com
 
 The classical scale analysis suggests a possible string-curvature onset $\beta\omega_s\sim\lambda^{3/8}=N^{3/16}$ for a fixed-dimension wave. Promoting it to a genuinely controlled quartic cutoff would suggest $c_N^{3/8}$. This is a heuristic candidate under additional hypotheses, not an upper bound, and is not needed for the exact mathematical results above.
 
+## Further dynamical evidence
+
+The continuation of the exploration focused on actual low-dimensional mixing data, heavy-string exchange, and a worldsheet mode equation rather than further general finiteness arguments.
+
+### Resonant block
+
+The [resonant-block calculation](../work/resonant-block.md) imports explicit strong-coupling vacuum double-trace mixing matrices from the N=4 supergravity literature and identifies the conformal-primary descendants relevant to dimension eight. These data give splittings and off-diagonal matrix elements of order $N^{-2}$ in fixed finite sectors. They do not by themselves determine ordinary thermal one-point functions.
+
+In the supplied classical scalar baseline, the spin-two and scalar dimension-eight thermal coefficients have residues $\pi^8/1120$ and $-\pi^8/1120$ at external dimension three. Including the temporal spin factors gives the nonzero normalized OPE term
+
+\[
+-\frac{\pi^8}{280}z^8\log z.
+\]
+
+The elementary rational residue calculation was performed symbolically from the supplied source formulas. To connect this logarithm to exact finite-rank spectral data requires an isolated complete block and controlled large-rank thermal overlaps; those hypotheses are stated in the note.
+
+Under those hypotheses, a block of width $O(c_N^{-1})$, total variation $O(c_N)$, and bounded completed weight has an $O(1)$ pairing cost and continued contribution. If its first centered moment approaches the nonzero logarithmic coefficient, its sharp partial-sum norm is nevertheless $\Omega(c_N)$. This is a concrete conditional realization of the cancellation mechanism, tied to known N=4 vacuum data. It does not establish uniform control over a growing number of multistress sectors or the remaining exact OPE.
+
+### Heavy-string exchange
+
+The [heavy-string calculation](../work/heavy-string-ope.md) combines a planar fixed-charge vacuum structure constant with a sourced massive-scalar thermal model. Away from their resonance poles, the displayed exponential factors are
+
+\[
+C_{33K}\propto2^{-\Delta_K},\qquad
+b_{\Delta_K}^{\rm model}\propto(\pi/\sqrt2)^{\Delta_K},
+\qquad r_b^{\Delta_K}=2^{-\Delta_K/2}.
+\]
+
+Their product is $(\pi/4)^{\Delta_K}$, with $\Delta_K\sim2N^{1/8}$. Thus these known factors favor suppression, rather than growth, for an isolated nonresonant first massive-string exchange. A uniform version of this envelope would overcome a single-string Hagedorn density of order $\exp[O(\Delta/N^{1/8})]$; the note proves that conditional sum estimate.
+
+Neither the massive-scalar thermal model nor the fixed-level vacuum formula is uniform over string level, spin, resonances, and rank. The thermal saddle itself enters a string-scale region. These qualifications prevent transferring the favorable exponent to the exact SYM coefficient or discarding the whole heavy spectrum. In particular, no lower bound on the real sine denominators follows just from $\Delta_K\sim2N^{1/8}$.
+
+### String reflection
+
+The [string-reflection calculation](../work/string-reflection.md) finds that the exactly radial null Penrose limit of the classical black brane is flat. The nonradial tidal profile is instead
+
+\[
+A=\frac{P^2}{r^6}\operatorname{diag}(4,-2,-2),
+\]
+
+so taking zero momentum before approaching the singularity loses a singular effect. Retaining the transition region gives a concrete transverse oscillator equation
+
+\[
+\frac{d^2X_n^a}{ds^2}
++\left[\frac{n^2}{\eta^2}-\frac{a_a}{y(s)^6}\right]X_n^a=0,
+\qquad y_s^2=1+y^{-4},
+\qquad (a_1,a_2,a_3)=(4,-2,-2).
+\]
+
+For the correlated local-wave momentum $k=\kappa\omega^{1/3}$, $\eta=\kappa^{-1/2}\lambda^{-1/2}\omega^{4/3}$. This reproduces the candidate $\lambda^{3/8}$ onset from a mode equation. Its inner solutions have Bessel indices $5/6,1/6,1/6$.
+
+The mode equation does not determine damping. Different singular matching prescriptions have different frequency conversion, and the selected boundary arc has not been mapped to a controlled full-string integration cycle. Moreover, ambient curvature is already string-scale at onset, so no uniform error estimate justifies retaining only the quadratic Penrose approximation. These are concrete missing data, not a demonstrated failure of the polynomial proposition.
+
+### Full phase space
+
+The [phase-space analysis](../work/phase-space-bound.md) tests the stronger inputs of locality and conformal covariance. An exact family of local four-dimensional free CFTs has a full radial partition function exponential in central charge while a normalized dimension-three probe in one factor remains unchanged. This shows that an unrestricted trace or nuclearity estimate can remain much too costly even in genuine local CFTs. Conditional conformal energy bounds fix an energy exponent but leave its rank-dependent constant unspecified, and polynomial energy damping cannot control inverse Euclidean evolution.
+
+Vacuum dispersion bounds may reduce the vacuum norm to low-dimensional vacuum data. They still leave the thermal functional unbounded. This route therefore sharpens the distinction between a manageable vacuum factor and the missing cancellation-sensitive thermal estimate; it supplies no target bound.
+
 ## Next research step
 
-The primary direction is to estimate cancellation-preserving thermal spectral data for this probe. A concrete target is either a fixed-order Riesz norm or the direct transport cost above. The first useful calculation would resolve a resonant stress/double-trace group at finite rank and control the product of its thermal coefficient size and dimension splitting, then show that the sum of such costs and the unpaired tail is polynomial. Controlling a single group or finitely many dimensions would only be an intermediate step.
+The primary direction is to estimate cancellation-preserving thermal spectral data for this probe. A concrete target is either a fixed-order Riesz norm or the direct transport cost above. The fixed dimension-eight analysis now supplies a conditional low-sector mechanism and genuine vacuum matrix data. The next gap is uniform control when the number of stress constituents and the dimension increase with rank, including all leading thermal directions. Vacuum double-trace mixing alone does not determine these higher-particle thermal blocks.
+
+The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. Extending a purely supergravity estimate through that range would require a bound on complete resonant heavy packets, not merely on isolated Konishi coefficients. The remaining tail must also be bounded; neither a polynomial crossover scale nor a finite set of blocks supplies this.
 
 The classical route remains viable if a resummed string response can be derived in the near-singularity scaling variables, with uniform momentum control and a remainder bound on the selected continuation. A physical-strip expansion alone cannot replace that remainder estimate. No such resummation is currently available in this work.
 
-The fundamental unresolved quantity is therefore a rank-uniform bound on the exact thermal overlaps or on their continued sum. The initial exploration has made that missing estimate more specific and shown why several weaker substitutes fail. It has not determined the truth value of the proposition.
+The fundamental unresolved quantity is therefore a rank-uniform bound on the exact thermal overlaps or on their continued sum. The exploration has made that missing estimate more specific, connected it to actual low-sector vacuum data, and derived a candidate string oscillator problem. It has not determined the truth value of the proposition.
