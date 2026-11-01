@@ -180,6 +180,8 @@ vanishes. Thus one massive R–R vertex and any number of NS–NS graviton verti
 
 It does not remove the R–R component from the thermal AdS$_5\times S^5$ problem. The background has a nonzero self-dual five-form. A background R–R insertion supplies a second Ramond state, after which the preceding selection rule no longer forces zero. Flux-assisted source terms and NS–NS/R–R mixing in the quadratic massive-field operator must then be considered. For example, a process with the massive R–R component, a five-form state, and two gravitons is not excluded by Ramond parity. Its value and the appropriate background limit have not been computed here.
 
+The follow-up [constant-flux calculation](konishi-flux-mixing.md) supplies a definite part of this process. It computes the zero-momentum five-form mixing, proves a closed first-level scalar block, and gives the nonzero massive-exchange contraction with two AdS gravitons. Its irreducible four-point contact and the complete thermal source remain separate.
+
 The AdS-primary polarization (1) already identifies the correct leading flat-limit supermultiplet combination, but it is not a substitute for calculating those flux-dependent interactions. No bound on their contribution to the resummed thermal response follows from the flat vanishing statement.
 
 ## Consequence for source matching

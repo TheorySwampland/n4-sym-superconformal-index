@@ -4,6 +4,8 @@
 
 This route has not supplied a proof or counterexample for [problem 117](../input/117-finite-n-thermal-bounce-polynomial-bound.md). It identifies the relevant exponential scale and separates actual SYM instantons from several nearby but different uses of the word “instanton.” Known protected low-energy coefficients remain exponentially suppressed along the chosen sequence. No uniform bound for their contribution to the specified thermal continuation follows.
 
+The subsequent [thermal caloron insertion](caloron-insertion.md) gives the exact thermal kinetic zero-mode count and a fixed-modulus leading scalar-exchange integrand for this cubic probe, including all four equally leading Wick/profile terms and the partition-function subtraction. Its Grassmann overlap and collective-coordinate integral remain unevaluated; no vanishing selection rule or nonzero correction is claimed.
+
 ## Classical action
 
 For an integer-charge Euclidean Yang–Mills instanton, the classical action is

@@ -304,3 +304,7 @@ The even moments in (17) preclude a two-sided ordinary MGF on any real interval.
 The positive real-MGF criterion can replace a complex zero-free hypothesis for growing moments. For an affine Gibbs source, the BMV representation makes a real, uniform susceptibility bound a concrete alternative input. This is a useful possible route to smeared multistress response, but it requires a positivity-preserving ultraviolet and flat-volume limit.
 
 No actual SYM estimate of that kind has been established here. Bounds on real pressure values alone do not control its curvature; Golden–Thompson cannot reverse the observable/source distinction; QEI data do not control the positive tail. Even a successful smeared response theorem would still need the local coincidence, complete-packet, probe-coupling, and complementary-tail transfers identified in [metric-cumulant.md](metric-cumulant.md). The polynomial enhancement window above should not be read as a polynomial bound on the selected continued correlator.
+
+## Pending continuation
+
+Work paused at Owner's request on 2026-11-01. The next unresolved question is whether a spatial chessboard or reflection-positivity estimate transfers the homogeneous thermal-energy pressure bound to a compact local affine Duhamel source. Bond-boundary contributions, the fermion and gauge source implementation, and nonlinear vacuum counterterms remain to be checked. No such transfer theorem was completed. A proposed protected-stress spectral calculation of the vacuum source curvature is also unverified and is reserved for future work.

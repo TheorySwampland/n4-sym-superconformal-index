@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-01 UTC, including eleven exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
+Research date: 2026-11-01 UTC, including fourteen exploration batches. **Paused at Owner's request; the proposition is unresolved.** Owner reported 0% remaining weekly quota and requested completion of the current natural batch before pausing. This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The mathematical implications and model calculations below remain subject to separate review; incomplete transfers and provisional calculations are marked explicitly.
 
 ## Target and scope
 
@@ -115,6 +115,12 @@ The classical scale analysis suggests a possible string-curvature onset $\beta\o
 
 The continuation of the exploration focused on actual low-dimensional mixing data, heavy-string exchange, and a worldsheet mode equation rather than further general finiteness arguments.
 
+### Caloron contribution
+
+The [physical caloron reduction](../work/caloron-insertion.md) keeps the thermal antiperiodic fermions. Their kinetic zero-mode count is $8N$, not sixteen protected supersymmetry modes. The leading scalar Gaussian numerator contains four Wick/profile terms with multiplicities $1,9,18,6$. The term with $r$ scalar contractions requires the quartic-action power $2N-3+r$; all four have canonical Yukawa order $g_{\rm YM}^{4N}$. The note retains subtraction of the thermal partition contribution and identifies candidate collective-coordinate contour crossings along the prescribed arc. These crossings can describe an ordinary Lorentzian cut and do not establish a new singularity or a failure of the finite-rank baseline.
+
+The [ADHM-chain calculation](../work/caloron-lifting.md) obtains a nonzero mixed quartic proportional to $(\rho/\beta)^4\epsilon_{ABCD}B^{AB}B^{CD}$ on the sixteen small-instanton core coordinates. Its finite-chain algebra and per-cell limit are derived, and the quartic's fourth power has a nonzero top Grassmann coefficient. At the pause, identification with the complete thermal Harrington–Shepard scalar-exchange action still requires the periodic ADHM action identity and boundary-term justification. The higher-rank mode integral, determinant, complete cubic insertion, and continued thermal integral remain unevaluated. This supplies a concrete candidate lifting mechanism, not a nonzero result for the target correlator or a rank bound.
+
 ### Resonant block
 
 The [resonant-block calculation](../work/resonant-block.md) imports explicit strong-coupling vacuum double-trace mixing matrices from the N=4 supergravity literature and identifies the conformal-primary descendants relevant to dimension eight. These data give splittings and off-diagonal matrix elements of order $N^{-2}$ in fixed finite sectors. They do not by themselves determine ordinary thermal one-point functions.
@@ -199,7 +205,18 @@ The same note determines the field-redefinition-invariant radial datum. For $w=(
 
 It annihilates shifts by the massive radial equation of motion away from resonance. Consequently the matching target is this complete source response, including derivative terms, rather than one basis-dependent coefficient $\alpha_2$.
 
-The subsequent [Konishi component calculation](../work/konishi-graviton-source.md) supplies the complete flat NS–NS primary combination. Both $44\otimes44$ and $84\otimes84$ components are included, with the AdS/S$^5$ right-moving reflection and their relative normalization fixed by the worldsheet cubic amplitude. Four graviton momenta and polarizations now fit in the AdS$_5$ tangent space. The exact five-point answer is a rational combination of the two Gamma kernels; its independent cubic anchor is $g_c^3/16$, and a second-massive-level pole has a nonzero explicitly determined residue. Four Ward checks passed. A flat amplitude with one massive RR state and only NS–NS external states vanishes, but a five-form background insertion removes that parity obstruction. The complete flux-dependent background projection, exchange subtraction, and projection onto the radial invariant remain undetermined.
+The subsequent [Konishi component calculation](../work/konishi-graviton-source.md) supplies the complete flat NS–NS primary combination. Both $44\otimes44$ and $84\otimes84$ components are included, with the AdS/S$^5$ right-moving reflection and their relative normalization fixed by the worldsheet cubic amplitude. Four graviton momenta and polarizations now fit in the AdS$_5$ tangent space. The exact five-point answer is a rational combination of the two Gamma kernels; its independent cubic anchor is $g_c^3/16$, and a second-massive-level pole has a nonzero explicitly determined residue. Four Ward checks passed. A flat amplitude with one massive RR state and only NS–NS external states vanishes, but a five-form background insertion removes that parity obstruction.
+
+The [constant-five-form calculation](../work/konishi-flux-mixing.md) now evaluates such a contribution. Exact forward and reverse Clifford projections establish an invariant block $8\zeta\sigma_x\oplus0$, including the absence of leakage into other first-level polarization states. A separate [normalization calculation](../work/konishi-flux-normalization.md) gives the unordered mass-squared shifts $0,\pm2m|f|$; the analytic-to-Lorentzian source phase is kept explicit. The resulting massive-exchange contraction in the Konishi/five-form/two-graviton channel is nonzero. It is a reducible mixing contribution, not an isolated contact vertex.
+
+The [all-level extension](../work/constant-flux-level-bound.md) uses the zero-momentum RR vertex as a bilinear of spacetime supercharge currents. On a fixed massive level, only their zero modes contribute. The resulting Clifford operator obeys
+
+\[
+\|P_n\delta M^2[F_5]P_n\|=2m_n|f|,
+\qquad |\delta\Delta_n|\leq4\quad(f=4/L),
+\]
+
+independently of oscillator multiplicity. The second estimate concerns intrinsic first-order mass splitting in the short-string matching. This is the projected derivative at zero flux; it does not control higher curvature, finite-flux, off-level, or loop terms. Order-one dimension shifts explain why a small relative mass-squared correction need not give a small relative thermal response, especially near resonance. Away from resonance, fixed dimension shifts leave the favorable heavy exponential envelope intact. The complete background source, irreducible contact, and continued remainder remain undetermined.
 
 The [complete radial-source kernel](../work/radial-source-kernel.md) now sums the invariant response exactly:
 
@@ -481,6 +498,8 @@ The [shrinking-ball theorem](../work/shrinking-ball-midpoint.md) gives a differe
 \]
 
 The number of time intervals cancels their smaller filter mass, so there is no further covering factor. A polynomially small radius could absorb a suitably proved radius-dependent exponential comparison. The [split-collar analysis](../work/split-collar-renyi.md), however, proves that a normal state agreeing exactly with vacuum outside a bounded region and possessing any positive exponential energy moment must be vacuum. Strictly localized thermal preparations therefore cannot feed the proposed global heat-moment estimate. Reversing the heat factors restores that moment while changing the prepared local state. A [two-sided local heat-map inequality](../work/heat-map-renyi.md) precisely formulates a sufficient replacement and is equivalent to local Rényi control for energy-damped vectors. Standard nuclearity controls different maps, and a global conformal Gibbs character ratio still diverges in the prescribed flat limit. A local collar comparison must be established before taking such a trace.
+
+A [full compact-conformal heat-map theorem](../work/compact-conformal-heat-map.md) proves that stronger range estimate for $m$ free four-dimensional scalar species, for every global vector rather than only one modular norm. The constant is bounded by $\chi_m(s)\exp[\gamma mK_s]$, with $K_s\sim80e^{-s/2}$. Taking $s=2\log(m+1)+s_c$ keeps it bounded uniformly in $m$ at a fixed admissible Rényi order. The proof also controls arbitrary compact-energy families and the approach to the vacuum projector. The compact generator is essential to this result; its transfer to Minkowski heat and interacting SYM remains unfinished.
 
 The [charged screening calculation](../work/charged-screening.md) gives a useful classical benchmark for localization: the scalar radial equation for the dimension-three $[0,3,0]$ KK probe obeys
 
