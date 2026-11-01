@@ -239,3 +239,112 @@ The zero-momentum strip data in the research question do not determine \(F_n(Q^2
 Partial spatial integration also requires attention to the prescribed ball limit. Integrating over \(x_1\) first need not reproduce a three-dimensional ball integral when static power-law tails survive. The massless derivative-current example in [gaussian-local-comparison.md](gaussian-local-comparison.md) makes this precise. Nonstatic screening removes that particular large-distance problem, but identifying the reconstructed response with the target still requires the justified nonstatic projection and the retained static integration constants described in [nonstatic-current-projection.md](nonstatic-current-projection.md).
 
 Finally, the partially integrated operator is nonlocal along \(x_1\). It has causal support in the remaining spacetime coordinates and retains spatial reflection positivity, but it must not automatically be treated as a local primary of a three-dimensional CFT. A thermal angular inversion for that partial integral would require its own short-distance expansion and convergence control. The established result is the screening-norm comparison (8)–(11), not the desired bounce-neighborhood continuation.
+
+## Attempt at a uniform bound
+
+The following calculations pursue the canonical route further. They do not establish a uniform bound for \(\mathcal B\) in SYM.
+
+### A positive total-variation reduction
+
+Put
+
+\[
+\Delta\rho_Q(\omega)
+=\rho(\omega,0)-2\rho(\omega,Q)+\rho(\omega,\sqrt2Q),
+\qquad
+V_Q=\int_0^\infty\frac{d\omega}{\pi}\,
+\omega|\Delta\rho_Q(\omega)|.
+\tag{15}
+\]
+
+If \(V_Q<\infty\) and the contact-free frequency dispersion relation is implemented consistently, then
+
+\[
+0\leq B_n(Q)\leq\frac{V_Q}{\omega_n^2},\qquad n\neq0.
+\]
+
+Summing gives the sharper sufficient condition
+
+\[
+\boxed{\mathcal B_{\mathrm{ns}}(Q)
+:=T\sum_{n\neq0}B_n(Q)\leq\frac{V_Q}{12T}.}
+\tag{16}
+\]
+
+Equivalently, absolute convergence permits summing the dispersion kernels first:
+
+\[
+\mathcal B_{\mathrm{ns}}(Q)
+=\int_0^\infty\frac{d\omega}{\pi}\,
+\Delta\rho_Q(\omega)
+\left[\frac12\coth\frac{\omega}{2T}-\frac T\omega\right].
+\]
+
+The bracket lies between zero and \(\omega/(12T)\). This follows from the partial-fraction expansion of \(\coth x\), which implies \(0\leq\coth x-x^{-1}\leq x/3\). Therefore a uniform bound on the single positive quantity \(V_Q\) would suffice in (11). The signed first moment (14), or its thermal analogue, does not bound this total variation.
+
+### Physical frequency positivity fails
+
+The distinction is present in ordinary current dynamics. In the collisionless soft limit of a free massless charged gas, linearized kinetic response gives the transverse Landau spectral density
+
+\[
+\rho_T^{\mathrm{hard}}(\omega,k)
+=2\pi m_D^2\omega
+\int\frac{d\Omega_{\mathbf v}}{4\pi}
+v_1^2\delta(\omega-kv_2)
+=\frac{\pi m_D^2}{2}\frac\omega k
+\left(1-\frac{\omega^2}{k^2}\right)
+\theta(k-\omega),
+\tag{17}
+\]
+
+where \(m_D^2>0\) denotes the positive charge-weighted thermal momentum integral, and polarization 1 is transverse to momentum along 2. The angular integral directly gives the second equality. At \(\omega=Q/2\), the combination in (15) has hard contribution
+
+\[
+\Delta\rho_Q^{\mathrm{hard}}(Q/2)
+=\frac{\pi m_D^2}{2}
+\left[-\frac34+\frac{7}{16\sqrt2}\right]<0.
+\tag{18}
+\]
+
+The zero-momentum timelike pair-creation contribution is subleading in the free-gas soft limit \(Q/T\to0\). Thus screening positivity of \(B_n\) does not imply a positive physical-frequency measure. This is a controlled weak-coupling diagnostic, not a counterexample at the large finite couplings in the research question.
+
+There is also an algebraic reason that a direct positive canonical sum rule is unavailable. Eliminating the leading current vacuum divergences with a finite combination \(\sum_i c_iF_n(k_i^2)\) requires \(\sum_i c_i=\sum_i c_ik_i^2=0\). A nonzero such combination must have coefficients of both signs. Positivity of each individual physical-frequency density cannot, by itself, preserve positivity after that cancellation. Equation (18) shows that additional dynamics do not automatically restore it.
+
+### Gauge-covariant transverse curl bound
+
+For one charged scalar pair, use
+
+\[
+J_i^B=q\operatorname{Tr}(XD_iY-YD_iX).
+\]
+
+The curl has the exact local form
+
+\[
+\partial_jJ_i^B-\partial_iJ_j^B
+=2q\operatorname{Tr}
+\left(D_jX D_iY-D_iX D_jY
+\mathbin{\pm}g[X,Y]F_{ji}\right),
+\tag{19}
+\]
+
+where the curvature sign follows the convention for \([D_j,D_i]\) and is irrelevant to the bound. Take a momentum along \(j\), with \(k_i=0\), and assume boundary terms vanish. Frobenius Cauchy–Schwarz gives
+
+\[
+|k|\,|J_i^B(k)|\leq2|q|V_B^{(ij,XY)},
+\tag{20}
+\]
+
+where the positive coordinate energy is
+
+\[
+V_B^{(ij,XY)}=\frac12\int d^3x\,
+\left[|D_jX|^2+|D_iY|^2+|D_iX|^2+|D_jY|^2
++g^2|[X,Y]|^2+|F_{ji}|^2\right].
+\]
+
+This retains gauge curvature and avoids inverse scalar masses or scalar amplitudes. At a coordinate cutoff it is a multiplication-operator inequality, so squaring safely bounds \(J_i^B(k)^\dagger J_i^B(k)\) by \(4q^2(V_B^{(ij,XY)})^2/k^2\). It is not legitimate to replace this square by the full Hamiltonian square solely from a quadratic-form inequality \(V_B\leq H_B\): squaring is not operator monotone.
+
+Even if an energy-moment comparison is supplied, this bound loses the required connected color and volume counting. An extensive energy has mean of order \(N^2\), so a crude second-moment estimate is of order \(N^4\); current normalization removes only \(N^2\). A shifted finite difference with three nonzero momenta can avoid the \(k=0\) denominator in (20), but cannot repair that loss.
+
+The canonical route has therefore reached a specific unresolved estimate: control the finite total variation (15), or a genuinely connected transverse-current fluctuation, with order-\(N^2\) unnormalized scaling while retaining the continuum vacuum residual. Neither the positive screening representation nor the mass-free curl identity supplies that estimate on its own.
