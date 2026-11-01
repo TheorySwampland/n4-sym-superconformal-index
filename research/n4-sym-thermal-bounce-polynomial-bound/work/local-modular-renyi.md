@@ -1,6 +1,6 @@
 # Ball modular control and Rényi domain
 
-The vacuum modular Hamiltonian of a ball supplies a useful energy-damping estimate, but it does not directly bound the local thermal sandwiched Rényi divergence required in [entropy-to-moment.md](entropy-to-moment.md). This note identifies the precise missing step. It also gives an obstruction within an actual four-dimensional local CFT: for a free conformal scalar, the local thermal-versus-vacuum sandwiched divergence is infinite above a geometry-dependent order, despite finite ball modular energy. This is not a counterexample to problem 117 or to the proposed near-one criterion at a fixed ball-to-temperature ratio.
+The vacuum modular Hamiltonian of a ball supplies a useful energy-damping estimate, but it does not directly bound the local thermal sandwiched Rényi divergence required in [entropy-to-moment.md](entropy-to-moment.md). This note identifies the precise missing step. It also gives an obstruction within an actual four-dimensional local CFT: for a free conformal scalar, the local thermal-versus-vacuum sandwiched divergence is infinite above a geometry-dependent order, despite finite ball modular energy. This is not a counterexample to problem 117 or to the proposed near-one criterion at a fixed ball-to-temperature ratio. A complementary positive result, obtained by exploiting the free theory's Gaussian covariance rather than the modular contraction alone, is derived in [free-local-renyi-upper.md](free-local-renyi-upper.md).
 
 ## Modular contraction
 

@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-01 UTC, including ten exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
+Research date: 2026-11-01 UTC, including eleven exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
 
 ## Target and scope
 
@@ -173,6 +173,35 @@ The remaining source problem is concrete. A term $\alpha_2\Phi(W^2)^2$, invisibl
 $\|\boldsymbol\alpha_{p,n}\|\leq A_nB^{p-1}\alpha'^{2p-2}\|\boldsymbol\alpha_{1,n}\|$.
 If $A_n$ is polynomial, the source sum costs only $\exp[O(\sqrt n)]$ and preserves the favorable $\exp[-2\log(4/\pi)\lambda^{1/4}\sqrt n]$ envelope. The actual higher source norm, spinning responses, resonant transfer, and finite-rank remainder are unproved. The monodromy factor cancels the vacuum sine pole, but the thermal multistress pole still requires complete packet mixing.
 
+The [first-massive five-point calculation](../work/first-massive-source.md) determines new amplitude data beyond that four-point residue. On a symmetric complex on-shell slice, both eigenvalues of the complete sphere kernel have exact Gamma-function expressions, with
+$\det G_5=(t^8/25)\gamma(t)^5/\gamma(5t)$,
+where $\gamma(x)=\Gamma(x)/\Gamma(1-x)$. The calculation includes nonzero polarized amplitudes with four external gravitons and a first-massive state, including its normalized $44\otimes44$ scalar projection. Reproducible symbolic scripts check the source algebra and sixteen Ward replacements. The chosen slice contains a hard invariant even as $t\to0$; its Taylor coefficients cannot be identified directly with a low-curvature thermal coefficient.
+
+An attempted [all-multiplicity extension](../work/string-multiplicity-kernel.md) gives a closed Selberg product and a uniform bound in the formal symmetric ordering channel. Its momentum Gram matrix, however, has rank $n+2$ for $n$ integrated punctures. Ten-dimensional momenta realize this positive slice only for $n\leq8$. The formal large-$n$ bound therefore does not establish the required physical source estimate; the five-point calculation remains within its valid kinematic range.
+
+The same note determines the field-redefinition-invariant radial datum. For $w=(z/z_0)^4$, $h=\Delta/4$, and $H=h(h-1)$, the normalizable response to $J=j_2w^2+j_3w^3+j_4w^4$, relative to the $w^2$ response, is
+
+\[
+\mathscr I_h[J]
+=j_2+\frac{2-H}{4}j_3+
+\frac{(2-H)(6-H)}{36}j_4.
+\]
+
+It annihilates shifts by the massive radial equation of motion away from resonance. Consequently the matching target is this complete source response, including derivative terms, rather than one basis-dependent coefficient $\alpha_2$. The full Konishi component, RR/background completion, exchange subtraction, and projection onto this invariant remain undetermined.
+
+The [resonant-transfer theorem](../work/resonant-transfer.md) separately removes inverse internal gaps from a complete mixing estimate. If a finite Hermitian block has sectors $P,M,T$, spectral floor $D\geq d_*$, and no direct $P$–$T$ coupling, then
+
+\[
+\boxed{
+\|Pe^{sD}T\|
+\leq\frac{|s|^2}{2}e^{(\operatorname{Re}s)d_*}
+\|PDM\|\,\|MDT\|,
+\qquad\operatorname{Re}s\leq0.
+}
+\]
+
+The exact Duhamel proof retains full propagation between the two couplings, including repeated mixing, and has no dimension-counting factor. Its branch-difference version applies to $s_b$ and $s_b-i\pi$. A double perturbative pole recombines into a second divided difference, tending to $z^d(\log z)^2/2$ at a triple collision. Direct couplings and a longer block chain have explicit extensions. Thus complete-block coupling norms and a spectral floor can replace a bound on distances to resonances; identifying and bounding those exact SYM data remains necessary.
+
 ### String reflection
 
 The [string-reflection calculation](../work/string-reflection.md) finds that the exactly radial null Penrose limit of the classical black brane is flat. The nonradial tidal profile is instead
@@ -268,6 +297,10 @@ The [protected-family calculation](../work/protected-sector-energy.md) supplies 
 The constants are independent of finite rank and coupling, so they apply along the selected sequence. The one-polarization primary chiral ring has the sharper two-sided bound $1/(2\sqrt2)$ with damping $Q^{-1}$. This is not merely a vacuum estimate or a fixed-charge asymptotic. It still controls a compression: the blocks connecting $\Lambda_N$ to its complement and the block within the complement remain unknown. A compressed upper bound cannot upper-bound the full ordinary thermal norm.
 
 The [form-factor route](../work/form-factor-energy-bound.md) specifies one possible estimate for those missing blocks: a sum of energy-weighted crossed-kernel norms over all particle multiplicities. It reproduces the free cubic constant. Bare perturbative kernels fail the criterion already for one soft gluon, with the squared coefficient growing as $g_{\rm YM}^2/\varepsilon$ at an infrared cutoff $\varepsilon$. This is not a divergence theorem for the exact gauge-invariant operator; it requires a cancellation-preserving, dressed construction. [Energy-detector positivity](../work/detector-energy-bound.md) gives a genuine all-state bound for smeared energy flow, but the cubic's R transformation prevents a nonzero linear transform of it from being positive. Neither shortcut supplies the missing interacting blocks.
+
+Two direct supersymmetric comparison attempts now have explicit cutoff costs. The [vacuum-dressing calculation](../work/vacuum-energy-dressing.md) finds a positive Yukawa contribution of order $g_{\rm YM}^2N(N^2-1)V\Lambda^4$ to the interacting vacuum's expectation of the undressed positive free Hamiltonian at second order. Supersymmetry cancels the total vacuum energy through other terms; it does not cancel this separate positive coefficient. This obstructs a termwise perturbative coercivity transfer, with no claim of a nonperturbative lower bound after removing the cutoff.
+
+The [supercharge-contact identity](../work/supercharge-contact.md) expresses a regulated gauge-invariant fermionic descendant's anticommutator as $\{\Xi_\Lambda,\Xi_\Lambda^\dagger\}=\delta_\Lambda\mathcal R_{4,\Lambda}$ with $\mathcal R_{4,\Lambda}\geq0$. Its normalized free expectation is $\Lambda^7/18$. A special-supercharge Ward identity can reduce the cubic norm to the energy-compressed descendant norm, but dropping the intermediate energy projections reintroduces this contact. A renormalized subtraction cannot preserve the same positive inequality. The direct interacting bound therefore still needs control that retains energy damping.
 
 ### Thermal inversion
 
@@ -369,6 +402,18 @@ b\geq R\tan(\pi a),\qquad0<a<\frac12.
 
 It follows from a positive-energy $SL(2,\mathbb R)$ semigroup factorization, with an exact conformal-character formula for its Schatten norms. It does not upper-bound the needed sandwiched Rényi divergence: that quantity contains a supremum over relative modular operators, and the controlled vacuum modular norm is only one term below that supremum. An actual free four-dimensional thermal state has infinite local divergence above a ball-size-dependent order despite finite modular energy. This does not rule out the required near-one interval at fixed $R/\beta$, but specifies an additional domain condition that a SYM proof must establish.
 
+There is now an actual continuum upper bound for the same free four-dimensional pair, rather than only an obstruction. The [free local Rényi theorem](../work/free-local-renyi-upper.md) and its [Gaussian continuum proof](../work/quasifree-renyi-continuum.md) give, for $m$ independent real conformal scalars,
+
+\[
+\widetilde D_q^{B_R}(\omega_\beta^{\otimes m}\Vert\omega_0^{\otimes m})
+\leq mK(z),\qquad
+z=\frac{\beta}{2R},\quad
+a=\frac{\arctan z}{2\pi},\quad
+K(z)=8(1+a^{-1})\frac{\sqrt{1+z^2}}{z^3},
+\]
+
+whenever $1<q\leq[1-\min\{a,(2K(z))^{-1}\}]^{-1}$. The interval is independent of the number of species, and $K=O((R/\beta)^4)$. The proof controls the full sandwiched norm using a Gaussian displacement mixture, a one-particle modular heat-product trace, operator-concave covariance compression, and increasing-algebra convergence. It proves the desired $O(c)$ budget for this genuine continuum CFT family. Interacting SYM requires replacements for the positive Gaussian displacement representation and the quadratic coherent-state norm identity; the full conformal character alone supplies neither.
+
 The [charged screening calculation](../work/charged-screening.md) gives a useful classical benchmark for localization: the scalar radial equation for the dimension-three $[0,3,0]$ KK probe obeys
 
 \[
@@ -438,9 +483,9 @@ An exact free-adjoint example shows why symmetry and energy density do not suffi
 
 The primary direction is to estimate the anomalous-dimension-weighted thermal mass $\mathcal W_N$, or a more cancellation-preserving bound on the same branch difference. The new supermultiplet identity isolates long-multiplet twist phases and permits complete finite multiplets to be kept together. It still requires a justified full spectral organization and control of the joint thermal products. The Riesz and transport criteria remain useful when cancellation is not centered at an even dimension. The dimension-eight analysis supplies a conditional low-sector mechanism, and the all-twist calculation supplies a uniform retained vacuum ingredient. The unresolved dynamical gap is control of connected thermal coincidence data and of complete matter-dependent sectors with growing stress number, including their exact remainders. Positive filtered norms, vacuum superblocks, and homogeneous supersymmetric Ward identities cannot substitute for those products in the ordinary thermal state.
 
-The midpoint leg now has an exact filtered-field representation, a coupling-independent energy bound on the complete protected conformal-family block, and a volume-uniform moment theorem for an explicit massive reflection-positive regulator. The direct operator route must control the remaining blocks involving unprotected families. The local moment theorem then reduces the midpoint task to a polynomial full energy coefficient and a quantitative local Rényi interval, with the exact filter's time tail handled by Gevrey partition. Vacuum modular contraction alone supplies neither missing bound. The regulator route still needs the tuned continuum identification, a mass-independent local estimate, and transfer to the renormalized filtered field. The classical dimension lift supplies full Euclidean kernel control but no uniform finite-rank remainder. Any commutator-based proof must respect removal of the ultraviolet regulator before the selected continuation; all-order moment or Lanczos accuracy in the physical strip is insufficient by itself.
+The midpoint leg now has an exact filtered-field representation, a coupling-independent energy bound on the complete protected conformal-family block, and a volume-uniform moment theorem for an explicit massive reflection-positive regulator. The direct operator route must control the remaining blocks involving unprotected families while retaining energy projections; undressed free-energy coercivity and positive canonical contact estimates do not perform that transfer. The local moment theorem reduces the task to a polynomial full energy coefficient and a quantitative local Rényi interval, with the time tail handled by Gevrey partition. That Rényi interval and $O(c)$ budget are now proved for a free four-dimensional CFT family, but its Gaussian mechanism has not been replaced in interacting SYM. The regulator route still needs continuum and mass-limit control. The classical Euclidean kernel estimate likewise has no uniform finite-rank remainder.
 
-The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. The exact tree-level residue now controls the coupling-weighted multiplicity of each string level. The next direct string input is a uniform norm bound on its complete thermal source and resonant transfer, including higher-point vertices and higher spin, with a finite-rank remainder. On the stress side, a zero-free local metric functional would control growing smeared cumulants, but its conversion to normalized local probe-dependent packets and the complementary tail remains open. Neither a polynomial crossover scale nor a finite set of blocks supplies these estimates.
+The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. The tree residue controls coupling-weighted multiplicity, and the new first-level five-point data and invariant radial source provide a concrete matching target. The next direct string input is its complete Konishi/background projection and a level-uniform norm bound, including higher spin and a finite-rank remainder. The exact transfer theorem removes inverse-gap costs once complete-block couplings, source vectors, and a spectral floor are controlled. On the stress side, a zero-free local metric functional would control growing smeared cumulants, but its conversion to normalized local probe-dependent packets and the complementary tail remains open.
 
 The string route now has a full Kasner core asymptotic and its first surviving correction, but still needs an actual corrected response with the thermal external state, vertex, and complex cycle. The formal Milne relation does not bypass those tasks. The two-scale example also requires tracking the displaced center and Stokes sector at the original point; a polynomial width alone is insufficient. The simplest real D3 bubble ansatz supplies no alternative saddle. An arbitrarily chosen inner contour or an unquantified physical-strip expansion would not fill these gaps.
 

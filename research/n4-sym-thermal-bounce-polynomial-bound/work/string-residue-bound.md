@@ -4,6 +4,8 @@ The tree-level Virasoro–Shapiro residue gives a genuine bound on a complete co
 
 All string statements here are planar/tree-level or explicitly restricted bulk-model statements. No estimate of complete exact finite-rank resonant packets has been established. In particular, this note does not resolve [problem 117](../input/117-finite-n-thermal-bounce-polynomial-bound.md).
 
+The follow-up [first-massive calculation](first-massive-source.md) evaluates new five-point data and identifies a field-redefinition-invariant radial response. The [resonant-transfer theorem](resonant-transfer.md) separately controls complete Hermitian block propagation without inverse internal gaps once its physical coupling and source norms are known.
+
 ## Complete level weight
 
 Use the reduced type-II amplitude and five-dimensional partial-wave normalization of [Alday–Hansen–Silva, arXiv:2303.08834v2, §3, equations (35)–(38)](https://arxiv.org/html/2303.08834v2#S3). At string mass level $n\geq1$,

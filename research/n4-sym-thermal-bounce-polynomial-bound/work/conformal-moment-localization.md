@@ -2,6 +2,8 @@
 
 The missing high-moment estimate in [entropy-to-moment.md](entropy-to-moment.md) can be reduced to the all-state energy-compression coefficient of the primary. This is not Gaussian hypercontractivity: it applies to any field satisfying the stated energy estimate. A compact Gevrey partition also removes the noncompact-support obstacle of the exact midpoint filter, provided a local Rényi estimate is available on one fixed double cone. These reductions do not establish the required energy coefficient or Rényi estimate for interacting SYM.
 
+The later [free local Rényi theorem](free-local-renyi-upper.md) proves the needed $O(c)$ budget on a nonzero order interval for a continuum family of free conformal scalars. Together with the free cubic energy bound, it supplies an actual field-theory realization of both hypotheses below. Its Gaussian proof does not transfer automatically to interacting SYM.
+
 ## Conditional theorem
 
 Work in the Minkowski vacuum representation, with positive Hamiltonian $H$, vacuum $\Omega$, and $P(E)=\mathbf1_{[0,E]}(H)$. Let $O$ be a Hermitian scalar point field interpreted as a quadratic form. Suppose its bounded energy compressions obey
