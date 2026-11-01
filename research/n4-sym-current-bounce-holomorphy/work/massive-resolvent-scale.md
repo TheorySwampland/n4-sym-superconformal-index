@@ -289,6 +289,8 @@ from the Virasoro–Shapiro amplitude and relates it to vacuum Konishi exchange 
 
 To turn this model into a statement about the requested current, one must identify the relevant massive field, its kinetic mixing and mass, its background source, and the quadratic current insertion after combining the metric, RR fields, and S5 harmonic factors. One must then establish that the resulting mixed resolvent matrix element and its large-order part survive all relevant cancellations. The same-source positivity in (4) cannot be silently transferred to that mixed tensor contraction. Even proving a surviving Euclidean contribution would still leave the required off-strip continuation estimate.
 
+The subsequent [supermultiplet component calculation](massive-supermultiplet-coupling.md) closes the vacuum projection part of this gap: the full selected R-current and an actual stress-tensor component couple nontrivially to an isolated Konishi scalar with nonzero bottom-component coefficient in the stated dimension range. The remaining unknown is the complete invariant thermal contraction, including nonlinear sources and induced local terms. Its higher-curvature source example shows why cubic nonvanishing alone does not establish the thermal coefficient.
+
 The completed model therefore gives a concrete additional remainder scale already on a smooth Euclidean background. It does not prove a finite-coupling obstruction or a holomorphic extension for the exact thermal current.
 
 ## Numerical calibration
