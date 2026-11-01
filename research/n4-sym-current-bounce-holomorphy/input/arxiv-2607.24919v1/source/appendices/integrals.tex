@@ -1,0 +1,308 @@
+\section{Evaluation of the inversion formula \eqref{eq: inversion app}} \label{app: inte}
+
+In this appendix we compute explicitly the inversion formula. The object to evaluate reads:
+\begin{equation} \label{eq: inversion2}
+    \frac{\tilde{a}^{2d}_{\mathcal O}}{\chi  D^{\alpha}}
+=
+\frac{1}{\pi}\frac{2}{1+\delta_{J,0}}
+\operatorname*{Res}_{\alpha=-\Delta}
+\int_{\Lambda}^{\infty}
+\text{d}p\,
+p^{-\alpha} 
+\int_{-1}^{1} \text{d}\eta\;
+\frac{\eta^2 (1-\eta^2)^{-\frac12}}{\eta+p (1-\eta^2)} \; T_{J}(\eta) \ .
+\end{equation}
+The integrand has two real poles $\eta^{(\pm)}$ located at the values:
+\begin{equation} \nonumber
+    \eta^{(-)}=P \ , \quad \eta^{(+)}=-\frac{1}{P} \ , \quad P=\frac{1-\sqrt{1+4 p^2}}{2p} \in (-1,0) \ ,
+\end{equation}
+and so it can be reshaped in the convenient form, where we also exchange the variable $p$ for $P$:
+\begin{equation} \nonumber
+    \frac{\tilde{a}^{2d}_{\mathcal O}}{\chi  D^{\alpha}}
+=
+-\frac{1}{\pi}\frac{2}{1+\delta_{J,0}}
+\operatorname*{Res}_{\alpha=-\Delta}
+\int_{-1}^{P_{\Lambda}}
+\frac{\text{d}P}{P^2-1}
+\left(P-\frac{1}{P} \right)^{\alpha}
+\int_{-1}^{1} \text{d}\eta\;
+\frac{\eta^2 \, T_{J}(\eta)}{\sqrt{1-\eta^2}}  \; \left( \frac{1}{\eta-P} - \frac{1}{\eta+\frac{1}{P}}\right) \ .
+\end{equation}
+The analytic structure of the integrand and the contour of integration are shown in figure \ref{fig:2Dinversion}. Using the Chebyshev recurrence relation $2 x T_{J}(x)=T_{J+1}(x)+T_{J-1}(x)$, it can be shown that: 
+\begin{equation} \label{eq: cheb id}
+    \eta^2 T_{J}(\eta)=\frac{1}{4}\left(T_{J+2}+2T_{J}+T_{J-2} \right) \ .
+\end{equation}
+\paragraph{$\eta$ integral.}
+\newcommand{\EtaAnalyticStructureShifted}{%
+\begin{tikzpicture}[
+    scale=1,
+    baseline={([yshift=-.5ex]current bounding box.center)}
+]
+    % Coordinate axes
+    \draw[scalar,-Latex] (0,0) -- (6.2,0);
+    \draw[scalar,-Latex] (3,-2) -- (3,2);
+
+    \node at (5.7,1.7) {$\eta$};
+    \draw[scalar] (5.4,1.9) -- (5.4,1.45) -- (6,1.45);
+
+    % Branch cuts
+    \draw[
+        decorate,
+        decoration={zigzag,segment length=6,amplitude=3},
+        line width=1,
+        SCRed
+    ] (0,0) -- (1,0);
+
+    \draw[
+        decorate,
+        decoration={zigzag,segment length=6,amplitude=3},
+        line width=1,
+        SCRed
+    ] (1,0) -- (2,0);
+
+    \draw[
+        decorate,
+        decoration={zigzag,segment length=6,amplitude=3},
+        line width=1,
+        SCRed
+    ] (4,0) -- (6,0);
+
+    % Integration contour from -1 to 1, oriented to the right
+    \draw[
+        blue,
+        very thick,
+        postaction={decorate},
+        decoration={
+            markings,
+            mark=at position .75 with {\arrow{Latex}}
+        }
+    ] (2,0) -- (3.25,0);
+
+    \draw[
+        blue,
+        very thick,
+        postaction={decorate},
+        % decoration={
+        %     markings,
+        %     mark=at position .48 with {\arrow{Latex}}
+        % }
+    ] (3.75,0) -- (4,0);
+
+    % Branch points
+    \draw[fill=WCOrange,WCOrange] (2,0) circle (.075);
+    \node[WCOrange] at (2,-.5) {$-1$};
+
+    \draw[fill=WCOrange,WCOrange] (4,0) circle (.075);
+    \node[WCOrange] at (4,-.5) {$1$};
+
+    % Unshifted eta^(+) pole
+    \draw[fill=MediumBlueGrey,MediumBlueGrey]
+        (1,0) circle (.075);
+    \node[MediumBlueGrey] at (1,-.5) {$\eta^{(+)}$};
+
+\draw[blue,very thick]
+    (3.75,0)
+    arc[start angle=0,end angle=-180,radius=.25];
+
+
+    
+   
+    \draw[fill=MediumBlueGrey,MediumBlueGrey]
+        (3.5,0) circle (.075);
+
+    \node[MediumBlueGrey,anchor=west]
+        at (3.25,.65) {$\eta^{(-)}+i0$};
+\end{tikzpicture}%
+}
+\newcommand{\EtaAnalyticStructure}{%
+\begin{tikzpicture}[
+    scale=1,
+    baseline={([yshift=-.5ex]current bounding box.center)}
+]
+    \draw[scalar,-Latex] (0,0) -- (6.2,0);
+    \draw[scalar,-Latex] (3,-2) -- (3,2);
+
+    \node at (5.7,1.7) {$\eta$};
+    \draw[scalar] (5.4,1.9) -- (5.4,1.45) -- (6,1.45);
+
+    \draw[
+        decorate,
+        decoration={zigzag,segment length=6,amplitude=3},
+        line width=1,
+        SCRed
+    ] (4,0) -- (6,0);
+
+    \draw[fill=WCOrange,WCOrange] (4,0) circle (.075);
+    \node[WCOrange] at (4,-.5) {$1$};
+
+    \draw[fill=WCOrange,WCOrange] (2,0) circle (.075);
+    \node[WCOrange] at (2,-.5) {$-1$};
+
+    \draw[
+        decorate,
+        decoration={zigzag,segment length=6,amplitude=3},
+        line width=1,
+        SCRed
+    ] (0,0) -- (2,0);
+
+    \draw[fill=MediumBlueGrey,MediumBlueGrey]
+        (3.5,0) circle (.075);
+    \node[MediumBlueGrey] at (3.5,-.5) {$\eta^{(-)}$};
+
+    \draw[fill=MediumBlueGrey,MediumBlueGrey]
+        (1,0) circle (.075);
+    \node[MediumBlueGrey] at (1,-.5) {$\eta^{(+)}$};
+\end{tikzpicture}%
+}
+
+\begin{figure}
+    \centering
+
+    \EtaAnalyticStructure
+    \hfill
+    \EtaAnalyticStructureShifted
+
+    \caption{The analytic structure in the $\eta$ plane of the integrand in the $2d$ inversion formula \eqref{eq: inversion2}. The pole $\eta^{(-)}$ always lie on the integration path: to perform the computation it is necessary to use
+    the $+i0$ prescription. This generates an additional residue which provides the imaginary part for the extracted OPE coefficients (see \eqref{eq: coeffim}).}
+    \label{fig:2Dinversion}
+\end{figure}
+We focus on the $\eta$ integral, which splits into two fundamental ones:
+\begin{equation} \nonumber
+    I_{\ell}(P)=I_{\ell}^{(1)}(P)-I_{\ell}^{(2)}(P)=\int_{-1}^{1} \text{d}\eta\;
+\frac{T_{\ell}(\eta)}{\sqrt{1-\eta^2}}  \; \frac{1}{\eta-P} -\int_{-1}^{1} \text{d}\eta\;
+\frac{T_{\ell}(\eta)}{\sqrt{1-\eta^2}}  \;  \frac{1}{\eta+\frac{1}{P}} \ ,
+\end{equation}
+where $\ell=J+2, J, J-2$, following \eqref{eq: cheb id}. 
+
+The integral $I_{\ell}^{(1)}(P)$ requires $\pm i 0$ prescription in order to be evaluated. It splits into a principal value and a residue in $\eta=P$:
+\begin{equation}
+    I_{\ell}^{(1)}(P)=\text{PV}\, I_{\ell}^{(1)}(P)\mp \pi i \frac{T_{\ell}(P)}{\sqrt{1-P^2}} \ .
+\end{equation}
+The principal value can be computed by recursion. For this purpose, we switch to angular coordinates $\eta= \cos \vartheta$:
+\begin{equation}
+    I_{\ell}^{(1)}(P)=\int_{0}^{\pi} \text{d}\vartheta  \; \frac{\cos(\ell \vartheta)}{\cos \vartheta-P}
+\end{equation}
+and we compute the intial conditions:
+\begin{equation}
+    \text{PV} \, I_{0}^{(1)}(P)=0 \ , \quad \text{PV}\, I_{1}^{(1)}(P)= \pi + P \; \text{PV}\, I_{0}^{(1)}(P)=\pi  \ ,
+\end{equation} 
+and consider the recursion relation:
+\begin{equation}
+    \cos((\ell+1)\theta)=2 \cos(\theta) \cos(\ell \theta)-\cos((\ell-1)\theta) \ ,
+\end{equation}
+which leads to a recursion relation for the principal values:
+\begin{equation}
+    \text{PV} \, I_{\ell+1}^{(1)}(P)=2P \; \text{PV} \, I_{\ell}^{(1)}(P)-\text{PV} \, I_{\ell-1}^{(1)}(P) 
+\end{equation}
+which coincides with the definition of the Chebyschev polynomials of the second kind $ \pi U_{\ell-1}(P)$.  With the $+i0$ prescription, the first integral evaluates to
+%
+\begin{equation}
+    I_{\ell}^{(1)}(P)=\pi U_{|\ell|-1}(P)- \pi i \frac{T_{\ell}(P)}{\sqrt{1-P^2}} \ , \quad U_{-1}(P)\equiv 0 \ .
+\end{equation}
+
+By contrast, the integral $I_{\ell}^{(2)}(P)$ converges on the integration path. It is again useful to switch to angular coordinates: 
+\begin{equation} \label{eq: compaeri}
+    I_{\ell}^{(2)}(P)=\int_{-1}^{1} \text{d}\eta\;
+\frac{T_{\ell}(\eta)}{\sqrt{1-\eta^2}}  \;  \frac{1}{\eta+\frac{1}{P}}=P \int_{0}^{\pi} \text{d}\vartheta\;
+ \frac{\cos(\ell \vartheta)}{1+P \cos \vartheta} \ .
+\end{equation}
+%
+Defining the variables
+%
+\begin{equation} \label{eq: new variables}
+    s=\sqrt{1-P^2} \ , \quad t=\frac{P}{1+s} \ ,
+\end{equation}
+%
+it can be shown that the denominator can be put in the form:
+\begin{equation} \nonumber
+    \frac{1}{1+P \cos \vartheta}=\frac{1}{s}\frac{1-t^2}{1+2t \cos \vartheta+t^2} \ ,
+\end{equation}
+where we recognize the Poisson kernel, which is useful since it admits the decomposition:
+\begin{equation} \nonumber
+    \frac{1-t^2}{1+2t \cos \vartheta+q^2}=1+2 \sum_{m=1}^{\infty}(-t)^m \cos(m \vartheta) \ .
+\end{equation}
+%
+Substituting the Poisson kernel into the integral reduces the latter to an orthogonality relation for the cosine:
+%
+\begin{equation} \nonumber
+    I_{\ell}^{(2)}(P)=2 \frac{P}{\sqrt{1-P^2}} \sum_{m=1}^{\infty} (-t)^m \int_{0}^{\pi} \text{d}\vartheta \, \cos(\ell \vartheta)\cos(m \vartheta)=(-1)^{|\ell|} \frac{\pi P}{\sqrt{1-P^2}} \left(\frac{P}{1+\sqrt{1-P^2}}\right)^{|\ell|} \ ,
+\end{equation}
+where we introduced $|\ell|$ since $T_{\ell}(\eta)=T_{-\ell}(\eta)$.
+Using the original expression \eqref{eq: compaeri}, it can be shown that the same final formula also applies to $\ell=0$, leading to the final result:
+\begin{equation} \nonumber
+    I_{\ell}^{(2)}(P)=(-1)^{|\ell|} \frac{\pi P}{\sqrt{1-P^2}} \left(\frac{P}{1+\sqrt{1-P^2}}\right)^{|\ell|}. 
+\end{equation}
+
+In conclusion, the full integral is a rather complicated algebraic function of $P$:
+\begin{equation} \nonumber
+    I_{\ell}(P)=\pi U_{|\ell|-1}(P)-(-1)^{|\ell|} \frac{\pi P}{\sqrt{1-P^2}} \left(\frac{P}{1+\sqrt{1-P^2}}\right)^{|\ell|}- \pi i \frac{T_{\ell}(P)}{\sqrt{1-P^2}} \ , \quad U_{-1}(P)=0 \ .
+\end{equation}
+\paragraph{$p$ integral.} We now need to evaluate the second main integral entering the inversion formula.
+In terms of the variable $P$, it reads
+%
+\begin{equation} \nonumber
+    H_{\ell}(\alpha)=\int_{-1}^{P_{\Lambda}}
+\frac{\text{d}P}{P^2-1}
+\left(P-\frac{1}{P} \right)^{\alpha} \, I_{\ell}(P) \ .
+\end{equation}
+%
+It is useful to switch to the intermediate $t$ coordinate previously defined in~\eqref{eq: new variables}.
+The integral reads
+%
+\begin{equation} \nonumber
+    H_{\ell}(\alpha)=\int_{-1}^{t_{\Lambda}} \frac{\text{d}t}{1-t^2}\left[-\frac{(1-t^2)^2}{2t (1+t^2)} \right]^{\alpha}I_{\ell}\left(t\right) \ ,
+\end{equation}
+%
+where the $\eta$ integral takes the form
+%
+\begin{equation} \label{eq: kernel}
+    I_{\ell}(t)=\pi U_{|\ell|-1}\left(\frac{2t}{1+t^2} \right)-\frac{2 \pi (-1)^{|\ell|} t^{|\ell|+1}}{1-t^2}- i \pi \frac{1+t^2}{1-t^2} T_{\ell}\left(\frac{2t}{1+t^2} \right) \ .
+\end{equation}
+The final change of coordinates moves the lower endpoint from $-1$ to $0$, allowing the reconstruction of the poles via a Laurent expansion. If we impose $t=-e^{-u}$, then the integral reads:
+\begin{equation} \nonumber
+    H_{\ell}(\alpha)=\int_{0}^{u_{\Lambda}} \text{d}u \frac{(\sinh u)^{2\alpha-1}}{(\cosh u)^\alpha}I_{\ell}\left(u\right) \ ,
+\end{equation}
+with the $\eta$ integral now reading:
+\begin{equation} \nonumber
+    I_{\ell}\left(u\right)=\pi U_{|\ell|-1}(-\text{sech} u)+\frac{\pi e^{-|\ell|u}}{\sinh u}-i\pi  \coth u \, T_{\ell}(-\text{sech} u) \ .
+\end{equation}
+To evaluate the $u$ integral, the original large-$q$ asymptotic has been replaced by a Laurent series in $u$. We can use it to compute the first terms of $H_{\ell}(\alpha)$. The truncated Laurent expansion of the kernel in \eqref{eq: kernel} is:
+\begin{equation} \nonumber
+    \frac{(\sinh u)^{2\alpha-1}}{(\cosh u)^\alpha}=u^{-1+2\alpha}-\frac{1}{6} (\alpha +1) u^{1+2\alpha}+\frac{1}{360} (\alpha +7) (5 \alpha +1) u^{3+2\alpha}+ \dots 
+\end{equation}
+%
+The truncated Laurent expansion of the $I_{\ell}(u)$ integral depends on the spin $J$.
+For simplicity, we focus on operators with spin $J=0$, but the same method applies to arbitrary spin.
+According to~\eqref{eq: cheb id}, we need $\ell=0,2$.
+The Laurent expansions are the following:
+%
+\begin{align*}
+    I_{0}(u)&=\frac{(1-i) \pi }{u}-\left(\frac{1}{6}+\frac{i}{3}\right) \pi  u+\left(\frac{7}{360}+\frac{i}{45}\right) \pi  u^3+\dots \ , \\
+    % I_{1}(t)&=\pi -2 i \pi  t+2 \pi  t^2-2 i \pi  t^3+2 \pi  t^4+O\left(t^5\right) \ , \\ 
+    I_{2}(u)&=-4 \pi+\frac{(1-i) \pi }{u}+\left(\frac{11}{6}+\frac{5 i}{3}\right) \pi  u+\left(\frac{127}{360}-\frac{29 i}{45}\right) \pi  u^3+\dots \ 
+\end{align*}
+In conclusion, we can iteratively compute the $H_{\ell}(\alpha)$ integrals and put them together according to \eqref{eq: cheb id}. The final formula for the coefficients is:
+\begin{equation} \label{eq: master form}
+     \frac{\tilde{a}^{2d}_{\mathcal O}}{\chi  D^{\alpha}}
+=
+-\frac{1}{2\pi}\frac{1}{1+\delta_{J,0}}\operatorname*{Res}_{\alpha=-\Delta}  \left(H_{J+2}(\alpha)+2 H_{J}(\alpha)+H_{J-2}(\alpha) \right) \ .
+\end{equation}
+For $J=0$, the formula \eqref{eq: master form} reduces to:\footnote{In the formula, every residue has already been evaluated to its corresponding pole for clarity purposes.}
+\begin{equation} \nonumber
+    \tilde{a}^{2d}_{\Delta,0}
+=\frac{\chi}{D^{\Delta}}
+\frac{1}{\pi}\operatorname*{Res}_{\alpha=-\Delta} \left[-\frac{\pi}{2}\,
+\frac{1-i}{\alpha-\frac12}
++\frac{\pi}{\alpha}
+-\frac{3\pi}{8}\,
+\frac{1+i}{\alpha+\frac12}-
+\frac{5\pi}{64}\,
+\frac{1-i}{\alpha+\frac32}
++\dots \right]   \ .
+\end{equation}
+
+
+
+
+
+

@@ -1,0 +1,1280 @@
+\section{Inversion formulae and complex $\omega$-plane: non-zero momentum}
+\label{sec:non-zeromom}
+
+We now turn to the more general case of non-vanishing spatial momentum, $k\neq0$. We derive the complete inversion formula, which refines the previous construction by resolving the spin dependence of the exchanged operators. The case of two spacetime dimensions requires a separate treatment, and we derive the corresponding inversion formula in this setting as well. Finally, under the same minimal assumptions on the analytic structure of the retarded correlator in the complex $\omega$-plane, we discuss how the inversion formula can be used to extract non-perturbative information about the QNM spectrum. Compared to the $k=0$ case, the main new feature is that both the QNM frequencies $\omega_n(k)$ and their residues become momentum dependent. Nevertheless, we show that the inversion formula still provides useful constraints and, in particular, allows one to predict their scaling behavior in the large-$k$ regime.
+
+Since we have obtained an explicit momentum-space OPE, the next natural step is to extract the corresponding OPE coefficients by inverting the conformal blocks. This construction may be regarded as the momentum-space analogue of the Euclidean inversion formula for thermal two-point functions developed in \cite{Iliesiu:2018fao}. The key observation is that, after an appropriate change of variables, the momentum-space blocks factorize into a radial part and an angular part, allowing the inversion to proceed in close analogy with the position-space case.
+
+Let us start from Equation~\eqref{eq:momentumOPE}. It is convenient to introduce the variables:
+\begin{equation}
+q=\sqrt{k^2-\omega^2},
+\qquad
+\eta=\frac{i\omega}{q} \ .
+\label{eq:q_eta_variables}
+\end{equation}
+The inverse change of variables is given by:
+\begin{equation}
+\omega=-iq\eta,
+\qquad
+k=q\sqrt{1-\eta^2}.
+\label{eq:omega_k_q_eta}
+\end{equation}
+On the Euclidean section, $\eta$ is real and satisfies:
+\begin{equation} \nonumber
+-1\leq\eta\leq1.
+\end{equation}
+Let us discuss the low-momentum and high-momentum limits. On the Euclidean section, $\omega_E=q \eta$ and $k=q\sqrt{1-\eta^2}$: if $\eta$ is generic and fixed, then the limit $q\to \infty$ requires $\omega_E, k\to \infty$; conversely, if $q\to 0$, then $\omega_E, k\to 0$; similar conclusions are reached when $\eta=0,\pm 1$. For this reason, $q\to \infty$ can be considered a UV limit, while $q \to 0$ can be considered an IR limit.\footnote{There is another limit worth considering: $q \to 0$, paired with $\omega_E, k$ fixed (or both large), corresponding to the lightcone limit. Nevertheless, such limit requires $|\eta| \to \infty$ and therefore lies outside the regime explored in this work.}
+
+For later convenience, we define:
+\begin{equation}
+G(q,\eta)
+\equiv
+g_R\!\left(-iq\eta,q\sqrt{1-\eta^2}\right),
+\qquad
+G_{\rm arcs}(q,\eta)
+\equiv
+\tilde{g}_{\rm arcs}\!\left(-iq\eta,q\sqrt{1-\eta^2}\right).
+\label{eq:G_definitions}
+\end{equation}
+In these variables the momentum-space OPE takes the particularly simple form:
+\begin{equation}
+    G(q,\eta)=
+    \sum_{\mathcal O} \frac{\tilde{a}_{\mathcal O}}{\beta^{\Delta_\Om}}
+    q^{2s-d}
+    \,
+    C_J^{(\nu)}
+    \!\left(\eta\right) + G_{\rm arcs}(q,\eta) \ .
+    \label{eq:OPE_q_eta}
+\end{equation}
+Subtracting the arc contribution gives
+\begin{equation}
+G(q,\eta)-G_{\rm arcs}(q,\eta)
+=
+\sum_{\mathcal O} \frac{\tilde{a}_{\mathcal O}}{\beta^{\Delta_\Om}}  \,
+    q^{2s-d}
+    \,
+    C_J^{(\nu)}
+    \!\left(\eta\right) \ .
+\label{eq:subtracted_OPE_q_eta}
+\end{equation}
+From now on we set $\beta = 1$.
+We use the orthogonality of Gegenbauer polynomials to project onto a specific spin $J$. The orthogonality relation is given by:
+\begin{equation} \nonumber
+    \int_{-1}^{1} \text{d}\eta \, (1-\eta^2)^{\nu-\frac12}
+    C_J^{(\nu)}(\eta)C_{J'}^{(\nu)}(\eta)=\delta_{J,J'} \frac{\pi 2^{1-2\nu}}{J+\nu} \frac{\Gamma(J+2\nu)}{\Gamma(J+1)\Gamma(\nu)^2}= \delta_{J,J'}^{\vphantom{(\nu)}} h_{J}^{(\nu)}
+\end{equation}
+and it can be used to project the retarded correlator onto the spin $J$:
+\begin{align}
+    B_J(q)=\frac{1}{h_{J}^{(\nu)}}\int_{-1}^{1}
+\text{d}\eta\,
+(1-\eta^2)^{\nu-\frac12}
+C_J^{(\nu)}(\eta)
+\left[
+G(q,\eta)-G_{\rm arcs}(q,\eta)
+\right]\label{eq:BJ_projection}\;.
+\end{align}
+Having projected onto a fixed spin, the remaining task is to isolate the individual powers of the radial variable \(q\). This is naturally achieved by taking a Mellin transform with respect to \(q\). Since the expansion is only expected to hold asymptotically at large momentum, we introduce a UV Mellin transform:
+\begin{equation}
+\mathcal M_J^{\rm UV}(\alpha)
+=
+\int_{\Lambda}^{\infty}
+\frac{\text{d}q}{q}\,
+q^{-\alpha}
+B_J(q),
+\label{eq:UV_Mellin_transform}
+\end{equation}
+where the cutoff \(\Lambda\) is chosen sufficiently large so that the asymptotic OPE is valid. As we now show, the precise value of \(\Lambda\) is irrelevant for extracting the OPE data. Indeed, consider a single contribution to the asymptotic expansion:
+\begin{equation} \nonumber
+B_J(q)
+\supset \; \tilde{a}_{\mathcal O}  \,
+    q^{2s-d} \ .
+\end{equation}
+Its Mellin transform is simply given by:
+\begin{equation}
+\tilde{a}_{\mathcal O}
+\int_{\Lambda}^{\infty}
+\frac{\text{d}q}{q}\,
+q^{2s-d-\alpha}
+=
+\tilde{a}_{\mathcal O}
+\frac{\Lambda^{2s-d-\alpha}}
+{\alpha-(2s-d)},
+\qquad
+\mathrm{Re}(\alpha)>2s-d.
+\label{eq:single_power_Mellin}
+\end{equation}
+Thus every power of \(q\) is mapped into a simple pole in Mellin space, whose location determines the scaling dimension while its residue gives the corresponding OPE coefficient. Explicitly,
+\begin{equation}
+\operatorname*{Res}_{\alpha=2s-d}
+\mathcal M_J^{\rm UV}(\alpha)
+=
+\tilde{a}_{\mathcal O} \ .
+\label{eq:residue_N}
+\end{equation}
+Substituting the definitions of the Mellin transform and of the spin projection, Equations~\eqref{eq:UV_Mellin_transform} and~\eqref{eq:BJ_projection}, returns the inversion formula:
+\begin{equation}
+\tilde{a}_{\mathcal O}
+=
+\frac{1}
+{
+h_J^{(\nu)}}
+\operatorname*{Res}_{\alpha=2s-d}
+\int_{\Lambda}^{\infty}
+\frac{\text{d}q}{q}\,
+q^{-\alpha}
+\int_{-1}^{1}
+\text{d}\eta\,
+(1-\eta^2)^{\nu-\frac12}
+C_J^{(\nu)}(\eta)
+\left[
+G(q,\eta)-G_{\rm arcs}(q,\eta)
+\right].
+\label{eq:Euclidean_inversion_formula}
+\end{equation}
+The logic underlying this formula is remarkably simple. The Gegenbauer orthogonality projects onto fixed spin, while the Mellin transform projects onto fixed scaling dimension by converting powers of the radial momentum into poles. The result is therefore a momentum-space Euclidean inversion formula for the asymptotic OPE data. Note that its derivation relies only on the existence of the asymptotic large-momentum expansion and does not require any assumption on the analytic structure of the retarded correlator in the complex frequency plane.
+
+
+Let us emphasize an important feature of the inversion formula. The presence of the cutoff $\Lambda$ makes it manifest that the OPE coefficients are extracted entirely from the UV behavior of the correlator, namely from arbitrarily large momenta. This statement holds independently of whether the OPE is a genuinely convergent expansion or merely an asymptotic one.
+
+Indeed, the cutoff $\Lambda$ only affects the regular part of the Mellin transform. The singular part, and in particular the residues from which the OPE coefficients are extracted, are independent of the precise value of $\Lambda$. As long as $\Lambda$ is chosen within the asymptotic regime where the large-momentum expansion is valid, all dependence on the cutoff drops out of the inversion formula. Therefore, the OPE coefficients are genuine UV observables, determined entirely by the asymptotic behavior of the correlator.
+
+\paragraph{Contribution of the arc terms.}
+
+While the OPE contribution is under complete kinematical control, the same is not true for the arc contribution. Nevertheless, we now argue that $G_{\rm arcs}(q,\eta)$ is not expected to contribute to the inversion formula. The physical reason is simple: the inversion formula has been constructed precisely to project onto the momentum-space OPE blocks. Since the arc contribution is, by construction, not captured by the OPE expansion, one naturally expects it to contribute only to the regular part of the Mellin transform and therefore not to the residues that determine the OPE coefficients.
+
+This expectation can be made precise under very mild assumptions. Consider:
+\[
+I(\alpha)
+=
+\int_{\Lambda}^{\infty}
+\frac{\text{d}q}{q}\,
+q^{-\alpha}
+\int_{-1}^{1}
+\text{d}\eta\,
+(1-\eta^2)^{\nu-\frac12}
+C_J^{(\nu)}(\eta)\,
+G_{\rm arcs}(q,\eta) \ .
+\]
+The arc function is, by definition, non-polynomial in momentum at high energy, specifically, it takes the form:
+\[
+G_{\rm arcs}(q,\eta)
+=
+e^{-\mu q}
+H(q,\eta),
+\qquad
+\operatorname{Re}(\mu)>0 \ ,
+\]
+where $H(q,\eta)$ grows at most polynomially as $q\rightarrow\infty$. Physically, this assumption simply states that the arc contribution is exponentially suppressed at large momentum and therefore does not contribute to the asymptotic power-law expansion generated by the OPE.
+
+ We now show that $I(\alpha)$ and all of its derivatives are regular.
+ First of all, we observe that there exist constants $C,N>0$ such that, uniformly for complex $\alpha$:
+\[
+\left|
+q^{-\alpha-1}
+G_{\rm arcs}(q,\eta)
+\right|
+\le
+C\,
+q^{N-\operatorname{Re}(\alpha)-1}
+e^{-\operatorname{Re}(\mu)q}.
+\]
+Since the exponential suppression dominates every polynomial growth, the integral defining $I(\alpha)$ converges absolutely for every complex $\alpha$. Moreover, the same estimate holds after differentiating with respect to $\alpha$, since:
+\[
+\partial_\alpha^n I(\alpha)
+=
+(-1)^n
+\int_{\Lambda}^{\infty}
+\frac{\text{d}q}{q}
+(\log q)^n
+q^{-\alpha}
+\int_{-1}^{1}
+\text{d}\eta\,
+(1-\eta^2)^{\nu-\frac12}
+C_J^{(\nu)}(\eta)\,
+G_{\rm arcs}(q,\eta),
+\]
+and the additional logarithmic factors are dominated by the exponential decay.
+
+Standard differentiation-under-the-integral arguments therefore imply that $I(\alpha)$ is an entire function of $\alpha$. Consequently, the arc contribution cannot generate poles in the Mellin transform and therefore does not contribute to the residues entering the inversion formula. Under the assumptions above, all OPE data are entirely determined by the asymptotic power-law part of the correlator. We shall verify this expectation explicitly in the examples discussed below.
+
+Since the arc terms produce only regular contributions and therefore do not affect the residues, i.e., the thermal OPE coefficients, the inversion formula can be written as 
+%
+\begin{equation}
+\tilde{a}_{\mathcal O}
+=
+\frac{1}
+{
+h_J^{(\nu)}}
+\operatorname*{Res}_{\alpha=2s-d}
+\int_{\Lambda}^{\infty}
+\frac{\text{d}q}{q}\,
+q^{-\alpha}
+\int_{-1}^{1}
+\text{d}\eta\,
+(1-\eta^2)^{\nu-\frac12}
+C_J^{(\nu)}(\eta)
+G(q,\eta) \ .
+\label{eq:final_inversion_formula}
+\end{equation}
+
+\paragraph{IR inversion.}
+
+The inversion formula discussed above projects onto the UV/OPE expansion at large momentum. An analogous construction can be carried out for other kinematic regimes. In particular, one may consider the deep infrared limit, i.e., $|\omega|,|k|\ll1$, where the two-point function admits the expansion \cite{Delacretaz:2026owo}:
+\begin{equation}
+\label{eq:IRexpansion_general}
+g(\omega,k)=\sum_{n,m}\mu_{n,m}\,\omega^n k^m \, .
+\end{equation}
+The coefficients $\mu_{n,m}$ generalize the low-frequency moments discussed previously in the $k=0$ case. Extracting these coefficients is straightforward and follows directly from Cauchy's integral formula:
+\begin{equation} \nonumber
+\mu_{n,m}
+=
+\oint_{\omega\in B_\omega}\frac{\text{d}\omega}{2\pi i}
+\oint_{k\in B_k}\frac{\text{d}k}{2\pi i}
+\frac{g(\omega,k)}{\omega^{n+1}k^{m+1}} \, ,
+\end{equation}
+where $B_\omega$ and $B_k$ are closed contours around the origin in the complex $\omega$ and $k$-planes, respectively. Their radius (analogous to $\Lambda$ in the UV inversion) is chosen sufficiently small so that the contours lie entirely within the domain of convergence of the expansion \eqref{eq:IRexpansion_general}.
+
+Compared to the UV inversion formula, this construction is considerably simpler since it relies solely on Cauchy's theorem. We leave a detailed investigation of its applications and possible implications for future work.
+\subsection{Application: Free scalar theory}
+We test the inversion formula~\eqref{eq:final_inversion_formula} in the simple case of free scalar theory. In the $q,\eta$ variables, the free retarded correlator takes the particularly simple form:
+\begin{equation} \nonumber
+G(q,\eta)=\frac{1}{q^2},
+\end{equation}
+so that the inversion formula reads:
+\begin{equation} \nonumber
+\tilde{a}_{\mathcal O}
+=
+\frac{1}{
+h_J^{(\nu)}
+}
+\operatorname*{Res}_{\alpha=2s-d}
+\int_{\Lambda}^{\infty}
+\frac{\text{d}q}{q}\,
+q^{-\alpha-2}
+\int_{-1}^{1}
+\text{d}\eta\,
+(1-\eta^2)^{\nu-\frac12}
+C_J^{(\nu)}(\eta).
+\end{equation}
+The $\eta$ integral can be evaluated exactly using the orthogonality properties of the Gegenbauer polynomials:
+\begin{equation} \nonumber
+\frac{1}{
+h_J^{(\nu)}
+}\int_{-1}^{1}
+\text{d}\eta\,
+(1-\eta^2)^{\nu-\frac12}
+C_J^{(\nu)}(\eta)
+=\delta_{J,0} \ ,
+\end{equation}
+showing that only $J=0$ operators contribute. The inversion formula simplifies to:
+\begin{equation} \nonumber
+\tilde{a}_{\mathcal O}
+=
+\delta_{J,0}
+\operatorname*{Res}_{\alpha=2s-d}
+\int_{\Lambda}^{\infty}
+\text{d}q\,
+q^{-\alpha-3}.
+\end{equation}
+The $q$ integral converges for $\mathrm{Re}(\alpha)>-2$, where it evaluates to:
+\begin{equation} \nonumber
+\int_{\Lambda}^{\infty}
+\text{d}q\,
+q^{-\alpha-3}
+=
+\frac{\Lambda^{-\alpha-2}}{\alpha+2}.
+\end{equation}
+The analytic continuation of the right-hand side has a pole at $\alpha=-2$, which translates into a pole at $\Delta=0$. Thus, the inversion formula correctly identifies the identity as the only operator contributing to the thermal Polyakov block decomposition:
+\begin{equation} \nonumber
+    \tilde{a}_{\mathcal O}=\delta_{J,0} \delta_{\Delta,0} \ .
+\end{equation}
+
+\subsection{Application: $\mathrm O(N)$ model in $d=4-\varepsilon$}
+
+We test the inversion formula \eqref{eq:final_inversion_formula} not only on free theories, but also on weakly interacting ones. The perfect playground is provided by the $\mathrm O(N)$ model in $d=4-\varepsilon$, since in this theory only one operator, $\phi^2$, contributes at order $O(\varepsilon)$ to the discontinuity. At the same time, we will assume the absence of arc contributions \cite{Barrat:2025nvu}. 
+
+The first step is to build the retarded correlator that will later be inverted. Following the decomposition in $q,\eta$ coordinates \eqref{eq:OPE_q_eta}, we start by considering the contribution from the identity operator:
+%
+\begin{equation} \nonumber
+    G^{\mathds{1}}(q,\eta)=\frac{1}{q^2} \;.
+\end{equation}
+%
+The contribution of the $\phi^2$ operator reads
+%
+\begin{equation} \nonumber
+    G^{\phi^2}(q,\eta)=\frac{\tilde{a}^{(0)}_{\phi^2}+\varepsilon \tilde{a}^{(1)}_{\phi^2}}{q^{4+\varepsilon (\gamma_{\phi^2}-1)}} +O(\varepsilon^2)\,,
+\end{equation}
+%
+where $\Delta_{\phi^2}=2\Delta_\phi+\varepsilon \gamma_{\phi^2}$, with $\gamma_{\phi^2}=\frac{N+2}{N+8}$.
+
+The full retarded correlator at order $O(\varepsilon)$ reads:
+\begin{equation} \label{eq: expcorreps}
+    G(q,\eta)=\frac{1}{q^2}+\frac{\tilde{a}^{(0)}_{\phi^2}+\varepsilon \tilde{a}^{(1)}_{\phi^2}}{q^4}+\frac{\varepsilon \tilde{a}^{(0)}_{\phi^2}(1-\gamma_{\phi^2})}{q^4}\log q +O(\varepsilon^2)\;.
+\end{equation}
+
+We can substitute this expression into the inversion formula given in \eqref{eq:final_inversion_formula} and expand the final result to order $O(\varepsilon)$. Since the retarded correlator is not a function of $\eta$, the $\eta$ integral is trivial and the inversion formula simplifies:
+\begin{equation} \nonumber
+\tilde{a}_{\mathcal O}
+=\delta_{J,0}
+\operatorname*{Res}_{\alpha=2s-d}
+\int_{\Lambda}^{\infty}
+\frac{\text{d}q}{q}\,
+q^{-\alpha} \left( \frac{1}{q^2}+\frac{\tilde{a}^{(0)}_{\phi^2}+\varepsilon \tilde{a}^{(1)}_{\phi^2}}{q^4}+\frac{\varepsilon \tilde{a}^{(0)}_{\phi^2}(1-\gamma_{\phi^2})}{q^4}\log q \right)+O(\varepsilon^2)
+\ .
+\end{equation}
+The $q$ integral can be easily performed and it gives
+\begin{multline} \nonumber
+    \tilde{a}_{\mathcal O}
+=\delta_{J,0}
+\operatorname*{Res}_{\alpha=2s-d} \bigg[ \frac{\Lambda^{-\alpha-2}}{\alpha+2}
++
+\left(
+\tilde{a}_{\phi^2}^{(0)}
++
+\varepsilon\,\tilde{a}_{\phi^2}^{(1)}
+\right)
+\frac{\Lambda^{-\alpha-4}}{\alpha+4}
+\\+
+\varepsilon\,\tilde{a}_{\phi^2}^{(0)}
+\left(1-\gamma_{\phi^2}\right)
+\Lambda^{-\alpha-4}
+\left(
+\frac{\log\Lambda}{\alpha+4}
++
+\frac{1}{(\alpha+4)^2}
+\right) \bigg]
++O(\varepsilon^2) \ .
+\end{multline}
+Naively evaluating the residues at this stage would lead to a non-trivial dependence on the cutoff $\Lambda$, which is not allowed by construction. Indeed, the correct way to proceed is to redefine the cutoff:
+\begin{equation} \nonumber
+    \log \Lambda = \lambda \ , \qquad \Lambda^{-\alpha-n}=1-(\alpha+n)\lambda+\frac{1}{2}(\alpha+n)^2 \lambda^2 + \dots 
+\end{equation}
+Under this redefinition, a precise cancellation makes the pole structure of the integral clearer:
+\begin{equation} \nonumber
+    \tilde{a}_{\mathcal O}
+=\delta_{J,0}
+\operatorname*{Res}_{\alpha=2s-d} \left[ \frac{1}{\alpha+2}
++
+\left(
+\tilde{a}_{\phi^2}^{(0)}
++
+\varepsilon\,\tilde{a}_{\phi^2}^{(1)}
+\right)
+\frac{1}{\alpha+4}
+\\+
+\varepsilon\,\tilde{a}_{\phi^2}^{(0)}
+\left(1-\gamma_{\phi^2}\right)
+\frac{1}{(\alpha+4)^2}\right]
++O(\varepsilon^2) \ .
+\end{equation}
+Since we are working perturbatively at order $O(\varepsilon)$, it is possible to eliminate the second-order pole by shifting one of the simple poles:
+\begin{equation} \nonumber
+    \tilde{a}_{\mathcal O}
+=\delta_{J,0}
+\operatorname*{Res}_{\alpha=2s-d} \left[ \frac{1}{\alpha+2}
++
+\frac{
+\tilde{a}_{\phi^2}^{(0)}
++
+\varepsilon\,\tilde{a}_{\phi^2}^{(1)}}{\alpha+4-\varepsilon 
+\left(1-\gamma_{\phi^2}\right)}
+\right]
++O(\varepsilon^2) \ .
+\end{equation}
+In conclusion, we recover exactly the same CFT data we started from at the beginning of this section. Although this exercise may seem trivial, let us highlight the fact that the correlator~\eqref{eq: expcorreps} could be replaced by any perturbative computation in a weakly-coupled theory: requiring the final result to be independent of the cutoff and absorbing double poles through pole-shifting, we would have recovered non-trivial thermal CFT data.
+
+\subsection{Inversion formula in $2d$} \label{ssec: 2dinversion}
+In the previous sections we discussed the inversion formula for $d>2$. In two dimensions, for kinematical reasons, the thermal OPE blocks are different and as a consequence their KMS-symmetric inversion is different. In fact, the expansion from which we start in two spacetime dimensions is given in~\eqref{eq:GMI-momentum2d}.
+Making use of the orthogonality condition of Chebyshev polynomials, we can straightforwardly derive the $2d$ version of the inversion formula \eqref{eq:Euclidean_inversion_formula}:
+\begin{equation}
+\tilde{a}^{2d}_{\mathcal O}
+=
+\frac{1}{\pi}\frac{2}{1+\delta_{J,0}}
+\operatorname*{Res}_{\alpha=2s-2}
+\int_{\Lambda}^{\infty}
+\frac{\text{d}q}{q}\,
+q^{-\alpha}
+\int_{-1}^{1} \text{d}\eta\,
+(1-\eta^2)^{-\frac12}
+T_{J}(\eta)
+G(q,\eta) \ .
+\label{eq:2dEuclidean_inversion_formula}
+\end{equation}
+
+We can use the exact correlator we considered in Section~\ref{subsec:2dBorel} to test this formula. In $q,\eta$ coordinates it reads:
+
+\begin{equation} \nonumber
+G(q,\eta)
+=
+-\pi
+\left[
+\psi
+\!\left(
+\frac12
+-
+\frac{q}{4\pi}
+\left(\eta+i \sqrt{1-\eta^2} \right)
+\right)
++
+\psi
+\!\left(
+\frac12
+-
+\frac{q}{4\pi}
+\left(\eta-i \sqrt{1-\eta^2} \right)
+\right)
+\right] \ .
+\end{equation}
+We verify that the inversion formula \eqref{eq:2dEuclidean_inversion_formula} returns the correct coefficients. In this case, it is convenient to set $\eta=\cos \vartheta$ and change variables: the inversion formula reads:
+\begin{equation} \nonumber
+\tilde{a}^{2d}_{\mathcal O}
+=
+\frac{1}{\pi}\frac{2}{1+\delta_{J,0}}
+\operatorname*{Res}_{\alpha=2s-2}
+\int_{\Lambda}^{\infty}
+\frac{\text{d}q}{q}\,
+q^{-\alpha}
+\int_{0}^{\pi} \text{d}\vartheta\,
+\cos (J \vartheta)
+G(q,\vartheta) \ ,
+\end{equation}
+while the retarded correlator simplifies to:
+\begin{equation} \nonumber
+G(q,\eta)
+=
+-\pi
+\left[
+\psi
+\!\left(
+\frac12
+-
+\frac{q e^{i \vartheta}}{4\pi}
+\right)
++
+\psi
+\!\left(
+\frac12
+-
+\frac{q  e^{-i \vartheta}}{4\pi}
+\right)
+\right] \ .
+\end{equation}
+We start with the evaluation of the $\vartheta$ integral, which is denoted by $I_J(q)$ in the following.
+It can be simplified by introducing the complex variable $z=e^{i \vartheta}$: 
+\begin{equation} \label{eq: complexint}
+   I_{J}(q)= 
+-\pi^2 \oint_{|z|=1} \frac{\text{d}z}{2 \pi i} \,
+\left(
+\frac{1}{z^{1+J}}
++
+\frac{1}{z^{1-J}}
+\right)
+\psi
+\!\left(
+\frac12
+-
+\frac{q z}{4\pi}
+\right) \ .
+\end{equation}
+%
+Evaluating these integrals is not straightforward since the pole locations are $q$-dependent. We then focus on performing the $q$ integral first:
+\begin{equation} \nonumber
+   H_{J}(z)=\int_{\Lambda}^{\infty}
+\frac{\text{d}q}{q}\,
+q^{-\alpha} \psi
+\!\left(
+\frac12
+-
+\frac{q z}{4\pi}
+\right) \ .
+\end{equation}
+%
+Since the integration goes from $\Lambda$ to $\infty$, it is convenient to use the large-$q$ asymptotic expansion of the digamma function:
+%
+\begin{equation} \nonumber
+    \psi
+\!\left(
+\frac12
+-
+\frac{q z}{\mu}
+\right) \sim \log\left(-
+\frac{q z}{4\pi} \right) + \sum_{n=1}^{\infty}  \left(\frac{4\pi}{q}\right)^{2n}\frac{(1-2^{1-2n})B_{2n}}{2n \; z^{2n}} \ ,
+\end{equation}
+where $\mu$ is a regulator and $B_{2n}$ is the $2n$-th Bernoulli number. Substituting it into the $H_{J}(z)$ integral, we find the analytic continuation:
+\begin{equation} \nonumber
+    H_{J}(z)=\frac{\Lambda^{-\alpha}}{\alpha^2}+\frac{\Lambda^{-\alpha}}{\alpha}\log\left(-\frac{z \Lambda}{4 \pi} \right) + \sum_{n=1}^{\infty} \frac{\Lambda^{-\alpha-2n}}{\alpha+2n}\left(4\pi\right)^{2n}\frac{(1-2^{1-2n})B_{2n}}{2n \; z^{2n}} \ .
+\end{equation}
+Applying the contour integral in Equation~\eqref{eq: complexint}, we can easily pick up the residues in $z$ (or perform a contour integration, in the presence of the logarithm), ending up with the result:
+\begin{multline} \nonumber
+    \tilde{a}^{2d}_{\mathcal O}
+=
+-\frac{2 \pi}{1+\delta_{J,0}}
+\operatorname*{Res}_{\alpha=-\Delta} \bigg[\frac{\Lambda^{-\alpha}}{\alpha^2} \delta_{J,0}+ \frac{\Lambda^{-\alpha}}{\alpha} \log\left(\frac{ \Lambda}{\mu} \right) \delta_{J,0}\\+\sum_{n=1}^{\infty}  \frac{\Lambda^{-\alpha-2n}}{\alpha+2n}\frac{\left(4\pi\right)^{2n}}{4n}(1-2^{1-2n})B_{2n} (\delta_{J, 2n}+\delta_{J, -2n}) \bigg] \ .
+\end{multline}
+To show explicitly that the result is independent of the cutoff $\Lambda$, we relabel:
+\begin{equation} \nonumber
+    \log\left(\frac{\Lambda}{\mu}\right)=\lambda \ , \quad \Lambda^{-\alpha-2n}=\left(1-(\alpha+2n)\log \mu-(\alpha+2n)\lambda+\dots\right) \ ,
+\end{equation}
+and this greatly simplifies the pole structure:
+\begin{equation} \nonumber
+     \tilde{a}^{2d}_{\mathcal O}
+=
+-\frac{4 \pi}{1+\delta_{J,0}}
+\operatorname*{Res}_{\alpha=-\Delta} \bigg[-\frac{\log \mu}{\alpha} \delta_{J,0}+\sum_{n=1}^{\infty}  \frac{1}{\alpha+2n}\frac{\left(4\pi\right)^{2n}}{4n}(1-2^{1-2n})B_{2n} (\delta_{J, 2n}+\delta_{J, -2n}) \bigg] \ .
+\end{equation}
+We first treat carefully the pole at $\Delta=0$, which corresponds to the identity operator; the coefficient reads:
+\begin{equation} \nonumber
+    \tilde{a}^{2d}_{\mathds{1}}=2 \pi  \log \mu \ .
+\end{equation}
+Despite the appearance of the regulator $\mu$, this is simply due to the fact that by applying the definition \eqref{eq: def2datilde} we end up with a divergent $\Gamma(0)$, which is regularized by $\mu.$ The remaining poles are simpler to handle and yield, when selecting $J>0$,
+%
+\begin{equation} \nonumber
+     \tilde{a}^{2d}_{J}
+=\frac{\pi}{n} \left(4\pi\right)^{2n}(2^{1-2n}-1)B_{2n} \; \delta_{J, 2n} \; \delta_{\Delta,2n} \ ,
+\end{equation}
+which is in perfect agreement with the known value of these coefficients. It is important to note that the inversion formula automatically generates the selection rules for spin and conformal dimension, reproducing the correct spectrum of operators associated with thermal Polyakov blocks.
+
+
+\subsection{QNMs at large momentum and the inversion formula}
+In this section we investigate the general consequences of applying the momentum-space inversion formula under the same assumption adopted in the case \(k=0\), namely that the retarded correlator is meromorphic in the complex \(\omega\)-plane. More precisely, we assume that the subtracted correlator admits the representation:
+\begin{equation}
+g_R(\omega,k)
+=
+\sum_n
+\frac{r_n(k)}
+{\omega-\omega_n(k)},
+\label{eq:meromorphic-ansatz}
+\end{equation}
+where both the quasinormal frequencies and their residues are now allowed to depend on the spatial momentum. In terms of the variables \((q,\eta)\), this becomes: 
+\begin{equation}
+G(q,\eta)
+=
+\sum_n
+\frac{r_n\!\left(q \, \chi (\eta)\right)}
+{-iq\eta-\omega_n\!\left(q\, \chi(\eta)\right)},
+\label{eq:qeta-meromorphic}
+\end{equation}
+where \(\chi(\eta)=\sqrt{1-\eta^2}\). Unlike the case \(k=0\), the main difficulty is that the functional dependence of the quasinormal frequencies and residues on the spatial momentum is, in general, unknown. Consequently, the inversion formula cannot be applied directly without further input.
+
+The Euclidean inversion formula derived in the previous section, however, provides precisely the information needed to overcome this difficulty. Since the OPE coefficients are extracted from the ultraviolet region, as emphasized by the presence of the cutoff \(\Lambda\), only the large-momentum behavior of the correlator is relevant.\footnote{The fact that only large momentum is relevant does not imply that an expansion around low momentum would not give any information. We will explore this direction in Section~\ref{sec:deepir}.} This suggests that the detailed low-energy dependence of \(\omega_n(k)\) and \(r_n(k)\) is largely irrelevant for the inversion procedure. Motivated by this observation, we develop a systematic large-\(k\) expansion of the quasinormal frequencies and residues, in complete analogy with the large-mode-number expansion discussed in Section~\ref{sec:UVIR}.
+
+We now assume that the quasinormal frequencies admit a large-momentum expansion of the form:
+\begin{equation}
+\omega_n(k)
+=
+v_n\,k
++
+\mu_n\,k^{1-\delta}
++
+O(k^{1-2\delta}) \ ,
+\qquad
+\delta>0 \ ,
+\label{eq:omega-large-k}
+\end{equation}
+together with a similar expansion for the residues,
+\begin{equation}
+r_n(k)
+=
+\rho_n\,k^\sigma
++
+\rho_n^{(1)}\,k^{\sigma-\delta}
++
+O(k^{\sigma-2\delta})\ .
+\label{eq:r-large-k}
+\end{equation}
+The coefficients $v_n$, $\mu_n$, $\rho_n,\ldots$ are independent of $k$, although they may depend on the mode number $n$ and on the quantum numbers of the channel. Introducing the variables \(q,\eta\), it is convenient to define:
+\begin{equation}
+A_n(\eta)
+\equiv
+i\eta+v_n\chi(\eta) \ .
+\label{eq:An-def}
+\end{equation}
+The denominator can then be rewritten as follows:
+\begin{align}
+-iq\eta-\omega_n(q \, \chi(\eta))
+&=
+-qA_n(\eta)
+\left[
+1+
+\frac{\mu_n\chi(\eta)^{1-\delta}}
+{A_n(\eta)}
+q^{-\delta}
++
+O(q^{-2\delta})
+\right] \ ,
+\label{eq:denominator-expand}
+\end{align}
+%
+which immediately gives
+%
+\begin{equation}
+\frac{1}
+{-iq\eta-\omega_n(q \, \chi(\eta))}
+=
+-\frac{1}{qA_n(\eta)}
++
+\frac{\mu_n\chi(\eta)^{1-\delta}}
+{q^{1+\delta}A_n(\eta)^2}
++ O(q^{-1-2\delta}) \ .
+\label{eq:denominator-leading}
+\end{equation}
+We can expand the numerator with a similar procedure:
+\begin{equation}
+r_n(q \,\chi(\eta))
+=
+\rho_n
+q^\sigma
+\chi(\eta)^\sigma
++
+\rho_n^{(1)}
+q^{\sigma-\delta}
+\chi(\eta)^{\sigma-\delta}
++
+O(q^{\sigma-2\delta}) \ .
+\label{eq:residue-leading}
+\end{equation}
+Finally, multiplying the two expansions, one finds the full expansion of the correlator at large $k$:
+\begin{align}
+\frac{r_n(q \, \chi(\eta))}
+{-iq\eta-\omega_n(q\, \chi(\eta))}
+&=
+-\rho_n
+q^{\sigma-1}
+\frac{\chi(\eta)^\sigma}
+{A_n(\eta)}
+\nonumber\\
+&\quad
++
+q^{\sigma-1-\delta}
+\left[
+\rho_n\mu_n
+\frac{\chi(\eta)^{\sigma+1-\delta}}
+{A_n(\eta)^2}
+-
+\rho_n^{(1)}
+\frac{\chi(\eta)^{\sigma-\delta}}
+{A_n(\eta)}
+\right]
++
+ O(q^{\sigma-1-2\delta}) \ .
+\label{eq:single-mode-subleading}
+\end{align}
+Therefore the leading contribution of each quasinormal mode factorizes into a power of the radial momentum multiplied by a purely angular function:
+\begin{equation}
+\frac{r_n(q \, \chi(\eta))}
+{-iq\eta-\omega_n(q\, \chi(\eta))}
+=
+-\rho_n
+q^{\sigma-1}
+\frac{\chi(\eta)^\sigma}
+{i\eta+v_n\chi(\eta)}
++
+ O(q^{\sigma-1-\delta}) \ .
+\label{eq:single-mode-leading}
+\end{equation}
+The crucial observation is that the leading contribution has exactly the same structure as the momentum-space OPE: a power of the radial variable multiplied by a function of the angular variable alone. Consequently, the Euclidean inversion formula derived in the previous section can be applied term by term to the large-$k$ expansion of each quasinormal mode, relating its asymptotic data directly to the thermal OPE coefficients.
+
+\paragraph{Consequences of the inversion formula.}
+
+Equation \eqref{eq:single-mode-leading} is the direct analogue of the large-\(\omega\) expansion at \(k=0\): every simple pole contributes a universal
+factor \(1/q\), so the large-\(q\) power is fixed by the large-\(k\) growth of
+the residue. Since the inversion formula selects the coefficient of
+\(
+  q^{2s-d}
+\),
+consistency requires \( \sigma - 1 = 2s-d\) or, equivalently:
+\begin{equation}
+  r_n(k)\sim k^{2s-d+1}
+  \ .
+  \label{eq:main-scaling}
+\end{equation}
+Thus the residues grow by one extra power of \(k\) relative to the correlator
+itself. This is the generic non-zero-momentum counterpart of the \(k=0\)
+statement that the UV/OPE coefficient is extracted from the large-frequency
+asymptotics of the pole sum. More explicitly, the minimal UV ansatz is:
+\begin{equation}
+  \omega_n(k)=v_n k + O(k^{1-\delta}),
+  \qquad
+  r_n(k)=\rho_n^{(s)}\,k^{2s-d+1} +  O(k^{2s-d+1-\delta}).
+  \label{eq:minimal-uv-ansatz}
+\end{equation}
+The superscript on \(\rho_n^{(s)}\) emphasizes that different OPE powers are
+associated with different large-\(k\) coefficients in the residue expansion. The leading power associated with the
+identity is:
+\begin{equation}
+  r_n(k)
+  =
+  \rho_n\,k^{2\Delta_\phi-d+1}
+  +
+  O \!\left(k^{2\Delta_\phi-d+1-\delta}\right).
+  \label{eq:identity-large-k}
+\end{equation}
+So, just as in the one-dimensional discussion, the identity fixes the first
+allowed asymptotic growth of the QNM residues.
+
+We now examine what the inversion formula predicts from this large-$k$ expansion.
+Substituting \eqref{eq:minimal-uv-ansatz} into \eqref{eq:qeta-meromorphic} gives:
+\begin{equation}
+  G(q,\eta)
+  % -G_{\mathrm{arcs}}(q,\eta)
+  \approx
+  -\,q^{2s-d}
+  \sum_n
+  \rho_n^{(s)}
+  \frac{\chi(\eta)^{2s-d+1}}{i\eta + v_n \chi(\eta)}
+  + O\!\left(q^{2s-d-\delta}\right).
+  \label{eq:full-leading}
+\end{equation}
+%
+Inserting this into~\eqref{eq:final_inversion_formula}, focusing
+on the pole \(\alpha=2s-d\), and using $\chi(\eta)=\sqrt{1-\eta^2}$, we find
+%
+\begin{equation}
+    \tilde{a}_{\mathcal O}
+=
+-\frac{1}
+{
+h_J^{(\nu)}}
+\sum_n
+  \rho_n^{(s)}
+\int_{-1}^{1}
+\text{d}\eta\,
+  \frac{(1-\eta^2)^{s-1}
+C_J^{(\nu)}(\eta)}{i\eta + v_n \sqrt{1-\eta^2}} \ .
+  \label{eq:final-uv}
+\end{equation}
+
+The radial Mellin integral has disappeared completely. The only remnant of the
+QNM data is the angular kernel determined by the asymptotic slopes \(v_n\) and
+the corresponding residue coefficients \(\rho_n^{(s)}\). 
+
+To proceed, note that there are no poles on the integration path as long as $\text{Re}(v_n) \neq 0$.\footnote{If instead $\text{Re}(v_n) = 0$, there is always a pole on the integration path, and the computation requires a $+i0$ prescription. This corresponds to QNMs that are very close to the imaginary axis in the large-$k$ limit. In this section, we will not consider this case, but an example of $+i0$ prescription in the computation of the inversion formula can be found in Section~\ref{sec:deepir}.}
+Thus, the integral converges and can be evaluated.
+Assuming $J$ even,\footnote{The case $J$ odd is not automatically ruled out by the inversion formula, but it should be regarded as unphysical.} the integral reads:
+\begin{multline} \nonumber
+    \tilde{a}_{\mathcal O}
+  =
+  -\,\frac{1}{h_J^{(\nu)}}
+  \sum_n \rho_n^{(s)} v_n \sum_{m = 0}^{J/2} \frac{(-1)^m 2^{J-2m}(\nu)_{J-m}}{m! (J-2m)!} \\\times \frac{\Gamma(J/2-m+1/2)\Gamma(s+1/2)}{\Gamma(J/2-m+s+1)} {}_2F_1\!\left(
+\begin{matrix}
+1,s+\frac12\\
+s-m+1+\frac{J}{2}
+\end{matrix}
+;1-v_{n}^2
+\right)
+   \ .
+\end{multline}
+
+
+As a first application, let us consider the contribution of the identity operator. In this case $\tilde{a}_{\mathbb 1} =1$, $J = 0$ and $s = \Delta_\phi$,
+while \(C_0^{(\nu)}(\eta)=1\). The general inversion formula \eqref{eq:final-uv} therefore reduces to:
+\begin{equation}
+1
+=
+-\frac{1}{h_0^{(\nu)}}
+\sum_n
+\rho_n^{(\Delta_\phi)} v_n \frac{\Gamma(\Delta_\phi+1/2)\sqrt{\pi}}{\Gamma(\Delta_\phi+1)} {}_2F_1\!\left(
+\begin{matrix}
+1,\Delta_\phi+\frac12\\
+\Delta_\phi+1
+\end{matrix}
+;1-v_{n}^2
+\right) \ 
+.
+\label{eq:identity-sumrule}
+\end{equation}
+This relation provides the leading constraint on the asymptotic quasinormal mode data. In particular, it fixes a weighted sum of the leading residue coefficients in terms of the asymptotic velocities \(v_n\), independently of the detailed structure of the low-lying spectrum.
+
+Equation~\eqref{eq:identity-sumrule} is the natural non-zero momentum counterpart of the \(k=0\) identity sum rule. Just as in the zero-momentum case, the identity operator completely determines the leading ultraviolet behavior of the pole decomposition. Higher-dimensional operators then provide systematic corrections, constraining the subleading coefficients in the large-\(k\) expansion of the quasinormal frequencies and residues.
+
+\paragraph{Generalization to multiple asymptotic families.}
+
+The discussion above extends straightforwardly to the more realistic situation in which the quasinormal modes organize themselves into several asymptotic families, labeled by an index $\lambda$. The natural large-$k$ ansatz is:
+\begin{equation}
+\omega_{n,\lambda}(k)
+=
+v_{n,\lambda}\,k
++
+O(k^{1-\delta}),
+\qquad
+r_{n,\lambda}(k)
+=
+\sum_{s'}
+\rho_{n,\lambda}^{(s')}
+k^{2s'-d+1}
++\cdots,
+\label{eq:families}
+\end{equation}
+where each family is characterized by its own asymptotic slope and residue expansion.
+
+Applying the inversion formula at the pole $\alpha=2s-d$ immediately projects onto the coefficient multiplying the corresponding power of $k$. One therefore finds
+\begin{equation}
+    \tilde{a}_{\mathcal O}
+=
+-\frac{1}
+{
+h_J^{(\nu)}}
+\sum_{n,\lambda}
+  \rho_{n,\lambda}^{(s)}
+\int_{-1}^{1}
+\text{d}\eta\,
+  \frac{(1-\eta^2)^{s-1}
+C_J^{(\nu)}(\eta)}{i\eta + v_{n,\lambda} \sqrt{1-\eta^2}} \ .
+  \label{eq:families-final}
+\end{equation}
+As in the case of a single QNM family, the inversion formula automatically isolates the coefficient associated with the desired OPE power. Different terms in the large-$k$ residue expansion never mix, and each family contributes additively to the thermal OPE coefficient. In this sense, the large-$k$ expansion of the residues is naturally dual to the ultraviolet OPE expansion: every power in the OPE corresponds to a unique power in the asymptotic residue expansion.
+
+A further simplification occurs whenever the asymptotic velocity becomes independent of the mode number within a given family:
+\begin{equation}
+v_{n,\lambda}=v_\lambda \ .
+\label{eq:constant-v}
+\end{equation}
+In this case the angular dependence factorizes and Equation~\eqref{eq:families-final} reduces to:
+\begin{equation}
+    \tilde{a}_{\mathcal O}
+=
+-\frac{1}
+{
+h_J^{(\nu)}}\sum_{\lambda} \mathcal I_{J,s}^{(\nu)}(v_{\lambda})
+\sum_{n,\lambda}
+  \rho_{n,\lambda}^{(s)}
+ \,,
+ \label{eq:factorized-family}
+\end{equation}
+%
+where we have denoted the previously computed $\eta$-integral by
+%
+\begin{equation}
+\mathcal I_{J,s}^{(\nu)}(v_{\lambda})
+=
+\int_{-1}^{1}
+\text{d}\eta\,
+  \frac{(1-\eta^2)^{s-1}
+C_J^{(\nu)}(\eta)}{i\eta + v_{\lambda} \sqrt{1-\eta^2}} \ .
+\label{eq:kernel-def}
+\end{equation}
+%
+Equation~\eqref{eq:factorized-family} provides the simplest realization of the momentum-space inversion formula. In this approximation, the entire dependence on the asymptotic kinematics is encoded in the universal kernel $\mathcal I_{J,s}^{(\nu)}(v_{\lambda})$, while the dynamical information is reduced to the sums of the asymptotic residue coefficients. This form is particularly convenient when fitting numerical or holographic quasinormal mode spectra.
+
+
+
+
+\subsection{Application: $\mathrm O(N)$ model at large $N$}
+\label{subsec:ONlargeN}
+We now consider the case of the large-$N$ $\mathrm O(N)$ model in $d=3$, defined by the Lagrangian: 
+\begin{equation} \nonumber
+    \mathcal L = \frac{1}{2}(\partial \phi)^2+\frac{1}{2}\sigma \phi^2 \ ,
+\end{equation}
+where $\sigma$ is the Hubbard--Stratonovich field.
+The retarded two-point function of identical fundamental scalars is known exactly and given by
+%
+\begin{equation} 
+  g_R(\omega,k)
+  =
+  \frac{1}{k^2-\omega^2+m_{\mathrm{th}}^2} \ ,
+  \label{eq:ON-E}
+\end{equation}
+with a thermal mass given in terms of the golden ratio:
+\begin{equation}
+  m_{\mathrm{th}}^2 = \langle \sigma\rangle_\beta
+  =
+  \left(\log\varphi^2\right)^2,
+  \qquad
+  \varphi= \frac{1+\sqrt5}{2}.
+  \label{eq:ON-mth}
+\end{equation}
+\paragraph{Inverting the correlator.}
+In $q,\eta$ coordinates, the thermal retarded correlator in momentum space takes a particularly simple form:
+\begin{equation} \nonumber
+     G(q,\eta)=\frac{1}{q^2 +m_{\text{th}}^2 } \,.
+\end{equation}
+%
+Substituting it into the inversion formula, we obtain a factorization of the $q$ and $\eta$ integrals:
+\begin{equation} \nonumber
+\tilde{a}_{\mathcal O}
+=
+\frac{1}{
+h_J^{(1/2)}
+}
+\operatorname*{Res}_{\alpha=2s-3}
+\int_{\Lambda}^{\infty}
+\text{d}q \,
+\frac{q^{-\alpha-1}}{q^2 +m_{\text{th}}^2 }
+\int_{-1}^{1}
+\text{d}\eta\,
+P_J(\eta) \ .
+\end{equation}
+The $\eta$-integral can be evaluated immediately and yields a selection rule for $J=0$, whereas the $q$-integral yields a hypergeometric function:
+\begin{equation} \nonumber
+\tilde{a}_{\mathcal O}
+=
+\delta_{J,0}
+\operatorname*{Res}_{\alpha=2s-3}\left[\frac{\Lambda^{-2-\alpha}}{\alpha +2} \;  {}_2F_1\!\left(
+\begin{matrix}
+1,\alpha/2+1\\
+\alpha/2+2
+\end{matrix}
+;-\frac{m_{\text{th}}^2}{\Lambda^2}
+\right)\right] \ .
+\end{equation}
+The hypergeometric function's series representation exposes all the poles:
+\begin{equation} \nonumber
+    \tilde{a}_{\mathcal O}
+=
+\delta_{J,0}
+\operatorname*{Res}_{\alpha=2s-3}\left[\sum_{m=0}^{\infty} (-m_{\text{th}}^2)^{m} \frac{\Lambda^{-\alpha-2-2m}}{\alpha+2+2m} \right] \ .
+\end{equation}
+From this expression, we extract the full set of thermal data contributing to the thermal Polyakov decomposition:
+\begin{equation} \nonumber
+    \tilde{a}_{[\sigma^m]}=(-1)^m m_{\text{th}}^{2m} \ , \quad \Delta=2m=0,2,4\dots 
+\end{equation}
+
+
+
+\paragraph{The large-$k$ limit from inversion.}
+Having verified the microscopic correlator, we now illustrate the implications of the inversion formula applied to the large-$k$ limit.
+The retarded correlator \eqref{eq:ON-E} is meromorphic and it trivially satisfies the assumptions adopted throughout this work. Its partial-fraction decomposition reads:
+\begin{equation}
+g_R(\omega,k)
+=
+\frac{r_+(k)}{\omega-\omega_+(k)}
++
+\frac{r_-(k)}{\omega-\omega_-(k)} \ ,
+\label{eq:ON-pole-decomp}
+\end{equation}
+with poles and residues:
+\begin{equation}
+\omega_\pm(k)
+=
+\pm\sqrt{k^2+m_{\mathrm{th}}^2} \ , \qquad  r_\pm(k)
+=
+\mp\frac{1}{2\sqrt{k^2+m_{\mathrm{th}}^2}} \ .
+\label{eq:ON-poles}
+\end{equation}
+
+The large-$N$ $O(N)$ model therefore realizes the simplest possible version of our general framework: instead of an infinite tower of quasinormal modes, the retarded correlator contains only two stable poles related by the retarded reality condition. The large-momentum expansion of the poles reads:
+\begin{equation}
+\omega_\pm(k)
+=
+\pm k
+\pm
+\frac{m_{\mathrm{th}}^2}{2k}
++
+O(k^{-3}) \ ,
+\label{eq:ON-omega-expand}
+\end{equation}
+which agrees with the general large-$k$ ansatz given in \eqref{eq:omega-large-k} with parameters:
+\begin{equation}
+v_\pm=\pm1 \ ,
+\qquad
+\delta=2\  .
+\label{eq:ON-vdelta}
+\end{equation}
+Similarly, the residues admit an expansion analogous to the one discussed in \eqref{eq:r-large-k}:
+\begin{equation}
+r_\pm(k)
+=
+\mp\frac{1}{2k}
+\pm
+\frac{ m_{\mathrm{th}}^2}{4k^3}
++
+ O(k^{-5}) \ .
+\label{eq:ON-r-expand}
+\end{equation}
+The leading behavior:
+\begin{align} \nonumber
+r_\pm(k)\sim k^{-1},
+\end{align}
+is precisely what is predicted by the general scaling law~\eqref{eq:main-scaling}. Indeed, for the identity operator, in the $3d$ large-$N$ $O(N)$ model one has $2\Delta_\phi-d+1=-1$,
+exactly reproducing the observed scaling.
+
+The first subleading correction scales as
+\(
+k^{-3},
+\)
+which is again in perfect agreement with the OPE. Indeed, the scalar operator
+\(
+\sigma
+\)
+has dimension
+\(
+\Delta_\sigma=2,
+\)
+and therefore
+\(
+2\Delta_\phi-\Delta_\sigma-d+1
+=
+-3 
+\).
+More generally, every successive term in the asymptotic expansion is naturally identified with the tower of scalar operators
+\(
+[\sigma^m],
+\)
+showing that the large-$k$ expansion of the residues precisely reproduces the thermal OPE.
+
+We now explicitly check the sum rules \eqref{eq:final-uv} and in particular \eqref{eq:identity-sumrule}.
+The compact inversion formula derived in the previous section can also be evaluated explicitly in this example.
+For the scalar sector ($J=0$), we introduce the angular kernel
+%
+\begin{equation}
+I_s(v)
+=
+\int_{-1}^{1}
+\text{d}\eta\,
+\frac{(1-\eta^2)^{s-1}}
+{i\eta+v\sqrt{1-\eta^2}} \ .
+\label{eq:Is-def}
+\end{equation}
+Adopting the change of variables
+\[
+\eta=\sin\vartheta \ ,
+\qquad
+\vartheta\in
+\left[
+-\frac{\pi}{2},
+\frac{\pi}{2}
+\right] \ ,
+\]
+one finds
+\begin{equation}
+I_s(v)
+=
+\int_{-\pi/2}^{\pi/2}
+\text{d}\vartheta\,
+\frac{\cos^{2s-1}\vartheta}
+{v\cos\vartheta+i\sin\vartheta} \ .
+\label{eq:Is-theta}
+\end{equation}
+For the two lightlike branches,
+\(
+v=\pm1,
+\)
+the denominator simplifies to a pure phase:
+\[
+\cos\vartheta+i\sin\vartheta=e^{i\vartheta} \ ,
+\qquad
+-\cos\vartheta+i\sin\vartheta=-e^{-i\vartheta} \ ,
+\]
+and the integrals can be evaluated exactly:
+\begin{align*}
+I_s(+1)
+&=
+\int_{-\pi/2}^{\pi/2}
+\text{d}\vartheta\,
+\cos^{2s-1}\vartheta\,
+e^{-i\vartheta}
+=
+\sqrt{\pi} \;
+\frac{\Gamma\!\left(s+\frac12\right)}
+{\Gamma(s+1)} \ , \\
+I_s(-1)
+&=
+-I_s(+1)\,,
+\end{align*}
+%
+where the odd contribution vanishes by symmetry of the integration interval.
+
+For the identity operator,
+\(
+s=\Delta_\phi=\frac12 \ ,
+\)
+and therefore
+\begin{equation}
+I_{1/2}(+1)=2 \ ,
+\qquad
+I_{1/2}(-1)=-2 \ .
+\label{eq:ON-identity-kernels}
+\end{equation}
+Using the leading coefficients of the residue expansion,
+\begin{equation} \nonumber
+\rho_+
+=
+-1 \ ,
+\qquad
+\rho_-
+=
+1 \ ,
+\end{equation}
+the identity sum rule \eqref{eq:identity-sumrule} becomes:
+\begin{equation} \nonumber
+    1
+=
+-\sum_{n=\pm}
+\rho_n v_n=-\left(-\frac{1}{2}-\frac{1}{2}\right) \ 
+.
+\end{equation}
+
+This example provides a particularly transparent illustration of the power of the inversion formula. The angular kernel can be evaluated analytically, and the identity contribution is reconstructed exactly from the two asymptotic lightlike branches of the retarded correlator. The same strategy extends straightforwardly to the higher scalar operators in the large-$N$ $\mathrm{O}(N)$ spectrum, whose contributions are encoded in the successive terms of the large-momentum expansion of the residues.
+
+\subsection{Deep IR and inversion formula}
+\label{sec:deepir}
+
+The OPE data for a thermal correlator in momentum space emerge naturally in the UV regime $(\omega, k \gg 1)$ \cite{Manenti:2019wxs,Caron-Huot:2009ypo}. In this work, by using the dispersion relation derived in position space \eqref{eq:GMI} and constructing the thermal correlator via thermal Polyakov blocks \eqref{eq:GMI_PolyakovBlocks}, we extend the validity of the OPE decomposition to the full $(\omega, k)$ plane. Furthermore, the decomposition into thermal Polyakov blocks in momentum space enables the formulation of the inversion formula presented in \eqref{eq:final_inversion_formula}. Given that this formula incorporates a built-in UV Mellin transform and a cutoff scale $\Lambda$, one might expect its sensitivity to be restricted to the UV regime. Nevertheless, it remains intriguing to investigate the sensitivity of the Euclidean inversion formula to the IR regime and to determine whether OPE coefficient contributions can be extracted from the deep-IR limit of the momentum-space correlator.
+
+
+Since the thermal analytic bootstrap has, to date, been primarily formulated for scalar two-point functions, applying it to hydrodynamic correlators -- such as those associated with conserved currents or the stress-energy tensor -- remains outside the scope of this work. Instead, we focus on toy models in two and four dimensions and observe that the inversion formula is, to some extent, sensitive to IR data. Quantifying this sensitivity remains challenging, as we do not anticipate recovering exact OPE coefficients for specific theories. Nonetheless, we demonstrate in the following through explicit computations that the inversion formula yields non-vanishing results for operators with physically reasonable quantum numbers. This suggests that the Euclidean inversion formula may serve as a probe of the full correlator in different Lorentzian regimes, offering a promising avenue for future investigations into the thermal bootstrap’s reach beyond the high-momentum limit.
+
+\paragraph{Deep-IR correlators in $2d$: truncated series.}
+A precise definition of a deep-IR thermal correlator for scalar fields is not known; scalar densities, standard objects of interest in hydrodynamics, are to be interpreted as the time components of classically conserved currents $J^{\mu}$. Moreover, since CFT scalar operators can be decomposed into massive modes whose scale is set by the thermal mass, in the hydrodynamic regime they should decouple.
+Keeping these points in mind, we use the exact correlator given in~\eqref{eq:2dexactmom} to probe the IR regime by performing an $\omega,k \ll 1$ expansion and retaining the leading contributions.
+We start with the Taylor expansion of the thermal retarded correlator:
+%
+\begin{align}
+    g(\omega,k)=\sum_{n,m=0}^\infty \mu_n^{(2m)}\omega^n k^{2m} \ . \label{eq:2dhydroext}
+\end{align}
+%
+To perform an explicit computation, we use a set of $\mu_{n}^{2m}$ coefficients from the exact correlator for $\Delta_\phi=1$ Virasoro primaries given in \eqref{eq:2dexactmom}.
+The Taylor expansion reads
+%
+\begin{align} \label{eq: coeffhydro}
+g(\omega,k)
+=
+\mu_{0}^{(0)}
++
+\sum_{\substack{n,m\ge 0\\ n+2m\ge 1}}
+\left[\frac{
+2\pi\, i^n\,(-1)^{m}
+}{
+(4\pi)^{n+2m}
+}
+\binom{n+2m}{2m}
+\left(2^{n+2m+1}-1\right)
+\zeta(n+2m+1)\right]
+\omega^n k^{2m}.
+\end{align}
+%
+The idea is to define the IR-correlator as a truncated sum:
+%
+\begin{align}
+    g_{\text{IR}}(\omega,k)=\sum_{n,m=0}^M \mu_n^{(2m)}\omega^n k^{2m} 
+    \label{eq:ir-expansion-2d}
+\end{align}
+%
+and invert it through the inversion formula~\eqref{eq:2dEuclidean_inversion_formula}. We focus on a single monomial $\mu_n^{(2m)}\omega^n k^{2m} \subset g_{\text{IR}}(\omega,k)$: in $q, \eta$ coordinates it reads
+%
+\begin{equation} \nonumber
+    G_{\text{IR}}(q,\eta) \supset \mu_n^{(2m)}(-i)^n q^{n+2m} \eta^n (1-\eta^2)^m \ .
+\end{equation}
+%
+When substituted into the inversion formula, the $q$ and $\eta$ integrals factorize and can be solved separately.
+The $q$ integral can be solved immediately and returns a physical pole at $\Delta=0$ and a finite tower of non-physical poles in $\Delta=-n-2m$, with $n+m \neq 0$:
+\begin{equation} \nonumber
+    \tilde{a}^{2d}_{\mathcal O}
+=\frac{1}{\pi}\frac{2}{1+\delta_{J,0}}
+\sum_{n,m=0}^{M} (-i)^n \mu_{n}^{(2m)}
+\int_{-1}^{1} \text{d}\eta\,
+\eta^n (1-\eta^2)^{m-\frac12}
+T_{J}(\eta) \ , \quad \Delta=-n-2m \ .
+\end{equation}
+%
+The $\eta$ integral can be simplified by switching to the angular coordinate $\eta= \cos \vartheta$:
+\begin{equation} \nonumber
+    I_{J}(n,m)=\int_{0}^{\pi} \text{d}\vartheta\,
+(\cos \vartheta)^n (\sin \vartheta)^{2m}
+\cos(J \vartheta)=\sum_{k=0}^{m} \binom{m}{k}(-1)^{k}\int_{0}^{\pi} \text{d}\vartheta\, \cos^{n+2k} \vartheta 
+\cos(J \vartheta) \ .
+\end{equation}
+The remaining integral admits a closed form and it imposes  the selection rule: 
+\begin{equation} \label{eq: selection}
+    J+n \in 2 \mathbb Z^{\geq 0} \ .
+\end{equation}
+%
+If the selection rule is satisfied, the integral returns:
+%
+\begin{equation} \nonumber
+    I_{J}(n,m)=\sum_{k=0}^{m} (-1)^{k} \frac{\pi}{2^{n+2k}} \binom{m}{k} \binom{n+2k}{\frac{n+2k+J}{2}} \ .
+\end{equation}
+%
+For computational purposes, it is probably easier to directly compute the integral over $\vartheta$, once $m,n$ and $J$ have been fixed.
+The selection rules~\eqref{eq: selection} are nevertheless worth noting.
+First of all, they impose an upper bound on the spin $J$; secondly, note that the coefficients \eqref{eq: coeffhydro} are real when $n$ is even, and purely imaginary when $n$ is odd: physical even spins are associated with real coefficients, while unphysical odd ones are associated with imaginary coefficients. 
+
+In conclusion, the inversion of the truncated IR expansion of a retarded correlator returns:
+\begin{equation} \nonumber
+    \tilde{a}^{2d}_{\mathcal O}
+=\frac{1}{\pi}\frac{2}{1+\delta_{J,0}}
+\sum_{n,m=0}^{M} (-i)^n \mu_{n}^{(2m)}
+I_{J}(n,m) \ , \quad \Delta=-n-2m \ , \quad J+n \in 2 \mathbb Z^{\geq 0} \  .
+\end{equation}
+%
+We observe that all the $\Delta$-poles are located at negative integer values. 
+%
+The only physical pole is at $\Delta=0$, which corresponds to the identity operator. This is a first indication that the deep-IR modes partially contribute to the OPE data.
+All the other negative poles are not physical since they describe operators violating the unitarity bound; however, note that increasing $\Delta_\phi$ would allow us to obtain additional physical poles, even though we do not expect the associated coefficients $\tilde{a}^{2d}_{\mathcal{O}}$ to match their UV values. From an effective field theory point of view, we can see the interplay between $M$, the order of truncation in \eqref{eq:ir-expansion-2d}, and $\Delta\phi$, which is the scaling dimension of the external operator under study.
+\paragraph{Deep-IR correlators in $2d$: Padé approximation.}
+Another take on the deep-IR correlator is to truncate the Taylor expansion in~\eqref{eq:ir-expansion-2d} at order $M=2$, similarly to the previous paragraph, followed by a Padé approximation using an ansatz inspired by known hydrodynamic correlators.
+For the $\Delta_\phi=1$ example, the constant $\mu_0^{(0)}$ comes from a zeta function regularization, hence we focus on $\tilde{g}_{\text{IR}}(\omega,k)=g_{\text{IR}}(\omega,k)-\mu_0^{(0)}$ instead. 
+%
+We consider the diffusion channel and take $\omega \sim k^2  \sim \varepsilon^2$, and we retain terms only through order $O(\varepsilon^2)$ for simplicity:
+    \begin{equation} \nonumber
+    \tilde{g}_{\text{IR}}(\omega, k)\approx \mu_0^{(2)}k^2+\mu_1^{(0)}\omega \ .
+\end{equation}
+When we ignore the microscopic origin of each deep-IR mode, we can provide a minimal Padé approximation for the diffusion-like behavior and approximate the correlator above with:
+\begin{equation} \nonumber
+    \tilde{g}_{\text{IR}}(\omega, k)\approx \mu_1^{(0)}\omega\left[1+\frac{\mu_0^{(2)}}{\mu_1^{(0)}}\left(\frac{k^2}{\omega}\right)\right] \approx \frac{\mu_1^{(0)}\omega}{1-\frac{\mu_0^{(2)}}{\mu_1^{(0)}}\left(\frac{k^2}{\omega}\right)} \ ,  \qquad \left|\frac{\mu_0^{(2)}}{\mu_1^{(0)}} \frac{k^2}{\omega}\right| \ll 1 \ ,
+\end{equation}
+which reproduces the correct Taylor expansion up to the chosen order. The combination above is reminiscent of a Dyson resummation of single IR modes. The ansatz can be reshaped as follows:
+\begin{equation} \label{eq: diffusiontoy2d}
+     \tilde{g}_{\text{IR}}(\omega, k)\approx \frac{i \chi D \, \omega^2}{\omega-i D k^2} \ , \qquad \left|D \frac{k^2}{\omega}\right|\ll 1 
+\end{equation}
+where we indicated the regime where the comparison with the microscopic correlator (see Figure~\ref{fig:deepIR}) makes sense and we introduced the coefficients $D$ and $\chi$, reminiscent of hydrodynamics transport coefficients,. In the $\Delta_\phi=1$ Virasoro primary microscopic model, they have the following values:
+\begin{equation} \nonumber
+    D=-\frac{i \mu_{0}^{(2)}}{\mu_{1}^{(0)}}=\frac{7 \zeta(3)}{2 \pi^3}\approx 0.13570\dots \ , \quad \chi=\frac{(\mu_{1}^{(0)})^2}{\mu_{0}^{(2)}}=\frac{\pi^5}{14 \zeta(3)}\approx 18.184\dots
+\end{equation}
+%
+Note that the correlator \eqref{eq: diffusiontoy2d}, despite not being an hydrodynamic correlator, presents a diffusion pole.
+\begin{figure}[t]
+    \centering
+
+    \begin{subfigure}[t]{0.4962\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/Real_part.pdf}
+        \label{fig:deepIR-real}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.4962\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/Imaginary_part.pdf}
+        \label{fig:deepIR-imaginary}
+    \end{subfigure}
+    \caption{Real and imaginary part of the deep-IR Padé approximation $g_{\text{IR}}$ \eqref{eq: diffusiontoy2d} (blue line) and of the exact microscopic retarded correlator $g_{R}(\omega,k)-\mu_{0}^{0}$ \eqref{eq: coeffhydro} (orange line). We also plotted the absolute (black dashed) and relative (gray dashed) errors. The plots show the low-momentum limit $L \to \infty$, where $k=1/L$, $\omega=\lambda/L^2$, and $\lambda$ is big enough so that $|D/\lambda|\ll 1$. Here we chose $\lambda=5$, so that $|D/\lambda|\approx 0.027$.}
+    \label{fig:deepIR}
+\end{figure}
+
+We now explore the possibility to invert the correlator \eqref{eq: diffusiontoy2d}. In $q, \eta$ coordinates, this reads:
+\begin{equation} \nonumber
+     \tilde{G}_{\text{IR}}(q,\eta)\approx \frac{\chi D q \eta^2}{\eta+D q (1-\eta^2)} \ ,
+\end{equation}
+and the inversion formula is as follows, where we defined $D q = p$: 
+\begin{equation} \label{eq: inversion app}
+    \frac{\tilde{a}^{2d}_{\mathcal O}}{\chi  D^{\alpha}}
+=
+\frac{1}{\pi}\frac{2}{1+\delta_{J,0}}
+\operatorname*{Res}_{\alpha=-\Delta}
+\int_{D \Lambda}^{\infty}
+\text{d}p\,
+p^{-\alpha} 
+\int_{-1}^{1} \text{d}\eta\;
+\frac{\eta^2 (1-\eta^2)^{-\frac12}}{\eta+p (1-\eta^2)} \; T_{J}(\eta) \ .
+\end{equation}
+The computation of this inversion formula is rather involved, so we dedicate the appendix \ref{app: inte} to its detailed computation, and we provide the formulas to compute coefficients for an arbitrary large spin $J$ and conformal dimension $\Delta$. In the following, we limit ourselves to study the first few poles in the case $J=0$:
+\begin{equation} \nonumber
+     \tilde{a}^{2d}_{\Delta,0}
+=\frac{\chi}{D^{\Delta}}
+\operatorname*{Res}_{\alpha=-\Delta} \left[-\frac{1}{2}\,
+\frac{1-i}{\alpha-\frac12}
++\frac{1}{\alpha}
+-\frac{3}{8}\,
+\frac{1+i}{\alpha+\frac12}-
+\frac{5}{64}\,
+\frac{1-i}{\alpha+\frac32}
++\dots \right] \ .
+\end{equation}
+We find one unphisical pole with $\Delta=-\frac{1}{2}$ and $\tilde{a}^{2d}_{-\frac{1}{2},0}=-\frac{1}{2}\chi \sqrt{D} (1-i)$, and a small collection of poles with conformal dimensions $\Delta=0,\frac{1}{2}, \frac{3}{2}, \dots$ and coefficients:
+\begin{equation} \label{eq: coeffim}
+    \tilde{a}^{2d}_{0,0}=\chi \ , \quad \tilde{a}^{2d}_{\frac{1}{2},0}=-\frac{3}{8}\frac{\chi}{\sqrt{D}}(1+i) \ , \quad \tilde{a}^{2d}_{\frac{3}{2},0}=-\frac{5}{64}\frac{\chi}{D^{3/2}}(1-i) \ , \dots \ .
+\end{equation}
+A few considerations are in order. From a technical perspective, spin $J=0$ returns a spectrum of half-integer dimensions, but it is possible that higher spins return also integer dimensions. If we interpret $\tilde{a}^{2d}_{0,0}=\chi$ as the coefficient of an identity operator in the deep IR, we can see that the transport coefficient $\chi$ plays the role of an overall normalization of all the other coefficients. Finally, the coefficients have both real and imaginary parts: the imaginary part is produced by a pole-residue contribution, which is ultimately tied to the Padé pole in the correlator \eqref{eq: diffusiontoy2d}.\footnote{Appendix \ref{app: inte} provides technical details on the appearance of this imaginary part.}
+
+We can now interpret the result. These coefficients should not be interpreted in terms of the microscopic coefficients of Section~\ref{subsec:2dBorel}, since they are probing a deep-IR regime. Nevertheless, unlike the truncated IR expansion~\eqref{eq:ir-expansion-2d}, in its regime of validity (see Figure~\ref{fig:deepIR}) the correlator \eqref{eq: diffusiontoy2d} admits a thermal Polyakov block decomposition in terms of operators with realistic quantum numbers, as shown by the inversion formula: it is intriguing to think of deep-IR coefficients as EFT coefficients in the low-momentum limit. A more detailed study of this approach will be part of future work.
+

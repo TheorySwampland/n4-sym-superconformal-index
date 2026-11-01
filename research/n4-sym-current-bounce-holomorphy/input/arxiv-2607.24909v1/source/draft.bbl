@@ -1,0 +1,228 @@
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{10}
+
+\bibitem{Poland:2018epd}
+D.~Poland, S.~Rychkov, and A.~Vichi, ``{The Conformal Bootstrap: Theory, Numerical Techniques, and Applications},'' \href{http://dx.doi.org/10.1103/RevModPhys.91.015002}{{\em Rev. Mod. Phys.} {\bfseries 91} (2019) 015002}, \href{http://arxiv.org/abs/1805.04405}{{\ttfamily arXiv:1805.04405 [hep-th]}}.
+
+\bibitem{El-Showk:2011yvt}
+S.~El-Showk and K.~Papadodimas, ``{Emergent Spacetime and Holographic CFTs},'' \href{http://dx.doi.org/10.1007/JHEP10(2012)106}{{\em JHEP} {\bfseries 10} (2012) 106}, \href{http://arxiv.org/abs/1101.4163}{{\ttfamily arXiv:1101.4163 [hep-th]}}.
+
+\bibitem{Petkou:2018ynm}
+A.~C. Petkou and A.~Stergiou, ``{Dynamics of Finite-Temperature Conformal Field Theories from Operator Product Expansion Inversion Formulas},'' \href{http://dx.doi.org/10.1103/PhysRevLett.121.071602}{{\em Phys. Rev. Lett.} {\bfseries 121} no.~7, (2018) 071602}, \href{http://arxiv.org/abs/1806.02340}{{\ttfamily arXiv:1806.02340 [hep-th]}}.
+
+\bibitem{Iliesiu:2018fao}
+L.~Iliesiu, M.~Kolo{\u{g}}lu, R.~Mahajan, E.~Perlmutter, and D.~Simmons-Duffin, ``{The Conformal Bootstrap at Finite Temperature},'' \href{http://dx.doi.org/10.1007/JHEP10(2018)070}{{\em JHEP} {\bfseries 10} (2018) 070}, \href{http://arxiv.org/abs/1802.10266}{{\ttfamily arXiv:1802.10266 [hep-th]}}.
+
+\bibitem{Iliesiu:2018zlz}
+L.~Iliesiu, M.~Kolo{\u{g}}lu, and D.~Simmons-Duffin, ``{Bootstrapping the 3d Ising model at finite temperature},'' \href{http://dx.doi.org/10.1007/JHEP12(2019)072}{{\em JHEP} {\bfseries 12} (2019) 072}, \href{http://arxiv.org/abs/1811.05451}{{\ttfamily arXiv:1811.05451 [hep-th]}}.
+
+\bibitem{Alday:2020eua}
+L.~F. Alday, M.~Kologlu, and A.~Zhiboedov, ``{Holographic correlators at finite temperature},'' \href{http://dx.doi.org/10.1007/JHEP06(2021)082}{{\em JHEP} {\bfseries 06} (2021) 082}, \href{http://arxiv.org/abs/2009.10062}{{\ttfamily arXiv:2009.10062 [hep-th]}}.
+
+\bibitem{Barrat:2025nvu}
+J.~Barrat, D.~N. Bozkurt, E.~Marchetto, A.~Miscioscia, and E.~Pomoni, ``{The analytic bootstrap at finite temperature},'' \href{http://dx.doi.org/10.1007/JHEP05(2026)104}{{\em JHEP} {\bfseries 05} (2026) 104}, \href{http://arxiv.org/abs/2506.06422}{{\ttfamily arXiv:2506.06422 [hep-th]}}.
+
+\bibitem{Buric:2025anb}
+I.~Buri{\'c}, I.~Gusev, and A.~Parnachev, ``{Thermal holographic correlators and KMS condition},'' \href{http://dx.doi.org/10.1007/JHEP09(2025)053}{{\em JHEP} {\bfseries 09} (2025) 053}, \href{http://arxiv.org/abs/2505.10277}{{\ttfamily arXiv:2505.10277 [hep-th]}}.
+
+\bibitem{Buric:2025fye}
+I.~Buri{\'c}, I.~Gusev, and A.~Parnachev, ``{Holographic correlators from thermal bootstrap},'' \href{http://dx.doi.org/10.1007/JHEP05(2026)059}{{\em JHEP} {\bfseries 05} (2026) 059}, \href{http://arxiv.org/abs/2508.08373}{{\ttfamily arXiv:2508.08373 [hep-th]}}.
+
+\bibitem{Niarchos:2025cdg}
+V.~Niarchos, C.~Papageorgakis, A.~Stratoudakis, and M.~Woolley, ``{Deep finite temperature bootstrap},'' \href{http://dx.doi.org/10.1103/qrjx-w4md}{{\em Phys. Rev. D} {\bfseries 112} no.~12, (2025) 126012}, \href{http://arxiv.org/abs/2508.08560}{{\ttfamily arXiv:2508.08560 [hep-th]}}.
+
+\bibitem{Barrat:2025wbi}
+J.~Barrat, E.~Marchetto, A.~Miscioscia, and E.~Pomoni, ``{Thermal Bootstrap for the Critical O(N) Model},'' \href{http://dx.doi.org/10.1103/PhysRevLett.134.211604}{{\em Phys. Rev. Lett.} {\bfseries 134} no.~21, (2025) 211604}, \href{http://arxiv.org/abs/2411.00978}{{\ttfamily arXiv:2411.00978 [hep-th]}}.
+
+\bibitem{Dodelson:2024atp}
+M.~Dodelson, ``{Ringdown in the SYK model},'' \href{http://dx.doi.org/10.21468/SciPostPhys.19.3.081}{{\em SciPost Phys.} {\bfseries 19} no.~3, (2025) 081}, \href{http://arxiv.org/abs/2408.05790}{{\ttfamily arXiv:2408.05790 [hep-th]}}.
+
+\bibitem{Dodelson:2025rng}
+M.~Dodelson, ``{Black holes from chaos},'' \href{http://arxiv.org/abs/2501.06170}{{\ttfamily arXiv:2501.06170 [hep-th]}}.
+
+\bibitem{Dodelson:2026gak}
+M.~Dodelson, O.~Gupta, M.~Mezei, and D.~Wang, ``{On the temperature dependence of quasinormal modes in SYK and holography},'' \href{http://arxiv.org/abs/2606.22679}{{\ttfamily arXiv:2606.22679 [hep-th]}}.
+
+\bibitem{Parisini:2023nbd}
+E.~Parisini, K.~Skenderis, and B.~Withers, ``{The ambient space formalism},'' \href{http://dx.doi.org/10.1007/JHEP05(2024)296}{{\em JHEP} {\bfseries 05} (2024) 296}, \href{http://arxiv.org/abs/2312.03820}{{\ttfamily arXiv:2312.03820 [hep-th]}}.
+
+\bibitem{Ceplak:2024bja}
+N.~{\v{C}}eplak, H.~Liu, A.~Parnachev, and S.~Valach, ``{Black hole singularity from OPE},'' \href{http://dx.doi.org/10.1007/JHEP10(2024)105}{{\em JHEP} {\bfseries 10} (2024) 105}, \href{http://arxiv.org/abs/2404.17286}{{\ttfamily arXiv:2404.17286 [hep-th]}}.
+
+\bibitem{Barrat:2025twb}
+J.~Barrat, D.~N. Bozkurt, E.~Marchetto, A.~Miscioscia, and E.~Pomoni, ``{Analytic thermal bootstrap meets holography},'' \href{http://arxiv.org/abs/2510.20894}{{\ttfamily arXiv:2510.20894 [hep-th]}}.
+
+\bibitem{Afkhami-Jeddi:2025wra}
+N.~Afkhami-Jeddi, S.~Caron-Huot, J.~Chakravarty, and A.~Maloney, ``{Imprint of the black hole singularity on thermal two-point functions},'' \href{http://arxiv.org/abs/2510.21673}{{\ttfamily arXiv:2510.21673 [hep-th]}}.
+
+\bibitem{Dodelson:2025jff}
+M.~Dodelson, C.~Iossa, and R.~Karlsson, ``{Bouncing off a stringy singularity},'' \href{http://arxiv.org/abs/2511.09616}{{\ttfamily arXiv:2511.09616 [hep-th]}}.
+
+\bibitem{Ceplak:2025dds}
+N.~{\v{C}}eplak, H.~Liu, A.~Parnachev, and S.~Valach, ``{Fooling the censor: going beyond inner horizons with the OPE},'' \href{http://dx.doi.org/10.1007/JHEP05(2026)001}{{\em JHEP} {\bfseries 05} (2026) 001}, \href{http://arxiv.org/abs/2511.09638}{{\ttfamily arXiv:2511.09638 [hep-th]}}.
+
+\bibitem{Jia:2025jbi}
+H.~F. Jia and M.~Rangamani, ``{Thermal spectral function asymptotics and black hole singularity in holography},'' \href{http://arxiv.org/abs/2512.15114}{{\ttfamily arXiv:2512.15114 [hep-th]}}.
+
+\bibitem{AliAhmad:2026wem}
+S.~Ali~Ahmad, A.~Almheiri, and S.~Lin, ``{Continuing past the inner horizon using WKB},'' \href{http://arxiv.org/abs/2601.02354}{{\ttfamily arXiv:2601.02354 [hep-th]}}.
+
+\bibitem{Giombi:2026kdz}
+S.~Giombi, Y.-Z. Li, and J.~Shan, ``{Bouncing singularities and thermal correlators on line defects},'' \href{http://arxiv.org/abs/2603.11012}{{\ttfamily arXiv:2603.11012 [hep-th]}}.
+
+\bibitem{Arnaudo:2026der}
+P.~Arnaudo and B.~Withers, ``{Analytic structure of holographic thermal correlators from Fourier series},'' \href{http://arxiv.org/abs/2603.13469}{{\ttfamily arXiv:2603.13469 [hep-th]}}.
+
+\bibitem{Grozdanov:2026cut}
+S.~Grozdanov, S.~Valach, and M.~Vrbica, ``{Bouncing geodesics, black hole singularities, and singularities of thermal correlators},'' \href{http://arxiv.org/abs/2603.15598}{{\ttfamily arXiv:2603.15598 [hep-th]}}.
+
+\bibitem{Jia:2026ryl}
+H.~F. Jia and M.~Rangamani, ``{Exact holographic thermal spectral functions: OPE, non-perturbative corrections, and black hole singularity},'' \href{http://arxiv.org/abs/2604.10803}{{\ttfamily arXiv:2604.10803 [hep-th]}}.
+
+\bibitem{Arnaudo:2026tcy}
+P.~Arnaudo and B.~Withers, ``{Bouncing singularities in Schwarzschild: a geometric origin of the QNM convergence region},'' \href{http://arxiv.org/abs/2605.16489}{{\ttfamily arXiv:2605.16489 [gr-qc]}}.
+
+\bibitem{Grozdanov:2026ktq}
+S.~Grozdanov, V.~Movrin, and S.~Valach, ``{Bouncing Geodesics, Singularities, and the Cavity Thermal Product Formula in Asymptotically Flat and de Sitter Black Holes},'' \href{http://arxiv.org/abs/2606.11297}{{\ttfamily arXiv:2606.11297 [hep-th]}}.
+
+\bibitem{Buric:2026qsp}
+I.~Buri{\'c}, C.-M. Chang, I.~Gusev, E.~Helfenberger, A.~Parnachev, and M.~Rangamani, ``{Thermal two-point functions in SYK and complex-time singularities},'' \href{http://arxiv.org/abs/2607.05258}{{\ttfamily arXiv:2607.05258 [hep-th]}}.
+
+\bibitem{Fidkowski:2003nf}
+L.~Fidkowski, V.~Hubeny, M.~Kleban, and S.~Shenker, ``{The Black hole singularity in AdS / CFT},'' \href{http://dx.doi.org/10.1088/1126-6708/2004/02/014}{{\em JHEP} {\bfseries 02} (2004) 014}, \href{http://arxiv.org/abs/hep-th/0306170}{{\ttfamily arXiv:hep-th/0306170}}.
+
+\bibitem{Festuccia:2005pi}
+G.~Festuccia and H.~Liu, ``{Excursions beyond the horizon: Black hole singularities in Yang-Mills theories. I.},'' \href{http://dx.doi.org/10.1088/1126-6708/2006/04/044}{{\em JHEP} {\bfseries 04} (2006) 044}, \href{http://arxiv.org/abs/hep-th/0506202}{{\ttfamily arXiv:hep-th/0506202}}.
+
+\bibitem{Fitzpatrick:2019zqz}
+A.~L. Fitzpatrick and K.-W. Huang, ``{Universal Lowest-Twist in CFTs from Holography},'' \href{http://dx.doi.org/10.1007/JHEP08(2019)138}{{\em JHEP} {\bfseries 08} (2019) 138}, \href{http://arxiv.org/abs/1903.05306}{{\ttfamily arXiv:1903.05306 [hep-th]}}.
+
+\bibitem{Motl:2003cd}
+L.~Motl and A.~Neitzke, ``{Asymptotic black hole quasinormal frequencies},'' \href{http://dx.doi.org/10.4310/ATMP.2003.v7.n2.a4}{{\em Adv. Theor. Math. Phys.} {\bfseries 7} no.~2, (2003) 307--330}, \href{http://arxiv.org/abs/hep-th/0301173}{{\ttfamily arXiv:hep-th/0301173}}.
+
+\bibitem{Natario:2004jd}
+J.~Natario and R.~Schiappa, ``{On the classification of asymptotic quasinormal frequencies for d-dimensional black holes and quantum gravity},'' \href{http://dx.doi.org/10.4310/ATMP.2004.v8.n6.a4}{{\em Adv. Theor. Math. Phys.} {\bfseries 8} no.~6, (2004) 1001--1131}, \href{http://arxiv.org/abs/hep-th/0411267}{{\ttfamily arXiv:hep-th/0411267}}.
+
+\bibitem{Cardoso:2004up}
+V.~Cardoso, J.~Natario, and R.~Schiappa, ``{Asymptotic quasinormal frequencies for black holes in nonasymptotically flat space-times},'' \href{http://dx.doi.org/10.1063/1.1812828}{{\em J. Math. Phys.} {\bfseries 45} (2004) 4698--4713}, \href{http://arxiv.org/abs/hep-th/0403132}{{\ttfamily arXiv:hep-th/0403132}}.
+
+\bibitem{Dodelson:2023vrw}
+M.~Dodelson, C.~Iossa, R.~Karlsson, and A.~Zhiboedov, ``{A thermal product formula},'' \href{http://dx.doi.org/10.1007/JHEP01(2024)036}{{\em JHEP} {\bfseries 01} (2024) 036}, \href{http://arxiv.org/abs/2304.12339}{{\ttfamily arXiv:2304.12339 [hep-th]}}.
+
+\bibitem{Myers:2007we}
+R.~C. Myers, A.~O. Starinets, and R.~M. Thomson, ``{Holographic spectral functions and diffusion constants for fundamental matter},'' \href{http://dx.doi.org/10.1088/1126-6708/2007/11/091}{{\em JHEP} {\bfseries 11} (2007) 091}, \href{http://arxiv.org/abs/0706.0162}{{\ttfamily arXiv:0706.0162 [hep-th]}}.
+
+\bibitem{Festuccia:2008zx}
+G.~Festuccia and H.~Liu, ``{A Bohr-Sommerfeld quantization formula for quasinormal frequencies of AdS black holes},'' \href{http://dx.doi.org/10.1166/asl.2009.1029}{{\em Adv. Sci. Lett.} {\bfseries 2} (2009) 221--235}, \href{http://arxiv.org/abs/0811.1033}{{\ttfamily arXiv:0811.1033 [gr-qc]}}.
+
+\bibitem{Brigante:2007nu}
+M.~Brigante, H.~Liu, R.~C. Myers, S.~Shenker, and S.~Yaida, ``{Viscosity Bound Violation in Higher Derivative Gravity},'' \href{http://dx.doi.org/10.1103/PhysRevD.77.126006}{{\em Phys. Rev. D} {\bfseries 77} (2008) 126006}, \href{http://arxiv.org/abs/0712.0805}{{\ttfamily arXiv:0712.0805 [hep-th]}}.
+
+\bibitem{Brigante:2008gz}
+M.~Brigante, H.~Liu, R.~C. Myers, S.~Shenker, and S.~Yaida, ``{The Viscosity Bound and Causality Violation},'' \href{http://dx.doi.org/10.1103/PhysRevLett.100.191601}{{\em Phys. Rev. Lett.} {\bfseries 100} (2008) 191601}, \href{http://arxiv.org/abs/0802.3318}{{\ttfamily arXiv:0802.3318 [hep-th]}}.
+
+\bibitem{Buchel:2009sk}
+A.~Buchel, J.~Escobedo, R.~C. Myers, M.~F. Paulos, A.~Sinha, and M.~Smolkin, ``{Holographic GB gravity in arbitrary dimensions},'' \href{http://dx.doi.org/10.1007/JHEP03(2010)111}{{\em JHEP} {\bfseries 03} (2010) 111}, \href{http://arxiv.org/abs/0911.4257}{{\ttfamily arXiv:0911.4257 [hep-th]}}.
+
+\bibitem{Buchel:2026rep}
+A.~Buchel, R.~E. Hoult, and P.~Kovtun, ``{Instability of 5D Gauss-Bonnet black branes},'' \href{http://arxiv.org/abs/2606.19049}{{\ttfamily arXiv:2606.19049 [hep-th]}}.
+
+\bibitem{Kulaxizi:2010jt}
+M.~Kulaxizi and A.~Parnachev, ``{Energy Flux Positivity and Unitarity in CFTs},'' \href{http://dx.doi.org/10.1103/PhysRevLett.106.011601}{{\em Phys. Rev. Lett.} {\bfseries 106} (2011) 011601}, \href{http://arxiv.org/abs/1007.0553}{{\ttfamily arXiv:1007.0553 [hep-th]}}.
+
+\bibitem{Esper:2023jeq}
+C.~Esper, K.-W. Huang, R.~Karlsson, A.~Parnachev, and S.~Valach, ``{Thermal stress tensor correlators near lightcone and holography},'' \href{http://dx.doi.org/10.1007/JHEP11(2023)107}{{\em JHEP} {\bfseries 11} (2023) 107}, \href{http://arxiv.org/abs/2306.00787}{{\ttfamily arXiv:2306.00787 [hep-th]}}.
+
+\bibitem{Barrat:2026toAppear}
+J.~Barrat, D.~N. Bozkurt, E.~Marchetto, A.~Miscioscia, and E.~Pomoni, ``{Analytic Thermal Bootstrap in Momentum Space: From Thermal OPE to QNMs },''.
+
+\bibitem{Manenti:2019wxs}
+A.~Manenti, ``{Thermal CFTs in momentum space},'' \href{http://dx.doi.org/10.1007/JHEP01(2020)009}{{\em JHEP} {\bfseries 01} (2020) 009}, \href{http://arxiv.org/abs/1905.01355}{{\ttfamily arXiv:1905.01355 [hep-th]}}.
+
+\bibitem{Arnaudo:2025uos}
+P.~Arnaudo, J.~Carballo, and B.~Withers, ``{Beyond quasinormal modes: a complete mode decomposition of black hole perturbations},'' \href{http://arxiv.org/abs/2510.18956}{{\ttfamily arXiv:2510.18956 [gr-qc]}}.
+
+\bibitem{Bzowski:2014qja}
+A.~Bzowski and K.~Skenderis, ``{Comments on scale and conformal invariance},'' \href{http://dx.doi.org/10.1007/JHEP08(2014)027}{{\em JHEP} {\bfseries 08} (2014) 027}, \href{http://arxiv.org/abs/1402.3208}{{\ttfamily arXiv:1402.3208 [hep-th]}}.
+
+\bibitem{FLAJOLET19953}
+P.~Flajolet, X.~Gourdon, and P.~Dumas, ``Mellin transforms and asymptotics: Harmonic sums,'' \href{https://www.sciencedirect.com/science/article/pii/030439759500002E}{{\em Theoretical Computer Science} {\bfseries 144} no.~1, (1995) 3--58}.
+
+\bibitem{Komargodski:2012ek}
+Z.~Komargodski and A.~Zhiboedov, ``{Convexity and Liberation at Large Spin},'' \href{http://dx.doi.org/10.1007/JHEP11(2013)140}{{\em JHEP} {\bfseries 11} (2013) 140}, \href{http://arxiv.org/abs/1212.4103}{{\ttfamily arXiv:1212.4103 [hep-th]}}.
+
+\bibitem{Fitzpatrick:2012yx}
+A.~L. Fitzpatrick, J.~Kaplan, D.~Poland, and D.~Simmons-Duffin, ``{The Analytic Bootstrap and AdS Superhorizon Locality},'' \href{http://dx.doi.org/10.1007/JHEP12(2013)004}{{\em JHEP} {\bfseries 12} (2013) 004}, \href{http://arxiv.org/abs/1212.3616}{{\ttfamily arXiv:1212.3616 [hep-th]}}.
+
+\bibitem{Karlsson:2019qfi}
+R.~Karlsson, M.~Kulaxizi, A.~Parnachev, and P.~Tadi{\'c}, ``{Black Holes and Conformal Regge Bootstrap},'' \href{http://dx.doi.org/10.1007/JHEP10(2019)046}{{\em JHEP} {\bfseries 10} (2019) 046}, \href{http://arxiv.org/abs/1904.00060}{{\ttfamily arXiv:1904.00060 [hep-th]}}.
+
+\bibitem{Karlsson:2019dbd}
+R.~Karlsson, M.~Kulaxizi, A.~Parnachev, and P.~Tadi{\'c}, ``{Leading Multi-Stress Tensors and Conformal Bootstrap},'' \href{http://dx.doi.org/10.1007/JHEP01(2020)076}{{\em JHEP} {\bfseries 01} (2020) 076}, \href{http://arxiv.org/abs/1909.05775}{{\ttfamily arXiv:1909.05775 [hep-th]}}.
+
+\bibitem{Li:2019zba}
+Y.-Z. Li, ``{Heavy-light Bootstrap from Lorentzian Inversion Formula},'' \href{http://dx.doi.org/10.1007/JHEP07(2020)046}{{\em JHEP} {\bfseries 07} (2020) 046}, \href{http://arxiv.org/abs/1910.06357}{{\ttfamily arXiv:1910.06357 [hep-th]}}.
+
+\bibitem{Dodelson:2022eiz}
+M.~Dodelson and A.~Zhiboedov, ``{Gravitational orbits, double-twist mirage, and many-body scars},'' \href{http://dx.doi.org/10.1007/JHEP12(2022)163}{{\em JHEP} {\bfseries 12} (2022) 163}, \href{http://arxiv.org/abs/2204.09749}{{\ttfamily arXiv:2204.09749 [hep-th]}}.
+
+\bibitem{Dodelson:2023nnr}
+M.~Dodelson, C.~Iossa, R.~Karlsson, A.~Lupsasca, and A.~Zhiboedov, ``{Black hole bulk-cone singularities},'' \href{http://dx.doi.org/10.1007/JHEP07(2024)046}{{\em JHEP} {\bfseries 07} (2024) 046}, \href{http://arxiv.org/abs/2310.15236}{{\ttfamily arXiv:2310.15236 [hep-th]}}.
+
+\bibitem{Fuini:2016qsc}
+J.~F. Fuini, C.~F. Uhlemann, and L.~G. Yaffe, ``{Damping of hard excitations in strongly coupled $ \mathcal{N} = 4$ plasma},'' \href{http://dx.doi.org/10.1007/JHEP12(2016)042}{{\em JHEP} {\bfseries 12} (2016) 042}, \href{http://arxiv.org/abs/1610.03491}{{\ttfamily arXiv:1610.03491 [hep-th]}}.
+
+\bibitem{Hofman:2008ar}
+D.~M. Hofman and J.~Maldacena, ``{Conformal collider physics: Energy and charge correlations},'' \href{http://dx.doi.org/10.1088/1126-6708/2008/05/012}{{\em JHEP} {\bfseries 05} (2008) 012}, \href{http://arxiv.org/abs/0803.1467}{{\ttfamily arXiv:0803.1467 [hep-th]}}.
+
+\bibitem{Huang:2022vet}
+K.-W. Huang, R.~Karlsson, A.~Parnachev, and S.~Valach, ``{Freedom near lightcone and ANEC saturation},'' \href{http://dx.doi.org/10.1007/JHEP05(2023)065}{{\em JHEP} {\bfseries 05} (2023) 065}, \href{http://arxiv.org/abs/2210.16274}{{\ttfamily arXiv:2210.16274 [hep-th]}}.
+
+\bibitem{Kovtun:2005ev}
+P.~K. Kovtun and A.~O. Starinets, ``{Quasinormal modes and holography},'' \href{http://dx.doi.org/10.1103/PhysRevD.72.086009}{{\em Phys. Rev. D} {\bfseries 72} (2005) 086009}, \href{http://arxiv.org/abs/hep-th/0506184}{{\ttfamily arXiv:hep-th/0506184}}.
+
+\bibitem{Aniceto:2026zmc}
+I.~Aniceto, P.~Arnaudo, A.~Ratcliffe, and M.~Spali{\'n}ski, ``{Analytic approaches to perturbations of strongly coupled Yang-Mills plasma},'' \href{http://arxiv.org/abs/2606.12529}{{\ttfamily arXiv:2606.12529 [hep-th]}}.
+
+\bibitem{Costa:2011mg}
+M.~S. Costa, J.~Penedones, D.~Poland, and S.~Rychkov, ``{Spinning Conformal Correlators},'' \href{http://dx.doi.org/10.1007/JHEP11(2011)071}{{\em JHEP} {\bfseries 11} (2011) 071}, \href{http://arxiv.org/abs/1107.3554}{{\ttfamily arXiv:1107.3554 [hep-th]}}.
+
+\bibitem{Costa:2011dw}
+M.~S. Costa, J.~Penedones, D.~Poland, and S.~Rychkov, ``{Spinning Conformal Blocks},'' \href{http://dx.doi.org/10.1007/JHEP11(2011)154}{{\em JHEP} {\bfseries 11} (2011) 154}, \href{http://arxiv.org/abs/1109.6321}{{\ttfamily arXiv:1109.6321 [hep-th]}}.
+
+\bibitem{Karlsson:2022osn}
+R.~Karlsson, A.~Parnachev, V.~Prilepina, and S.~Valach, ``{Thermal stress tensor correlators, OPE and holography},'' \href{http://dx.doi.org/10.1007/JHEP09(2022)234}{{\em JHEP} {\bfseries 09} (2022) 234}, \href{http://arxiv.org/abs/2206.05544}{{\ttfamily arXiv:2206.05544 [hep-th]}}.
+
+\bibitem{Besken:2020snx}
+M.~Be{\c{s}}ken, J.~De~Boer, and G.~Mathys, ``{On local and integrated stress-tensor commutators},'' \href{http://dx.doi.org/10.1007/JHEP07(2021)148}{{\em JHEP} {\bfseries 21} (2020) 148}, \href{http://arxiv.org/abs/2012.15724}{{\ttfamily arXiv:2012.15724 [hep-th]}}.
+
+\bibitem{Zhiboedov:2013opa}
+A.~Zhiboedov, ``{On Conformal Field Theories With Extremal a/c Values},'' \href{http://dx.doi.org/10.1007/JHEP04(2014)038}{{\em JHEP} {\bfseries 04} (2014) 038}, \href{http://arxiv.org/abs/1304.6075}{{\ttfamily arXiv:1304.6075 [hep-th]}}.
+
+\bibitem{Heller:2022ejw}
+M.~P. Heller, A.~Serantes, M.~Spali{\'n}ski, and B.~Withers, ``{Rigorous Bounds on Transport from Causality},'' \href{http://dx.doi.org/10.1103/PhysRevLett.130.261601}{{\em Phys. Rev. Lett.} {\bfseries 130} no.~26, (2023) 261601}, \href{http://arxiv.org/abs/2212.07434}{{\ttfamily arXiv:2212.07434 [hep-th]}}.
+
+\bibitem{Heller:2023jtd}
+M.~P. Heller, A.~Serantes, M.~Spali{\'n}ski, and B.~Withers, ``{The space of transport coefficients allowed by causality},'' \href{http://dx.doi.org/10.1038/s41567-024-02635-5}{{\em Nature Phys.} {\bfseries 20} no.~12, (2024) 1948--1954}, \href{http://arxiv.org/abs/2305.07703}{{\ttfamily arXiv:2305.07703 [hep-th]}}.
+
+\bibitem{Davison:2024msq}
+R.~A. Davison and L.~V. Delacretaz, ``{Universal thermalization dynamics in (1+1)d QFTs},'' \href{http://dx.doi.org/10.21468/SciPostPhys.18.6.177}{{\em SciPost Phys.} {\bfseries 18} no.~6, (2025) 177}, \href{http://arxiv.org/abs/2409.09112}{{\ttfamily arXiv:2409.09112 [hep-th]}}.
+
+\bibitem{Asplund:2025nkw}
+C.~T. Asplund, S.~Fischetti, A.~Miller, and D.~M. Ramirez, ``{Quantum chaos and pole skipping in two-dimensional conformal perturbation theory},'' \href{http://arxiv.org/abs/2509.18540}{{\ttfamily arXiv:2509.18540 [hep-th]}}.
+
+\bibitem{Davison:2025xdj}
+R.~A. Davison and H.~Jiang, ``{Pole skipping from universal hydrodynamics of (1+1)d QFTs},'' \href{http://dx.doi.org/10.1007/JHEP04(2026)162}{{\em JHEP} {\bfseries 04} (2026) 162}, \href{http://arxiv.org/abs/2512.11024}{{\ttfamily arXiv:2512.11024 [hep-th]}}.
+
+\bibitem{Mukhametzhanov:2018zja}
+B.~Mukhametzhanov and A.~Zhiboedov, ``{Analytic Euclidean Bootstrap},'' \href{http://dx.doi.org/10.1007/JHEP10(2019)270}{{\em JHEP} {\bfseries 10} (2019) 270}, \href{http://arxiv.org/abs/1808.03212}{{\ttfamily arXiv:1808.03212 [hep-th]}}.
+
+\bibitem{Mukhametzhanov:2019pzy}
+B.~Mukhametzhanov and A.~Zhiboedov, ``{Modular invariance, tauberian theorems and microcanonical entropy},'' \href{http://dx.doi.org/10.1007/JHEP10(2019)261}{{\em JHEP} {\bfseries 10} (2019) 261}, \href{http://arxiv.org/abs/1904.06359}{{\ttfamily arXiv:1904.06359 [hep-th]}}.
+
+\bibitem{Marchetto:2023xap}
+E.~Marchetto, A.~Miscioscia, and E.~Pomoni, ``{Sum rules {\&} Tauberian theorems at finite temperature},'' \href{http://dx.doi.org/10.1007/JHEP09(2024)044}{{\em JHEP} {\bfseries 09} (2024) 044}, \href{http://arxiv.org/abs/2312.13030}{{\ttfamily arXiv:2312.13030 [hep-th]}}.
+
+\bibitem{Horowitz:2023ury}
+G.~T. Horowitz, H.~Leung, L.~Queimada, and Y.~Zhao, ``{Boundary signature of singularity in the presence of a shock wave},'' \href{http://dx.doi.org/10.21468/SciPostPhys.16.2.060}{{\em SciPost Phys.} {\bfseries 16} no.~2, (2024) 060}, \href{http://arxiv.org/abs/2310.03076}{{\ttfamily arXiv:2310.03076 [hep-th]}}.
+
+\end{thebibliography}\endgroup

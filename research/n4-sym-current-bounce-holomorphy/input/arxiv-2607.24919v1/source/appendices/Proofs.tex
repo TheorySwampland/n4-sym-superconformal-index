@@ -1,0 +1,158 @@
+\section{Derivation of thermal Polyakov blocks}
+\label{app:DerivationOfTheGeneralizedMethodOfImages}
+
+The starting point is the Euclidean two-point function:
+%
+\begin{equation} \nonumber
+    g(r,w)
+    =
+    \vev{\phi(\tau,x) \phi(0,0)}_\beta\,,
+\end{equation}
+%
+where we use the variables:
+%
+\begin{equation} \nonumber
+    z = r w\,, \quad \zb = \frac{r}{w}\,.
+\end{equation}
+%
+We wish to understand the analytic structure in the $w$-plane.
+The first step is to notice that the Euclidean correlator has singularities at the collision points:
+%
+\begin{equation} \nonumber
+    z = m\,, \qquad \zb = m\ \qquad \longleftrightarrow \qquad w = \frac{m}{r}\,, \qquad w = \frac{r}{m}\,.
+\end{equation}
+%
+While these branch points are unambiguous, we need to choose branch cuts consistent with the Euclidean correlator.
+The location of the latter in the complex $w$-plane is on the unit circle $|w|=1$, which the branch cuts are therefore not allowed to cross.
+
+Our strategy is to restrict ourselves to the main strip $0 < r <\beta$ and use the periodicity of the correlator (and thus the cuts) to introduce a sum of images.
+Let us first consider fixed $z$.
+In this domain, the singularities in the $\zb$-plane are located at $\zb=0,\beta$.
+In the $w$-plane these points are located at $w=\frac{r}{\beta},+\infty$.
+As mentioned above, the cut we choose cannot intersect the Euclidean correlator.
+The only consistent and natural choice is therefore that the cut is located on:
+%
+\begin{equation} \nonumber
+    \zb \in (\beta, \infty) \qquad \longleftrightarrow \qquad w \in (0,r)\,,
+\end{equation}
+%
+as shown in Figure~\ref{fig:AnalyticStructure1}.
+This coincides with the choice of analytic structure made in~\cite{Iliesiu:2018fao}.
+
+One can identify the cut in the $z$-plane in the same way keeping $\zb$ fixed.
+We find that the consistent cut is:
+%
+\begin{equation} \nonumber
+    z \in (\beta, \infty) \qquad \longleftrightarrow \qquad w \in (1/r,+\infty)\,.
+\end{equation}
+%
+This is consistent with the symmetry $z \longleftrightarrow \zb$, i.e., $w \longleftrightarrow 1/w$.
+All in all we obtain the analytic structure shown in Figure~\ref{fig:AnalyticStructure2}.
+
+\begin{figure}
+    \centering
+    \GMIProofFig
+    \caption{Translation of the choices of analytic structure from the $\zb$-plane to the $w$-plane.
+    The first choice of branch cut, $\zb \in (-\infty,0)$ results in a cut crossing the Euclidean correlator (here represented by the cyan line and circle) in the $w$-plane.
+    The second choice $\zb \in (1,\infty)$ produces a consistent cut for the $w$-plane.}
+    \label{fig:AnalyticStructure1}
+\end{figure}
+
+We are now ready to write the dispersion relation.
+Since we consider only the cuts in the fundamental strip $0<r<\beta$, we need to sum the result over images to obtain the contributions from all the cuts.
+Using Cauchy's integral formula this can be expressed as:
+%
+\begin{equation} \nonumber
+    g(r,w)
+    =
+    \sum_{m=-\infty}^\infty \oint_{\Cm_1 + \Cm_2} \frac{\text{d}w'}{2\pi i} \frac{g(r_m, w')}{w' - w_m}\,,
+\end{equation}
+%
+where we defined:
+%
+\begin{equation} \nonumber
+    r_m^2 
+    =
+    (z+m\beta)(\zb +m\beta)\,, \qquad
+    w_m^2
+    =
+    \frac{z+m\beta}{\zb +m\beta}\, ,
+\end{equation}
+%
+and $\mathcal{C}_1$ and $\mathcal{C}_2$ are contours surrounding the branch cuts shown in Figure~\ref{fig:AnalyticStructure2}.
+Using the symmetry $w \longleftrightarrow 1/w$ of $g(r,w)$ and rewriting the contour integral with a discontinuity, we arrive to the result:
+%
+\begin{align}
+    g(r,w)
+    &=
+    \frac{1}{2}
+    \sum_{m=-\infty}^\infty
+    \int_{0}^{r_m} \frac{\text{d} w'}{2 \pi i}
+    \frac{w_m^2 (1-w'^4)}{w' (w'-w_m)(w'+w_m) (1-w_m^2 w'^2)}
+    \operatorname{Disc} g(r_m w',r_m/w') \notag \\
+    &\phantom{=\ }
+    + g_\text{arcs} (r,w)\,.
+    \label{eq:GMI_FinalFormula}
+\end{align}
+
+We now wish to input the OPE in this formula.
+Our goal here is to justify Equation~\eqref{eq:GMI_PolyakovBlocks}.
+It turns out to be more convenient to start from the formulation as a Cauchy integral:
+%
+\begin{equation} \nonumber
+    g(r,w)
+    =
+    \sum_{m=-\infty}^\infty \oint_{\Cm} \frac{\text{d}w'}{2\pi i} \frac{1}{w' - w_m} \sum_\Om a_\Om f_\Om (r_m,w')\,,
+\end{equation}
+%
+where $\Cm$ is a contour around the point $(r,w)$ located inside the main strip $0 < r < \beta$, and where $f_\Om (r,w)$ is a thermal block in the $s$-channel.
+In the $r, w$ variables the blocks take the form:
+%
+\begin{equation} \nonumber
+    f_\Om (r,w)
+    =
+    r^{\Delta - 2\Delta_\phi} C_J^{(\nu)} \left( \frac{w + w^{-1}}{2} \right)\,.
+\end{equation}
+%
+We now wish to commute the OPE sum with the integral and the sum of images.
+This is a delicate operation which is justified only if the double sum is absolutely convergent.
+In general we do not expect this condition to hold and we account for the error introduced by adding a homogeneous contribution we denote as ``arcs'':
+%
+\begin{equation} \nonumber
+    g(r,w)
+    =
+    \frac{1}{\beta^{2\Delta_\phi}}
+    \sum_\Om a_\Om \sum_{m=-\infty}^\infty \oint_{\Cm} \frac{\text{d}w'}{2\pi i} \frac{1}{w' - w_m} f_\Om (r_m,w')
+    +
+    \hat{g}_\text{arcs} (r,w)\,.
+\end{equation}
+%
+The hat on the second term is here to emphasize that we do not expect these arcs to be the same function as the arcs in~\eqref{eq:GMI_FinalFormula}.
+The next step is simply to use Cauchy's integral formula backwards.
+Since $f_\Om (r,w')$ is holomorphic in $\Cm$, we simply obtain the block itself and the result is:
+%
+\begin{equation}
+    g(r,w)
+    =
+    \frac{1}{\beta^{\Delta_\phi}}
+    \sum_\Om a_\Om \sum_{m=-\infty}^\infty f_\Om (r_m,w_m)
+    +
+    \hat{g}_\text{arcs} (r,w)\,,
+    \label{eq:GMI_SumOfImagesOfBlocks}
+\end{equation}
+%
+Note that the first and second terms are periodic on their own.
+In the first term, each OPE contribution is periodic independently.
+
+It is possible to check this formula in a different, independent way by inputting the $t$-channel in~\eqref{eq:GMI_FinalFormula}.
+The integral is challenging but one can check for a given choice of block that the result is precisely~\eqref{eq:GMI_SumOfImagesOfBlocks} after commuting the OPE sum with the integral and the sum of images.
+
+\begin{figure}
+    \centering
+    \AnalyticStructureThermal
+    \caption{Choice of analytic structure of the correlator when restricted on the main strip $0 < r < \beta$.
+    The symmetry $w \longleftrightarrow -w$ is restored by summing over images.}
+    \label{fig:AnalyticStructure2}
+\end{figure}
+
+

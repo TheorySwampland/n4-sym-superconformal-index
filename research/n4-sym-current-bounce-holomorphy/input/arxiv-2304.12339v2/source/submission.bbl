@@ -1,0 +1,626 @@
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{100}
+
+\bibitem{kadanoff1963hydrodynamic}
+L.~P. Kadanoff and P.~C. Martin, {\it Hydrodynamic equations and correlation
+  functions},  {\em Annals of Physics} {\bf 24} (1963) 419--469.
+
+\bibitem{Maldacena:1997re}
+J.~M. Maldacena, {\it {The Large N limit of superconformal field theories and
+  supergravity}},  {\em Adv. Theor. Math. Phys.} {\bf 2} (1998) 231--252,
+  [\href{http://arxiv.org/abs/hep-th/9711200}{{\tt hep-th/9711200}}].
+
+\bibitem{Gubser:1998bc}
+S.~S. Gubser, I.~R. Klebanov, and A.~M. Polyakov, {\it {Gauge theory
+  correlators from noncritical string theory}},  {\em Phys. Lett. B} {\bf 428}
+  (1998) 105--114, [\href{http://arxiv.org/abs/hep-th/9802109}{{\tt
+  hep-th/9802109}}].
+
+\bibitem{Witten:1998qj}
+E.~Witten, {\it {Anti-de Sitter space and holography}},  {\em Adv. Theor. Math.
+  Phys.} {\bf 2} (1998) 253--291,
+  [\href{http://arxiv.org/abs/hep-th/9802150}{{\tt hep-th/9802150}}].
+
+\bibitem{Witten:1998zw}
+E.~Witten, {\it {Anti-de Sitter space, thermal phase transition, and
+  confinement in gauge theories}},  {\em Adv. Theor. Math. Phys.} {\bf 2}
+  (1998) 505--532, [\href{http://arxiv.org/abs/hep-th/9803131}{{\tt
+  hep-th/9803131}}].
+
+\bibitem{Son:2002sd}
+D.~T. Son and A.~O. Starinets, {\it {Minkowski space correlators in AdS / CFT
+  correspondence: Recipe and applications}},  {\em JHEP} {\bf 09} (2002) 042,
+  [\href{http://arxiv.org/abs/hep-th/0205051}{{\tt hep-th/0205051}}].
+
+\bibitem{Hartnoll:2005ju}
+S.~A. Hartnoll and S.~P. Kumar, {\it {AdS black holes and thermal Yang-Mills
+  correlators}},  {\em JHEP} {\bf 12} (2005) 036,
+  [\href{http://arxiv.org/abs/hep-th/0508092}{{\tt hep-th/0508092}}].
+
+\bibitem{festucciathesis}
+G.~Festuccia, {\em Black hole singularities in the framework of gauge/string
+  duality}.
+\newblock PhD thesis, Cambridge MA, 2007.
+
+\bibitem{Festuccia:2005pi}
+G.~Festuccia and H.~Liu, {\it {Excursions beyond the horizon: Black hole
+  singularities in Yang-Mills theories. I.}},  {\em JHEP} {\bf 04} (2006) 044,
+  [\href{http://arxiv.org/abs/hep-th/0506202}{{\tt hep-th/0506202}}].
+
+\bibitem{Horowitz:1999jd}
+G.~T. Horowitz and V.~E. Hubeny, {\it {Quasinormal modes of AdS black holes and
+  the approach to thermal equilibrium}},  {\em Phys. Rev. D} {\bf 62} (2000)
+  024027, [\href{http://arxiv.org/abs/hep-th/9909056}{{\tt hep-th/9909056}}].
+
+\bibitem{Berti:2009kk}
+E.~Berti, V.~Cardoso, and A.~O. Starinets, {\it {Quasinormal modes of black
+  holes and black branes}},  {\em Class. Quant. Grav.} {\bf 26} (2009) 163001,
+  [\href{http://arxiv.org/abs/0905.2975}{{\tt arXiv:0905.2975}}].
+
+\bibitem{Jansen:2017oag}
+A.~Jansen, {\it {Overdamped modes in Schwarzschild-de Sitter and a Mathematica
+  package for the numerical computation of quasinormal modes}},  {\em Eur.
+  Phys. J. Plus} {\bf 132} (2017), no.~12 546,
+  [\href{http://arxiv.org/abs/1709.09178}{{\tt arXiv:1709.09178}}].
+
+\bibitem{Hawking:1982dh}
+S.~W. Hawking and D.~N. Page, {\it {Thermodynamics of Black Holes in anti-De
+  Sitter Space}},  {\em Commun. Math. Phys.} {\bf 87} (1983) 577.
+
+\bibitem{Denef:2009kn}
+F.~Denef, S.~A. Hartnoll, and S.~Sachdev, {\it {Black hole determinants and
+  quasinormal modes}},  {\em Class. Quant. Grav.} {\bf 27} (2010) 125001,
+  [\href{http://arxiv.org/abs/0908.2657}{{\tt arXiv:0908.2657}}].
+
+\bibitem{conway2012functions}
+J.~B. Conway, {\em Functions of one complex variable II}, vol.~159.
+\newblock Springer Science \& Business Media, 2012.
+
+\bibitem{Kraus:2002iv}
+P.~Kraus, H.~Ooguri, and S.~Shenker, {\it {Inside the horizon with AdS / CFT}},
+   {\em Phys. Rev. D} {\bf 67} (2003) 124022,
+  [\href{http://arxiv.org/abs/hep-th/0212277}{{\tt hep-th/0212277}}].
+
+\bibitem{Fidkowski:2003nf}
+L.~Fidkowski, V.~Hubeny, M.~Kleban, and S.~Shenker, {\it {The Black hole
+  singularity in AdS / CFT}},  {\em JHEP} {\bf 02} (2004) 014,
+  [\href{http://arxiv.org/abs/hep-th/0306170}{{\tt hep-th/0306170}}].
+
+\bibitem{Dolen:1967jr}
+R.~Dolen, D.~Horn, and C.~Schmid, {\it {Finite energy sum rules and their
+  application to pi N charge exchange}},  {\em Phys. Rev.} {\bf 166} (1968)
+  1768--1781.
+
+\bibitem{Mukhametzhanov:2018zja}
+B.~Mukhametzhanov and A.~Zhiboedov, {\it {Analytic Euclidean Bootstrap}},  {\em
+  JHEP} {\bf 10} (2019) 270, [\href{http://arxiv.org/abs/1808.03212}{{\tt
+  arXiv:1808.03212}}].
+
+\bibitem{Noumi:2022wwf}
+T.~Noumi and J.~Tokuda, {\it {Finite energy sum rules for gravitational Regge
+  amplitudes}},  \href{http://arxiv.org/abs/2212.08001}{{\tt
+  arXiv:2212.08001}}.
+
+\bibitem{Festuccia:2008zx}
+G.~Festuccia and H.~Liu, {\it {A Bohr-Sommerfeld quantization formula for
+  quasinormal frequencies of AdS black holes}},  {\em Adv. Sci. Lett.} {\bf 2}
+  (2009) 221--235, [\href{http://arxiv.org/abs/0811.1033}{{\tt
+  arXiv:0811.1033}}].
+
+\bibitem{Brigante:2007nu}
+M.~Brigante, H.~Liu, R.~C. Myers, S.~Shenker, and S.~Yaida, {\it {Viscosity
+  Bound Violation in Higher Derivative Gravity}},  {\em Phys. Rev. D} {\bf 77}
+  (2008) 126006, [\href{http://arxiv.org/abs/0712.0805}{{\tt
+  arXiv:0712.0805}}].
+
+\bibitem{Brigante:2008gz}
+M.~Brigante, H.~Liu, R.~C. Myers, S.~Shenker, and S.~Yaida, {\it {The Viscosity
+  Bound and Causality Violation}},  {\em Phys. Rev. Lett.} {\bf 100} (2008)
+  191601, [\href{http://arxiv.org/abs/0802.3318}{{\tt arXiv:0802.3318}}].
+
+\bibitem{Heller:2022ejw}
+M.~P. Heller, A.~Serantes, M.~Spali\'nski, and B.~Withers, {\it {Rigorous
+  bounds on transport from causality}},
+  \href{http://arxiv.org/abs/2212.07434}{{\tt arXiv:2212.07434}}.
+
+\bibitem{Dodelson:2022eiz}
+M.~Dodelson and A.~Zhiboedov, {\it {Gravitational orbits, double-twist mirage,
+  and many-body scars}},  {\em JHEP} {\bf 12} (2022) 163,
+  [\href{http://arxiv.org/abs/2204.09749}{{\tt arXiv:2204.09749}}].
+
+\bibitem{Gannot:2012pb}
+O.~Gannot, {\it {Quasinormal Modes for Schwarzschild-AdS Black Holes:
+  Exponential Convergence to the Real Axis}},  {\em Commun. Math. Phys.} {\bf
+  330} (2014) 771--799, [\href{http://arxiv.org/abs/1212.1907}{{\tt
+  arXiv:1212.1907}}].
+
+\bibitem{Berenstein:2020vlp}
+D.~Berenstein, Z.~Li, and J.~Simon, {\it {ISCOs in AdS/CFT}},  {\em Class.
+  Quant. Grav.} {\bf 38} (2021), no.~4 045009,
+  [\href{http://arxiv.org/abs/2009.04500}{{\tt arXiv:2009.04500}}].
+
+\bibitem{Natario:2004jd}
+J.~Natario and R.~Schiappa, {\it {On the classification of asymptotic
+  quasinormal frequencies for d-dimensional black holes and quantum gravity}},
+  {\em Adv. Theor. Math. Phys.} {\bf 8} (2004), no.~6 1001--1131,
+  [\href{http://arxiv.org/abs/hep-th/0411267}{{\tt hep-th/0411267}}].
+
+\bibitem{Cardoso:2004up}
+V.~Cardoso, J.~Natario, and R.~Schiappa, {\it {Asymptotic quasinormal
+  frequencies for black holes in nonasymptotically flat space-times}},  {\em J.
+  Math. Phys.} {\bf 45} (2004) 4698--4713,
+  [\href{http://arxiv.org/abs/hep-th/0403132}{{\tt hep-th/0403132}}].
+
+\bibitem{Iliesiu:2018fao}
+L.~Iliesiu, M.~Kolo\u{g}lu, R.~Mahajan, E.~Perlmutter, and D.~Simmons-Duffin,
+  {\it {The Conformal Bootstrap at Finite Temperature}},  {\em JHEP} {\bf 10}
+  (2018) 070, [\href{http://arxiv.org/abs/1802.10266}{{\tt arXiv:1802.10266}}].
+
+\bibitem{Caron-Huot:2009ypo}
+S.~Caron-Huot, {\it {Asymptotics of thermal spectral functions}},  {\em Phys.
+  Rev. D} {\bf 79} (2009) 125009, [\href{http://arxiv.org/abs/0903.3958}{{\tt
+  arXiv:0903.3958}}].
+
+\bibitem{Manenti:2019wxs}
+A.~Manenti, {\it {Thermal CFTs in momentum space}},  {\em JHEP} {\bf 01} (2020)
+  009, [\href{http://arxiv.org/abs/1905.01355}{{\tt arXiv:1905.01355}}].
+
+\bibitem{Papadodimas:2012aq}
+K.~Papadodimas and S.~Raju, {\it {An Infalling Observer in AdS/CFT}},  {\em
+  JHEP} {\bf 10} (2013) 212, [\href{http://arxiv.org/abs/1211.6767}{{\tt
+  arXiv:1211.6767}}].
+
+\bibitem{Banerjee:2019kjh}
+S.~Banerjee, K.~Papadodimas, S.~Raju, P.~Samantray, and P.~Shrivastava, {\it {A
+  Bound on Thermal Relativistic Correlators at Large Spacelike Momenta}},  {\em
+  SciPost Phys.} {\bf 8} (2020), no.~4 064,
+  [\href{http://arxiv.org/abs/1902.07203}{{\tt arXiv:1902.07203}}].
+
+\bibitem{Kovtun:2008kw}
+P.~Kovtun and A.~Ritz, {\it {Black holes and universality classes of critical
+  points}},  {\em Phys. Rev. Lett.} {\bf 100} (2008) 171606,
+  [\href{http://arxiv.org/abs/0801.2785}{{\tt arXiv:0801.2785}}].
+
+\bibitem{Fitzpatrick:2019zqz}
+A.~L. Fitzpatrick and K.-W. Huang, {\it {Universal Lowest-Twist in CFTs from
+  Holography}},  {\em JHEP} {\bf 08} (2019) 138,
+  [\href{http://arxiv.org/abs/1903.05306}{{\tt arXiv:1903.05306}}].
+
+\bibitem{Dodelson:2022yvn}
+M.~Dodelson, A.~Grassi, C.~Iossa, D.~Panea~Lichtig, and A.~Zhiboedov, {\it
+  {Holographic thermal correlators from supersymmetric instantons}},
+  \href{http://arxiv.org/abs/2206.07720}{{\tt arXiv:2206.07720}}.
+
+\bibitem{Katz:2014rla}
+E.~Katz, S.~Sachdev, E.~S. S\o{}rensen, and W.~Witczak-Krempa, {\it {Conformal
+  field theories at nonzero temperature: Operator product expansions, Monte
+  Carlo, and holography}},  {\em Phys. Rev. B} {\bf 90} (2014), no.~24 245109,
+  [\href{http://arxiv.org/abs/1409.3841}{{\tt arXiv:1409.3841}}].
+
+\bibitem{Caron-Huot:2009kyg}
+S.~Caron-Huot and O.~Saremi, {\it {Hydrodynamic Long-Time tails From Anti de
+  Sitter Space}},  {\em JHEP} {\bf 11} (2010) 013,
+  [\href{http://arxiv.org/abs/0909.4525}{{\tt arXiv:0909.4525}}].
+
+\bibitem{Motl:2003cd}
+L.~Motl and A.~Neitzke, {\it {Asymptotic black hole quasinormal frequencies}},
+  {\em Adv. Theor. Math. Phys.} {\bf 7} (2003), no.~2 307--330,
+  [\href{http://arxiv.org/abs/hep-th/0301173}{{\tt hep-th/0301173}}].
+
+\bibitem{Adams:2006sv}
+A.~Adams, N.~Arkani-Hamed, S.~Dubovsky, A.~Nicolis, and R.~Rattazzi, {\it
+  {Causality, analyticity and an IR obstruction to UV completion}},  {\em JHEP}
+  {\bf 10} (2006) 014, [\href{http://arxiv.org/abs/hep-th/0602178}{{\tt
+  hep-th/0602178}}].
+
+\bibitem{Bellazzini:2020cot}
+B.~Bellazzini, J.~Elias~Mir\'o, R.~Rattazzi, M.~Riembau, and F.~Riva, {\it
+  {Positive moments for scattering amplitudes}},  {\em Phys. Rev. D} {\bf 104}
+  (2021), no.~3 036006, [\href{http://arxiv.org/abs/2011.00037}{{\tt
+  arXiv:2011.00037}}].
+
+\bibitem{Casini:2011kv}
+H.~Casini, M.~Huerta, and R.~C. Myers, {\it {Towards a derivation of
+  holographic entanglement entropy}},  {\em JHEP} {\bf 05} (2011) 036,
+  [\href{http://arxiv.org/abs/1102.0440}{{\tt arXiv:1102.0440}}].
+
+\bibitem{Ohya:2016gto}
+S.~Ohya, {\it {Intertwining operator in thermal CFT$_d$}},  {\em Int. J. Mod.
+  Phys. A} {\bf 32} (2017), no.~02n03 1750006,
+  [\href{http://arxiv.org/abs/1611.00763}{{\tt arXiv:1611.00763}}].
+
+\bibitem{Haehl:2019eae}
+F.~M. Haehl, W.~Reeves, and M.~Rozali, {\it {Reparametrization modes, shadow
+  operators, and quantum chaos in higher-dimensional CFTs}},  {\em JHEP} {\bf
+  11} (2019) 102, [\href{http://arxiv.org/abs/1909.05847}{{\tt
+  arXiv:1909.05847}}].
+
+\bibitem{Myers:2007we}
+R.~C. Myers, A.~O. Starinets, and R.~M. Thomson, {\it {Holographic spectral
+  functions and diffusion constants for fundamental matter}},  {\em JHEP} {\bf
+  11} (2007) 091, [\href{http://arxiv.org/abs/0706.0162}{{\tt
+  arXiv:0706.0162}}].
+
+\bibitem{Kovtun:2005ev}
+P.~K. Kovtun and A.~O. Starinets, {\it {Quasinormal modes and holography}},
+  {\em Phys. Rev. D} {\bf 72} (2005) 086009,
+  [\href{http://arxiv.org/abs/hep-th/0506184}{{\tt hep-th/0506184}}].
+
+\bibitem{Kovtun:2006pf}
+P.~Kovtun and A.~Starinets, {\it {Thermal spectral functions of strongly
+  coupled N=4 supersymmetric Yang-Mills theory}},  {\em Phys. Rev. Lett.} {\bf
+  96} (2006) 131601, [\href{http://arxiv.org/abs/hep-th/0602059}{{\tt
+  hep-th/0602059}}].
+
+\bibitem{Biggs:2023sqw}
+A.~Biggs and J.~Maldacena, {\it {Scaling similarities and quasinormal modes of
+  D0 black hole solutions}},  \href{http://arxiv.org/abs/2303.09974}{{\tt
+  arXiv:2303.09974}}.
+
+\bibitem{Banks:1996vh}
+T.~Banks, W.~Fischler, S.~H. Shenker, and L.~Susskind, {\it {M theory as a
+  matrix model: A Conjecture}},  {\em Phys. Rev. D} {\bf 55} (1997) 5112--5128,
+  [\href{http://arxiv.org/abs/hep-th/9610043}{{\tt hep-th/9610043}}].
+
+\bibitem{Loganayagam:2022teq}
+R.~Loganayagam, M.~Rangamani, and J.~Virrueta, {\it {Holographic thermal
+  correlators: A tale of Fuchsian ODEs and integration contours}},
+  \href{http://arxiv.org/abs/2212.13940}{{\tt arXiv:2212.13940}}.
+
+\bibitem{Wang:2000dt}
+B.~Wang, C.~Molina, and E.~Abdalla, {\it {Evolving of a massless scalar field
+  in Reissner-Nordstrom Anti-de Sitter space-times}},  {\em Phys. Rev. D} {\bf
+  63} (2001) 084001, [\href{http://arxiv.org/abs/hep-th/0005143}{{\tt
+  hep-th/0005143}}].
+
+\bibitem{Wang:2000gsa}
+B.~Wang, C.-Y. Lin, and E.~Abdalla, {\it {Quasinormal modes of
+  Reissner-Nordstrom anti-de Sitter black holes}},  {\em Phys. Lett. B} {\bf
+  481} (2000) 79--88, [\href{http://arxiv.org/abs/hep-th/0003295}{{\tt
+  hep-th/0003295}}].
+
+\bibitem{Carmi:2017jqz}
+D.~Carmi, S.~Chapman, H.~Marrochio, R.~C. Myers, and S.~Sugishita, {\it {On the
+  Time Dependence of Holographic Complexity}},  {\em JHEP} {\bf 11} (2017) 188,
+  [\href{http://arxiv.org/abs/1709.10184}{{\tt arXiv:1709.10184}}].
+
+\bibitem{Grozdanov:2016fkt}
+S.~Grozdanov and A.~O. Starinets, {\it {Second-order transport, quasinormal
+  modes and zero-viscosity limit in the Gauss-Bonnet holographic fluid}},  {\em
+  JHEP} {\bf 03} (2017) 166, [\href{http://arxiv.org/abs/1611.07053}{{\tt
+  arXiv:1611.07053}}].
+
+\bibitem{Grozdanov:2016vgg}
+S.~Grozdanov, N.~Kaplis, and A.~O. Starinets, {\it {From strong to weak
+  coupling in holographic models of thermalization}},  {\em JHEP} {\bf 07}
+  (2016) 151, [\href{http://arxiv.org/abs/1605.02173}{{\tt arXiv:1605.02173}}].
+
+\bibitem{Boulware:1985wk}
+D.~G. Boulware and S.~Deser, {\it {String Generated Gravity Models}},  {\em
+  Phys. Rev. Lett.} {\bf 55} (1985) 2656.
+
+\bibitem{Cai:2001dz}
+R.-G. Cai, {\it {Gauss-Bonnet black holes in AdS spaces}},  {\em Phys. Rev. D}
+  {\bf 65} (2002) 084014, [\href{http://arxiv.org/abs/hep-th/0109133}{{\tt
+  hep-th/0109133}}].
+
+\bibitem{Buchel:2009sk}
+A.~Buchel, J.~Escobedo, R.~C. Myers, M.~F. Paulos, A.~Sinha, and M.~Smolkin,
+  {\it {Holographic GB gravity in arbitrary dimensions}},  {\em JHEP} {\bf 03}
+  (2010) 111, [\href{http://arxiv.org/abs/0911.4257}{{\tt arXiv:0911.4257}}].
+
+\bibitem{Huang:2022vet}
+K.-W. Huang, R.~Karlsson, A.~Parnachev, and S.~Valach, {\it {Freedom near
+  Lightcone and ANEC Saturation}},  \href{http://arxiv.org/abs/2210.16274}{{\tt
+  arXiv:2210.16274}}.
+
+\bibitem{Myers:2016wsu}
+R.~C. Myers, T.~Sierens, and W.~Witczak-Krempa, {\it {A Holographic Model for
+  Quantum Critical Responses}},  {\em JHEP} {\bf 05} (2016) 073,
+  [\href{http://arxiv.org/abs/1602.05599}{{\tt arXiv:1602.05599}}]. [Addendum:
+  JHEP 09, 066 (2016)].
+
+\bibitem{Grinberg:2020fdj}
+M.~Grinberg and J.~Maldacena, {\it {Proper time to the black hole singularity
+  from thermal one-point functions}},  {\em JHEP} {\bf 03} (2021) 131,
+  [\href{http://arxiv.org/abs/2011.01004}{{\tt arXiv:2011.01004}}].
+
+\bibitem{Maldacena:2016hyu}
+J.~Maldacena and D.~Stanford, {\it {Remarks on the Sachdev-Ye-Kitaev model}},
+  {\em Phys. Rev. D} {\bf 94} (2016), no.~10 106002,
+  [\href{http://arxiv.org/abs/1604.07818}{{\tt arXiv:1604.07818}}].
+
+\bibitem{kitaev}
+A.~Kitaev, ``Hidden correlations in the hawking radiation and thermal noise.''
+  Talk given at the Fundamental Physics Prize Symposium, 2014.
+
+\bibitem{Sachdev_1993}
+S.~Sachdev and J.~Ye, {\it Gapless spin-fluid ground state in a random quantum
+  heisenberg magnet},  {\em Physical Review Letters} {\bf 70} (may, 1993)
+  3339--3342.
+
+\bibitem{Polchinski:2016xgd}
+J.~Polchinski and V.~Rosenhaus, {\it {The Spectrum in the Sachdev-Ye-Kitaev
+  Model}},  {\em JHEP} {\bf 04} (2016) 001,
+  [\href{http://arxiv.org/abs/1601.06768}{{\tt arXiv:1601.06768}}].
+
+\bibitem{Choi:2020tdj}
+C.~Choi, M.~Mezei, and G.~S\'arosi, {\it {Pole skipping away from maximal
+  chaos}},  \href{http://arxiv.org/abs/2010.08558}{{\tt arXiv:2010.08558}}.
+
+\bibitem{Gu:2016oyy}
+Y.~Gu, X.-L. Qi, and D.~Stanford, {\it {Local criticality, diffusion and chaos
+  in generalized Sachdev-Ye-Kitaev models}},  {\em JHEP} {\bf 05} (2017) 125,
+  [\href{http://arxiv.org/abs/1609.07832}{{\tt arXiv:1609.07832}}].
+
+\bibitem{Tarnopolsky:2018env}
+G.~Tarnopolsky, {\it {Large $q$ expansion in the Sachdev-Ye-Kitaev model}},
+  {\em Phys. Rev. D} {\bf 99} (2019), no.~2 026010,
+  [\href{http://arxiv.org/abs/1801.06871}{{\tt arXiv:1801.06871}}].
+
+\bibitem{Kravchuk:2018htv}
+P.~Kravchuk and D.~Simmons-Duffin, {\it {Light-ray operators in conformal field
+  theory}},  {\em JHEP} {\bf 11} (2018) 102,
+  [\href{http://arxiv.org/abs/1805.00098}{{\tt arXiv:1805.00098}}].
+
+\bibitem{Kologlu:2019bco}
+M.~Kologlu, P.~Kravchuk, D.~Simmons-Duffin, and A.~Zhiboedov, {\it {Shocks,
+  Superconvergence, and a Stringy Equivalence Principle}},  {\em JHEP} {\bf 11}
+  (2020) 096, [\href{http://arxiv.org/abs/1904.05905}{{\tt arXiv:1904.05905}}].
+
+\bibitem{Festuccia:2006sa}
+G.~Festuccia and H.~Liu, {\it {The Arrow of time, black holes, and quantum
+  mixing of large N Yang-Mills theories}},  {\em JHEP} {\bf 12} (2007) 027,
+  [\href{http://arxiv.org/abs/hep-th/0611098}{{\tt hep-th/0611098}}].
+
+\bibitem{Grozdanov:2018gfx}
+S.~Grozdanov and A.~O. Starinets, {\it {Adding new branches to the
+  \textquotedblleft{}Christmas tree\textquotedblright{} of the quasinormal
+  spectrum of black branes}},  {\em JHEP} {\bf 04} (2019) 080,
+  [\href{http://arxiv.org/abs/1812.09288}{{\tt arXiv:1812.09288}}].
+
+\bibitem{Romatschke:2015gic}
+P.~Romatschke, {\it {Retarded correlators in kinetic theory: branch cuts, poles
+  and hydrodynamic onset transitions}},  {\em Eur. Phys. J. C} {\bf 76} (2016),
+  no.~6 352, [\href{http://arxiv.org/abs/1512.02641}{{\tt arXiv:1512.02641}}].
+
+\bibitem{Alday:2020eua}
+L.~F. Alday, M.~Kologlu, and A.~Zhiboedov, {\it {Holographic correlators at
+  finite temperature}},  {\em JHEP} {\bf 06} (2021) 082,
+  [\href{http://arxiv.org/abs/2009.10062}{{\tt arXiv:2009.10062}}].
+
+\bibitem{Maldacena:2012sf}
+J.~Maldacena and A.~Zhiboedov, {\it {Constraining conformal field theories with
+  a slightly broken higher spin symmetry}},  {\em Class. Quant. Grav.} {\bf 30}
+  (2013) 104003, [\href{http://arxiv.org/abs/1204.3882}{{\tt
+  arXiv:1204.3882}}].
+
+\bibitem{Chowdhury:2017jzb}
+D.~Chowdhury and B.~Swingle, {\it {Onset of many-body chaos in the $O(N)$
+  model}},  {\em Phys. Rev. D} {\bf 96} (2017), no.~6 065005,
+  [\href{http://arxiv.org/abs/1703.02545}{{\tt arXiv:1703.02545}}].
+
+\bibitem{Petkou:1998fb}
+A.~C. Petkou and N.~D. Vlachos, {\it {Finite size effects and operator product
+  expansions in a CFT for d \ensuremath{>} 2}},  {\em Phys. Lett. B} {\bf 446}
+  (1999) 306--313, [\href{http://arxiv.org/abs/hep-th/9803149}{{\tt
+  hep-th/9803149}}].
+
+\bibitem{Petkou:1998fc}
+A.~C. Petkou and N.~D. Vlachos, {\it {Finite size and finite temperature
+  effects in the conformally invariant O(N) vector model for 2 less than d less
+  than 4}},  in {\em {5th International Workshop on Thermal Field Theories and
+  Their Applications}}, 9, 1998.
+\newblock \href{http://arxiv.org/abs/hep-th/9809096}{{\tt hep-th/9809096}}.
+
+\bibitem{Witczak-Krempa:2012qgh}
+W.~Witczak-Krempa and S.~Sachdev, {\it {The quasi-normal modes of quantum
+  criticality}},  {\em Phys. Rev. B} {\bf 86} (2012) 235115,
+  [\href{http://arxiv.org/abs/1210.4166}{{\tt arXiv:1210.4166}}].
+
+\bibitem{Gur-Ari:2016xff}
+G.~Gur-Ari, S.~A. Hartnoll, and R.~Mahajan, {\it {Transport in
+  Chern-Simons-Matter Theories}},  {\em JHEP} {\bf 07} (2016) 090,
+  [\href{http://arxiv.org/abs/1605.01122}{{\tt arXiv:1605.01122}}].
+
+\bibitem{Hubeny:2006yu}
+V.~E. Hubeny, H.~Liu, and M.~Rangamani, {\it {Bulk-cone singularities \&
+  signatures of horizon formation in AdS/CFT}},  {\em JHEP} {\bf 01} (2007)
+  009, [\href{http://arxiv.org/abs/hep-th/0610041}{{\tt hep-th/0610041}}].
+
+\bibitem{Dodelson:2020lal}
+M.~Dodelson and H.~Ooguri, {\it {Singularities of thermal correlators at strong
+  coupling}},  {\em Phys. Rev. D} {\bf 103} (2021), no.~6 066018,
+  [\href{http://arxiv.org/abs/2010.09734}{{\tt arXiv:2010.09734}}].
+
+\bibitem{Maldacena:2023acv}
+J.~Maldacena, {\it {A simple quantum system that describes a black hole}},
+  \href{http://arxiv.org/abs/2303.11534}{{\tt arXiv:2303.11534}}.
+
+\bibitem{Pantelidou:2022ftm}
+C.~Pantelidou and B.~Withers, {\it {Thermal three-point functions from
+  holographic Schwinger-Keldysh contours}},  {\em JHEP} {\bf 04} (2023) 050,
+  [\href{http://arxiv.org/abs/2211.09140}{{\tt arXiv:2211.09140}}].
+
+\bibitem{Loganayagam:2022zmq}
+R.~Loganayagam, M.~Rangamani, and J.~Virrueta, {\it {Holographic open quantum
+  systems: toy models and analytic properties of thermal correlators}},  {\em
+  JHEP} {\bf 03} (2023) 153, [\href{http://arxiv.org/abs/2211.07683}{{\tt
+  arXiv:2211.07683}}].
+
+\bibitem{Rey:2005cn}
+S.-J. Rey and Y.~Hikida, {\it {Black hole as emergent holographic geometry of
+  weakly interacting hot Yang-Mills gas}},  {\em JHEP} {\bf 08} (2006) 051,
+  [\href{http://arxiv.org/abs/hep-th/0507082}{{\tt hep-th/0507082}}].
+
+\bibitem{Rey:2006bz}
+S.-J. Rey and Y.~Hikida, {\it {Emergent AdS(3) and BTZ black hole from weakly
+  interacting hot 2-D CFT}},  {\em JHEP} {\bf 07} (2006) 023,
+  [\href{http://arxiv.org/abs/hep-th/0604102}{{\tt hep-th/0604102}}].
+
+\bibitem{Maldacena:2015iua}
+J.~Maldacena, D.~Simmons-Duffin, and A.~Zhiboedov, {\it {Looking for a bulk
+  point}},  {\em JHEP} {\bf 01} (2017) 013,
+  [\href{http://arxiv.org/abs/1509.03612}{{\tt arXiv:1509.03612}}].
+
+\bibitem{Bianchi:1998nk}
+M.~Bianchi, M.~B. Green, S.~Kovacs, and G.~Rossi, {\it {Instantons in
+  supersymmetric Yang-Mills and D instantons in IIB superstring theory}},  {\em
+  JHEP} {\bf 08} (1998) 013, [\href{http://arxiv.org/abs/hep-th/9807033}{{\tt
+  hep-th/9807033}}].
+
+\bibitem{Dorey:1999pd}
+N.~Dorey, T.~J. Hollowood, V.~V. Khoze, M.~P. Mattis, and S.~Vandoren, {\it
+  {Multi-instanton calculus and the AdS / CFT correspondence in N=4
+  superconformal field theory}},  {\em Nucl. Phys. B} {\bf 552} (1999) 88--168,
+  [\href{http://arxiv.org/abs/hep-th/9901128}{{\tt hep-th/9901128}}].
+
+\bibitem{Bianchi:2013xsa}
+M.~Bianchi, A.~Brandhuber, G.~Travaglini, and C.~Wen, {\it {Simplifying
+  instanton corrections to N = 4 SYM correlators}},  {\em JHEP} {\bf 04} (2014)
+  101, [\href{http://arxiv.org/abs/1312.3916}{{\tt arXiv:1312.3916}}].
+
+\bibitem{Meyer:2011gj}
+H.~B. Meyer, {\it {Transport Properties of the Quark-Gluon Plasma: A Lattice
+  QCD Perspective}},  {\em Eur. Phys. J. A} {\bf 47} (2011) 86,
+  [\href{http://arxiv.org/abs/1104.3708}{{\tt arXiv:1104.3708}}].
+
+\bibitem{Newton1966ScatteringTO}
+R.~G. Newton, {\it Scattering theory of waves and particles},  1966.
+
+\bibitem{Grozdanov:2017ajz}
+S.~Grozdanov, K.~Schalm, and V.~Scopelliti, {\it {Black hole scrambling from
+  hydrodynamics}},  {\em Phys. Rev. Lett.} {\bf 120} (2018), no.~23 231601,
+  [\href{http://arxiv.org/abs/1710.00921}{{\tt arXiv:1710.00921}}].
+
+\bibitem{Blake:2017ris}
+M.~Blake, H.~Lee, and H.~Liu, {\it {A quantum hydrodynamical description for
+  scrambling and many-body chaos}},  {\em JHEP} {\bf 10} (2018) 127,
+  [\href{http://arxiv.org/abs/1801.00010}{{\tt arXiv:1801.00010}}].
+
+\bibitem{Blake:2018leo}
+M.~Blake, R.~A. Davison, S.~Grozdanov, and H.~Liu, {\it {Many-body chaos and
+  energy dynamics in holography}},  {\em JHEP} {\bf 10} (2018) 035,
+  [\href{http://arxiv.org/abs/1809.01169}{{\tt arXiv:1809.01169}}].
+
+\bibitem{Grozdanov:2018kkt}
+S.~Grozdanov, {\it {On the connection between hydrodynamics and quantum chaos
+  in holographic theories with stringy corrections}},  {\em JHEP} {\bf 01}
+  (2019) 048, [\href{http://arxiv.org/abs/1811.09641}{{\tt arXiv:1811.09641}}].
+
+\bibitem{Blake:2019otz}
+M.~Blake, R.~A. Davison, and D.~Vegh, {\it {Horizon constraints on holographic
+  Green\textquoteright{}s functions}},  {\em JHEP} {\bf 01} (2020) 077,
+  [\href{http://arxiv.org/abs/1904.12883}{{\tt arXiv:1904.12883}}].
+
+\bibitem{Rakityansky2022Jost}
+S.~A. Rakityansky, {\it Jost functions in quantum mechanics},  2022.
+
+\bibitem{Bonelli:2022ten}
+G.~Bonelli, C.~Iossa, D.~Panea~Lichtig, and A.~Tanzini, {\it {Irregular
+  Liouville Correlators and Connection Formulae for Heun Functions}},  {\em
+  Commun. Math. Phys.} {\bf 397} (2023), no.~2 635--727,
+  [\href{http://arxiv.org/abs/2201.04491}{{\tt arXiv:2201.04491}}].
+
+\bibitem{Seiberg:1994rs}
+N.~Seiberg and E.~Witten, {\it {Electric - magnetic duality, monopole
+  condensation, and confinement in N=2 supersymmetric Yang-Mills theory}},
+  {\em Nucl. Phys. B} {\bf 426} (1994) 19--52,
+  [\href{http://arxiv.org/abs/hep-th/9407087}{{\tt hep-th/9407087}}]. [Erratum:
+  Nucl.Phys.B 430, 485--486 (1994)].
+
+\bibitem{Seiberg:1994aj}
+N.~Seiberg and E.~Witten, {\it {Monopoles, duality and chiral symmetry breaking
+  in N=2 supersymmetric QCD}},  {\em Nucl. Phys. B} {\bf 431} (1994) 484--550,
+  [\href{http://arxiv.org/abs/hep-th/9408099}{{\tt hep-th/9408099}}].
+
+\bibitem{Nekrasov:2002qd}
+N.~A. Nekrasov, {\it {Seiberg-Witten prepotential from instanton counting}},
+  {\em Adv. Theor. Math. Phys.} {\bf 7} (2003), no.~5 831--864,
+  [\href{http://arxiv.org/abs/hep-th/0206161}{{\tt hep-th/0206161}}].
+
+\bibitem{Alday:2009aq}
+L.~F. Alday, D.~Gaiotto, and Y.~Tachikawa, {\it {Liouville Correlation
+  Functions from Four-dimensional Gauge Theories}},  {\em Lett. Math. Phys.}
+  {\bf 91} (2010) 167--197, [\href{http://arxiv.org/abs/0906.3219}{{\tt
+  arXiv:0906.3219}}].
+
+\bibitem{Nekrasov:2009rc}
+N.~A. Nekrasov and S.~L. Shatashvili, {\it {Quantization of Integrable Systems
+  and Four Dimensional Gauge Theories}},  in {\em {16th International Congress
+  on Mathematical Physics}}, pp.~265--289, 8, 2009.
+\newblock \href{http://arxiv.org/abs/0908.4052}{{\tt arXiv:0908.4052}}.
+
+\bibitem{Aminov:2020yma}
+G.~Aminov, A.~Grassi, and Y.~Hatsuda, {\it {Black Hole Quasinormal Modes and
+  Seiberg\textendash{}Witten Theory}},  {\em Annales Henri Poincare} {\bf 23}
+  (2022), no.~6 1951--1977, [\href{http://arxiv.org/abs/2006.06111}{{\tt
+  arXiv:2006.06111}}].
+
+\bibitem{Bonelli:2021uvf}
+G.~Bonelli, C.~Iossa, D.~P. Lichtig, and A.~Tanzini, {\it {Exact solution of
+  Kerr black hole perturbations via CFT2 and instanton counting: Greybody
+  factor, quasinormal modes, and Love numbers}},  {\em Phys. Rev. D} {\bf 105}
+  (2022), no.~4 044047, [\href{http://arxiv.org/abs/2105.04483}{{\tt
+  arXiv:2105.04483}}].
+
+\bibitem{Bianchi:2021mft}
+M.~Bianchi, D.~Consoli, A.~Grillo, and J.~F. Morales, {\it {More on the SW-QNM
+  correspondence}},  {\em JHEP} {\bf 01} (2022) 024,
+  [\href{http://arxiv.org/abs/2109.09804}{{\tt arXiv:2109.09804}}].
+
+\bibitem{Bianchi:2021xpr}
+M.~Bianchi, D.~Consoli, A.~Grillo, and J.~F. Morales, {\it {QNMs of branes, BHs
+  and fuzzballs from quantum SW geometries}},  {\em Phys. Lett. B} {\bf 824}
+  (2022) 136837, [\href{http://arxiv.org/abs/2105.04245}{{\tt
+  arXiv:2105.04245}}].
+
+\bibitem{Consoli:2022eey}
+D.~Consoli, F.~Fucito, J.~F. Morales, and R.~Poghossian, {\it {CFT description
+  of BH\textquoteright{}s and ECO\textquoteright{}s: QNMs, superradiance,
+  echoes and tidal responses}},  {\em JHEP} {\bf 12} (2022) 115,
+  [\href{http://arxiv.org/abs/2206.09437}{{\tt arXiv:2206.09437}}].
+
+\bibitem{Bhatta:2022wga}
+A.~Bhatta and T.~Mandal, {\it {Exact thermal correlators of holographic CFTs}},
+   {\em JHEP} {\bf 02} (2023) 222, [\href{http://arxiv.org/abs/2211.02449}{{\tt
+  arXiv:2211.02449}}].
+
+\bibitem{Fioravanti:2021dce}
+D.~Fioravanti and D.~Gregori, {\it {A new method for exact results on
+  Quasinormal Modes of Black Holes}},
+  \href{http://arxiv.org/abs/2112.11434}{{\tt arXiv:2112.11434}}.
+
+\bibitem{Fioravanti:2022bqf}
+D.~Fioravanti, D.~Gregori, and H.~Shu, {\it {Integrability, susy $SU(2)$ matter
+  gauge theories and black holes}},
+  \href{http://arxiv.org/abs/2208.14031}{{\tt arXiv:2208.14031}}.
+
+\bibitem{Gregori:2022xks}
+D.~Gregori and D.~Fioravanti, {\it {Quasinormal modes of black holes from
+  supersymmetric gauge theory and integrability}},  {\em PoS} {\bf ICHEP2022}
+  (11, 2022) 422.
+
+\bibitem{Musiri:2005ev}
+S.~Musiri, S.~Ness, and G.~Siopsis, {\it {Perturbative calculation of
+  quasi-normal modes of AdS Schwarzschild black holes}},  {\em Phys. Rev. D}
+  {\bf 73} (2006) 064001, [\href{http://arxiv.org/abs/hep-th/0511113}{{\tt
+  hep-th/0511113}}].
+
+\bibitem{Gillioz:2018mto}
+M.~Gillioz, {\it {Momentum-space conformal blocks on the light cone}},  {\em
+  JHEP} {\bf 10} (2018) 125, [\href{http://arxiv.org/abs/1807.07003}{{\tt
+  arXiv:1807.07003}}].
+
+\bibitem{Policastro:2001yc}
+G.~Policastro, D.~T. Son, and A.~O. Starinets, {\it {The Shear viscosity of
+  strongly coupled N=4 supersymmetric Yang-Mills plasma}},  {\em Phys. Rev.
+  Lett.} {\bf 87} (2001) 081601,
+  [\href{http://arxiv.org/abs/hep-th/0104066}{{\tt hep-th/0104066}}].
+
+\bibitem{Kovtun:2004de}
+P.~Kovtun, D.~T. Son, and A.~O. Starinets, {\it {Viscosity in strongly
+  interacting quantum field theories from black hole physics}},  {\em Phys.
+  Rev. Lett.} {\bf 94} (2005) 111601,
+  [\href{http://arxiv.org/abs/hep-th/0405231}{{\tt hep-th/0405231}}].
+
+\end{thebibliography}\endgroup

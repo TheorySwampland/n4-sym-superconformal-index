@@ -1,0 +1,343 @@
+%COLORS
+%Dark blue grey
+\definecolor{DarkBlueGrey}{RGB}{76,94,107}
+%Medium blue grey
+\definecolor{MediumBlueGrey}{RGB}{110,135,153}
+%Light blue grey
+\definecolor{LightBlueGrey}{RGB}{134,163,184}
+%Very light blue grey
+\definecolor{VeryLightBlueGrey}{RGB}{242,249,255}
+%Weak coupling orange
+\definecolor{WCOrange}{RGB}{242,146,29}
+%Very light orange
+\definecolor{VeryLightOrange}{RGB}{255,245,233}
+%Strong coupling red
+\definecolor{SCRed}{RGB}{179,48,48}
+%Very light red
+\definecolor{VeryLightRed}{RGB}{255,239,239}
+%Vertices
+\definecolor{VertexColor}{RGB}{242,146,29}
+%gluon line
+\definecolor{GluonColor}{RGB}{255,172,172}
+%self-energy
+\definecolor{SEColor}{RGB}{134,163,184}
+%Euclidean correlator
+\definecolor{EuclideanColor}{RGB}{0, 255, 255}
+
+%OLD COLORS
+%links
+%\definecolor{LinksColor}{RGB}{106,103,206}
+%background box
+\definecolor{BGBox}{RGB}{255,254,230}
+%setup plane
+\definecolor{PlaneColor}{RGB}{230,230,230}
+%gluon line
+%\definecolor{GluonColor}{RGB}{207,54,108}
+%\definecolor{GluonColor}{RGB}{205,88,136}
+%vertex
+%\definecolor{VertexColor}{RGB}{53,152,219}
+%\definecolor{VertexColor}{RGB}{16,161,157}
+%self-energy
+%\definecolor{SEColor}{RGB}{176,156,255}
+%\definecolor{SEColor}{RGB}{213,139,221}
+%blob
+\definecolor{BlobColor}{RGB}{190,180,230}
+
+%% RESETS MATHCAL FONTS TO NORMAL
+%\DeclareMathAlphabet{\mathcal}{OMS}{cmsy}{m}{n}
+
+%% DEFINE MATH COMMANDS
+%Shuffle
+\def\shuffle{\sqcup\mathchoice{\mkern-7mu}{\mkern-7mu}{\mkern-3.2mu}{\mkern-3.8mu}\sqcup}
+
+%Partial derivative
+\newcommand{\pd}{\partial}
+\newcommand{\spd}{\slashed{\partial}}
+\newcommand{\sx}{\slashed{x}}
+%Sign function
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\Disc}{Disc}
+\DeclareMathOperator{\dDisc}{dDisc}
+\DeclareMathOperator{\Res}{Res}
+%Pfaffian
+\newcommand{\Pf}{\text{Pf}\ }
+%Super-Pfaffian
+\newcommand{\SPf}{\text{SPf}\ }
+%Dilogarithm
+\newcommand{\Li}{{\normalfont\text{Li}}}
+%Real and imaginary parts
+%\newcommand{\Re}{\text{Re}\ }
+%\newcommand{\Im}{\text{Im}\ }
+
+\newcommand{\eqn}[1]{eq.~(\ref{#1})}
+\newcommand{\vvev}[1]{\langle\!\langle\, #1 \, \rangle\!\rangle}
+\newcommand{\vev}[1]{\langle\, #1 \, \rangle}
+
+%Cross-ratios
+\newcommand{\chib}{\bar{\chi}}
+\newcommand{\hb}{{\bar{h}}}
+\newcommand{\xb}{\bar{x}}
+\newcommand{\ab}{\bar{a}}
+\newcommand{\ub}{\bar{u}}
+\newcommand{\alphab}{\bar{\alpha}}
+
+%VarEpsilon
+\def\veps{\varepsilon}
+
+%Wilson line
+\newcommand{\Wl}{\mathcal{W}_\ell}
+%Circular Wilson loop
+\newcommand{\Wc}{\mathcal{W}_c}
+%Arbitrary Wilson loop (closed path)
+\newcommand{\WC}{\mathcal{W}_C}
+%Arbitrary Wilson loop (path)
+\newcommand{\WP}{\mathcal{W}_P}
+%Operators
+\newcommand{\Op}{\mathcal{O}}
+%Defect operators
+\newcommand{\Oh}{\hat{\mathcal{O}}}
+%Defect scaling dims
+\newcommand{\Dh}{\hat{\Delta}}
+%Defect R-symmetry vectors
+\newcommand{\uh}{\hat{u}}
+%Dotted x
+\newcommand{\xd}{\dot{x}}
+
+%Algebra of N=4 SYM
+\newcommand{\Psu}{\mathfrak{psu}(2,2|4)}
+%Algebra of 1d N=8 SQM
+\newcommand{\Osp}{\mathfrak{osp}(4^*|4)}
+
+\newcommand{\AdSfive}{AdS$_5 \times S^5$}
+\newcommand{\bh}{\hat{b}}
+\newcommand{\bR}{{\beta/R}}
+\newcommand{\kh}{\hat{k}}
+\newcommand{\phat}{\hat{p}}
+\newcommand{\Qb}{\bar{Q}}
+\newcommand{\Sb}{\bar{S}}
+\newcommand{\sigmab}{\bar{\sigma}}
+\newcommand{\Wt}{\tilde{W}}
+\newcommand{\Zb}{\bar{Z}}
+\newcommand{\alphah}{\hat{\alpha}}
+\newcommand{\alphad}{\dot{\alpha}}
+\newcommand{\betad}{\dot{\beta}}
+\newcommand{\idh}{\hat{\mathds{1}}}
+\newcommand{\id}{\mathds{1}}
+\newcommand{\lambdah}{\hat{\lambda}}
+\newcommand{\hh}{\hat{h}}
+\newcommand{\fh}{\hat{f}}
+\newcommand{\Do}{{\Delta_{\Op}}}
+
+\newcommand{\Ah}{\hat{\mathcal{A}}}
+\newcommand{\Bh}{\hat{\mathcal{B}}}
+\newcommand{\Ch}{\hat{\mathcal{C}}}
+%\newcommand{\Dh}{\hat{\mathcal{D}}}
+\newcommand{\Eh}{\hat{\mathcal{E}}}
+\newcommand{\Fh}{\hat{\mathcal{F}}}
+\newcommand{\Gh}{\hat{\mathcal{G}}}
+\newcommand{\Hh}{\hat{\mathcal{H}}}
+\newcommand{\Ih}{\hat{\mathcal{I}}}
+\newcommand{\Jh}{\hat{\mathcal{J}}}
+\newcommand{\Kh}{\hat{\mathcal{K}}}
+\newcommand{\Lh}{\hat{\mathcal{L}}}
+\newcommand{\Mh}{\hat{\mathcal{M}}}
+\newcommand{\Nh}{\hat{\mathcal{N}}}
+%\newcommand{\Oh}{\hat{\mathcal{O}}}
+\newcommand{\Ph}{\hat{\mathcal{P}}}
+\newcommand{\Qh}{\hat{\mathcal{Q}}}
+\newcommand{\Rh}{\hat{\mathcal{R}}}
+\newcommand{\Sh}{\hat{\mathcal{S}}}
+\newcommand{\Th}{\hat{\mathcal{T}}}
+\newcommand{\Uh}{\hat{\mathcal{U}}}
+\newcommand{\Vh}{\hat{\mathcal{V}}}
+\newcommand{\Wh}{\hat{\mathcal{W}}}
+\newcommand{\Xh}{\hat{\mathcal{X}}}
+\newcommand{\Yh}{\hat{\mathcal{Y}}}
+\newcommand{\Zh}{\hat{\mathcal{Z}}}
+
+\newcommand{\OR}{\sigma}
+% \newcommand{\OR}{\Omega_\text{R}}
+
+\def\Am{{\mathcal{A}}}
+\def\Bm{{\mathcal{B}}}
+\def\Cm{{\mathcal{C}}}
+\def\Dm{{\mathcal{D}}}
+\def\Em{{\mathcal{E}}}
+\def\Fm{{\mathcal{F}}}
+\def\Gm{{\mathcal{G}}}
+\def\Hm{{\mathcal{H}}}
+\def\Im{{\mathcal{I}}}
+\def\Jm{{\mathcal{J}}}
+\def\Km{{\mathcal{K}}}
+\def\Lm{{\mathcal{L}}}
+\def\Mm{{\mathcal{M}}}
+\def\Nm{{\mathcal{N}}}
+\def\Om{{\mathcal{O}}}
+\def\Pm{{\mathcal{P}}}
+\def\Qm{{\mathcal{Q}}}
+\def\Rm{{\mathcal{R}}}
+\def\Sm{{\mathcal{S}}}
+\def\Tm{{\mathcal{T}}}
+\def\Um{{\mathcal{U}}}
+\def\Vm{{\mathcal{V}}}
+\def\Wm{{\mathcal{W}}}
+\def\Xm{{\mathcal{X}}}
+\def\Ym{{\mathcal{Y}}}
+\def\Zm{{\mathcal{Z}}}
+
+\def\Ads{{\mathds{A}}}
+\def\Bds{{\mathds{B}}}
+\def\Cds{{\mathds{C}}}
+\def\Dds{{\mathds{D}}}
+\def\Eds{{\mathds{E}}}
+\def\Fds{{\mathds{F}}}
+\def\Gds{{\mathds{G}}}
+\def\Hds{{\mathds{H}}}
+\def\Ids{{\mathds{I}}}
+\def\Jds{{\mathds{J}}}
+\def\Kds{{\mathds{K}}}
+\def\Lds{{\mathds{L}}}
+\def\Mds{{\mathds{M}}}
+\def\Nds{{\mathds{N}}}
+\def\Ods{{\mathds{O}}}
+\def\Pds{{\mathds{P}}}
+\def\Qds{{\mathds{Q}}}
+\def\Rds{{\mathds{R}}}
+\def\Sds{{\mathds{S}}}
+\def\Tds{{\mathds{T}}}
+\def\Uds{{\mathds{U}}}
+\def\Vds{{\mathds{V}}}
+\def\Wds{{\mathds{W}}}
+\def\Xds{{\mathds{X}}}
+\def\Yds{{\mathds{Y}}}
+\def\Zds{{\mathds{Z}}}
+
+% Barred generators
+\def\Mb{{\bar{M}}}
+\def\Qb{{\bar{Q}}}
+\def\Sb{{\bar{S}}}
+
+% Indices with/without dots
+\def\a{{\alpha}}
+\def\b{{\beta}}
+\def\c{{\gamma}}
+\def\d{{\delta}}
+%\def\ad{{\dot{\alpha}}}
+\def\bd{{\dot{\beta}}}
+\def\cd{{\dot{\gamma}}}
+%\def\dd{{\dot{\delta}}}
+
+% Weird supercharge
+\usepackage{bbm}
+\newcommand\QQ{\mathbbmtt{Q}}
+\newcommand\QQd{\mathbbmtt{Q}^\dagger}
+
+% Other
+\def\ph{\phantom}
+\def\eps{\epsilon}
+\def\veps{\varepsilon}
+\newcommand{\Disp}{\mathbb{D}}
+\newcommand\psib{{\bar{\psi}}}
+\newcommand\cb{{\bar{c}}}
+\newcommand\pexp{{\Pm \exp}\ }
+\newcommand\dx{{\dot{x}}}
+\newcommand\hphi{{\hat{\phi}}}
+\newcommand\ha{{\hat{a}}}
+\newcommand\tilt{{t^{\ha}}}
+\newcommand\hpsi{{\hat{\psi}}}
+\newcommand\hpsib{{\hat{\psib}}}
+\newcommand\sd{{\slashed{\partial}}}
+\newcommand\gzero{{\gamma^0}}
+\newcommand\gone{{\gamma^1}}
+\newcommand\gtwo{{\gamma^2}}
+\newcommand\gthree{{\gamma^3}}
+\newcommand\gfour{{\gamma^4}}
+\newcommand\gfive{{\gamma^5}}
+\newcommand\Nf{{N_f}}
+\newcommand\tNf{{\tilde{N}_f}}
+\newcommand\yb{{\bar{y}}}
+\newcommand\zb{{\bar{z}}}
+\newcommand\g{{\gamma}}
+\newcommand\gb{{\bar\gamma}}
+\newcommand\Dp{{\Delta_\phi}}
+\newcommand{\Otop}[1]{{\Om^\mathrm{top}_{#1}}}
+\newcommand{\Ohtop}[1]{{\widehat{\Om}^\mathrm{top}_{#1}}}
+\def\wh{\widehat}
+
+%% HELP FUNCTION FOR DIAGRAMS: gluon lines are symmetric
+\newif\ifstartcompletesineup
+\newif\ifendcompletesineup
+\pgfkeys{
+    /pgf/decoration/.cd,
+    start up/.is if=startcompletesineup,
+    start up=true,
+    start up/.default=true,
+    start down/.style={/pgf/decoration/start up=false},
+    end up/.is if=endcompletesineup,
+    end up=true,
+    end up/.default=true,
+    end down/.style={/pgf/decoration/end up=false}
+}
+\pgfdeclaredecoration{complete sines}{initial}
+{
+    \state{initial}[
+        width=+0pt,
+        next state=upsine,
+        persistent precomputation={
+            \ifstartcompletesineup
+                \pgfkeys{/pgf/decoration automaton/next state=upsine}
+                \ifendcompletesineup
+                    \pgfmathsetmacro\matchinglength{
+                        0.5*\pgfdecoratedinputsegmentlength / (ceil(0.5* \pgfdecoratedinputsegmentlength / \pgfdecorationsegmentlength) )
+                    }
+                \else
+                    \pgfmathsetmacro\matchinglength{
+                        0.5 * \pgfdecoratedinputsegmentlength / (ceil(0.5 * \pgfdecoratedinputsegmentlength / \pgfdecorationsegmentlength ) - 0.499)
+                    }
+                \fi
+            \else
+                \pgfkeys{/pgf/decoration automaton/next state=downsine}
+                \ifendcompletesineup
+                    \pgfmathsetmacro\matchinglength{
+                        0.5* \pgfdecoratedinputsegmentlength / (ceil(0.5 * \pgfdecoratedinputsegmentlength / \pgfdecorationsegmentlength ) - 0.4999)
+                    }
+                \else
+                    \pgfmathsetmacro\matchinglength{
+                        0.5 * \pgfdecoratedinputsegmentlength / (ceil(0.5 * \pgfdecoratedinputsegmentlength / \pgfdecorationsegmentlength ) )
+                    }
+                \fi
+            \fi
+            \setlength{\pgfdecorationsegmentlength}{\matchinglength pt}
+        }] {}
+    \state{downsine}[width=\pgfdecorationsegmentlength,next state=upsine]{
+        \pgfpathsine{\pgfpoint{0.5\pgfdecorationsegmentlength}{0.5\pgfdecorationsegmentamplitude}}
+        \pgfpathcosine{\pgfpoint{0.5\pgfdecorationsegmentlength}{-0.5\pgfdecorationsegmentamplitude}}
+    }
+    \state{upsine}[width=\pgfdecorationsegmentlength,next state=downsine]{
+        \pgfpathsine{\pgfpoint{0.5\pgfdecorationsegmentlength}{-0.5\pgfdecorationsegmentamplitude}}
+        \pgfpathcosine{\pgfpoint{0.5\pgfdecorationsegmentlength}{0.5\pgfdecorationsegmentamplitude}}
+}
+    \state{final}{}
+}
+
+%% DEFINE STYLE OF PROPAGATORS
+\tikzset{
+%Scalar
+corner/.style={line width=1pt,dashed,draw=black,dash pattern=on 6pt off 4pt},
+%Fermion
+scalar/.style={line width=1pt,draw=black},
+%Gluon
+gluon/.style={line width=1pt,decorate, draw=GluonColor,
+    decoration={complete sines,aspect=0,amplitude=1.25mm,segment length=1.5mm,start up,end up}},
+gluontwo/.style={line width=1pt,decorate, draw=GluonColor,
+    decoration={complete sines,aspect=0,amplitude=.7mm,segment length=1mm,start up,end up}},
+%Ghost
+ghost/.style={line width=1pt,loosely dotted,draw=black},
+%Wilson Line
+wilson/.style={line width=2pt,draw=black},
+ }
+%Define semiloops for diagrams
+\NewDocumentCommand\semiloop{O{black}mmmO{}O{above}}
+{%
+\draw[#1] let \p1 = ($(#3)-(#2)$) in (#3) arc (#4:({#4+180}):({0.5*veclen(\x1,\y1)})node[midway, #6] {#5};)
+}

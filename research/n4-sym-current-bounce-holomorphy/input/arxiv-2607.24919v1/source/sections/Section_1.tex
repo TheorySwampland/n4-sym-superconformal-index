@@ -1,0 +1,138 @@
+\newpage
+\section{Introduction and summary}
+
+Thermal effects in quantum field theories (QFTs) are of fundamental importance from several perspectives.
+Experimentally, physical systems are typically probed at finite temperature, making thermal observables directly relevant for comparison with laboratory measurements (see~\cite{Sachdev:2011fcc,pelissetto2002critical} and references therein).
+In the context of holography, finite-temperature states of conformal field theories (CFTs) are naturally related to black-hole geometries in the dual Anti-de Sitter (AdS) spacetime~\cite{Maldacena:1997re,Witten:1998zw}.
+More formally, studying a QFT at finite temperature amounts to placing the theory on the simplest non-trivial Euclidean thermal geometry, namely $S_\beta^1 \times \mathbb R^{d-1}$ where the thermal circle has circumference $\beta = 1/T$, with $T$ the temperature.
+In the context of CFTs, this latter viewpoint has recently proved fruitful, leading to new insights into the structure of thermal observables and the properties of conformal data~\cite{Benjamin:2023qsc,Benjamin:2024kdg,Buric:2024kxo,Diatlyk:2024qpr,Anand:2025mfh,Buric:2025uqt,Komargodski:2026ain,Buric:2026pes,Parmentier:2026aqh}.
+
+Recent progress on finite-temperature CFTs has produced both new analytic tools~\cite{Iliesiu:2018fao,Alday:2020eua,Marchetto:2023xap,Marchetto:2023fcw,Barrat:2025nvu,Niarchos:2025cdg,Barrat:2024aoa,Ghosh:2026xnp} and new results for strongly coupled theories, ranging from the O(N) models \cite{Iliesiu:2018zlz,David:2023uya,David:2024naf,Barrat:2025wbi} to holographic correlators \cite{Dodelson:2022yvn,Parisini:2023nbd,Dodelson:2023vrw,Ceplak:2024bja,Buric:2025anb,Buric:2025fye,Dodelson:2025jff,Dodelson:2025rng,Barrat:2025twb, Arnaudo:2026der,Buric:2026pes,Araya:2026shz}. 
+Thermal correlation functions are highly constrained objects due to the interplay between their analytic structure, the local operator product expansion (OPE), and the Kubo--Martin--Schwinger (KMS) condition \cite{Kubo:1957mj,Martin:1959jp,El-Showk:2011yvt}. This translates into powerful constraints on the spectrum and the OPE coefficients, and suggests a bootstrap strategy: starting from a minimal set of input data -- either zero-temperature conformal data or a small amount of holographic information -- one attempts to reconstruct the full thermal two-point function.
+
+The recent success of this program has so far been largely confined to the OPE regime, namely to regions of the parameter space where the short-distance expansion converges and dominates.
+Nevertheless, many physical properties of finite-temperature correlators are encoded in their large-distance behavior, where the OPE is not expected to converge. In principle, an exact resummation of the OPE would give access to this information; in practice, however, this is often difficult to implement. This is due both to the approximations typically involved in bootstrap analyses -- which often rely on asymptotic control at large spin, large scaling dimension, or asymptotic thermal/conformal data as input -- and to the fact that many bootstrap results are numerical in nature. 
+
+\bigskip
+
+In this paper we take a first step towards understanding the relation between short-distance data and large-distance observables in CFTs at finite temperature and we initiate a bootstrap program that relates ultraviolet  data, encoded in the thermal OPE, to infrared observables, namely, the low-frequency behavior and quasinormal modes.
+To do so, we start from the momentum-space OPE. In momentum space, the OPE is usually understood as an asymptotic expansion of the correlator at large Euclidean momenta, i.e.,  \(\omega,k \to \infty\) \cite{Manenti:2019wxs}. 
+This limitation comes from the fact that in position space the OPE has a finite radius of convergence, and the Fourier transform of individual OPE blocks only carries short-distance information, which translates into large-momentum information. Nevertheless, previous work suggests that the OPE contains information beyond its radius of convergence, in particular at fixed spatial momentum, and even at \(k=0\) \cite{Caron-Huot:2009ypo,Sachdev:2011fcc}. Thus, one wonders if a globally defined, manifestly KMS-invariant decomposition of thermal correlators can be extracted from the OPE, leading to a globally defined decomposition in momentum space.
+
+
+We answer this question in this work. We focus on thermal scalar two-point functions:
+%
+\begin{equation} \label{eq: twoptintro}
+    g_{E}(\tau, x)=\langle \phi(\tau,x) \phi(0,0) \rangle_\beta \ ,
+\end{equation}
+%
+and our starting point will be the KMS-symmetric inversion of individual OPE blocks appearing in the expansion of \eqref{eq: twoptintro}~\cite{Barrat:2025nvu}.
+We show that this object admits a natural representation in terms of thermal images of the original block. As already emphasized in~\cite{Barrat:2025nvu}, this KMS-symmetric inversion automatically satisfies several bootstrap axioms of CFTs at finite temperature and plays a role analogous to that of the Polyakov blocks in the conformal bootstrap~\cite{Polyakov:1974gs} (or the crossing-symmetric inversion of single conformal blocks provided in \cite{Mazac:2018qmi}). Based on this analogy, in this paper we will refer to these objects as \emph{thermal Polyakov blocks}. This decomposition provides a controlled way to reorganize the short-distance expansion into building blocks that are compatible with the global structure of the thermal correlator.
+
+We then study these thermal Polyakov blocks in detail. In particular, we construct their analytic continuation to Lorentzian signature and compute their Fourier transform explicitly. This leads to a representation of the retarded correlator of the form: 
+\begin{equation}\label{eq:OPEmomentum}
+g_R(\omega,k)
+=
+\sum_{\mathcal O}
+\frac{\tilde a_{\mathcal O}}{\beta^{\Delta_{\mathcal O}}}
+\left(k^2-\omega^2\right)^{\Delta_\phi-\Delta_{\mathcal O}/2-d/2}
+C_J^{(\nu)}
+\left(
+\frac{i\omega}{\sqrt{k^2-\omega^2}}
+\right)
++
+\tilde{g}_{\rm arcs}(\omega,k) \, ,
+\end{equation}
+where \(\nu=(d-2)/2\) and $\Delta_{\phi}$ and $\Delta_{\mathcal{O}}$ are the conformal dimensions of the external operator $\phi$ and the operator $\mathcal{O}$ produced by the OPE, respectively. The coefficient \(\tilde a_{\mathcal O}\) contains the relevant zero-temperature OPE coefficient together with the thermal one-point function \(b_{\mathcal O}\) (see Equation~\eqref{eq: momopeco} for the precise definition). The term \(\tilde{g}_{\rm arcs}\) denotes an additional contribution that is exponentially suppressed at large frequency and encodes the information not captured by the Fourier transform of the thermal Polyakov blocks. 
+
+An important result of \cite{Barrat:2025nvu} is that \(g_{\rm arcs}\) is not an independent dynamical input. Rather, it is uniquely fixed, up to a single constant associated with the clustering limit $x \gg \beta$ of the position-space correlator \( g_R(\tau,x)\), by the bootstrap axioms for the thermal correlators together with the dynamical data \(\tilde a_{\mathcal O}\).\footnote{A simple example of how the arc contribution is fixed is provided by the holographic correlators at \(x=0\) discussed in \cite{Barrat:2025twb}. In that case the arcs are strictly related to the so-called bouncing singularity~\cite{Fidkowski:2003nf,Parisini:2023nbd,Ceplak:2024bja}. In this work, we provide an explicit example at $x \neq 0$ in Section \ref{subsec:ApplicationLargeNONModel}.} Let us emphasize that the expansion in Equation~\eqref{eq:OPEmomentum} is derived for any value of $k$, but the sum over operators can (and in most cases is expected to) be an asymptotic series.  
+
+As a by-product of this analysis, we also use the thermal Polyakov blocks for the individual OPE blocks to derive universal asymptotic formulae for thermal OPE coefficients. At $x=0$, our result reduces to the \textit{Tauberian approximation} proposed in \cite{Marchetto:2023xap}. However, away from this limit, the formula refines the asymptotics by resolving the spin dependence of the exchanged operators. In this form, it naturally matches the large-spin perturbation theory developed in \cite{Iliesiu:2018fao}.
+We then apply these results to the 3$d$ $\mathrm O(N)$ model at large $N$ and the 3$d$ Ising CFT.
+For the latter, using the numerical predictions of~\cite{Barrat:2025wbi}, we approximate the full Euclidean finite-temperature two-point functions of \(\sigma\) and \(\epsilon\), extending the analysis beyond the \(x=0\) limit. Since we work with a truncated OPE, this approximation cannot be expected to describe the correlators at arbitrarily large spatial separations. Nevertheless, we show that within the OPE regime the resulting correlators are in good agreement with Monte Carlo simulations.
+
+Having obtained an explicit momentum-space decomposition valid at arbitrary spatial momentum \(k\), we can formulate an inversion problem for the retarded correlator, extracting the OPE coefficients directly from \(g_R(\omega,k)\). The derivation is analogous to other Euclidean\footnote{Here ``Euclidean'' does not refer to the spacetime signature, but rather to the fact that the inversion is performed directly on the correlator, independently of its analytic structure in complex frequency space.} inversion formulae \cite{Caron-Huot:2017vep,Simmons-Duffin:2017nub,Iliesiu:2018fao} and reads:
+\begin{equation}\label{eq:abstractinversion}
+    \tilde{a}_{\mathcal O}
+=
+\frac{1}{
+h_J^{(\nu)}
+}
+\operatorname*{Res}_{\alpha=2s-d}
+\int_{\Lambda}^{\infty}
+\frac{\text{d}q}{q}\,
+q^{-\alpha}
+\int_{-1}^{1} \text{d}\eta\,
+(1-\eta^2)^{\nu-\frac12}
+C_J^{(\nu)}(\eta)\ 
+g_R(q,\eta) \ ,
+\end{equation}
+where $q = \sqrt{k^2-\omega^2}$,  $\eta = i \omega/q$ and $s=\Delta_\phi-\Delta_\Om/2$. Overall coefficients and other details are given in Section \ref{sec:non-zeromom}.
+Notably, we show explicitly that the contribution of $\tilde{g}_{\rm arcs}(\omega,k)$ in Equation~\eqref{eq:OPEmomentum} to the OPE coefficients vanishes identically. 
+
+The real power of inversion formulae, however, usually comes from exploiting the analytic structure of the correlator. For thermal correlation functions this structure is, in general, still poorly understood, except in special cases such as holographic theories, where the analytic structure is controlled by the quasinormal modes (QNMs) of the dual black hole geometry; see for example \cite{Berti:2009kk,Faulkner:2009wj,Dodelson:2023vrw,Sachdev:2011fcc} and references therein. As a first step, we therefore consider the simplest possible analytic ansatz and assume that the retarded correlator \(g_R(\omega,k)\) is meromorphic in complex frequency space. This is the expected structure in holographic models dual to classical gravity, where the poles of the retarded correlator are the quasinormal modes. We show that the inversion formula constrains the high-energy asymptotic behavior of both the quasinormal mode spectrum and their residues. 
+
+To explore the consequences of this assumption, we specialize to the case \(k=0\). In this limit the inversion formula takes a particularly simple form, relating the OPE coefficients \(\tilde a_\Delta = \sum_J \tilde a_{\mathcal O} \, C_J^{(\nu)}(1)\) to the QNM frequencies \(\omega_n\) and their residues \(r_n\): 
+\begin{equation}
+\tilde a_\Delta
+= e^{ -i \pi  (s-d/2)} \operatorname*{Res}_{u=2s-d+1}
+\left[
+\frac{\pi e^{- i \pi u}}{\sin(\pi u)}
+\,\mathcal Z(u)
+\right],
+\qquad
+\mathcal Z(u)
+=
+\sum_n r_n^{\vphantom{u}} \omega_n^{-u} \, . \label{eq: invabstra}
+\end{equation}
+%
+This is a direct relation between UV and IR observables, i.e., between the thermal OPE and the QNM spectrum.
+To appreciate this form of the inversion more deeply, we focus on the spectral function \(\mathcal Z(u)\) of the QNM spectrum, which has several remarkable properties. First, it obeys a set of vanishing conditions:
+\begin{equation}
+\mathcal Z(m)=0,
+\qquad m\in\mathbb Z^{<0}, \nonumber
+\end{equation}
+except when an operator of integer dimension contributes at the corresponding value, in which case \(\mathcal Z(m)\) is fixed by the associated OPE coefficient. This striking formula provides an infinite set of constraints on the QNM spectrum. Possible poles at negative integer values are related to conformal anomalies which we will explain in Section \ref{sec:UVIR}. Second, \(\mathcal Z(u)\) develops simple poles at the locations:
+\begin{equation}
+u=2\Delta_\phi-\Delta \ ,\nonumber
+\end{equation}
+with residues fixed by the OPE coefficients. Third, the values \(\mathcal Z(m)\) with $m \in \mathbb Z^{>0}$ are related to the coefficients of the small-frequency expansion of the retarded correlator.
+
+After briefly discussing the case in which only finitely many QNMs contribute, we turn to the much richer situation of an infinite QNM spectrum. In this case, the pole conditions of \(\mathcal Z(u)\), together with mild assumptions on the large-\(n\) behavior of \(\omega_n\) and \(r_n\), determine the asymptotic distribution of the QNM frequencies and residues. The vanishing conditions at negative integers then provide additional constraints on the low-lying part of the spectrum. In this way, the inversion formula naturally gives rise to a bootstrap problem for QNMs, conceptually similar to the numerical bootstrap problem studied in \cite{Barrat:2024fwq} (and assumptions made in these steps are deeply connected to Tauberian theorems \cite{Mukhametzhanov:2018zja,Qiao:2017xif,Marchetto:2023xap}). The $3d$ large $N$ $\mathrm{O}(N)$ model and the \(k=0\) limit for the \(R\)-current correlator in \(\mathcal N=4\) SYM serve as benchmarks, given the exact knowledge of the retarded correlators.
+
+We then turn to the full inversion formula at finite spatial momentum, namely the formula in Equation~\eqref{eq:abstractinversion}. In this case, the quasinormal frequencies and their residues become momentum-dependent functions, \(\omega_n(k)\) and \(r_n(k)\). The structure of the inversion formula suggests that the dominant contribution is controlled by the large-\(k\) regime. We therefore analyse this limit in detail and discuss how it is encoded in the momentum-space inversion formula. A more systematic attempt to solve this problem is left for future work. Besides the rich holographic case, we test the inversion formula in several other examples, where the retarded correlator is explicitly known and can be used as input: $4d$ free theory,
+% , where all ingredients can be computed explicitly. 
+the $3d$ large $N$ \(\mathrm{O} (N)\) model, the $\mathrm{O} (N)$ model in the $\veps$-expansion and $2d$ CFTs.
+
+Finally, we explore the possibility of using the inversion formula to invert deep IR retarded correlators to UV OPE coefficients.
+First, we perform this analysis in 2d CFTs. In higher dimensions, although physical diffusive behaviors should not be expected for scalar thermal correlation functions, we consider inverting toy models of diffusion with the goal of understanding how much information about the UV the inversion formula can capture, and whether meaningful patterns emerge.
+We show that, even if the inversion formula does not capture the correct OPE coefficients, the results retain a meaningful physical structure and resemble those of consistent theories.
+A more detailed analysis is left for future studies.
+
+\paragraph{Organization of the paper and future directions.}
+The paper is organized as follows. 
+In Section~\ref{secLThermalPolyakovBlocksAndAsymptoticOPEData}, we derive the thermal Polyakov block for the contribution of a single operator. As a first application, we analyse the thermal two-point functions of the energy and magnetization operators in the $3d$ Ising model, comparing our predictions with Monte Carlo simulations.
+In Section~\ref{sec:OPEInMomentumSpace}, we Fourier transform the thermal Polyakov blocks and decompose the correlator in momentum space in terms of its OPE data. The thermal Polyakov blocks allow us to extend the regime of validity of the OPE in momentum space and we discuss various implications of this decomposition.
+In Section~\ref{sec:UVIR}, we focus on the zero-momentum ($k=0$) inversion formula. We derive the general relation, discuss its physical implications, and illustrate its use with explicit examples.
+In Section~\ref{sec:non-zeromom}, we derive the inversion formula at arbitrary spatial momentum, obtaining a relation that reconstructs the full retarded correlator as a function of both frequency and momentum. We then explore its main consequences, including the constraints on the large-momentum asymptotics of poles and residues. We present several explicit applications, including four-dimensional free scalar theory and the critical $\mathrm{O}(N)$ model both at large $N$ and in the $\veps$-expansion, as well as $2d$ CFTs. Finally, we initiate the study of correlators in the deep IR regime using the inversion formula by considering toy models in four dimensions.
+
+\bigskip
+
+Several interesting questions remain open and deserve further investigation:
+\begin{itemize}
+    \item[$\star$]
+    Can the KMS-symmetric inversion of individual thermal conformal blocks and the momentum-space inversion formulae developed in this work be exploited in holographic CFTs to better understand the generic analytic structure of thermal correlators, both in position and momentum space? Our attempt to answer this question will be presented in a separate paper \cite{FutureHolo}. It would also be interesting to adapt the method beyond conformality, for example, in the context of the SYK model \cite{Sachdev:1992fk,Kitaev:2015SYK1,Kitaev:2015SYK2,Dodelson:2024atp,Dodelson:2026gak,Buric:2026qsp}.
+    
+    \item[$\star$] In this work we comment on a non-meromorphic extension of the inversion formula \eqref{eq: invabstra}, which includes the case of the critical $\mathrm O(N)$ model beyond the large $N$ limit. With non-planar corrections, branch cuts are expected to coexist with isolated quasinormal modes. It would be interesting to explore this direction in the future.
+
+    \item[$\star$]
+    The present analysis should be generalized to CFTs in the presence of line defects, along the lines of ~\cite{Barrat:2024aoa,Giombi:2026kdz}. In particular, it would be worth understanding whether analogous inversion formulae exist for defect thermal correlators and what constraints they impose on the corresponding defect CFT data.
+
+    \item[$\star$]
+    To what extent are the hydrodynamic properties of a thermal quantum field theory constrained by the analytic structure of its retarded Green’s functions in the complex frequency plane? In particular, can the inversion formulae developed in this paper be combined with general principles -- including causality, analyticity, and the KMS condition -- to derive new constraints on transport coefficients or on the spectrum of hydrodynamic and non-hydrodynamic modes? Some of these questions are currently being investigated and will appear in a forthcoming work based on the analysis of thermal current–current and stress-tensor two-point functions \cite{futureJJTT}.
+\end{itemize}
+
+\noindent \textbf{Note added.}{ \emph{During the final stages of this work, we became aware of the independent work~\cite{NewProjectCristo}, which overlaps with some of the results presented in this paper, in particular in Section~\ref{sec:UVIR}. We coordinated with the authors for a simultaneous submission to arXiv.}}
+
+
+

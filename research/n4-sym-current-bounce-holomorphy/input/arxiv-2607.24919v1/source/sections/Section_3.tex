@@ -1,0 +1,711 @@
+\section{Thermal Polyakov blocks in momentum space}
+\label{sec:OPEInMomentumSpace}
+
+In this section we use the decomposition of the thermal correlator into thermal Polyakov blocks derived in the previous section and we transform this decomposition to momentum space. We start by deriving the thermal Polyakov blocks for the Euclidean correlator in momentum space.
+By using the direct connection between the Euclidean correlator and the retarded correlator we obtain the corresponding thermal Polyakov blocks for the retarded correlator and the decomposition of the momentum-space correlator in the complex-$\omega$ plane.
+Our results apply in two dimensions and for $d>2$.
+We consider special limits of the momentum-space correlator such as $k=0$ to connect with previous works. We conclude this section by reconstructing the exact $2d$ correlator for a Virasoro primary with $\Delta_\phi=1$.
+We show that, although the expansion of the correlator in terms of thermal Polyakov blocks in momentum-space is asymptotic, one can apply a Borel transform to obtain the exact result.
+
+\subsection{Fourier transform of thermal Polyakov blocks}
+\label{subsubsec:GeneralizedMethodOfImagesInMomentumSpace}
+
+The formula given in~\eqref{eq:GMI_maindef} has a very simple interpretation: it is the KMS-symmetric inversion of a single OPE block of the thermal two-point function.
+As a consequence, the decomposition of the correlator into thermal Polyakov blocks is \emph{globally} defined in position space, unlike the OPE, which has a finite radius of convergence.
+This allows us to perform a Fourier transform of the thermal Polyakov blocks and to obtain \emph{momentum-space blocks} globally defined in $(\omega,k)$. This result represents a novelty with respect to previous works which considered asymptotic decompositions in Fourier space at large frequency and momentum.\footnote{Note that this does not imply that the OPE is convergent in momentum space.
+We later show examples that illustrate the fact that it is an asymptotic series in most cases.} 
+
+In the following, we consider the Fourier transform of the sum over thermal images of a generic function $f(\tau,x)$:
+%
+\begin{equation}
+    \Fm [f] (\omega_n,k)
+    =
+    \int_0^{\beta} \mathrm{d}\tau \int \mathrm{d}^{d-1}x \,
+    e^{i (\tau\omega_n + k \cdot x)} \sum_{m=-\infty}^{\infty}f(\tau+m \beta, x)\,, \label{eq:fouriertransform}
+\end{equation}
+%
+where we introduced the Matsubara frequencies $\omega_n=\frac{2 \pi n}{\beta}$. By swapping the integration with the sum, we can make use of Poisson resummation to obtain:
+\begin{equation}
+    \sum_{m=-\infty}^\infty
+    \int_0^{\beta} \mathrm{d}\tau\int \mathrm{d}^{d-1}x\,
+    e^{i (\tau\omega_n+k \cdot x)}\,
+    f(\tau+m\beta,x)
+    =
+    \int_{-\infty}^\infty \mathrm{d}\tau \int \mathrm{d}^{d-1}x\,
+    e^{i (\tau\omega_n+k \cdot x)}\,
+    f(\tau,x) \ . \nonumber
+\end{equation}
+We use this result to perform the Fourier transform of the thermal Polyakov blocks given in~\eqref{eq:GMI_maindef}, which boils down to determining the Fourier transform of the Epstein-Hurwitz zeta function~\eqref{eq:EHZeta_Definition}:
+%
+\begin{equation}
+    \Fm \left[ \zeta_{EH} \right] (s,\omega_n,k)
+    =
+    2^{\,d-2s}\,\pi^{d/2}\,
+    \frac{\Gamma\!\left(d/2-s\right)}{\Gamma(s)}
+    \left(k^2+\omega_n^2\right)^{\,s-d/2}\,,
+    \label{eq:EH-momentum}
+\end{equation}
+This can be generalized to obtain the Fourier transform of the thermal Polyakov blocks:
+%
+\begin{equation}
+    \Fm \left[ F_\Om \right] (\omega_n,k)
+    =
+    \pi^{d/2} (-1)^{J/2} 2^{d-2s}
+    \frac{
+    \Gamma\!\left(\frac{d+J-2s}{2}\right)
+    }{
+    \Gamma\!\left(\frac{J+2s}{2}\right)
+    }
+    (\omega_n^2 + k^2)^{\,s-\frac{d}{2}}
+    \,
+    C_J^{(\nu)}
+    \!\left(\frac{\omega_n}{\sqrt{\omega_n^2 + k^2}}\right)\,,
+    \label{eq:GMI-momentum}
+\end{equation}
+%
+where $s=\Delta_\phi-\Delta_\Om/2$; the result only depends on $|\vec{k}|=k$, due to spatial rotational symmetry. As a consequence of the position space dispersion relation given in \eqref{eq:GMI_FullCorrelator} and its decomposition given in \eqref{eq:GMI_PolyakovBlocks}, we now obtain the decomposition of the momentum-space Euclidean correlator into thermal Polyakov blocks:
+%
+\begin{align}
+    g_E(\omega_n,k)
+    =
+    \sum_\Om \frac{a_\Om}{\beta^{\Delta_\Om}} \Fm \left[ F_\Om \right] (\omega_n,k)+\tilde g_\text{arcs}(\omega_n,k)\; ,
+    \label{eq:mom-decomposition}
+\end{align}
+%
+where, for simplicity, we use the notation, $\tilde g_\text{arcs}(\omega_n,k) = \mathcal{F}[g_\text{arcs}](\omega_n,k)$. It should be emphasized that the decomposition into thermal Polyakov blocks in momentum space need not converge.
+In fact, in most cases it should be understood as an asymptotic series.
+This is expected due to the presence of infinitely many poles in the complex frequency plane, which are known as QNMs.
+The novelty of~\eqref{eq:GMI-momentum} is that it provides these asymptotic expansions in different regimes of validity, such as finite $k$ or $k=0$, starting from a single decomposition valid for arbitrary $\omega$ and $k$. 
+
+\paragraph{Generalized free field theory.} As the simplest example we consider a GFF theory with scaling dimension $\Delta_\phi$ in $d$ dimensions. Since only the identity operator contributes to the dispersion relation given in \eqref{eq:GMI} and there are no arc contributions, the Euclidean correlator takes the form:
+\begin{align} \label{eq: GFF momentum}
+    g_{\text{GFF}} (\omega_n,k)
+    =
+    \pi^{d/2}  2^{d-2\Delta_\phi}
+    \frac{
+    \Gamma\!\left(\frac{d-2\Delta_\phi}{2}\right)
+    }{
+    \Gamma\!\left(\Delta_\phi\right)
+    }
+    (\omega_n^2 + k^2)^{\,\Delta_\phi-\frac{d}{2}}
+    \, ,
+\end{align}
+which agrees with the exact correlator up to overall numerical factors. Note that when: 
+\[
+\Delta_\phi = \frac{d}{2} + n, 
+\qquad n = 0,1,2,\dots,
+\]
+the correlator develops a pole. Thus the momentum-space correlator is singular and requires regularization/renormalization. Physically, this signals conformal anomalies, and the usual power-law behavior is replaced by a logarithmic term which we will discuss further in this section.
+
+The check \eqref{eq: GFF momentum} is also useful because it suggests a convenient normalization for the thermal Polyakov blocks in momentum space. In fact, in the current normalization the Euclidean free scalar propagator ($\Delta_\phi=\nu$) would read:
+\begin{equation} \nonumber
+    g_{\text{free}} (\omega_n,k)
+    =
+    \frac{
+    4\pi^{\nu+1}
+    }{
+    \Gamma\!\left(\nu\right)
+    }
+    \frac{1}{\omega_n^2 + k^2}
+    \,.
+\end{equation}
+%
+By requiring the propagator to be unit-normalised, the normalization of the thermal Polyakov blocks becomes:
+%
+\begin{equation} \nonumber
+    \Fm \left[ F_\Om \right] (\omega_n,k)
+    =
+     (-1)^{J/2} 4^{\nu-s}
+    \frac{\Gamma\!\left(\nu\right)
+    \Gamma\!\left(\nu+1-s+J/2\right)
+    }{
+    \Gamma\!\left(s+J/2\right)
+    }
+    (\omega_n^2 + k^2)^{\,s-\nu-1}
+    \,
+    C_J^{(\nu)}
+    \!\left(\frac{\omega_n}{\sqrt{\omega_n^2 + k^2}}\right)\,,
+\end{equation}
+and the non-kinematical factors can be encoded into an overall factor: 
+\begin{equation} \nonumber
+    \mathcal{N}_{\mathcal{O}}^{(\nu)}=(-1)^{J/2} 4^{\nu-s}
+    \frac{
+    \Gamma\!\left(\nu+1-s+J/2\right)
+    }{
+    \Gamma\!\left(s+J/2\right)
+    } \ .
+\end{equation} 
+If we define a \emph{momentum-space} OPE coefficient for each operator in the OPE: 
+\begin{equation} \label{eq: momopeco}
+    \tilde{a}_{\mathcal{O}}=a_{\mathcal{O}} \; \Gamma\!\left(\nu\right) \,
+    \mathcal{N}_{\mathcal{O}}^{(\nu)} =  
+    (-1)^{J/2} 4^{\nu-s}
+    \frac{\Gamma\!\left(\nu\right)
+    \Gamma\!\left(\nu+1-s+J/2\right)
+    }{
+    \Gamma\!\left(s+J/2\right)
+    } \frac{J!}{2^{J} (\nu)_J}\frac{f_{\phi \phi \mathcal O} b_{\mathcal O}}{c_{\mathcal O}}\ ,
+\end{equation}
+we can produce the final clean form for the thermal Polyakov blocks in momentum space:
+\begin{equation} \label{eq:finalblock}
+    \tilde{F}_\Om (\omega_n,k)
+    =
+    \frac{\Fm \left[ F_\Om \right] (\omega_n,k)}{\Gamma(\nu) \Nm_\Om^{(\nu)}}
+    =
+    (\omega_n^2 + k^2)^{\,s-\nu-1}
+    \,
+    C_J^{(\nu)}
+    \!\left(\frac{\omega_n}{\sqrt{\omega_n^2 + k^2}}\right)\,.
+\end{equation}
+%
+Using this notation, the decomposition of the Euclidean correlator into thermal Polyakov blocks becomes
+%
+\begin{equation}
+    g_E(\omega_n,k)
+    =
+    \sum_\Om \frac{\tilde{a}_\Om}{\beta^{\Delta_\Om}} \tilde{F}_\Om (\omega_n,k)+ \tilde{g}_\text{arcs} (\omega_n,k)\;.\label{eq:mom-decomposition2}
+\end{equation}
+%
+It should be appreciated that, although the definition \eqref{eq: momopeco} associates a momentum-space OPE coefficient to every position-space OPE coefficient, the $\mathcal{N}_{\mathcal{O}}^{(\nu)}$ will vanish whenever $\Delta=2\Delta_\phi+2\mathbb{Z}^{\geq 0}$, i.e., in correspondence with classical double-twist conformal dimensions. This feature encodes the fact that only operators contributing to the discontinuity of the Euclidean correlator will contribute to the thermal Polyakov-block decomposition in momentum space.
+\paragraph{Thermal Polyakov blocks in $2d$.}
+Since in $d=2$ the thermal OPE blocks are different from those in~\eqref{eq:ThermalBlocks}, this case needs to be handled separately. The regularization in the limit $\nu \to 0$ leads to the following OPE:
+
+\begin{align}
+    g(\tau,x)
+    =
+    \sum_{\mathcal{O}} \frac{a^{2d}_{\mathcal{O}}}{\beta^{\Delta_\Om}}\left(\tau^2+x^2\right)^{-s}\, T_J\left(\frac{\tau}{\sqrt{\tau^2+x^2}}\right)\,,
+    \label{eq:2dOPE}
+\end{align}
+%
+where $T_n(x)$ denotes the Chebyshev polynomial of the first kind and, in contrast to the general definition~\eqref{eq:aO_Definition}, the OPE coefficients are defined as follows:
+\begin{equation} \label{eq: 2dao}
+    a^{2d}_{\mathcal{O}}=\frac{1}{2^{J}}\frac{f_{\phi\phi\mathcal{O}}b_{\mathcal{O}}}{c_{\mathcal{O}}}\left(\frac{2}{1+\delta_{J,0}} \right) \ .
+\end{equation}
+Following the logic previously adopted, we can define the momentum-space OPE coefficients in $d=2$ as:
+\begin{equation} \label{eq: def2datilde}
+    \tilde{a}^{2d}_{\mathcal{O}}=a^{2d}_{\mathcal{O}} \; 4\pi \; \mathcal{N}_{\mathcal{O}}^{(0)}  \ .
+\end{equation}
+From the expansion \eqref{eq:2dOPE} we perform the Fourier transform of the KMS-invariant blocks and obtain:
+%
+\begin{equation}
+    \tilde{F}_\Om^{2d} (\omega_n,k)
+    =
+\left(\omega_n^2+k^2\right)^{s-1}
+T_J\!\left(
+\frac{\omega_n}{\sqrt{\omega_n^2+k^2}}
+\right)\,.
+    \label{eq:GMI-momentum2d}
+\end{equation}
+
+We reproduce the same structure as observed in~\eqref{eq:finalblock}, namely the special polynomials contained in the thermal conformal blocks as given in \eqref{eq:2dOPE} resurface inside the momentum space dispersion relation.
+
+\paragraph{Zero-momentum limit.}
+We will extensively use the $k=0$ limit of~\eqref{eq:finalblock} in the following.
+Since the spin $J$ is an even integer, in this limit the block simplifies to:
+%
+\begin{equation} 
+    \tilde{F}_\Om (\omega_n, 0)
+    =
+    (\omega_n^2)^{\,s-\nu-1}
+    \,
+    C_J^{(\nu)}
+    \!\left(1\right)\,.
+    \label{eq:gmizeromomentum}
+\end{equation}
+%
+We observe that in this limit the spin $J$ is completely disentangled from the kinematics, through a mechanism similar to that in the $x=0$ limit in position space, where the sum over operators of equal dimensions is weighted by a Gegenbauer polynomial \cite{Marchetto:2023xap}.
+We denote the weighted sum as $\tilde{a}_{\Delta}$, and the formula is completely analogous to the position space version:
+%
+\begin{align}
+    \tilde{a}_\Delta=\sum_{\Om, \Delta_\Om = \Delta} \tilde{a}_{\mathcal{O}}
+    \,
+    C_J^{(\nu)}
+    \!\left(1\right)\;.
+    \label{eq:aDelta-momentum}
+\end{align}
+
+\paragraph{Retarded correlator and the spectral function.} The presence of the thermal circle implies that the Euclidean correlator in momentum space is defined at discrete Matsubara frequencies.
+We can transform the Euclidean correlator to the retarded one by making use of the relation \cite{LeBellac:1996,Meyer:2011gj,Kapusta:2023ftft}:
+\begin{align}
+g_E(\omega_n, k)=g_R(i\omega_n, k)\,,
+\label{eq:euctoret}
+\end{align}
+%
+for $\omega_n > 0$.
+Then, we analytically continue $\omega + i 0=i\omega_n$ to obtain the retarded correlator defined in the complex $\omega$-plane.
+We suppress the prescription $+ i 0$ in the following for compactness.
+The remarkably simple relation between the Euclidean and retarded correlators allows us to directly adapt the momentum-space decomposition obtained in the previous section to the retarded correlator, 
+%
+\begin{equation}
+    g_R(\omega,k)=
+    \sum_{\mathcal O} \frac{\tilde{a}_{\mathcal O}}{\beta^{\Delta_\Om}}
+    (k^2-\omega^2)^{\,s-\nu-1}
+    \,
+    C_J^{(\nu)}
+    \!\left(\frac{i\omega}{\sqrt{k^2-\omega^2}}\right) + \tilde{g}_{\rm arcs}(\omega,k) \,.
+    \label{eq:momentumOPE}
+\end{equation}
+%
+where $\tilde{g}_{\text{arcs}}(\omega,k) = \mathcal F \left[g_{\text{arcs}} \right] (-i\omega,k)$ is the Fourier transform of the function $g_{\text{arcs}}$ as given in \eqref{eq:GMI_FullCorrelator}.
+
+In $d=2$, the retarded correlator has a very similar form and it is given by
+%
+\begin{equation} \nonumber
+    g_R(\omega,k)=
+    \sum_{\mathcal O} \frac{\tilde{a}^{2d}_{\mathcal O}}{\beta^{\Delta_\Om}}
+    (k^2-\omega^2)^{\,s-1}
+    \,
+    T_J
+    \!\left(\frac{i\omega}{\sqrt{k^2-\omega^2}}\right) + \tilde{g}_{\rm arcs}(\omega,k) \,,
+\end{equation}
+%
+with the convention~\eqref{eq: 2dao} for the OPE coefficients.
+
+\paragraph{Spectral density.} Furthermore, we can decompose the spectral density in terms of the spectrum using the definition:\footnote{Note that if the retarded correlator does not fall off exponentially as we take $\omega\to\infty$ then one can add subtractions to make the integral convergent.}
+%
+\begin{equation}
+    g_R(\omega,k) = \int_{-\infty}^{\infty} \frac{\text{d}\omega'}{2 \pi } \frac{\rho(\omega',k)}{\omega'-\omega-i 0}\label{eq:specdensity}
+\end{equation}
+%
+or, equivalently:
+%
+\begin{equation} \nonumber
+    \rho(\omega,k)= 2\operatorname{Im} g_R(\omega+i0,k)=-i \,\text{Disc}_\omega \; g_R(\omega, k) \ ,
+\end{equation}
+where the discontinuity is defined as:
+\begin{equation} \nonumber
+    \text{Disc}_\omega \; g_R(\omega, k)=g_R(\omega+i0,k)-g_R(\omega-i0,k) \ .
+\end{equation}
+%
+Starting from the decomposition in~\eqref{eq:momentumOPE}, one can exchange the sum over operators in the OPE and the discontinuity on the real axis. Computing the spectral density term by term, this results in
+%
+\begin{equation} \nonumber
+    \rho^{(\Om)}(\omega,k)
+    =
+    2\,\operatorname{Im}
+    \left[
+    (k^2-(\omega+i0)^2)^{\,s-\nu-1}
+    \,
+    C_J^{(\nu)}
+    \!\left(\frac{i(\omega+i0)}{\sqrt{k^2-(\omega+i0)^2}}\right) 
+    \right].
+\end{equation}
+%
+In the time-like region $|\omega|>k$, and for even spin $J$, this becomes:
+%
+\begin{equation} \nonumber
+    \rho^{(\Om)}(\omega,k)
+    =
+    -2\,\operatorname{sgn}(\omega)\,
+    \sin\!\left[
+    \pi\left(s-\frac d2\right)
+    \right]
+    \left(\omega^2-k^2\right)^{s-\frac d2}
+    C_J^{(\nu)}
+    \left(
+    \frac{|\omega|}{\sqrt{\omega^2-k^2}}
+    \right)
+    \Theta(\omega^2-k^2)\,.
+\end{equation}
+%
+Thus, schematically, the decomposition of the spectral density in terms of the spectrum is given by:
+%
+\begin{equation} \nonumber
+    \rho(\omega,k)
+    =
+    \sum_{\Om} \frac{\tilde{a}_\Om}{\beta^{\Delta_\Om}} \;
+    \rho^{(\Om)}(\omega,k)
+    +
+    \rho_{\text{arcs}}(\omega,k).
+\end{equation}
+%
+The last term is present only if $\tilde g_{\text{arcs}}(\omega,k)$ has a non-trivial imaginary part on the real frequency axis:
+%
+\begin{equation} \nonumber
+    \rho_{\text{arcs}}(\omega,k) = 2 \operatorname{Im}\left[ \tilde{g}_{\text{arcs}}(\omega,k)\right]\;.
+\end{equation}
+%
+Although this work does not focus on the spectral density, we have defined it in terms of the retarded correlator and highlighted that it can be accessed from the thermal Polyakov block decomposition by analytically continuing the Euclidean correlator. Consequently, the Euclidean KMS-invariant block decomposition provides a direct route to several physically interesting regimes of the retarded correlator. Using this connection we hope to report on deeper investigations of Lorentzian dynamical information, such as dissipation and spectral response, to be studied using the same Euclidean data that organize the thermal block expansion.
+%
+\paragraph{Connection with previous works.}
+Previously, a notion of momentum-space OPE was constructed by \cite{Caron-Huot:2009ypo,Manenti:2019wxs} starting from the OPE in position space as in~\eqref{eq:OPE}.
+Additionally, in various asymptotic regimes in momentum space, contributions from the OPE were considered in \cite{Dodelson:2023vrw,Jia:2025jbi}.
+In \cite{Manenti:2019wxs}, the momentum-space thermal correlator was decomposed into thermal OPE blocks, giving in the large-$k$ limit:
+%
+\begin{align}
+    G^{(\Delta_\phi,d)}_{\Delta,J}(\omega_n,k)
+    &=
+    \sum_{j=0}^{J/2}
+    c^{(\nu)}_{J,j}\,
+    \frac{2^{\beta_-}\pi^{d/2}\Gamma(\beta_+)}{\Gamma(\alpha)}
+    \,{}_2F_1\!\left(
+    \begin{matrix}
+        \beta_-,\,1-\beta_-\\
+        1-\beta_+
+    \end{matrix}
+    ; \frac{k+i\omega_n}{2k}
+    \right)
+    \,k^{-\beta_-}(k+i\omega_n)^{-\beta_+} \notag
+    \\&\phantom{=\ }
+    + O(e^{-k})\,,
+    \label{eq:manenti-block}
+\end{align}
+%
+with the following auxiliary variables defined:
+%
+\begin{align} \nonumber
+    \tilde{\jmath}=\frac{J}{2}-j,
+    \qquad
+    \alpha=\tilde{\jmath}+\Delta_\phi-\frac{\Delta}{2},
+    \qquad
+    \beta_\pm=\frac{d}{2}+\frac{\Delta}{2}-\Delta_\phi \pm \tilde{\jmath}\,.
+\end{align}
+%
+This expression is valid up to non-perturbative corrections.
+It turns out that these momentum-space OPE blocks consist of linear combinations of hypergeometric functions $_2F_1$, which are directly related to the momentum space blocks presented in~\eqref{eq:GMI-momentum}:
+%
+\begin{align} \nonumber
+    G^{(\Delta_\phi,d)}_{\Delta,J} (\omega_n,k)
+    =
+    \int_0^1 \mathrm{d}\tau
+    \Bigg[\int \mathrm{d}^{d-1}x\, C_J^{(\nu)}\left(\frac{\tau}{\sqrt{\tau^2+x^2}}\right)(\tau^2+x^2)^{-s}e^{i\tau\omega_n+i\vec{k}\cdot\vec{x}}\Bigg]_{k\to\infty}\,.
+\end{align}
+%
+If we consider the blocks as given in~\eqref{eq:GMI-momentum} in the large-$k$ limit, we recover the expression~\eqref{eq:manenti-block}.
+This means that a significant part of the non-perturbative corrections contained in the $O(e^{-k})$ terms, missing in~\eqref{eq:manenti-block}, is included in our blocks~\eqref{eq:GMI-momentum}.
+This is due to the fact that the thermal Polyakov blocks are defined in all of position space, therefore attributing non-perturbative corrections of order $O(e^{-k})$ to each operator contributing to the OPE.
+
+It should, however, be noted that there may still be non-perturbative corrections that are not captured by the thermal Polyakov blocks in momentum space.
+They are encoded in the arc contributions $\tilde{g}_\text{arcs}(\omega_n,k)$.
+We discuss this point further in Section~\ref{subsec:2dBorel} by focusing on the $2d$ case.
+
+\paragraph{Anomalies and integer dimensions.}
+It is well known that for scalar operators whose scaling dimensions satisfy $\Delta_{\phi}-d/2\in\mathbb Z^{\geq 0}$, the naive Fourier transform of conformal correlation functions requires regularization.
+Logarithmic terms arise in momentum space after renormalization.
+In the literature, this phenomenon is usually interpreted as a manifestation of conformal anomalies~\cite{Bzowski:2013sza,Bzowski:2015pba,Schwimmer:2018hdl}.\footnote{More precisely, these logarithms are associated with Type B conformal anomalies~\cite{Deser:1993yx,Osborn:1991gm,Schwimmer:2010za,Gomis:2015yaa,Niarchos:2019onf,Niarchos:2020nxk,Andriolo:2022lcb,Schwimmer:2023nzk,Baume:2024poj}.}
+
+The mechanism can be understood already from the two-point function of a scalar primary operator at zero temperature,
+%
+\begin{equation} \nonumber
+    \vev{\phi(x)\phi(0)}
+    =
+    \frac{C_{\phi}}{|x|^{2\Delta_{\phi}}}\,.
+\end{equation}
+%
+The Fourier transform is formally given by:
+%
+\begin{equation} \nonumber
+    \vev{\phi(p)\phi(-p)}
+    \propto
+    \Gamma\!\left(\frac d2-\Delta_\phi\right)
+    \left(p^2\right)^{\Delta_\phi - d/2}.
+\end{equation}
+%
+When $d$ is even and $\Delta_{\phi}-d/2$ is a non-negative integer, the $\Gamma$-function develops a pole and the Fourier transform is ill-defined.
+A convenient regularization scheme consists in analytically continuing the scaling dimension $\Delta_{\phi}=d/2+n-\varepsilon$, where $n\in \mathbb Z^{\ge 0}$.
+Using:
+%
+\begin{equation} \nonumber
+    \Gamma(-n+\varepsilon)
+    =
+    \frac{(-1)^n}{n!}
+    \left(
+        \frac1\varepsilon
+        +
+        \psi(n+1)
+        +O(\varepsilon)
+    \right)\,,
+\end{equation}
+%
+together with:
+%
+\begin{equation} \nonumber
+    (p^2)^{n-\varepsilon}
+    =
+    (p^2)^n
+    \left(
+        1-\varepsilon\log p^2+O(\varepsilon^2)
+    \right)\,,
+\end{equation}
+%
+one finds that, after subtracting the divergent $1/\varepsilon$ contribution by means of a local counterterm, the renormalized correlator takes the form
+%
+\begin{equation} \nonumber
+    \langle \phi(p)\phi(-p)\rangle_{\rm ren}
+    \propto
+    \left(p^2\right)^{\Delta_\phi-d/2}
+    \left(
+        \log\frac{p^2}{\mu^2}
+        + c
+    \right)\,.
+\end{equation}
+%
+The logarithmic term is universal, whereas the constant $c$ is scheme-dependent since it can be modified by finite local counterterms.
+
+The same phenomenon occurs at finite temperature.
+In particular, the identity contribution to the thermal correlator coincides with the zero-temperature correlator and therefore inherits the same logarithmic structure whenever the corresponding scaling dimensions satisfy the condition above.
+This explains the origin of the divergences appearing in~\eqref{eq:EH-momentum} and~\eqref{eq:GMI-momentum}, as well as their proper treatment. We illustrate the specific mechanism for a generic thermal Polyakov block in the case $k=0$: the block with explicit coefficients reads:
+\begin{equation} \nonumber
+    \Fm \left[ F_\Om \right] (\omega,0)
+    =
+     (-1)^{J/2} 4^{\nu-s}
+    \frac{\Gamma\!\left(\nu\right)
+    \Gamma\!\left(\nu+1-s+J/2\right)
+    }{
+    \Gamma\!\left(s+J/2\right)
+    }
+    (-\omega^2)^{\,s-\nu-1}
+    \ .
+\end{equation}
+Whenever $\nu+1-s+J/2= -m$ with $m \in \mathbb{Z}^{\geq 0}$, the $\Gamma$-function in the numerator develops a pole. After a regularization, the scheme-independent part of the block reads:
+\begin{equation} \nonumber
+    \Fm \left[ F_\Om \right] (\omega,0)
+    =
+    - \frac{1}{4\, \Gamma(m+1)} \frac{\Gamma\!\left(\nu\right)
+    }{
+    \Gamma\!\left(s+J/2\right)
+    }\left(\frac{\omega^2}{4}\right)^{J/2+m}
+    \log\left(-\frac{\omega^2}{4}\right)
+    \ .
+\end{equation}
+
+Throughout this paper we write all formulas assuming generic scaling dimensions.
+Whenever $\Delta_{\phi}-d/2$ becomes a non-negative integer, the corresponding expressions should be understood in the renormalized sense, with the appearance of logarithmic terms encoding the associated conformal anomalies.
+
+\subsection{Application: Virasoro primaries with $\Delta_\phi=1$}
+\label{subsec:2dBorel}
+
+
+As a simple two-dimensional example, let us consider the thermal two-point function of a Virasoro primary with scaling dimension
+\(
+\Delta_\phi=1
+\)
+on the Euclidean cylinder with $\beta = 1$. The exact finite-temperature correlator in position space is given by
+%
+\begin{equation}
+g(\tau,x)
+=
+\langle
+\phi(z,\bar z)\phi(0,0)
+\rangle_\beta
+=\pi^2
+\csc\!\left(\pi z\right)
+\csc\!\left(\pi\bar z\right),
+\label{eq:2dexact}
+\end{equation}
+where
+\(
+z=\tau+ix
+\)
+and
+\(
+\bar z=\tau-ix
+\). On the thermal cylinder, only operators in the vacuum module can acquire non-vanishing one-point functions and these can be extracted explicitly from \eqref{eq:2dexact} using the OPE given in \eqref{eq:2dOPE}. 
+
+With respect to the decomposition in thermal Polyakov blocks, we consider only descendants of the vacuum with vanishing twist, i.e.,
+\(\Delta = J\) \cite{Barrat:2025nvu}, since their contribution to the discontinuity is non-zero. In the case
+\(
+\Delta_\phi=1
+\),
+the OPE coefficients are given as:
+\begin{equation}
+a^{2d}_J
+=
+-4\,
+\operatorname{Li}_J(-1)=4 \left(1-2^{1-J}\right) \zeta (J).\label{eq:2dopecoef}
+\end{equation}
+The Fourier transform of the exact Euclidean correlator, after analytic continuation to the complex-$\omega$ plane using~\eqref{eq:euctoret}, takes the form
+%
+\begin{equation}
+g_R(\omega,k)
+=
+-\pi
+\left[
+\psi
+\!\left(
+\frac12
+-
+\frac{i\omega}{4\pi}
+-
+\frac{i k}{4\pi}
+\right)
++
+\psi
+\!\left(
+\frac12
+-
+\frac{i \omega}{4\pi}
++
+\frac{i k}{4\pi}
+\right)
+\right],
+\label{eq:2dexactmom}
+\end{equation}
+where $\psi(z)$ denotes the digamma function. The poles of the retarded correlator above form the exact quasinormal spectrum \cite{Son_2002}:\footnote{Note that in the following part of this work, we use $\omega_n$ to denote the QNM spectrum of the retarded correlator and avoid using this notation for Euclidean Matsubara frequencies.}
+%
+\begin{equation}
+\omega_n^\pm(k)
+=
+\pm k
+-
+2\pi i (2n+1),
+\qquad
+n=0,1,2,\ldots\;.
+\label{eq:qnm2d}
+\end{equation}
+This example is particularly instructive: since the thermal data are known exactly, it is an ideal testing ground for the thermal Polyakov block decomposition \eqref{eq:mom-decomposition} developed in the previous section. Similarly to what we did for the large $N$ $\mathrm{O}(N)$ model in Section \ref{subsec:ApplicationLargeNONModel}, we can explicitly identify the non-perturbative contributions $\tilde{g}_{\text{arcs}}(\omega,k)$ that are not captured by thermal Polyakov blocks. 
+
+
+We recall the thermal Polyakov blocks expansion for $2d$ correlators:
+
+\begin{equation} \nonumber
+    g_R(\omega,k)=
+    \sum_{J} \tilde{a}^{2d}_{J}  \,
+    (k^2-\omega^2)^{\,s-1}
+    \,
+    T_J
+    \!\left(\frac{i\omega}{\sqrt{k^2-\omega^2}}\right) + \tilde{g}_{\rm arcs}(\omega,k) \,, \quad \tilde{a}^{2d}_{J}=a^{2d}_{J} \; 4\pi \; \mathcal{N}_{\mathcal{O}}^{(0)} \ .
+\end{equation}
+Once we open the coefficients and we set $\Delta=J=2n$, the sum over thermal Polyakov blocks reads:
+\begin{align}
+    \tilde{g}_{\text{dr}}(\omega,k)
+    &=
+    \sum_{n=1}^{\infty} 4\pi
+    (-1)^n
+    \left(4^n-2\right)
+    \zeta_{2n}\,
+    \Gamma(2n)\,
+    (k^2-\omega^2)^{-n}
+    T_{2n}
+    \!\left(
+    \frac{i\omega}{\sqrt{k^2-\omega^2}}
+    \right)\notag\\
+    &\phantom{=\ }-\pi \log \left(\frac{k^2-\omega^2}{\mu^2}\right) \ ,
+    \label{eq: deltaphi1blocks}
+\end{align}
+where the $n=0$ term, corresponding to the identity block, was regularized following the procedure described in the previous paragraph.
+
+The sum over thermal Polyakov blocks diverges due to the factorial growth originating from the 
+\(
+\Gamma(2n)
+\) factor above. Therefore this expansion is only asymptotic. Physically, this behavior is directly related to the existence of the infinite tower of QNMs accumulating at large frequency. Since the divergence is entirely controlled by the factorial growth of the coefficients, the series is Borel transformable. For simplicity, we restrict to the case
+\(
+k=0
+\)
+and we focus on the asymptotic series appearing in the thermal Polyakov block decomposition \eqref{eq: deltaphi1blocks}:
+\begin{equation} \label{eq: Fomega}
+    F(\omega)=\sum_{n=1}^{\infty} 4\pi
+\left(4^n-2\right)
+\zeta_{2n}\,
+\Gamma(2n)\,
+\omega^{-2n} \ .
+\end{equation}
+We consider the generalized Borel transform of the series \eqref{eq: Fomega}:
+\begin{equation} \label{eq: boreltr}
+    \mathcal{B}[F](\xi)=\sum_{n=1}^{\infty} \frac{\tilde{a}^{2d}_{2n}}{\Gamma(2n)}\, \xi^{2n-1}
+ =
+\frac{
+2\pi\left(
+2\pi\xi\,\csc(2\pi\xi)-1
+\right)
+}{\xi}.
+\end{equation}
+The series $F(\omega)$ can then be determined by evaluating the Laplace transform:
+\begin{equation} \nonumber
+    F(\omega)
+=
+\int_0^{\infty}
+\text{d}\xi\,
+e^{-\omega\xi}
+\mathcal B[F](\xi) \,.
+\end{equation}
+%
+This integral converges for $\text{Re} \omega > 0$ and can be analytically continued to other regions.
+The function \eqref{eq: boreltr} possesses simple poles located at
+\[
+\xi=\frac{m}{2},
+\qquad
+m\in\mathbb Z\setminus\{0\},
+\]
+lying directly on the Borel contour. By adopting the $\pm i0$ prescription in Borel space, the integral can be written as follows:
+%
+\begin{equation} \nonumber
+F(\omega)
+=
+\operatorname{PV}
+\int_0^\infty
+\text{d}\xi\,
+e^{-\omega\xi}
+\mathcal B[F](\xi)
+\pm
+2\pi^2 i\,
+\frac{e^{-\omega/2}}
+{1+e^{-\omega/2}},
+\end{equation}
+%
+where the second term arises from the sum of the residues at the poles lying on the contour.
+These residue contributions are known as Stokes jumps.
+The principal-value Borel sum can be evaluated exactly:
+%
+\begin{equation} \nonumber
+\operatorname{PV}
+\int_0^\infty
+\text{d}\xi\,
+e^{-\omega\xi}
+\mathcal B[F](\xi)
+=
+\pi\log \frac{\omega^2}{16 \pi^2}
+-\pi
+\left[\psi
+\!\left(\frac12+\frac{i\omega}{4\pi}
+\right)+\psi
+\!\left(\frac12-\frac{i\omega}{4\pi}
+\right)\right] \ ,
+\end{equation}
+%
+and the full series $F(\omega)$ can be rewritten as follows: 
+%
+\begin{equation} \nonumber
+    F(\omega)=\pi\log \left(\frac{\omega^2}{16 \pi^2}\right)
+-\pi
+\left[\psi
+\!\left(\frac12+\frac{i\omega}{4\pi}
+\right)+\psi
+\!\left(\frac12-\frac{i\omega}{4\pi}
+\right)\right]\pm
+2\pi^2 i\,
+\frac{e^{-\omega/2}}
+{1+e^{-\omega/2}}
+\end{equation}
+Finally, we can use the identity:
+\begin{equation} \nonumber
+    \pi \psi 
+\!\left(\frac12+\frac{i\omega}{4\pi}
+\right)=\pi \psi
+\!\left(\frac12-\frac{i\omega}{4\pi}
+\right)+i \pi^2-2 \pi^2 i \frac{e^{-\omega/2}}{1+e^{-\omega/2}}
+\end{equation} 
+%
+to finalise the expression for our Borel-resummed series: 
+%
+\begin{equation} \nonumber
+    F(\omega)=\pi\log \left(-\frac{\omega^2}{16 \pi^2}\right)-2\pi \psi
+\!\left(\frac12-\frac{i\omega}{4\pi}
+\right)+2 (1\pm 1) \pi^2 i \frac{e^{-\omega/2}}{1+e^{-\omega/2}} \ .
+\end{equation}
+%
+After adding the identity contribution ($n=0$) and an appropriate local counterterm to regularize it, the thermal Polyakov blocks decomposition~\eqref{eq: deltaphi1blocks} reads as follows:
+%
+\begin{equation} \nonumber
+    \tilde{g}_{\text{dr}}(\omega,0)=-2\pi \psi
+\!\left(\frac12-\frac{i\omega}{4\pi}
+\right)+2 (1\pm 1) \pi^2 i \frac{e^{-\omega/2}}{1+e^{-\omega/2}} \ ,
+\end{equation}
+%
+and we can obtain an exact expression for the $\tilde{g}_{\text{arcs}}$ contribution by subtracting this from the exact correlator \eqref{eq:2dexactmom} in the $k=0$ limit:
+%
+\begin{align} \nonumber
+\tilde{g}_\text{arcs}(\omega,0) = -2 (1\pm 1) \pi^2 i \frac{e^{-\omega/2}}{1+e^{-\omega/2}}=-2 (1\pm 1) \pi^2 i\sum_{m=0}^{\infty} (-1)^m e^{-\frac{m+1}{2}\omega}
+\end{align}
+This is consistent with the initial definition of $g_\text{arcs}$ in the position-space dispersion relation given in \eqref{eq:GMI_FullCorrelator}, because up to a constant factor, it is exponentially suppressed at large frequency and therefore cannot be generated by the momentum-space OPE.
+Note that the choice of integration prescription in Borel space changes the result: the $-i 0$ prescription yields exact agreement between the thermal Polyakov decomposition and the exact retarded correlator, while the $+i0$ prescription identifies a non-trivial arc term, necessary to compensate the Stokes jumps.
