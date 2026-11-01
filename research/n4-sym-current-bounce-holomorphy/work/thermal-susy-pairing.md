@@ -300,7 +300,7 @@ The stress-density insertion also follows locally: translation invariance and \(
 
 These statements require the \(W\)-inserted local products and their thermodynamic limit to exist, or the equivalent conserved-charge Ward identities. Existence of the ordinary local Gibbs limit alone does not establish those global-charge insertions, and the finite-\(S^3_R\) qualification above still applies.
 
-Equations (10h)–(10i) provide exact one-point inputs for an OPE of \(\{\chi(t,x),\chi^\dagger(0)\}\) inside the Ward error. An R-current exchange can therefore carry a known energy-density insertion even though the stress insertion vanishes. Its actual Wilson coefficient, R-generator sum, and spinor/transverse contraction must still be evaluated. No universal nonzero leading term is inferred from the charge algebra alone.
+Equations (10h)–(10i) provide exact one-point inputs for an OPE of \(\{\chi(t,x),\chi^\dagger(0)\}\) inside the Ward error. An R-current exchange can therefore carry a known energy-density insertion even though the stress insertion vanishes. [The subsequent protected exchange calculation](current-protected-exchange.md) evaluates its actual Wilson coefficient, R-generator sum, transverse contraction and the essential spatial-pressure insertion. It finds a nonzero protected term, independently matched in [the spinor-stress calculation](spinor-current-stress.md). This additional component calculation, rather than the charge algebra alone, supplies that result. The full Ward-error remainder remains unbounded.
 
 ## Exact supermultiplet weight
 

@@ -4,7 +4,7 @@
 
 The specified R-current is a vector descendant of an explicit gauge-invariant fermionic operator of the form \(\operatorname{tr}\phi\psi\). A transverse spatial projection removes the derivative of the protected scalar bottom component from that descendant relation. Its positive equal-time fermion anticommutator nevertheless contains a scalar-amplitude singlet. Neither R-symmetry averaging nor removing the external static sector eliminates that positive contact norm.
 
-The corresponding signed thermal Ward defect has stronger symmetry cancellation: its consistently regulated zeroth equal-time contact vanishes, and the aligned transverse channel is pure imaginary and odd in real time. The actual supercharge square remains \(2(H\pm P_3)\), so these cancellations do not remove the finite-momentum term or the unequal-time Ward defect. No continuum integrability or uniform magnitude bound follows from the contact and parity statements.
+The corresponding signed thermal Ward defect has stronger symmetry cancellation: its consistently regulated zeroth equal-time contact vanishes, and the momentum-even or explicitly spin-paired transverse channel is pure imaginary and odd in real time. The earlier claim of this time parity for each directed nonzero-momentum channel was too strong; the corrected statement appears below. The actual supercharge square remains \(2(H\pm P_3)\), so these cancellations do not remove the finite-momentum term or the unequal-time Ward defect. No continuum integrability or uniform magnitude bound follows from the contact and parity statements.
 
 The construction uses the actual selected generator and the operator supersymmetry algebra. It does not assume that the thermal state preserves supersymmetry. The anticommutator below is a canonical regulated identity; its continuum composite-contact renormalization is not supplied by the protected multiplet alone.
 
@@ -226,7 +226,7 @@ To evaluate its right side, use the real superfield with bottom \(\Phi=Z^\dagger
 
 Stationarity and homogeneity kill the derivative; isotropy kills spatial vector one-points; CPT kills the remaining Hermitian vector density at zero chemical potential. Conservation of \(J^{(t^2)}\) is unnecessary. The chiral Konishi anomaly concerns other superfield components and does not permit a nonzero CPT-odd vector one-point here.
 
-Equivalently, CPT exchanges a supercharge with the adjoint spin component and sends \(W\) to its negative. The scalar \(\Phi\) is CPT even. The expectation \(\langle W\Phi\rangle\) is real because \([\rho_\beta,W]=0\); isotropy identifies the two spin components, giving the same cancellation as (13).
+Equivalently, CPT exchanges a supercharge with its adjoint of the same component label in a standard spin basis and sends \(W\) to its negative. The scalar \(\Phi\) is CPT even. The expectation \(\langle W\Phi\rangle\) is real because \([\rho_\beta,W]=0\), giving the same cancellation as (13).
 
 Combining (8) and (13), the regulated equal-time contact in
 
@@ -265,26 +265,26 @@ F_{\beta;\alpha}(t,\mathbf k)^*
 \tag{15}
 \]
 
-CPT exchanges a left-handed spin component with the adjoint component, possibly after the fixed spin flip \(\alpha\mapsto\alpha'\), \(\beta\mapsto\beta'\). Its phase cancels between \(\chi\) and \(\chi^\dagger\), while \(W_\beta\mapsto-W_{\beta'}\). Antiunitarity, followed by reordering the anticommutator and translating both insertions, yields
+CPT exchanges a left-handed spin component with its adjoint with the same component label in a standard spin basis. The adjoint already has the opposite angular-momentum weight; inserting an additional spin-label exchange would count that reversal twice. Its phase cancels between \(\chi\) and \(\chi^\dagger\), while \(W_\beta\mapsto-W_\beta\). Antiunitarity, followed by reordering the anticommutator and translating both insertions, yields
 
 \[
 F_{\beta;\alpha}(t,\mathbf k)^*
-=-F_{\beta';\alpha'}(t,-\mathbf k).
+=-F_{\beta;\alpha}(t,-\mathbf k).
 \tag{16}
 \]
 
-In particular, the average of the two explicitly paired functions in (16) is pure imaginary. Combining with (15), that average is odd in \(t\). For the transverse choices \((\beta,\alpha)=(2,1)\) and \((1,2)\) with \(\mathbf k\parallel x_3\), a rotation by \(\pi\) about a transverse axis flips \(k_3\), exchanges both spin components, and exchanges the two circular currents \(K_-\) and \(K_+\). Isotropy identifies the paired functions, so either aligned transverse channel obeys
+The momentum-even average \(F_{\mathrm{even}}(t,k_3)=[F(t,k_3)+F(t,-k_3)]/2\) is therefore pure imaginary and, by (15), odd in time. For the transverse choices \((\beta,\alpha)=(2,1)\) and \((1,2)\), a rotation by \(\pi\) about a transverse axis flips \(k_3\) and exchanges both spin components. Isotropy makes the opposite-spin average at fixed \(k_3\) equal to this momentum-even average. The precise consequence is
 
 \[
-\boxed{F_W(t,k_3)^*=-F_W(t,k_3),\qquad
-F_W(-t,k_3)=-F_W(t,k_3).}
+\boxed{F_{\mathrm{even}}(t,k_3)^*=-F_{\mathrm{even}}(t,k_3),\qquad
+F_{\mathrm{even}}(-t,k_3)=-F_{\mathrm{even}}(t,k_3).}
 \tag{17}
 \]
 
-Equivalently, its full-time Fourier transform is real and odd in \(\omega\). This is a symmetry statement about a signed defect; it supplies no positivity or magnitude estimate.
+Equivalently, this average has a real spectral transform odd in \(\omega\). The individual directed channel instead obeys \(F(-t,k_3)=-F(t,-k_3)\), or \(w(\omega,k_3)=-w(-\omega,-k_3)\). Its even-time, odd-momentum part need not vanish. At \(k_3=0\), (17) applies to either channel. These are symmetry statements about a signed defect; they supply no positivity or magnitude estimate.
 
-Odd imaginary contact distributions such as \(i\delta'(t)\) and higher odd derivatives are compatible with (17). Hence a symmetric frequency-cutoff zeroth moment vanishes, but absolute convergence of that moment and higher-moment sum rules still require ultraviolet information. The parity result does not eliminate the unequal-time Ward defect.
+Odd imaginary contact distributions such as \(i\delta'(t)\) and higher odd derivatives are compatible with (17). Hence a symmetric frequency-cutoff zeroth moment vanishes for that averaged channel, but absolute convergence of that moment and higher-moment sum rules still require ultraviolet information. The parity result does not eliminate the unequal-time Ward defect.
 
-The [thermal pairing calculation](thermal-susy-pairing.md), equations (10e)–(10h), supplies a compatible nonzero insertion for a conserved Hermitian charge \(R\): if \([R,q]=rq\) and \(h=\{q,q^\dagger\}\), then \(\langle WR\rangle=r\langle h\rangle/2\). The selected flavor generator \(T\) is neutral on \(Q^4\) and has \(r=0\), whereas other R-generators can contribute. Whether their current densities occur with a nonzero coefficient in the actual \(\chi^T\chi^{T\dagger}\) OPE after the transverse spinor contraction remains unevaluated. Thus the contact cancellation does not by itself eliminate every possible local contribution to the defect.
+The [thermal pairing calculation](thermal-susy-pairing.md), equations (10e)–(10h), supplies a compatible nonzero insertion for a conserved Hermitian charge \(R\): if \([R,q]=rq\) and \(h=\{q,q^\dagger\}\), then \(\langle WR\rangle=r\langle h\rangle/2\). The selected flavor generator \(T\) is neutral on \(Q^4\), whereas other R-generators contribute. The subsequent [protected-exchange calculation](current-protected-exchange.md) evaluates their actual OPE projection, including the spatial pressure insertion. For \((\beta,\alpha)=(2,1)\), it gives the nonlocal protected resolvent coefficient \(\epsilon(3k^2-\Omega^2-4i\Omega k)/[18(\Omega^2+k^2)^2]\), and in particular \(-\epsilon/(18\Omega^2)\) at \(k=0\). This is a protected Wilson coefficient, not the complete finite-frequency Ward defect. It also supplies the explicit directed-channel correction to the earlier parity claim.
 
 The established gain is an explicit superdescendant for the actual selected current, a precise diagnosis of its positive contact norm, and the regulated contact and full-time parity cancellations above. A useful continuation estimate still needs controlled renormalized unequal-time supercharge identities, a bound retaining the transverse cancellation, or independent scalar/contact control. None is obtained by assuming thermal supersymmetry or by dropping the singlet in (10).
