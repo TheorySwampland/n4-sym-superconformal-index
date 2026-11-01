@@ -2,6 +2,8 @@
 
 Thermal screening supplies a plausible physical length of order $\beta$ for the charged cubic in [problem 117](../input/117-finite-n-thermal-bounce-polynomial-bound.md), but it does not close the volume step in the [regulated midpoint estimate](regulated-midpoint.md). This note derives a positive lower bound for the relevant **classical supergravity** screening eigenvalue. It does not establish a finite-rank screening bound along $\lambda_N=\sqrt N$, a bound on the corresponding operator residue, or a bound on the exact midpoint.
 
+A separate [dimension-lift calculation](geometric-midpoint.md) now controls the full classical Euclidean kernel, including all Matsubara modes and spatial momenta. Its proof uses more information than the screening eigenvalue alone and still does not supply the exact finite-rank remainder.
+
 ## Operator identification
 
 The complex probe $\operatorname{tr}Z^3$ belongs to the scalar half-BPS representation $[0,3,0]=\mathbf{50}$ of $SU(4)_R$. Its Hermitian combination contains charges $+3$ and $-3$ under the rotation for which $Z$ has charge one. It is not an $R$-singlet.

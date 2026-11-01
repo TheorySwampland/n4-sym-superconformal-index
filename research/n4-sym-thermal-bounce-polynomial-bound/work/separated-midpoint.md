@@ -2,6 +2,8 @@
 
 This note retains the separation between the two insertions instead of replacing their correlator by a coincident squared field. It gives an exact real-time filter for the physical midpoint, a conditional Schatten estimate, and a rank-independent ultraviolet bound for the normalized free cubic. The corresponding interacting SYM energy-bound constant and a local thermodynamic estimate remain unknown, so the result does not prove the midpoint hypothesis in [the monodromy criterion](monodromy-bound.md).
 
+The later [protected-family calculation](protected-sector-energy.md) transfers the free constant to the complete interacting block of half-BPS scalar conformal families. It does not bound the remaining operator blocks or the full thermal midpoint. The [form-factor criterion](form-factor-energy-bound.md) specifies a possible all-state extension and the infrared obstacle to its bare perturbative implementation.
+
 ## Exact thermal filter
 
 Start with a finite regulator, $\rho=e^{-\beta H}/Z$, and a Hermitian operator $O$. Define

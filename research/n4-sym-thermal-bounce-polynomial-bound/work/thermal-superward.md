@@ -2,6 +2,8 @@
 
 This note isolates two exact pieces of structure for [problem 117](../input/117-finite-n-thermal-bounce-polynomial-bound.md). The visible singlet components of each complete supermultiplet have one common half-turn phase, and the normalized observable can be written as a position-dependent-polarization correlator familiar from protected vacuum sectors. Neither fact makes the ordinary thermal state supersymmetric. Its graded KMS boundary term introduces additional supercurrent correlators, so no rank-uniform amplitude bound follows here.
 
+The follow-up [packet-frame estimate](packet-frame.md) derives exact finite-packet reconstruction and a conditional physical-angular bound. The [supersymmetric spectral calculation](supersymmetric-spectral-pairing.md) tests, without closing, the current-inserted Ward hierarchy using paired transitions and an inverse charge.
+
 ## Graded KMS identity
 
 First work in a regulated Hilbert-space setting where the following trace products exist. Let $Q$ be odd, let $A$ have fermion parity $p\in\{0,1\}$, and suppose

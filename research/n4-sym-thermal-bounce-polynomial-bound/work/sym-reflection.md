@@ -4,6 +4,8 @@ There is an explicit massive canonical lattice model with the field content and 
 
 This establishes a fixed-regulator result. The Wilson term breaks internal symmetry and supersymmetry, and the argument does not identify a tuned continuum limit or the prescribed sphere-to-flat state. Those are now concrete remaining identifications, rather than an unspecified fermionic reflection-positivity assumption.
 
+The follow-up [counterterm analysis](sym-counterterm.md) classifies the candidate's onsite tuning space and finds a formally compatible one-loop stability direction at fixed-rank weak coupling. It does not establish the nonperturbative continuum trajectory or the strong 't Hooft sequence.
+
 ## Canonical candidate
 
 Take a cubic spatial torus with even side lengths at least four; powers of two can be used for the repeated chessboard construction. At each vertex place six real adjoint scalar coordinates $X_x^I$, $I=4,\ldots,9$, and sixteen real adjoint Majorana components $\chi_x$. Put compact $SU(N)$ gauge coordinates on oriented links and impose the exact vertex Gauss constraints. Bosons and links are periodic. Fermions are antiperiodic around each spatial cycle.

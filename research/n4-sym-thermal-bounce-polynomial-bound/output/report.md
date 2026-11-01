@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-01 UTC, including eight exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
+Research date: 2026-11-01 UTC, including nine exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
 
 ## Target and scope
 
@@ -233,6 +233,23 @@ The [phase-space analysis](../work/phase-space-bound.md) tests the stronger inpu
 
 Vacuum dispersion bounds may reduce the vacuum norm to low-dimensional vacuum data. They still leave the thermal functional unbounded. This route therefore sharpens the distinction between a manageable vacuum factor and the missing cancellation-sensitive thermal estimate; it supplies no target bound.
 
+### Protected conformal family
+
+The [protected-family calculation](../work/protected-sector-energy.md) supplies a new exact interacting estimate. Let $\Lambda_N$ project onto all ordinary conformal descendants of all half-BPS scalar primaries, including arbitrary charge, multitraces, and R polarization. Their Gram matrices and matrix elements of $O_N$ are determined by protected two- and three-point functions and conformal differentiation. This entire compressed operator is therefore isometric to its free-theory counterpart. On the unit cylinder, with $Q=1+H$,
+
+\[
+\boxed{
+\|\Lambda_NP(E)O_NP(E)\Lambda_N\|
+\leq\frac8{\sqrt6}E^3,\qquad
+\|Q^{-4}\Lambda_NO_N\Lambda_NQ^{-4}\|
+\leq\frac{552}{35\sqrt6}.
+}
+\]
+
+The constants are independent of finite rank and coupling, so they apply along the selected sequence. The one-polarization primary chiral ring has the sharper two-sided bound $1/(2\sqrt2)$ with damping $Q^{-1}$. This is not merely a vacuum estimate or a fixed-charge asymptotic. It still controls a compression: the blocks connecting $\Lambda_N$ to its complement and the block within the complement remain unknown. A compressed upper bound cannot upper-bound the full ordinary thermal norm.
+
+The [form-factor route](../work/form-factor-energy-bound.md) specifies one possible estimate for those missing blocks: a sum of energy-weighted crossed-kernel norms over all particle multiplicities. It reproduces the free cubic constant. Bare perturbative kernels fail the criterion already for one soft gluon, with the squared coefficient growing as $g_{\rm YM}^2/\varepsilon$ at an infrared cutoff $\varepsilon$. This is not a divergence theorem for the exact gauge-invariant operator; it requires a cancellation-preserving, dressed construction. [Energy-detector positivity](../work/detector-energy-bound.md) gives a genuine all-state bound for smeared energy flow, but the cubic's R transformation prevents a nonzero linear transform of it from being positive. Neither shortcut supplies the missing interacting blocks.
+
 ### Thermal inversion
 
 The [thermal-inversion analysis](../work/thermal-inversion.md) simplifies the four-dimensional kernel and checks whether spacetime locality provides the missing bound. Its angular continuation keeps $z\bar z=r^2$ real, while the requested local path has $z=\bar z=\gamma(s)$ and ends at $z\bar z=-i/2$. The compactified-theory positive-energy tube used for inversion also excludes that endpoint. An explicit free local correlator illustrates why removing the spatial regulator after complex continuation cannot preserve the raw positive-norm interpretation.
@@ -292,6 +309,8 @@ The latest [canonical regulator construction](../work/sym-reflection.md) supplie
 
 This is not yet a theorem for the specified continuum SYM state. The Wilson term breaks internal symmetry and supersymmetry; a tuned continuum trajectory preserving the required stability and crossing properties has not been constructed. Neither the mass removal nor the identification of spatial-torus local limits with the prescribed sphere limit has been established. The [infrared source calculation](../work/infrared-source.md) explains why ordinary scalar Gaussian domination does not immediately remove the mass dependence: a spatially constant adjoint source is not covariantly constant for fluctuating gauge links, and a bare colored linear field is not an operator on the physical Hilbert space. A linear Duhamel bound, even if obtained, would not directly supply a sixth moment.
 
+The [counterterm analysis](../work/sym-counterterm.md) now makes the tuning problem finite and explicit. For generic $N\geq4$, this candidate permits eighteen onsite coefficients: two scalar masses, one triplet cubic, twelve quartics, one fermion mass, and two Yukawas. All preserve the onsite reflection argument; the crossing kinetic condition is $v\geq|r|$. Stability remains separate. A formal one-loop Cartan calculation at Wilson parameter $r=1$ finds unequal positive scalar mass corrections, requiring negative critical bare masses, together with a matching bare quartic positive on every nonzero commuting direction. At fixed rank and sufficiently weak coupling, this permits a stable quartic potential compatible with the reflection cone. It is not a nonperturbative tuning trajectory, a determination of the quantum phase, or an estimate valid at $\lambda_N=\sqrt N$.
+
 ### Entropy and screening
 
 The [entropy calculation](../work/entropy-midpoint-obstruction.md) uses neutral, gauge-invariant states of the free cubic theory to show that bounded second energy moments and arbitrarily small ordinary relative entropy do not control the exact filtered cubic norm. On the unit sphere, a radial state of occupation $K$ has energy $2K$ and a filtered squared norm bounded below by a positive constant times $K^3$. Mixing it into the free Gibbs state with weight $K^{-2}$ keeps the second energy moment bounded and sends relative entropy to zero, while the filtered norm diverges. These states are not the prescribed canonical sequence. The example identifies the stronger tail information that a state-comparison argument needs.
@@ -314,11 +333,41 @@ The [charged screening calculation](../work/charged-screening.md) gives a useful
 
 This follows from a positive comparison function and a constant variational trial function. It concerns the charged probe, rather than the often-tabulated singlet screening channels. A classical screening gap supplies neither a uniform finite-rank residue bound nor control of all Matsubara modes at a local midpoint. A thermal self-energy also cannot be substituted for a globally coercive microscopic scalar mass: even the controlled weak-coupling Coulomb-branch thermal potential saturates at large scalar separation. Screening supports a thermal localization scale but does not yet supply the needed localization estimate.
 
+### Classical midpoint kernel
+
+The [geometric midpoint calculation](../work/geometric-midpoint.md) goes beyond the screening pole within the classical scalar problem. For horizon radius one, $\beta=\pi$, and $f(z)=1-z^4$, substituting $\phi=z^3\psi$ lifts the boundary correlator to the Green function of $-\Delta+9z^2$ on $\mathbb R^3\times M$, where
+
+\[
+ds_M^2=\frac{dz^2}{1-z^4}+(1-z^4)d\tau^2+z^2d\Omega_3^2.
+\]
+
+The auxiliary $M$ is a smooth compact five-manifold with nonnegative sectional curvature. The AdS boundary becomes its regular collapsed-sphere circle. Vacuum normalization fixes
+$G_{\rm cl}(\tau,\mathbf x)=2\pi^4\mathscr G((\mathbf x,y_\tau),(\mathbf0,y_0))$.
+A positive heat-kernel representation includes all Matsubara modes and spatial momenta. Since $d_M(y_\tau,y_0)\geq|\sin\tau|$, it gives
+
+\[
+0<G_{\rm cl}(\tau,\mathbf0)\leq C_{\rm cl}'(1+\sin^{-6}\tau),
+\qquad
+\beta^6G_{\rm cl}(\beta/2,\mathbf0)\leq C_{\rm cl}.
+\]
+
+The constants are finite and independent of rank within this normalized classical model. The same dimension lift works at fixed integer external dimension. No controlled error transfers this full classical kernel estimate to exact finite-rank SYM; complex continuation also removes the real-distance and heat-kernel positivity hypotheses. It closes a classical all-mode estimate, not either remaining exact-theory step.
+
 ### Thermal Ward identity
 
 The exact supermultiplet phase organization above survives ordinary thermal supersymmetry breaking. The [Ward note](../work/thermal-superward.md) also shows why it does not imply thermal nonrenormalization. The ordinary trace gives an anticommutator defect for an odd insertion, and the local Ward identity contains an integrated supercurrent insertion at the thermal seam. These are additional correlators, rather than the homogeneous vacuum relations that fix ordinary superblocks.
 
 R symmetry permits a useful exact reformulation: with a position-dependent null polarization satisfying $Y(z)\cdot Y(0)=z^2$, the twisted cubic two-point function equals $H_N(z)$. In the vacuum this is a protected constant. In the ordinary thermal state, no nonzero conformal Killing spinor of the vacuum twisted construction satisfies the antiperiodic temporal boundary condition without an R-symmetry holonomy. Already the free thermal value $(\pi z/\sin\pi z)^6$ is nonconstant. The twist therefore organizes the target but does not protect it; the surviving supercurrent boundary defect needs a new estimate.
+
+The [spectral-pairing calculation](../work/supersymmetric-spectral-pairing.md) tests whether positive supercharge anticommutators close that defect. In an allowed paired channel, a chiral block $A_{mn}$ and its descendant $\chi=[Q^\dagger,A]$ obey
+$\|\chi_{mn}\|_{\rm HS}^2=(E_m-E_n)^2\|A_{mn}\|_{\rm HS}^2/(E_m+E_n)$.
+The statistical KMS factor does not remove the dependence on both energies. A bounded inverse supercharge also leaves a nonzero ordinary-trace Ward insertion. An explicit supersymmetric finite-Hilbert family has a fixed gap, bounded energy and every fixed descendant norm, yet exponential continued growth. It is not a CFT counterexample; it shows that these additional algebraic controls alone do not close the hierarchy.
+
+### Angular packet estimate
+
+The [packet-frame calculation](../work/packet-frame.md) makes the remaining cancellation problem more precise. Each complete multiplet has exactly the same modulus at $z_b$ and the physical comparison point $-z_b$. Its degree-at-most-four component polynomial can also be reconstructed from five physical angular points with a coefficient norm equal to one. Neither statement bounds the individual packets by the completed thermal correlator.
+
+There is a proved sufficient Fourier condition: if exact grouped exponents have at most one frequency $\delta_n=2n+\eta_n$ per even level, with $|\eta_n|\leq\eta<2\log2/\pi$, their physical angular $L^2$ norm controls the coefficient $\ell^2$ norm with lower constant $2-e^{\pi\eta/2}$. At radius $r_0>r_b$, this bounds the monodromy mass with cost proportional to $(1-(r_b/r_0)^4)^{-1/2}$. This improves the continuation problem under explicit spectral and angular-norm hypotheses. They are not known for SYM: distinct nearby multiplets can form confluent clusters, whose continuation cost can grow exponentially in cluster multiplicity. The note tracks the competing radial damping rather than assuming every growing cluster defeats it.
 
 ### Lanczos continuation
 
@@ -343,7 +392,7 @@ An exact free-adjoint example shows why symmetry and energy density do not suffi
 
 The primary direction is to estimate the anomalous-dimension-weighted thermal mass $\mathcal W_N$, or a more cancellation-preserving bound on the same branch difference. The new supermultiplet identity isolates long-multiplet twist phases and permits complete finite multiplets to be kept together. It still requires a justified full spectral organization and control of the joint thermal products. The Riesz and transport criteria remain useful when cancellation is not centered at an even dimension. The dimension-eight analysis supplies a conditional low-sector mechanism, and the all-twist calculation supplies a uniform retained vacuum ingredient. The unresolved dynamical gap is control of connected thermal coincidence data and of complete matter-dependent sectors with growing stress number, including their exact remainders. Positive filtered norms, vacuum superblocks, and homogeneous supersymmetric Ward identities cannot substitute for those products in the ordinary thermal state.
 
-The midpoint leg now has an exact filtered-field representation, a free ultraviolet energy-bound benchmark, and a volume-uniform moment theorem for an explicit massive reflection-positive regulator. The remaining steps are the tuned SYM continuum identification, a suitable mass-independent local estimate, and transfer to the renormalized filtered field in the prescribed thermal limit. A classical screening gap alone does not control its residues or localization error. The near-one Rényi criterion offers another sufficient route, but needs a faithful reference and growing-moment bounds that are not supplied by ordinary relative entropy. Any commutator-based proof must also respect removal of the ultraviolet regulator before the selected continuation; all-order moment or Lanczos accuracy in the physical strip is insufficient by itself.
+The midpoint leg now has an exact filtered-field representation, a coupling-independent energy bound on the complete protected conformal-family block, and a volume-uniform moment theorem for an explicit massive reflection-positive regulator. The direct operator route must control the remaining blocks involving unprotected families. The regulator route has an explicit counterterm space and weak-coupling compatibility check, but still needs the tuned continuum identification, a mass-independent local estimate, and transfer to the renormalized filtered field in the prescribed thermal limit. The classical dimension lift supplies full Euclidean kernel control beyond the screening gap, but no uniform finite-rank remainder. The near-one Rényi criterion offers another sufficient route, with its independent faithful-reference and growing-moment hypotheses. Any commutator-based proof must respect removal of the ultraviolet regulator before the selected continuation; all-order moment or Lanczos accuracy in the physical strip is insufficient by itself.
 
 The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. Extending a purely supergravity estimate through that range would require a bound on complete resonant heavy packets, not merely on isolated Konishi coefficients. The remaining tail must also be bounded; neither a polynomial crossover scale nor a finite set of blocks supplies this.
 
