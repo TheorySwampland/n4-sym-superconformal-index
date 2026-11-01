@@ -22,7 +22,7 @@ G_W^{(R)}(\Omega,0)=-\frac{\epsilon}{18\Omega^2}.
 \tag{2}
 \]
 
-The current Ward identity contains \(2G_W\). For the predecessor normalized by \(\sqrt{C_J}\), divide (1)–(2) by \(C_J=3d_A/(8\pi^4)\). These formulas evaluate one protected OPE sector; they do not estimate the remainder of the thermal correlator or prove the requested continuation. The derivation uses a free-field calculation of a protected vacuum three-point coefficient, followed by an interacting local supercurrent identity. It is not a free thermal approximation.
+The current Ward identity contains \(2G_W\). For the predecessor normalized by \(\sqrt{C_J}\), divide (1)–(2) by \(C_J=3d_A/(8\pi^4)\). These formulas evaluate one protected OPE sector; they do not estimate the remainder of the thermal correlator or prove the requested continuation. The derivation uses a free-field calculation of a protected vacuum three-point coefficient, followed by an interacting local supercurrent identity. It is not a free thermal approximation. The [local double-variation formulation](local-ward-remainder.md) now defines this defect directly through ordinary local correlators; the protected block does not require a separate thermodynamic limit of a global \(W\) insertion.
 
 ## Resolvent definition and contact convention
 
@@ -30,15 +30,15 @@ The auxiliary Euclidean symbol in (1) is an imaginary-frequency resolvent, not a
 
 \[
 F_W(t,k)=\int d^3x\,e^{-ikx_3}
-\left\langle W_\beta
+\mathcal L_{q_\beta}\!\left(
 \{\chi^T_\alpha(t,\mathbf x),\chi^{T\dagger}_\alpha(0)\}
-\right\rangle_\beta,
+\right),
 \qquad
 w_\chi(\omega,k)=\int dt\,e^{i\omega t}F_W(t,k).
 \tag{2a}
 \]
 
-Use the conventional fermion retarded sign and define
+Here \(\mathcal L_q(B)=-\tfrac12\langle\delta_{q^\dagger}\delta_q B\rangle_\beta\), with local graded supersymmetry variations. At a conserved-charge Gibbs regulator it equals \(\langle WB\rangle_\beta\). The local definition remains meaningful without asserting the existence of that global product. Use the conventional fermion retarded sign and define
 
 \[
 R_W(z,k)=-i\int_0^\infty dt\,e^{izt}F_W(t,k),
@@ -60,7 +60,7 @@ G_{W,E}(\Omega,k)=\int\frac{d\omega}{2\pi}
 
 with the needed local subtractions understood. More precisely, first keep the common descendant/current regulator, retain its actual contact distributions, and separate their Fourier polynomial from the nonlocal part. Any continuum statement for (2b)–(2c) requires the corresponding subtracted limit. The homogeneous degree-minus-two term (1) is the nonlocal protected Wilson coefficient and cannot be changed by adding such a polynomial. This contact convention concerns the auxiliary Ward decomposition; it does not introduce a subtraction into the target normalized current correlator.
 
-Although \([\rho_\beta,W]=[H,W]=0\), the functional \(\operatorname{Tr}\rho_\beta W(\cdot)\) is not in general KMS for \(\chi\). Thus (2b) is not identified with \(\int_0^\beta d\tau\,e^{i\Omega\tau}\langle W\chi(\tau)\chi^\dagger\rangle\) by ordinary fermionic periodicity. The Euclidean calculation below continues the state-independent local Wilson coefficient and then its retarded resolvent, under the same assumption that the inserted local OPE and its regulated flat limit are valid. It makes no assertion that the entire inserted thermal function has a compact Euclidean representation.
+When a global insertion is available, \([\rho_\beta,W]=[H,W]=0\) still does not make \(\operatorname{Tr}\rho_\beta W(\cdot)\) KMS for \(\chi\). Neither the local double-variation functional nor the global shorthand licenses identifying (2b) with an ordinary compact-time fermionic transform. The Euclidean calculation below continues the state-independent local Wilson coefficient and then its retarded resolvent, requiring the ordinary renormalized local descendant expectations and the appropriate OPE limit. It makes no assertion that the entire defect has a compact Euclidean representation.
 
 ## Charge and Lorentz convention
 
@@ -232,7 +232,7 @@ No supersymmetric thermal state is assumed. In the rest state, \(\langle T_{\mu\
 
 A fixed spin component of \(W\) is not a rotational scalar. Isotropy permits the spin-polarized spatial insertion in (13). For any diagonal generator, the same reasoning gives \(\langle W_\beta J^A_\mu\rangle=-a_4\sigma^\nu_{\beta\dot\beta}\langle T_{\mu\nu}\rangle\), agreeing with \(\langle WJ^A_0\rangle=r_A\epsilon\).
 
-As in the preceding thermal-pairing work, the use of a global charge in these formulas requires a compatible regulator or the corresponding local Ward definition and a controlled flat limit. The local current algebra evaluates the insertion once it exists; the ordinary local Gibbs-limit input alone is not a proof of existence of every global-charge product.
+Equation (12) can instead be read directly as \(\mathcal L_{q_\beta}(J^H_\mu)=-\sigma^\nu_{\beta\dot\beta}\langle T_{\mu\nu}\rangle\). It then uses only the renormalized local supercurrent algebra and the ordinary local thermal stress expectation. No separate global-charge insertion limit is needed for (12)–(17). If one additionally identifies this local functional with a thermodynamic limit of \(\langle WJ^H_\mu\rangle\), the conserved-regulator and boundary conditions remain necessary; the finite-sphere correction is distinguished in [the local Ward formulation](local-ward-remainder.md).
 
 ## Fourier evaluation
 
