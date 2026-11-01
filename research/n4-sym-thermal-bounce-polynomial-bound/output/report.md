@@ -146,6 +146,16 @@ The [metric-source calculation](../work/metric-cumulant.md) supplies an all-orde
 $M^n\exp[O(n^2/c_N)/(1-Kn/(Mc_N))]$.
 The relative enhancement is bounded through $n=O(\sqrt{c_N})$ and polynomial through $n=O(\sqrt{c_N\log c_N})$, at fixed source norm. This does not make the raw $M^n$ factor polynomial. A genuine point-source limit worsens the window, and metric contact terms differ from renormalized local multistress primaries. Zero-freeness, coincidence/mixing control, and the mixed probe couplings remain additional SYM inputs.
 
+The [real-source theorem](../work/real-source-moment.md) removes complex zero-freeness from one possible moment route. If a positive observable has mean $\mu\geq mc_N$ and centered MGF bounded by $\exp(Ac_Nt^2)$ on a fixed real interval, then
+
+\[
+1\leq\frac{\langle X^n\rangle}{\mu^n}
+\leq\exp\!\left(\frac{Ac_Nn^2}{\mu^2}\right),
+\qquad n\leq t_0\mu.
+\]
+
+The square-root order window is sharp in scale. The Bessis–Moussa–Villani positive measure transfers the result to finite-regulator affine Gibbs source derivatives, which are Duhamel moments. A uniform real Kubo susceptibility bound suffices there; real polarization controls mixed derivatives with only a geometric extra cost. Golden–Thompson has the wrong direction to transfer a pressure upper bound to measurement moments. Moreover, nonlinear vacuum/source subtractions can destroy the BMV measure. A positivity-preserving continuum affine-source family and its real susceptibility bound remain missing, alongside the local operator and probe-coupling transfer.
+
 ### Heavy-string exchange
 
 The [heavy-string calculation](../work/heavy-string-ope.md) combines a planar fixed-charge vacuum structure constant with a sourced massive-scalar thermal model. Away from their resonance poles, the displayed exponential factors are
@@ -190,6 +200,25 @@ The same note determines the field-redefinition-invariant radial datum. For $w=(
 It annihilates shifts by the massive radial equation of motion away from resonance. Consequently the matching target is this complete source response, including derivative terms, rather than one basis-dependent coefficient $\alpha_2$.
 
 The subsequent [Konishi component calculation](../work/konishi-graviton-source.md) supplies the complete flat NS–NS primary combination. Both $44\otimes44$ and $84\otimes84$ components are included, with the AdS/S$^5$ right-moving reflection and their relative normalization fixed by the worldsheet cubic amplitude. Four graviton momenta and polarizations now fit in the AdS$_5$ tangent space. The exact five-point answer is a rational combination of the two Gamma kernels; its independent cubic anchor is $g_c^3/16$, and a second-massive-level pole has a nonzero explicitly determined residue. Four Ward checks passed. A flat amplitude with one massive RR state and only NS–NS external states vanishes, but a five-form background insertion removes that parity obstruction. The complete flux-dependent background projection, exchange subtraction, and projection onto the radial invariant remain undetermined.
+
+The [complete radial-source kernel](../work/radial-source-kernel.md) now sums the invariant response exactly:
+
+\[
+\mathscr I_h\!\left[\frac{w^2}{1-xw}\right]
+=\frac{1-P_{h-1}(1-2x)}{h(h-1)x}.
+\]
+
+For $J=w^2j(w)$ analytic on $|w|\leq R>2$, with $A_R=\sup_{|w|=R}|j(w)|$, a Cauchy contour and the Legendre integral give
+
+\[
+|\mathscr I_h[J]|
+\leq\frac{A_RR}{h(h-1)}
+\left[1+e^{2(h-1)\operatorname{arsinh}R^{-1/2}}\right].
+\]
+
+At $R\asymp\lambda^{1/2}$ and retained mass $h\asymp\lambda^{1/4}\sqrt n$, this costs $A_Rn^{-1}e^{O(\sqrt n)}$. It controls an entire source, includes a constant Hermitian mass-mixing block without inverse gaps, and has a stronger bounded-kernel version for a source represented by a finite measure on positive real $x<1/2$. Neither representation has been established for the actual string source.
+
+A [Borel source example](../work/borel-radial-source.md) demonstrates why real exterior bounds are insufficient for that step. The positive source $j_\Lambda(w)=\int_0^\infty e^{-t}(1+tw/\Lambda^2)^{-1}dt$ stays below one for real $w\geq0$ and has a Borel-summable curvature expansion. Yet at fixed string level followed by large level, its normalized response grows as $16e^{n/4}/n^2$. Its joint saddle can overwhelm the retained heavy-string suppression only at $n\asymp\Lambda^2$, beyond the spin-uniform short-string regime. An explicit subcritical-window bound preserves suppression for $n=o(\Lambda^2)$. This is a fixed-background source example, not a string or SYM counterexample; it isolates the analytic information required for a uniform source estimate.
 
 The [resonant-transfer theorem](../work/resonant-transfer.md) separately removes inverse internal gaps from a complete mixing estimate. If a finite Hermitian block has sectors $P,M,T$, spectral floor $D\geq d_*$, and no direct $P$–$T$ coupling, then
 
@@ -376,6 +405,8 @@ The [projected descendant calculation](../work/projected-descendant.md) preserve
 
 for a fermion with finite c-number sharp-time CAR on the same positive-energy translation Hilbert space. A cylinder counterpart follows from angular-momentum transfer. Those hypotheses do not hold for the composite descendant; elementary adjoint fields instead leave the physical gauge-invariant Hilbert space. The [actual descendant Dirac equation](../work/descendant-dirac.md) has the exact trace cancellation $\operatorname{tr}([Z_1,\bar\lambda]Z_1^2)=0$. Its remaining superpotential source is a variation of $\operatorname{tr}Z_1^2[\bar Z_2,\bar Z_3]$, whose leading planar anomalous dimension is $\lambda/(2\pi^2)$. The full protected derivative cancels long components between its terms, while separate triangle estimates discard that cancellation. No all-state cubic bound follows from these reductions yet.
 
+Keeping the [whole composite in light-front supersymmetry](../work/composite-zero-transfer.md) does not replace momentum transfer by positive total momentum. In actual finite-rank SYM, protected three-point data give a normalized holomorphic-cubic matrix element $\sqrt{3/(N^2-1)}\,\Omega_\mu$ between two cylinder states of equal energy three and R charges differing by three. The Hermitian probe has the additional factor $1/\sqrt2$. The corresponding Wightman convolution has a nonzero hard zero-$k^+$ channel. These examples exclude a charge- or cylinder-gap bound on the inverse transfer. The Ward numerator cancels at zero transfer, but its finite quotient still contains the unknown operator matrix element.
+
 ### Entropy and screening
 
 The [entropy calculation](../work/entropy-midpoint-obstruction.md) uses neutral, gauge-invariant states of the free cubic theory to show that bounded second energy moments and arbitrarily small ordinary relative entropy do not control the exact filtered cubic norm. On the unit sphere, a radial state of occupation $K$ has energy $2K$ and a filtered squared norm bounded below by a positive constant times $K^3$. Mixing it into the free Gibbs state with weight $K^{-2}$ keeps the second energy moment bounded and sends relative entropy to zero, while the filtered norm diverges. These states are not the prescribed canonical sequence. The example identifies the stronger tail information that a state-comparison argument needs.
@@ -440,6 +471,16 @@ The measure has mass one. A uniform bound on the paired escort derivative theref
 \]
 
 This is $O(c_N\log N)$ from a fixed positive coupling to $\sqrt N$, but it supplies neither a common local channel nor the required ordinary thermal transport norm. The free cusp is at infinite conformal-manifold distance. The sharp vacuum coupling-change susceptibility also has a protected $c_N V_3/\epsilon^3$ divergence; canceling its state-independent part leaves unprotected thermal data. A regulator-uniform paired response estimate and a controlled positive-coupling anchor remain missing.
+
+The [shrinking-ball theorem](../work/shrinking-ball-midpoint.md) gives a different quantitative option. For $R\leq\beta$, the exact filter partition obeys
+
+\[
+\beta^6G_N(\beta/2)
+\leq C_sK_N^2(\beta/R)^6p^{6s}
+\exp\!\left[\widetilde D_{p/(p-1)}(B_R)/p\right].
+\]
+
+The number of time intervals cancels their smaller filter mass, so there is no further covering factor. A polynomially small radius could absorb a suitably proved radius-dependent exponential comparison. The [split-collar analysis](../work/split-collar-renyi.md), however, proves that a normal state agreeing exactly with vacuum outside a bounded region and possessing any positive exponential energy moment must be vacuum. Strictly localized thermal preparations therefore cannot feed the proposed global heat-moment estimate. Reversing the heat factors restores that moment while changing the prepared local state. A [two-sided local heat-map inequality](../work/heat-map-renyi.md) precisely formulates a sufficient replacement and is equivalent to local Rényi control for energy-damped vectors. Standard nuclearity controls different maps, and a global conformal Gibbs character ratio still diverges in the prescribed flat limit. A local collar comparison must be established before taking such a trace.
 
 The [charged screening calculation](../work/charged-screening.md) gives a useful classical benchmark for localization: the scalar radial equation for the dimension-three $[0,3,0]$ KK probe obeys
 

@@ -139,7 +139,7 @@ The convention here is $\Delta_{\chi|\Omega}=\sigma_B\otimes\rho_{\chi,B'}^{-1}$
 
 These are [Moosa, Rath and Su, arXiv:2007.15025, Eqs. (16) and (23)–(24)](https://arxiv.org/html/2007.15025v2#S2.SS2). Thus (4) bounds a necessary modular norm, one particular term **below** the supremum in (6). An upper bound on that term does not upper-bound the divergence. The same source describes Euclidean states whose angular support makes the norm in (7), hence the divergence, infinite; the relevant domain issue is present in relativistic QFT itself.
 
-A genuine upper-bound consequence exists under an additional localization hypothesis. Suppose $\Psi=U_B\Omega$, where $U_B$ is a unitary in the ball algebra. Its complement state is exactly the vacuum, so its relative modular operator is $\Delta_B$. The Petz divergence is consequently
+A useful algebraic check is the following conditional upper-bound implication. Its global exponential-energy assumption will turn out to be too strong for nontrivial exactly localized states, as explained after (9). Suppose $\Psi=U_B\Omega$, where $U_B$ is a unitary in the ball algebra. Its complement state is exactly the vacuum, so its relative modular operator is $\Delta_B$. The Petz divergence is consequently
 
 \[
 D_q^{\rm P}(\Psi\Vert\Omega)
@@ -161,7 +161,7 @@ b=R\tan\!\bigl(\pi(q-1)\bigr),\quad1<q<\frac32.
 \tag{9}
 \]
 
-The right side must be finite; ordinary finite energy is insufficient. Using the sharper conformal contraction changes $b$ to $R\tan[\pi(q-1)/2]$ and permits $q<2$. This is an exponential-energy criterion for strictly localized unitary excitations, not for homogeneous thermal states. A thermal state does not agree with vacuum on the complement. Constructing a localized purification of its restriction through a split inclusion would introduce an additional estimate on the energy and exponential energy moment of that purification. Neither the split property nor the ball modular formula supplies this estimate.
+The right side must be finite; ordinary finite energy is insufficient. Using the sharper conformal contraction changes $b$ to $R\tan[\pi(q-1)/2]$ and permits $q<2$. Under the usual positive-energy and timelike-tube assumptions, however, exact vacuum agreement outside a bounded region plus any positive exponential moment of global energy forces the global vacuum; [split-collar-renyi.md](split-collar-renyi.md) proves this statement for normal states, including localized isometry preparations. Thus (9) does not furnish a nontrivial exactly localized preparation method. A split inclusion cannot produce the required nonvacuum purification with this global exponential-energy property. Any useful thermal application has to retain a finite-collar relative-modular estimate or relax exact localization with a quantitative comparison, rather than assume the right side of (9) finite.
 
 Similarly, the identity $D=\Delta\langle K_B^{\rm loc}\rangle-\Delta S_B$ controls order one only after the entropy term is handled. It does not give a right-neighborhood of order one, uniformly in rank, regulator, or volume.
 
