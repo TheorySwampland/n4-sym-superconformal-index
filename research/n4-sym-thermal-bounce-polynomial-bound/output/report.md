@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-01 UTC, including fourteen exploration batches. **Paused at Owner's request; the proposition is unresolved.** Owner reported 0% remaining weekly quota and requested completion of the current natural batch before pausing. This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The mathematical implications and model calculations below remain subject to separate review; incomplete transfers and provisional calculations are marked explicitly.
+Research date: 2026-11-01 UTC, including fifteen completed exploration batches. **Active after Owner's resume instruction; the proposition is unresolved.** The earlier quota-related pause is documented in [the checkpoint](../work/pause-checkpoint.md). This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The mathematical implications and model calculations below remain subject to separate review; incomplete transfers and provisional calculations are marked explicitly.
 
 ## Target and scope
 
@@ -119,7 +119,19 @@ The continuation of the exploration focused on actual low-dimensional mixing dat
 
 The [physical caloron reduction](../work/caloron-insertion.md) keeps the thermal antiperiodic fermions. Their kinetic zero-mode count is $8N$, not sixteen protected supersymmetry modes. The leading scalar Gaussian numerator contains four Wick/profile terms with multiplicities $1,9,18,6$. The term with $r$ scalar contractions requires the quartic-action power $2N-3+r$; all four have canonical Yukawa order $g_{\rm YM}^{4N}$. The note retains subtraction of the thermal partition contribution and identifies candidate collective-coordinate contour crossings along the prescribed arc. These crossings can describe an ordinary Lorentzian cut and do not establish a new singularity or a failure of the finite-rank baseline.
 
-The [ADHM-chain calculation](../work/caloron-lifting.md) obtains a nonzero mixed quartic proportional to $(\rho/\beta)^4\epsilon_{ABCD}B^{AB}B^{CD}$ on the sixteen small-instanton core coordinates. Its finite-chain algebra and per-cell limit are derived, and the quartic's fourth power has a nonzero top Grassmann coefficient. At the pause, identification with the complete thermal Harrington–Shepard scalar-exchange action still requires the periodic ADHM action identity and boundary-term justification. The higher-rank mode integral, determinant, complete cubic insertion, and continued thermal integral remain unevaluated. This supplies a concrete candidate lifting mechanism, not a nonzero result for the target correlator or a rank bound.
+The [ADHM-chain calculation](../work/caloron-lifting.md) obtains a nonzero mixed quartic proportional to $(\rho/\beta)^4\epsilon_{ABCD}B^{AB}B^{CD}$ on the sixteen small-instanton core coordinates. Its finite-chain algebra and per-cell limit are derived, and the quartic's fourth power has a nonzero top Grassmann coefficient. The [periodic action-transfer proof](../work/caloron-action-transfer.md) now identifies it with the classical thermal Harrington–Shepard scalar-exchange action at fixed size and temperature: local field convergence, uniform spatial action tails, and time-boundary control justify the per-cell limit. This does not estimate a quantum determinant.
+
+The [higher-rank orientation calculation](../work/caloron-orientation.md) separates the symmetric embedding source from the antisymmetric core source exactly and computes its per-cell quartic coefficient. For $SU(3)$ its Grassmann integrals are explicit. A one-scalar-contraction cubic channel lies in the caloron commutant, so that propagator is exactly free; its remaining local BPST overlap is nonzero. The local approximation is not uniform at the target thermal separation, and the term with no scalar contraction must still be combined with it. The full thermal profiles, complete insertion, and continued moduli integral remain uncomputed. These results establish classical lifting and a concrete insertion channel, not a nonzero target correlator or a rank bound.
+
+The [spectator Gram calculation](../work/caloron-gram.md) fixes the rank-growing fermion and bosonic orientation Jacobian ratios to one. Combining the known scalar determinants with the exact spectator saturation gives the [one-loop size factor](../work/caloron-determinant.md)
+
+\[
+\frac{e^{4[B_a(x)-B_p(x)]}}{(1+2x^2)^4}
+e^{-NF(x)},\qquad
+F(x)=4x^2-2\log(1+2x^2),\qquad x=\pi\rho/\beta.
+\]
+
+Here $B_a,B_p$ are rank-independent determinant functions. The quadratic terms proportional to $N$ cancel; $F(x)>0$ for real $x>0$ and starts at $4x^4$, giving the formal real-size scale $N^{-1/4}$. The comparison is between indicated determinant and orientation factors, not a ratio to the vanishing vacuum instanton partition function. The core Jacobian, full insertion and moduli integral, continuation along $\gamma$, and higher-loop control at $\lambda_N=\sqrt N$ remain missing. A positive real-size rate does not bound its complex continuation.
 
 ### Resonant block
 
@@ -161,6 +173,19 @@ The [real-source theorem](../work/real-source-moment.md) removes complex zero-fr
 \]
 
 The square-root order window is sharp in scale. The Bessis–Moussa–Villani positive measure transfers the result to finite-regulator affine Gibbs source derivatives, which are Duhamel moments. A uniform real Kubo susceptibility bound suffices there; real polarization controls mixed derivatives with only a geometric extra cost. Golden–Thompson has the wrong direction to transfer a pressure upper bound to measurement moments. Moreover, nonlinear vacuum/source subtractions can destroy the BMV measure. A positivity-preserving continuum affine-source family and its real susceptibility bound remain missing, alongside the local operator and probe-coupling transfer.
+
+The [protected stress-spectrum calculation](../work/static-stress-source.md) makes one limitation exact in the actual CFT. On $S_R^3$, with $\lambda_l=l(l+2)$ and orthonormal harmonic coefficients $f_{la}$, its connected vacuum energy-density correlator is
+
+\[
+\langle E_f(\tau)E_f(0)\rangle_{\rm vac,c}
+=\frac{c_N}{6\pi^2R^2}
+\sum_{l\geq2,a}\lambda_l(\lambda_l-3)|f_{la}|^2
+\frac{e^{-(l+2)\tau/R}}{1-e^{-2\tau/R}}.
+\]
+
+Its positive static susceptibility grows logarithmically with the energy cutoff. Keeping only vacuum transitions gives a strictly positive logarithmic lower bound for the Gibbs susceptibility at every fixed sphere radius and rank. Thus a sharply timed compact affine energy source cannot realize the required cutoff-uniform real curvature bound. A filter with squared frequency multiplier $\beta\omega/[2\sinh(\beta\omega/2)]$ instead makes the zero-source Duhamel norm equal to the separated Euclidean midpoint correlator. It leaves the tilted source interval and localization unresolved.
+
+The [scalar chessboard comparison](../work/chessboard-energy.md) does transfer a nonlinear factorized-bond source to homogeneous pressure, but its second source contact is essential and can make centered curvature negative. A [two-oscillator calculation](../work/local-energy-chessboard-obstruction.md) excludes the desired physical affine half-bond version. There is also a positive benchmark: a [free number-conserving heat-filtered energy source](../work/free-positive-energy-source.md) has an explicit curvature bound proportional to the chosen region's volume and the number of species, yielding the desired $e^{O(n^2/m)}$ relative moment window. It is spatially nonlocal and does not identify the interacting local stress source.
 
 ### Heavy-string exchange
 
@@ -217,6 +242,8 @@ The [all-level extension](../work/constant-flux-level-bound.md) uses the zero-mo
 \]
 
 independently of oscillator multiplicity. The second estimate concerns intrinsic first-order mass splitting in the short-string matching. This is the projected derivative at zero flux; it does not control higher curvature, finite-flux, off-level, or loop terms. Order-one dimension shifts explain why a small relative mass-squared correction need not give a small relative thermal response, especially near resonance. Away from resonance, fixed dimension shifts leave the favorable heavy exponential envelope intact. The complete background source, irreducible contact, and continued remainder remain undetermined.
+
+At second order, the [exact null-flux calculation](../work/plane-wave-second-order.md) gives the complete oscillator norm $4n^2\mu^2$ at flat rest momentum and remainder at most $2\alpha'n^3\mu^4$. Relative control is uniform for $n\ll\sqrt\lambda$. The corresponding dimension correction can nevertheless grow as $n^{3/2}/\lambda^{1/4}$. Fermionic virtual-state and bosonic background vacuum terms cancel mode by mode; the absolute reduced-resolvent estimate diverges. A [mixed-flux calculation](../work/cross-flux-backreaction.md) separately identifies the cross curvature and computes its first-level bosonic Hamiltonian contact, with norm $f^2/2$. Summing two plane-wave answers omits this cross term. Its fermionic completion and finite RR contact remain necessary for the complete second-order Freund–Rubin operator, let alone a thermal endpoint bound.
 
 The [complete radial-source kernel](../work/radial-source-kernel.md) now sums the invariant response exactly:
 
@@ -499,7 +526,17 @@ The [shrinking-ball theorem](../work/shrinking-ball-midpoint.md) gives a differe
 
 The number of time intervals cancels their smaller filter mass, so there is no further covering factor. A polynomially small radius could absorb a suitably proved radius-dependent exponential comparison. The [split-collar analysis](../work/split-collar-renyi.md), however, proves that a normal state agreeing exactly with vacuum outside a bounded region and possessing any positive exponential energy moment must be vacuum. Strictly localized thermal preparations therefore cannot feed the proposed global heat-moment estimate. Reversing the heat factors restores that moment while changing the prepared local state. A [two-sided local heat-map inequality](../work/heat-map-renyi.md) precisely formulates a sufficient replacement and is equivalent to local Rényi control for energy-damped vectors. Standard nuclearity controls different maps, and a global conformal Gibbs character ratio still diverges in the prescribed flat limit. A local collar comparison must be established before taking such a trace.
 
-A [full compact-conformal heat-map theorem](../work/compact-conformal-heat-map.md) proves that stronger range estimate for $m$ free four-dimensional scalar species, for every global vector rather than only one modular norm. The constant is bounded by $\chi_m(s)\exp[\gamma mK_s]$, with $K_s\sim80e^{-s/2}$. Taking $s=2\log(m+1)+s_c$ keeps it bounded uniformly in $m$ at a fixed admissible Rényi order. The proof also controls arbitrary compact-energy families and the approach to the vacuum projector. The compact generator is essential to this result; its transfer to Minkowski heat and interacting SYM remains unfinished.
+A [full compact-conformal heat-map theorem](../work/compact-conformal-heat-map.md) proves that stronger range estimate for $m$ free four-dimensional scalar species, for every global vector rather than only one modular norm. The constant is bounded by $\chi_m(s)\exp[\gamma mK_s]$, with $K_s\sim80e^{-s/2}$. Taking $s=2\log(m+1)+s_c$ keeps it bounded uniformly in $m$ at a fixed admissible Rényi order. The proof also controls arbitrary compact-energy families and the approach to the vacuum projector. The compact generator differs from the physical translation generator, so this estimate alone does not establish the Minkowski map.
+
+The [full free-scalar Minkowski theorem](../work/bosonic-ou-transfer.md) now supplies a separate proof for the physical translation generator. At each fixed $b/R>0$, a nonzero order interval independent of the number of scalar species obeys
+
+\[
+\|e^{-bH}Ae^{-bH}\|_\infty
+\leq\|A\|_{q/(q-1),\omega}^{\rm obs},
+\qquad A\in\mathcal A(B_R)_+.
+\]
+
+The constant is one, and the dual formulation covers every global input vector on the full noncommutative ball algebra. In particular, $b\geq R$ permits $1<q\leq8/7$. The proof combines the [sharp finite-mode curve](../work/qubit-boson-sharp-curve.md), including mixed frequencies and entangled inputs, with a [weighted-norm continuum passage](../work/continuum-bosonic-curve.md) and an explicit conformal one-particle factorization. The modular correction converting the symmetric norm to the required one-sided vector norm is retained. This new derivation relies in part on recent preprints and remains subject to independent mathematical review. It closes the free-field map problem, not its interacting SYM counterpart or the required local thermal preparation.
 
 The [charged screening calculation](../work/charged-screening.md) gives a useful classical benchmark for localization: the scalar radial equation for the dimension-three $[0,3,0]$ KK probe obeys
 
@@ -572,7 +609,9 @@ The primary direction is to estimate the anomalous-dimension-weighted thermal ma
 
 The midpoint leg now has an exact filtered-field representation, a coupling-independent energy bound on the complete protected conformal-family block, and a volume-uniform moment theorem for an explicit massive reflection-positive regulator. The direct operator route must control the remaining blocks involving unprotected families while retaining energy projections; the exact descendant spectral matrix and Dirac equation identify those data more narrowly. Undressed free-energy coercivity and positive canonical contact estimates do not perform that transfer. The local moment theorem reduces the task to a polynomial full energy coefficient and a quantitative local Rényi interval, with the time tail handled by Gevrey partition. That Rényi interval and $O(c)$ budget are now proved for a free four-dimensional CFT family. Paired marginal transport supplies an exact derivative criterion, but neither the protected metric nor the Janus partition function bounds the interacting thermal response. The regulator route still needs continuum and mass-limit control. The classical Euclidean kernel estimate likewise has no uniform finite-rank remainder.
 
-The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. The tree residue controls coupling-weighted multiplicity, and the complete flat NS–NS Konishi amplitude and invariant radial source now provide concrete matching data. The next direct string input is the flux-dependent background completion and a level-uniform norm bound, including higher spin and a finite-rank remainder. The exact transfer theorem removes inverse-gap costs once complete-block couplings, source vectors, and a spectral floor are controlled. On the stress side, a zero-free local metric functional would control growing smeared cumulants, but its conversion to normalized local probe-dependent packets and the complementary tail remains open.
+The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. The tree residue controls coupling-weighted multiplicity, and the complete flat NS–NS Konishi amplitude and invariant radial source provide concrete matching data. Constant-flux splitting is now controlled at every level to first order, and the exact null background supplies a second-order window. The next missing terms are the complete mixed quadratic operator and irreducible thermal source, followed by a uniform corrected radial response and finite-rank remainder. The exact transfer theorem removes inverse-gap costs once complete-block couplings, source vectors, and a spectral floor are controlled. On the stress side, the sharply timed local affine source has a proved ultraviolet obstruction. A useful replacement must preserve positivity through smoothing and renormalization, then transfer its moments to complete local probe-dependent packets and their tail.
+
+The caloron route has advanced from zero-mode counting to an actual classical thermal quartic, embedding overlaps, and the one-loop real-size rate $F(x)$. The next issue is the complete insertion and collective-coordinate contour, not the sign of that real rate alone. The higher-loop dependence at growing 't Hooft coupling must also be controlled before applying this calculation to the prescribed sequence. A possible further comparison is the relation between the leading small-size thermal term and protected marginal-operator data; no such transfer is assumed in the present results.
 
 The string route now has a full Kasner core asymptotic and its first surviving correction, but still needs an actual corrected response with the thermal external state, vertex, and complex cycle. The formal Milne relation does not bypass those tasks. The two-scale example also requires tracking the displaced center and Stokes sector at the original point; a polynomial width alone is insufficient. The simplest real D3 bubble ansatz supplies no alternative saddle. An arbitrarily chosen inner contour or an unquantified physical-strip expansion would not fill these gaps.
 

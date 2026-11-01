@@ -1,5 +1,9 @@
 # Pending Minkowski heat-map calculation
 
+This is a historical checkpoint. The free-scalar question is now resolved by the [full Minkowski heat-map derivation](bosonic-ou-transfer.md), which covers every global vector and the full ball algebra with constant one on an explicit, species-independent interval above Rényi order one. The [finite-mode curve](qubit-boson-sharp-curve.md) and [continuum passage](continuum-bosonic-curve.md) supply the previously missing noncommutative transfer. That new derivation awaits independent mathematical review; interacting SYM transfer remains open. The earlier calculations below are preserved as the record of what was unfinished at the pause.
+
+The alternative polar-decomposition/Hölder transfer remains unsuccessful for the precise critical-margin reason established in [critical-commutant-heat.md](critical-commutant-heat.md). The completed theorem uses the bosonic hypercontractive curve instead. The coherent calculation and commuting time-zero lead were separately completed in [coherent-minkowski-range.md](coherent-minkowski-range.md) and [commuting-minkowski-heat-map.md](commuting-minkowski-heat-map.md).
+
 Work stopped at Owner's request after completion of [compact-conformal-heat-map.md](compact-conformal-heat-map.md). This note preserves the unfinished Minkowski calculation; it is not a theorem establishing the full heat-map inequality.
 
 ## Coherent-state test
