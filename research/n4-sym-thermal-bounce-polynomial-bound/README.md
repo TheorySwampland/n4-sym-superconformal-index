@@ -1,6 +1,6 @@
 # Research status
 
-Status as of 2026-11-01 UTC: **active; proposition unresolved**. The entry and full authoritative problem have been read, and seven exploration batches have been recorded. There is no claimed proof or SYM counterexample.
+Status as of 2026-11-01 UTC: **active; proposition unresolved**. The entry and full authoritative problem have been read, and eight exploration batches have been recorded. There is no claimed proof or SYM counterexample.
 
 Start with the [report](output/report.md). The research objective and resource boundary remain in [ENTRY.md](ENTRY.md); the input authority is recorded in [input/README.md](input/README.md).
 
@@ -38,11 +38,22 @@ Start with the [report](output/report.md). The research objective and resource b
 | [Local moment](work/local-moment-bound.md) | Volume-uniform quantum second moment and restricted higher-moment comparisons |
 | [Harmonic quantum moment](work/harmonic-quantum-moment.md) | Volume-uniform sixth moment with arbitrary bounded noncommuting internal forces, without path positivity |
 | [Reflection local moment](work/reflection-local-moment.md) | Conditional spatial-chessboard bound covering the quartic, noncommuting Yukawa, and compact gauge terms |
+| [SYM reflection](work/sym-reflection.md) | Explicit massive canonical regulator with physical-state scalar chessboard positivity; continuum identification remains open |
+| [Majorana reflection](work/majorana-reflection.md) | Positive Wilson–Majorana crossing matrices and the required antiperiodic spatial spin structure |
+| [Gauge reflection](work/gauge-reflection.md) | Exact half-link extension, electric-energy matching, and reflected-square Gauss projector |
+| [Infrared source](work/infrared-source.md) | Why ordinary gradient-source Gaussian domination does not directly control adjoint gauge matter or its sixth moment |
+| [Thermal superward](work/thermal-superward.md) | Exact common supermultiplet monodromy phase, protected-sector removal, and ordinary thermal Ward defect |
+| [Entropy midpoint obstruction](work/entropy-midpoint-obstruction.md) | Neutral free states with small relative entropy and bounded second energy moment but divergent filtered cubic norm |
+| [Entropy to moment](work/entropy-to-moment.md) | Polynomial sufficient criterion using near-one Rényi divergence and high reference moments; canonical Gaussian-reference obstruction |
+| [Charged screening](work/charged-screening.md) | Rigorous bounds for the classical charged-scalar screening equation and the missing amplitude/localization information |
+| [Thermal Lanczos](work/thermal-lanczos.md) | Exact midpoint analytic radius and an entire-chain spectral model showing unstable off-strip reconstruction |
 
 ## Resume
 
 * Re-read the entry in full when resuming after an interruption, as it requests.
 * Prioritize a theory-specific estimate of the monodromy-weighted mass, or a signed bound on the exact branch difference. Riesz and transport estimates remain complementary. The current work proves implications, not their full SYM hypotheses.
+* Complete finite supermultiplets have a common monodromy phase determined by superprimary twist. Exactly short and semishort multiplets drop out of the branch difference. The infinite regrouping, copy degeneracy, and long-multiplet thermal coefficients still need control; do not replace them by vacuum superblock weights.
+* The position-dependent supersymmetric polarization reconstructs the target exactly by R symmetry, but the ordinary thermal boundary condition leaves a supercurrent Ward defect. The twisted vacuum nonrenormalization theorem does not apply to this Gibbs state.
 * Fixed positive-norm allocations of the monodromy filter can remain exponential even when the exact weighted sum is small. The joint thermal/vacuum products, not a separate large thermal norm, are the relevant target.
 * The dimension-eight block has concrete vacuum data and a conditional cancellation estimate; all-twist retained vacuum bounds are now available. Connected thermal coincidence data, growing stress number, and exact remainder control remain missing.
 * The candidate outer Penrose connection is solved analytically: it has no nonzero-mode mixing under its Jost-state assumption. Do not run a numerical calculation of that same connection without a new purpose. A different inner contour is not the inherited lift.
@@ -52,7 +63,11 @@ Start with the [report](output/report.md). The research objective and resource b
 * A positive ultraviolet regulator cannot be continued first and then removed without a new theorem; the free cubic example explicitly fails that interchange. A real bottom-component cubic source is unstable, so its free-energy convexity is not an available midpoint argument.
 * A new Hamiltonian argument does include fermions at a fixed stable regulator. Its continuum and flat-limit constants remain uncontrolled, and subtracting the coincident positive norm is demonstrably invalid.
 * The midpoint can instead be written exactly as a positive norm of the specified real-time-filtered field. Its interacting two-sided energy constant and a local thermal bound remain open; the free constant is proved uniformly in rank and ultraviolet cutoff.
-* A conditional spatial-chessboard theorem now removes volume from regulated local sixth moments at positive mass. Actual SYM reflection positivity for the same physical state, mass/UV limits, and transfer to the renormalized filtered field have not been established.
+* The spatial-chessboard theorem now applies to an explicit massive Wilson–Majorana candidate with compact gauge links and exact Gauss projection. Antiperiodic spatial fermions are essential to the exhibited torus reflection. The tuned continuum trajectory, prescribed sphere-state identification, mass/UV limits, and transfer to the renormalized filtered field remain unproved.
+* Ordinary adjoint gradient-source Gaussian domination does not immediately remove the mass: a constant color source remains gauge-covariantly nonconstant, and a bare adjoint linear field is not a physical observable. A Duhamel second-moment estimate would also leave the sixth moment open.
+* Ordinary relative entropy and a bounded energy second moment cannot control the filtered cubic even in a genuine neutral free-field state family. Near-one Rényi control plus growing reference moments is a useful sufficient alternative, but free Gaussian reference divergences can be infinite for canonical anharmonic Gibbs states.
+* The classical charged KK screening equation has an order-temperature gap with explicit bounds. A screening pole alone supplies neither a residue bound nor control of the local, all-Matsubara midpoint.
+* The complete Lanczos chain can be uniformly exponentially close to a bounded reference while the continued endpoint is exponentially large. Do not treat physical-strip moment accuracy, linear Lanczos growth, or the exact UV Taylor radius as an off-strip remainder estimate.
 * The positive HHLL comparison is valid on the inherited path but exponentially expensive in total heavy dimension. Arbitrary neutral heavy primaries are not thermal representatives.
 * Polynomial smoothing scales alone do not bound the original bounce point. The actual displacement and Stokes sector matter. Homogeneous D3 escape is volume suppressed, and the restricted real radial probe has no admissible localized stationary bubble.
 * Global energy averaging loses its smoothing width in the required flat limit. Local fluctuations need a calculated continued response kernel and a cumulant remainder; real-time covariance positivity alone does not give damping.

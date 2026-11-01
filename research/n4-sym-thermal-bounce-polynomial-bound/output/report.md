@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-01 UTC, including seven exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
+Research date: 2026-11-01 UTC, including eight exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
 
 ## Target and scope
 
@@ -34,6 +34,14 @@ and, when the following weighted sum is finite,
 \]
 
 Polynomial bounds on the midpoint amplitude and $\mathcal W_N$ prove the proposition without an auxiliary-radius loss. This is not a KMS replacement: the sum retains the entire difference between the branches. The factor obeys $|1-e^{-i\pi\delta}|\leq\pi\operatorname{dist}(\delta,2\mathbb Z)$, so a near-even-integer block with width $O(c_N^{-1})$ and total variation $O(c_N)$ has bounded cost. Taking the even-integer planar dimensions before resolving the growing coefficients would incorrectly discard the resonant logarithm. Neither required full-sequence bound has been proved.
+
+There is now an exact superconformal refinement. The [thermal Ward analysis](../work/thermal-superward.md) proves that every R-singlet, even-spin conformal component of a given exchanged supermultiplet has the same half-turn phase
+
+\[
+e^{-i\pi\delta}=e^{-i\pi(\Delta_{\mathcal M}-\ell_{\mathcal M})}.
+\]
+
+The proof uses the $SU(4)_R$ center and Lorentz-spin parity, rather than assigning vacuum superblock weights to a thermal state. A complete finite multiplet therefore contributes its full endpoint component sum multiplied by $1-e^{-i\pi\tau_{\mathcal M}}$, where $\tau_{\mathcal M}=\Delta_{\mathcal M}-\ell_{\mathcal M}$. Allowed exactly short and semishort multiplets have even protected twist and give zero branch difference. Long multiplets carry the unresolved contribution. This preserves additional cancellation within each multiplet, but does not justify an arbitrary regrouping of the infinite dimension-ordered sum or determine the thermal coefficients.
 
 The [operator formulation](../work/monodromy-operator.md) tests whether positive vacuum data can supply this estimate. Distributing a fixed power of $R(D)=|1-e^{-i\pi D}|$ between thermal and vacuum norms gives exact filtered Cauchy–Schwarz bounds. An explicit normalizable coherent-state model nevertheless has $\mathcal W_c=O(c^{-1})$ while every fixed such positive-norm bound is exponential in $c$. The model is not a thermal CFT. It shows that small fixed-sector anomalous shifts and a positive vacuum squared-monodromy norm do not by themselves solve the mixed thermal estimate.
 
@@ -278,7 +286,45 @@ An alternative [spatial reflection-positivity theorem](../work/reflection-local-
 \leq t^{-3}(A_N^3+3A_N^2+6A_N+6),
 \]
 
-uniformly in volume at fixed mass and cutoff. Spatial chessboard positivity is additional input; an exact stable two-site example shows it cannot be inferred from Hamiltonian positivity and site symmetry alone. It has not been established here for a regulator, Gauss projection, and boundary prescription realizing the actual SYM limit. Nor does this coordinate moment by itself control the renormalized filtered field. These are separate remaining conditions.
+uniformly in volume at fixed mass and cutoff. An exact stable two-site example shows that spatial chessboard positivity cannot be inferred from Hamiltonian positivity and site symmetry alone.
+
+The latest [canonical regulator construction](../work/sym-reflection.md) supplies that additional property for a concrete massive gauge–Yukawa model with the classical SYM field content. Six adjoint scalars and sixteen real adjoint fermions are coupled to compact links, with a continuous-time Wilson term and antiperiodic fermions in each spatial direction. Its crossing fermion matrices are positive semidefinite, the onsite Yukawa terms are reflection invariant, and an exact half-link extension expresses the midpoint Gauss projector as an integral of reflected squares. The physical Gibbs trace consequently obeys the scalar chessboard inequality. Thus the local sixth-moment theorem now applies to this explicit candidate, including its quartic, noncommuting fermions, gauge kinetics, and Gauss projection.
+
+This is not yet a theorem for the specified continuum SYM state. The Wilson term breaks internal symmetry and supersymmetry; a tuned continuum trajectory preserving the required stability and crossing properties has not been constructed. Neither the mass removal nor the identification of spatial-torus local limits with the prescribed sphere limit has been established. The [infrared source calculation](../work/infrared-source.md) explains why ordinary scalar Gaussian domination does not immediately remove the mass dependence: a spatially constant adjoint source is not covariantly constant for fluctuating gauge links, and a bare colored linear field is not an operator on the physical Hilbert space. A linear Duhamel bound, even if obtained, would not directly supply a sixth moment.
+
+### Entropy and screening
+
+The [entropy calculation](../work/entropy-midpoint-obstruction.md) uses neutral, gauge-invariant states of the free cubic theory to show that bounded second energy moments and arbitrarily small ordinary relative entropy do not control the exact filtered cubic norm. On the unit sphere, a radial state of occupation $K$ has energy $2K$ and a filtered squared norm bounded below by a positive constant times $K^3$. Mixing it into the free Gibbs state with weight $K^{-2}$ keeps the second energy moment bounded and sends relative entropy to zero, while the filtered norm diverges. These states are not the prescribed canonical sequence. The example identifies the stronger tail information that a state-comparison argument needs.
+
+A [near-one Rényi criterion](../work/entropy-to-moment.md) supplies one precise alternative. For a faithful reference state $\sigma$, $A=O_f^\dagger O_f$, and $p=q/(q-1)$, Schatten Hölder and Araki–Lieb–Thirring give
+
+\[
+\operatorname{Tr}\rho A
+\leq e^{\widetilde D_q(\rho\Vert\sigma)/p}
+\left[\operatorname{Tr}\sigma A^p\right]^{1/p}.
+\]
+
+If $q_N=1+c_N^{-\kappa}$, the Rényi divergence is $O(c_N^\kappa)$, and the reference moment is $O(c_N^a p_N^b)$, this proves a midpoint bound $O(c_N^{a+\kappa b})$. Both hypotheses must hold uniformly through the required limits. They are not consequences of ordinary entropy or protected two-point normalization. An exact confining anharmonic oscillator has finite ordinary entropy but infinite Rényi divergence of every order greater than one against a harmonic Gibbs reference. A free reference therefore requires a separate dynamical comparison.
+
+The [charged screening calculation](../work/charged-screening.md) gives a useful classical benchmark for localization: the scalar radial equation for the dimension-three $[0,3,0]$ KK probe obeys
+
+\[
+\frac92\leq\left(\frac{m_{\rm scr}}{\pi T}\right)^2\leq6.
+\]
+
+This follows from a positive comparison function and a constant variational trial function. It concerns the charged probe, rather than the often-tabulated singlet screening channels. A classical screening gap supplies neither a uniform finite-rank residue bound nor control of all Matsubara modes at a local midpoint. A thermal self-energy also cannot be substituted for a globally coercive microscopic scalar mass: even the controlled weak-coupling Coulomb-branch thermal potential saturates at large scalar separation. Screening supports a thermal localization scale but does not yet supply the needed localization estimate.
+
+### Thermal Ward identity
+
+The exact supermultiplet phase organization above survives ordinary thermal supersymmetry breaking. The [Ward note](../work/thermal-superward.md) also shows why it does not imply thermal nonrenormalization. The ordinary trace gives an anticommutator defect for an odd insertion, and the local Ward identity contains an integrated supercurrent insertion at the thermal seam. These are additional correlators, rather than the homogeneous vacuum relations that fix ordinary superblocks.
+
+R symmetry permits a useful exact reformulation: with a position-dependent null polarization satisfying $Y(z)\cdot Y(0)=z^2$, the twisted cubic two-point function equals $H_N(z)$. In the vacuum this is a protected constant. In the ordinary thermal state, no nonzero conformal Killing spinor of the vacuum twisted construction satisfies the antiperiodic temporal boundary condition without an R-symmetry holonomy. Already the free thermal value $(\pi z/\sin\pi z)^6$ is nonconstant. The twist therefore organizes the target but does not protect it; the surviving supercurrent boundary defect needs a new estimate.
+
+### Lanczos continuation
+
+The [thermal Lanczos analysis](../work/thermal-lanczos.md) treats the complete nested-commutator chain. For the actual protected cubic, the midpoint scalar Taylor radius is exactly $\beta/2$, fixed by the normalized ultraviolet singularities. The associated positive thermal Hilbert-space vector has an exponential-evolution radius $\beta/4$. The selected endpoint is outside both domains. The microscopic cubic degree also does not close a finite operator chain: a quintic scalar word already enters the second time derivative, with an isolated planar norm cost of order $g_{\rm YM}^2N=\sqrt N$. This does not negate the protection of the full renormalized descendant.
+
+There is a stronger obstruction to approximate reconstruction. Starting from the free cubic spectral measure, a relative perturbation $e^{-aN^2}$ supported in a unit frequency window near $N^2$, with $0<a<1/2$, changes every even moment and every Lanczos coefficient by at most an exponentially small relative amount, uniformly over the entire chain. Yet its normalized continued endpoint grows at least as a constant times $N^{10}e^{(1/2-a)N^2}$. This positive KMS model is not a local SYM realization. It proves that even uniform control of the whole Lanczos chain at that accuracy does not provide a stable off-strip bound. A successful reconstruction needs a stronger, branch-sensitive remainder estimate.
 
 ### Heavy-state comparison
 
@@ -295,9 +341,9 @@ An exact free-adjoint example shows why symmetry and energy density do not suffi
 
 ## Next research step
 
-The primary direction is to estimate the anomalous-dimension-weighted thermal mass $\mathcal W_N$, or a more cancellation-preserving bound on the same branch difference. The Riesz and transport criteria remain useful when cancellation is not centered at an even dimension. The dimension-eight analysis supplies a conditional low-sector mechanism, and the all-twist calculation supplies a uniform retained vacuum ingredient. The unresolved dynamical gap is control of connected thermal coincidence data and of complete matter-dependent sectors with growing stress number, including their exact remainders. Positive filtered norms or a vacuum cross-species norm do not determine those joint thermal products.
+The primary direction is to estimate the anomalous-dimension-weighted thermal mass $\mathcal W_N$, or a more cancellation-preserving bound on the same branch difference. The new supermultiplet identity isolates long-multiplet twist phases and permits complete finite multiplets to be kept together. It still requires a justified full spectral organization and control of the joint thermal products. The Riesz and transport criteria remain useful when cancellation is not centered at an even dimension. The dimension-eight analysis supplies a conditional low-sector mechanism, and the all-twist calculation supplies a uniform retained vacuum ingredient. The unresolved dynamical gap is control of connected thermal coincidence data and of complete matter-dependent sectors with growing stress number, including their exact remainders. Positive filtered norms, vacuum superblocks, and homogeneous supersymmetric Ward identities cannot substitute for those products in the ordinary thermal state.
 
-The midpoint leg now has an exact filtered-field representation, a free ultraviolet energy-bound benchmark, and a conditional volume-uniform moment theorem at fixed mass and cutoff. The next steps are the actual interacting energy-bound constant, a suitable local thermal estimate for that field, and the required SYM spatial-positivity and limit identifications. A subtraction of a positive coincident norm does not supply them. Typical-state replacement and source convexity do not remove this task. Any commutator-based proof must also respect removal of the ultraviolet regulator before the selected continuation.
+The midpoint leg now has an exact filtered-field representation, a free ultraviolet energy-bound benchmark, and a volume-uniform moment theorem for an explicit massive reflection-positive regulator. The remaining steps are the tuned SYM continuum identification, a suitable mass-independent local estimate, and transfer to the renormalized filtered field in the prescribed thermal limit. A classical screening gap alone does not control its residues or localization error. The near-one Rényi criterion offers another sufficient route, but needs a faithful reference and growing-moment bounds that are not supplied by ordinary relative entropy. Any commutator-based proof must also respect removal of the ultraviolet regulator before the selected continuation; all-order moment or Lanczos accuracy in the physical strip is insufficient by itself.
 
 The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. Extending a purely supergravity estimate through that range would require a bound on complete resonant heavy packets, not merely on isolated Konishi coefficients. The remaining tail must also be bounded; neither a polynomial crossover scale nor a finite set of blocks supplies this.
 
