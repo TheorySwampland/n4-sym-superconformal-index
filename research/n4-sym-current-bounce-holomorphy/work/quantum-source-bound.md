@@ -28,6 +28,8 @@ the negative term is controlled by the scalar gradient energy, with the conforma
 
 This does not prove the same lower bound for the full Hamiltonian by simply dropping fermions. The Yukawa operator is not positive on its own. Supersymmetry makes the complete undeformed Hamiltonian nonnegative, but that fact does not justify subtracting or discarding its fermionic part in (1). A localized R-source also need not be the charge appearing in a positive global supercharge anticommutator.
 
+A subsequent [Yukawa force calculation](yukawa-force-bound.md) controls the actual local interaction force with an \(O(\lambda(N^2-1))\) operator-square bound. Completing scalar squares with that result avoids a spurious color-counting loss, but the direct bound still deteriorates with the inverse curvature mass. It does not supply the uniform thermal comparison needed below.
+
 ## Interacting bosonic variance
 
 Here is a separate exact finite-cutoff inequality that retains the scalar commutator interaction. Use a finite Euclidean lattice with compact gauge links in the adjoint representation and six canonically normalized real scalar fields. Let \(d_A=N^2-1\). Consider the positive bosonic measure with action

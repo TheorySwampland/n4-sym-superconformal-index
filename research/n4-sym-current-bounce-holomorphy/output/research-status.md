@@ -89,6 +89,14 @@ Localized sources remain a possible route. A uniform zero-free bidisk and an \(O
 
 For a localized fermionic perturbation of the full regulated interacting Hamiltonian, bounded-operator estimates give a volume-local \(O(N^2)\) free-energy bound. An \(N\)-independent zero-free source disk would then yield an \(O(N^2)\) Hessian by Carathéodory's estimate. The generic perturbation bound guarantees only a disk of order \(N^{-2}\). A static Gaussian-fermion determinant has the desired uniform strip exactly, but time-dependent backgrounds, gauge projection and the coupled theory do not inherit that determinant argument automatically. Unitary imaginary-source bounds also do not provide the missing disk.
 
+[The Yukawa-force calculation](../work/yukawa-force-bound.md) now controls an actual interaction term without assuming Pfaffian positivity. In canonical conventions its sharp fixed-direction bound is
+
+\[
+\sum_a(\mathcal F_I^a)^2\leq\frac{40}{3}\lambda(N^2-1).
+\]
+
+The proof uses the maximal Casimir of the adjoint fermion Fock representation; even restricting to color singlets does not improve this norm. Operator square completion and a gauge-invariant virial relation preserve the desired color scaling. Their direct scalar-moment bounds nevertheless grow as inverse powers of the sphere curvature mass. Uniform infrared control, connected current fluctuations, and ultraviolet contact removal are still needed for the flat thermal limit.
+
 ## Spin sum continuation
 
 [The fixed-twist theorem](../work/large-spin-thermal.md) proves right-half-plane continuation when the exact trace coefficients are controlled Mellin moments supported on \([1,\infty)\). A beta integral sums the even-spin series into a rational kernel proportional to \((1-X^2)/(1+X^2)^2\), with \(X=2ux/v\). Its singularities lie only at imaginary \(u\). Finite low-spin subtractions within each fixed-twist family and finite endpoint derivatives are included. A controlled remainder supported on \(v\geq2\) supplies \(2^{-J}\) suppression and gives absolute convergence at least for \(|u|<1\).
@@ -145,6 +153,21 @@ These models are not derived from a local SYM current. They establish only that 
 
 The ambiguity persists under stronger spectral assumptions. [A second construction](../work/thermal-product.md) imposes no frequency-plane zeros and an entire reciprocal of exponential type exactly \(1/2\). Finite replacements in a thermal product give a family holomorphic on \(S\cup\{\operatorname{Re}z>0\}\), proved through an exact constant-coefficient ODE. A displaced classical family instead has poles at \(1/2-e^{-\lambda}+i\). Both approach the classical response with error \(O(e^{-\lambda})\) on narrower physical strips. This second pair has a trivial common formal expansion and piecewise coupling dependence in the affirmative family; it does not match actual SYM perturbation theory. Its implication is that the thermal product assumptions and exponential type still do not fix the necessary asymptotic pole distribution.
 
+## Coupling growth obstruction
+
+[A propagation theorem](../work/polynomial-growth-obstruction.md) gives a stronger conditional test. A family holomorphic on one common domain, with locally polynomial growth in \(h^{-1}\) and a complete locally uniform power expansion on the physical strip, has every asymptotic coefficient holomorphic on that domain. Richardson extrapolation and harmonic-measure bounds prove this without assuming analyticity in \(h\).
+
+For \(h=\lambda^{-1/2}\), an affirmative current continuation with such an all-orders expansion and the singular classical leading term would therefore require superpolynomial growth on some compact subset of \(\Omega_\epsilon\). This is a compact-supremum, subsequential statement, not a claim about the value at the old bounce point. Neither the all-orders strip remainder nor a polynomial off-strip bound has been established for the actual current. The proposition explicitly permits unrestricted coupling growth, so it is not refuted by this theorem.
+
+[The exact cigar calibration](../work/cigar-coupling-growth.md) realizes the allowed behavior. In its fixed normalization, the entire finite-level transform has a complete inverse-level strip expansion but satisfies
+
+\[
+|R_k(a+i\pi)|\sim\frac{k}{\sqrt\pi}e^{ka/4}
+\quad\text{for every fixed }a>0.
+\]
+
+The controlling frequency is exponentially large, \(\omega_*\sim ke^{ka/2}\). Thus every neighborhood of that model's classical bounce violates a polynomial parameter bound. This is an exact calibration of the growth theorem, not a transfer of cigar dynamics to SYM.
+
 ## Literature implication
 
 The targeted source search has supplied no decisive exact finite-coupling input. [The evidence note](../work/finite-coupling-evidence.md) records its scope and source passages:
@@ -160,8 +183,8 @@ This is a bounded investigation, not a claim of an exhaustive literature-status 
 
 The unresolved quantity is the exact finite-coupling planar response at arbitrarily high frequency, or an equivalent controlled continuation of its positive-time retarded germ. The most useful next steps are:
 
-1. Extend the regulated scalar and fermion estimates to the full Yukawa-coupled measure with renormalized separated-point control. A uniform zero-free source disk or a direct connected-fluctuation bound would close a specific part of the planar KK estimate.
+1. Combine the exact Yukawa color bound with infrared screening or localized thermal estimates that survive the sphere-to-flat limit, then obtain connected and renormalized current bounds. The elementary interaction norm no longer requires an \(N^4\) loss.
 2. Bound the complete continued trace branches, the thermal radial functional after channel monodromy, or the summed inversion measures with a shared strict exponential margin. Include moving trajectories, the infinite low-spin dimension sector, and thermally enhanced logarithmic mixing. A radial unitary alone does not establish the needed thermal norm comparison.
-3. Obtain exact finite-coupling current connection data or high-order thermal OPE information that determines its Borel singularities and remainder. The relevant calculation needs all channels and background insertions; neither a finite derivative truncation, a radial plane wave, nor fixed-angle string softness controls it.
+3. Obtain exact finite-coupling current connection data or all-orders thermal information, including its coupling growth. A polynomial off-strip bound plus a complete strip expansion would refute a common domain; an affirmative completion must evade that growth condition. Neither has been proved for this current.
 
 The classical calculation, conditional theorem, and model construction are recorded with derivations. They have not undergone a separately commissioned independent review. The actual yes-or-no research target remains open in this unit.
