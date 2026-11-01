@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-01 UTC, including four exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
+Research date: 2026-11-01 UTC, including five exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
 
 ## Target and scope
 
@@ -34,6 +34,8 @@ and, when the following weighted sum is finite,
 \]
 
 Polynomial bounds on the midpoint amplitude and $\mathcal W_N$ prove the proposition without an auxiliary-radius loss. This is not a KMS replacement: the sum retains the entire difference between the branches. The factor obeys $|1-e^{-i\pi\delta}|\leq\pi\operatorname{dist}(\delta,2\mathbb Z)$, so a near-even-integer block with width $O(c_N^{-1})$ and total variation $O(c_N)$ has bounded cost. Taking the even-integer planar dimensions before resolving the growing coefficients would incorrectly discard the resonant logarithm. Neither required full-sequence bound has been proved.
+
+The [operator formulation](../work/monodromy-operator.md) tests whether positive vacuum data can supply this estimate. Distributing a fixed power of $R(D)=|1-e^{-i\pi D}|$ between thermal and vacuum norms gives exact filtered Cauchy–Schwarz bounds. An explicit normalizable coherent-state model nevertheless has $\mathcal W_c=O(c^{-1})$ while every fixed such positive-norm bound is exponential in $c$. The model is not a thermal CFT. It shows that small fixed-sector anomalous shifts and a positive vacuum squared-monodromy norm do not by themselves solve the mixed thermal estimate.
 
 A complementary sufficient condition uses smoothed signed OPE cutoffs. For a fixed integer $k\geq0$, define
 
@@ -208,9 +210,29 @@ The [thermal-inversion analysis](../work/thermal-inversion.md) simplifies the fo
 
 Low-spin arcs and the inverse-Mellin continuation carry further uncontrolled costs. Even finitely many affected spins encode infinitely many dimensions. The formula therefore does not presently turn the selected endpoint into a uniformly bounded functional of ordinary Gibbs spectral data. Its useful byproduct is the direct monodromy criterion above, which retains the missing radial branch difference explicitly.
 
+### Commutator and midpoint
+
+The [commutator analysis](../work/commutator-bound.md) derives the exact regulated inequality
+
+\[
+|\operatorname{Tr}\rho C(t)|^2
+\leq\operatorname{Tr}\rho^{1-s}C(t)^\dagger\rho^sC(t),
+\qquad C(t)=[O(t),O],\quad0\leq s\leq1.
+\]
+
+Its expansion at the selected complex time retains negative internal Euclidean intervals for every density split. Standard MSS contours control a different function on a smaller strip; asymmetric boundary contours do not identify it with this positive norm. A bounded two-level example saturates the exponential cost, so no spectrum-independent operator inequality closes the problem.
+
+An actual free local cubic benchmark also exposes a regulator issue. Removing a spatial momentum cutoff first inside the physical strip gives a meromorphic continuum correlator whose continued commutator vanishes. Continuing the cutoff correlator first gives a term proportional to $\Lambda^3e^{3(b-ia)\Lambda}$ at $t=a+ib$, $b>0$. Thus an exponentially large regulated norm is not evidence for an exponentially large correctly continued target, and a uniform-continuation argument is necessary before importing regulated positivity bounds.
+
+The [midpoint analysis](../work/midpoint-bound.md) isolates the other term in the criterion. Its positive thermal norm is straightforward at a regulator, but a direct real source for the cubic bottom component is unstable: along commuting scalar configurations the curvature energy is quadratic, the commutator quartic vanishes, and either sign of a nonzero source permits an unbounded negative cubic direction. A source-free-energy convexity argument therefore has no stable real neighborhood to use. A cubic supersymmetric superpotential is a different deformation.
+
+There is a restricted polynomial result. In a positive bosonic regulator, conditioning on the gauge field and the other five scalars makes one real scalar exactly Gaussian with covariance bounded by its quadratic kinetic covariance. A fixed smeared cubic consequently has a coarse $O(N^3)$ moment bound under a uniform smeared-covariance assumption. The full fermionic weight destroys that conditional Gaussian structure, and the point-field covariance diverges in the ultraviolet. No estimate for the local renormalized SYM midpoint follows without controlling both transfers.
+
 ## Next research step
 
-The primary direction is to estimate the anomalous-dimension-weighted thermal mass $\mathcal W_N$, or a more cancellation-preserving bound on the same branch difference. The Riesz and transport criteria remain useful when cancellation is not centered at an even dimension. The dimension-eight analysis supplies a conditional low-sector mechanism, and the all-twist calculation supplies a uniform retained vacuum ingredient. The unresolved dynamical gap is control of connected thermal coincidence data and of complete matter-dependent sectors with growing stress number, including their exact remainders. A vacuum cross-species norm does not determine those thermal vectors.
+The primary direction is to estimate the anomalous-dimension-weighted thermal mass $\mathcal W_N$, or a more cancellation-preserving bound on the same branch difference. The Riesz and transport criteria remain useful when cancellation is not centered at an even dimension. The dimension-eight analysis supplies a conditional low-sector mechanism, and the all-twist calculation supplies a uniform retained vacuum ingredient. The unresolved dynamical gap is control of connected thermal coincidence data and of complete matter-dependent sectors with growing stress number, including their exact remainders. Positive filtered norms or a vacuum cross-species norm do not determine those joint thermal products.
+
+The midpoint leg requires a continuum thermal estimate for the actual local composite, retaining the fermionic measure and the cancellations of renormalization. Bounds on smeared bosonic polynomials and unstable cubic-source derivatives cannot substitute for it. Any commutator-based proof must also respect removal of the ultraviolet regulator before the selected continuation.
 
 The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. Extending a purely supergravity estimate through that range would require a bound on complete resonant heavy packets, not merely on isolated Konishi coefficients. The remaining tail must also be bounded; neither a polynomial crossover scale nor a finite set of blocks supplies this.
 
