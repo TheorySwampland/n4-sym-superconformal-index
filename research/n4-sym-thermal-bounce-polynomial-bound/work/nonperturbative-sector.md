@@ -107,8 +107,41 @@ Conversely, a potential enhancement in a formal sector does not prove a negative
 
 The targeted search located no formula for the physical one-instanton contribution to this particular $O_N$ two-point function in the specified ordinary Gibbs state. This is a limited search result. It should not be strengthened into an assertion that no such calculation exists anywhere.
 
+## Concrete thermal calculation
+
+The subsequent [caloron calculation](caloron-insertion.md) constructs the correct antiperiodic kinetic-mode saturation prescription and all four leading Wick/profile terms. The classical core quartic, its periodic action transfer, spectator quartic, and spectator Gram factors are now explicit. Combining the one-loop determinant with spectator saturation gives the [real-size rate](caloron-determinant.md)
+
+\[
+W_N(y)=(1+2y)^{2N}e^{-4Ny},\qquad
+y=(\pi\rho/\beta)^2,
+\]
+
+up to the displayed rank-independent factors. It decreases on real $y\geq0$, but this fact alone controls no continued moduli contour.
+
+Two [exact contour models](caloron-contour.md), including an [HS-periodic denominator model](caloron-hs-contour.md), now exhibit the missing mechanism explicitly. Their inherited monodromy contains a residue cycle on which $W_N$ grows exponentially. The rates at the selected endpoint are
+
+\[
+\kappa_{\rm BPST}=\log(1+\pi^4/16),
+\qquad
+\kappa_{\rm HS}=2+2\log\sinh(\pi/2)>0.
+\]
+
+Both model principal endpoint values stay bounded; the prescribed continuation supplies the extra contribution. These calculations retain genuine instanton-profile denominators and the computed rank weight, but do not supply the complete SYM numerator, screening, measure, or coupling remainder.
+
+Even within this model, restoring the classical action gives an exponent $N[\kappa-8\pi^2/\lambda]$. It is negative at sufficiently weak fixed 't Hooft coupling. Substituting $\lambda_N=\sqrt N$ into the weak-coupling weight would formally reverse that comparison, but the weak-coupling approximation is then uncontrolled. This substitution is not a counterexample.
+
+There is a concrete strong-coupling check against that extrapolation. The [leading corrected D-instanton probe potential](caloron-strong-coupling.md) is
+
+\[
+\Delta S_{D(-1)}
+=\frac{45\pi^2\zeta(3)}8 N\lambda^{-5/2}
+\left(w+\frac{w^2}{2}+\frac{w^3}{3}\right)
+\]
+
+at the displayed string-correction order. It is $O(N^{-1/4})$ along the specified sequence on every fixed compact complex $w$-domain. Its leading small-size coefficient follows from the thermal marginal one-point function and reproduces the weak $4N(\pi\rho T)^4$ coefficient when the known weak free energy is inserted. This matching is not an all-coupling protection theorem for the fixed-size instanton measure. The corrected probe potential, the one-loop caloron weight, and the full thermal insertion remain distinct objects.
+
 ## Next input
 
-An actionable continuation would be a caloron measure with the correct thermal fermion boundary conditions and cubic-operator insertions, together with uniform control of its collective-coordinate integral after the prescribed continuation. A gauge-theory calculation performed only at weak 't Hooft coupling would still need a controlled continuation to $\lambda_N=\sqrt N$. On the string side, the corresponding missing object is a thermal D-instanton insertion in the resummed near-singularity response, not merely its protected low-energy coefficient.
+The actionable continuation is to complete the actual thermal cubic numerator and its required infrared resummation, then determine the inherited collective-coordinate cycle and possible cancellation of its residues. The [contracted scalar channel](caloron-contracted.md) supplies one explicit thermal numerator, but not the complete sum. A gauge-theory calculation performed only at weak 't Hooft coupling still needs a controlled continuation to $\lambda_N=\sqrt N$. On the string side, the corresponding missing object is a thermal D-instanton insertion in the resummed near-singularity response, including its measure and vertex rather than only the leading probe potential.
 
-No such control has been obtained in this exploration. The route therefore identifies a possible nonperturbative source of nonuniformity but currently supplies neither a mechanism proving enhancement nor a bound excluding it.
+No such full control has been obtained. The route now has explicit classical lifting, a one-loop rank rate, actual insertion components, and a proved amplification mechanism in the stated contour models. It still supplies neither enhancement nor an upper bound for the complete observable in the prescribed SYM sequence.

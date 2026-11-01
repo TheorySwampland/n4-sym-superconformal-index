@@ -4,6 +4,8 @@ The known conformal modular contraction does not by itself establish a Rényi up
 
 No theorem establishing the stronger map for interacting four-dimensional SYM was located in the primary-source pass described below. This is not a proof that the map fails in a particular CFT.
 
+For free conformal scalars, the full map is now proved in [bosonic-ou-transfer.md](bosonic-ou-transfer.md). The subsequent [finite-collar comparison](collar-gibbs-comparison.md) and [analytic thermal preparation](analytic-thermal-preparation.md) address the distinct preparation step. The latter gives an explicit approximate free thermal preparation with an $O(m)$ energy-and-comparison budget at fixed parameters; [thermal-reference-transfer.md](thermal-reference-transfer.md) supplies the precise reference-change inequality. The global canonical-mixture loss computed below remains valid for that particular mixture and is not used in the new preparation.
+
 ## An exact equivalent map criterion
 
 Let $\mathcal M=\mathcal A(B_R)$ act on the vacuum Hilbert space, let $\omega$ be the faithful local vacuum restriction, and let $H\geq0$ be the global Hamiltonian. Work first in a finite type-I regulator with local vacuum density $\sigma$. For $q>1$ put

@@ -4,9 +4,9 @@
 
 For the ordinary antiperiodic thermal spin structure, a charge-one caloron has $2N$ adjoint Weyl kinetic zero modes per species, hence $8N$ for $\mathcal N=4$ SYM. The familiar sixteen symmetry-protected zero modes of the zero-temperature problem cannot be imported into this thermal calculation. Conversely, antiperiodicity does not eliminate the index zero modes.
 
-There is no obstruction from Grassmann degree or $SU(4)_R$ flavor counting to the cubic pair in [problem 117](../input/117-finite-n-thermal-bounce-polynomial-bound.md). The actual saturation coefficient remains unevaluated. The reduction below gives its leading expression at fixed caloron moduli in terms of antiperiodic adjoint zero modes and the periodic covariant scalar Green function. It includes four scalar Wick-contraction terms; all four have the same canonical coupling order after zero-mode saturation. A calculation using only the classical scalar profiles would omit equally leading terms.
+There is no obstruction from Grassmann degree or $SU(4)_R$ flavor counting to the cubic pair in [problem 117](../input/117-finite-n-thermal-bounce-polynomial-bound.md). The reduction below gives its leading expression at fixed caloron moduli in terms of antiperiodic adjoint zero modes and the periodic covariant scalar Green function. It includes four scalar Wick-contraction terms; all four have the same canonical coupling order after zero-mode saturation. A calculation using only the classical scalar profiles would omit equally leading terms.
 
-This is a fixed-rank semiclassical integrand, not an evaluated instanton correction, a proof of complete zero-mode lifting, or an estimate uniform along $\lambda_N=\sqrt N$. The nonzero-mode determinant, collective-coordinate integral, infrared resummation if required, and prescribed analytic continuation remain to be controlled. The exponential action estimate in [nonperturbative-sector.md](nonperturbative-sector.md) is unchanged.
+Subsequent calculations establish the [classical quartic lifting](caloron-lifting.md) and its [thermal action transfer](caloron-action-transfer.md), the [orientation block](caloron-orientation.md), and the [one-loop nonzero-mode determinant](caloron-determinant.md). The [fully contracted channel](caloron-contracted.md) now has actual periodic scalar kernels, and the [scalar-profile calculation](caloron-profile.md) combines the leading static tail of all four terms. The complete finite-distance Wick/profile sum is still unevaluated. These are fixed-rank semiclassical results, not an evaluated instanton correction or an estimate uniform along $\lambda_N=\sqrt N$. The collective-coordinate integral, consistent infrared resummation, and full prescribed continuation remain open.
 
 ## Kinetic zero mode and symmetry
 
@@ -67,7 +67,7 @@ In antisymmetric $SU(4)$ scalar notation, choose $Z=\varphi^{12}$ and $Z^\dagger
 
 The bilinears $q_+$ use flavors $1,2$, while $q_-$ use flavors $3,4$. They are two components of the same complexified instanton solution; $q_-$ is not to be replaced by complex conjugation after continuation of $x^0$.
 
-The quartic polynomial $Q_m$ is an $SU(4)_R$ singlet. Its flavor tensor is proportional to $\epsilon_{ABCD}$, so every monomial contains one coordinate from each of the four flavors. The unknown question is the rank and saturation of its mode-index overlap tensor, not its flavor degree.
+The quartic polynomial $Q_m$ is an $SU(4)_R$ singlet. Its flavor tensor is proportional to $\epsilon_{ABCD}$, so every monomial contains one coordinate from each of the four flavors. Its mode-index overlap requires a dynamical calculation beyond this counting; for the aligned Harrington–Shepard caloron, that calculation is supplied by the subsequent lifting and orientation notes.
 
 ## Complete minimal Yukawa term
 
@@ -152,7 +152,7 @@ Let $d\widehat\mu_B(m)$ include the bosonic measure, all nonzero-mode determinan
 
 Here $G_{+-,0}$ must be used to the same perturbative accuracy as the other ingredients. The subtraction follows by expanding the normalized thermal ratio. In particular, the $r=3$ term cannot simply be discarded: its caloron scalar propagator differs from the zero-sector propagator, so it does not equal $G_{+-,0}\mathscr Z_m$ pointwise in moduli. The Hermitian correlator requires the charge-conjugate insertion and the anti-caloron contribution as well.
 
-The ordinary thermal determinant does not enjoy the periodic-spin-structure cancellation. Neither that determinant nor the large-size tail has been evaluated here. Equation (11) is therefore a concrete integrand prescription, not a completed finite-temperature semiclassical coefficient.
+The ordinary thermal determinant does not enjoy the periodic-spin-structure cancellation. Its subsequently computed rank-dependent factor is recorded in the determinant note. Equation (11) remains an integrand prescription rather than a completed finite-temperature semiclassical coefficient: the full insertion and consistently screened moduli integral are not yet evaluated.
 
 ## Continued profile divisor
 
@@ -205,4 +205,4 @@ This diagnostic does not establish a singularity of the full correlator at the i
 
 ## Remaining calculation
 
-The next concrete object is the thermal overlap tensor in $Q_m$ and its four contractions in (9), with the antiperiodic modes known explicitly and a periodic adjoint scalar Green function. Establishing which candidate divisors survive this saturated, normalized integrand precedes any endpoint growth estimate. Even a completed result at fixed rank and weak 't Hooft coupling would require a separate argument before use along $\lambda_N=\sqrt N$.
+The remaining finite-distance calculation is the sum of the profile terms with zero, one, and two scalar contractions, combined with the explicit fully contracted term and thermal partition subtraction. A paired caloron divisor survives the fully contracted channel, but its survival in the complete sum and its integration cycle are unresolved. The nonzero static tail identified in the profile note requires thermal matching before that whole integral is finite. Even a completed result at fixed rank and weak 't Hooft coupling would require a separate argument before use along $\lambda_N=\sqrt N$.
