@@ -97,6 +97,10 @@ For a localized fermionic perturbation of the full regulated interacting Hamilto
 
 The proof uses the maximal Casimir of the adjoint fermion Fock representation; even restricting to color singlets does not improve this norm. Operator square completion and a gauge-invariant virial relation preserve the desired color scaling. Their direct scalar-moment bounds nevertheless grow as inverse powers of the sphere curvature mass. Uniform infrared control, connected current fluctuations, and ultraviolet contact removal are still needed for the flat thermal limit.
 
+[The nonstatic projection](../work/nonstatic-current-projection.md) narrows that estimate to the observable actually needed. Holomorphic extension of \(C_\lambda''\) on the prescribed star-shaped domain is equivalent to extension of \(C_\lambda\), with integration constants fixed on \(S\). The associated descendant KK measure kills the external zero Matsubara mode and has a gap \(2\pi T\). Directly subtracting that mode instead creates an artificial spatial singularity and cannot be used casually inside inversion.
+
+The integrated scalar-current vertex annihilates the kernel of the covariant spatial Laplacian. A computed static/nonstatic scalar contribution is infrared finite without the curvature mass. These results show that bounding every scalar amplitude was stronger than necessary. They do not gap every internal constituent or control the interacting screening residues; the relevant gradient and Ward cancellations must be retained in the full theory.
+
 ## Spin sum continuation
 
 [The fixed-twist theorem](../work/large-spin-thermal.md) proves right-half-plane continuation when the exact trace coefficients are controlled Mellin moments supported on \([1,\infty)\). A beta integral sums the even-spin series into a rational kernel proportional to \((1-X^2)/(1+X^2)^2\), with \(X=2ux/v\). Its singularities lie only at imaginary \(u\). Finite low-spin subtractions within each fixed-twist family and finite endpoint derivatives are included. A controlled remainder supported on \(v\geq2\) supplies \(2^{-J}\) suppression and gives absolute convergence at least for \(|u|<1\).
@@ -139,9 +143,29 @@ The kinematic coefficient grows factorially with dimension. A controlled sum the
 
 This is a breakdown scale, not a prediction of the exact smoothing width or displaced pole. Other string effects may matter earlier. The exact current connection data through the completed core, including its complex-frequency growth, are still missing. Neither the flat radial plane wave nor a selected nonsingular metric supplies them.
 
+[The strict corrected-current equations](../work/current-core-perturbation.md) now provide an exact first-order reduction: \(B=A+(2\gamma/3)C\) eliminates the five-form correction while preserving the boundary current source, response, and incoming horizon condition. Its leading inner equation has expansion parameter \(\varepsilon=\gamma w^4\), with \(w=\nu/(2\pi)\) to zeroth order. The logarithmic coefficients are \(\pm65/2\), and the normal-form monodromy trace is \(1+65\pi\sqrt3\,\varepsilon+O(\varepsilon^2)\). The earlier \(\pm85/4\) coefficients belonged to the isolated Maxwell block.
+
+A rational differential transformation then reduces the complete first-order inner problem to a Bessel wave with index \(1/3+(65/2)\varepsilon\). It preserves the canonical waves at infinity and gives the half-turn connection coefficient
+
+\[
+S_\varepsilon=i\left[1-\frac{65\pi\sqrt3}{2}\varepsilon\right]+O(\varepsilon^2).
+\]
+
+Thus both the five-form reduction and the leading inner Stokes problem are solved at this perturbative order. Matching that coefficient to the exponentially small boundary sector, and controlling the full string corrections, remain separate requirements. The note records a conditional seventh-order pole in the first perturbative coefficient; it makes no exact finite-coupling pole claim.
+
+[The special Kasner reduction](../work/kasner-reduction.md) consistently reduces the homogeneous NS–NS background sector to one function, with known canonical coefficient
+
+\[
+F(H)=4H^2+\frac{5\zeta(3)}{16}\alpha'^3H^8+\cdots.
+\]
+
+A globally strictly convex continuation of that function would reach divergent curvature in finite proper time in the chosen variables. Neither global convexity nor the exact function is known. Restricted field redefinitions can remove its higher terms order by order, so metric regularity cannot be transferred between schemes without transforming the probe and controlling the nonperturbative field map.
+
 [The flat-string amplitude test](../work/string-amplitude-limit.md) further restricts a softness argument. The exact Virasoro–Shapiro dressing is one at strict forward transfer, and its fixed-transfer limit is a power law. In a controlled D3 tidal eikonal determinant, the potential energy-log-energy phase cancels between tidal eigenvalues. Neither result supplies the needed complex-frequency estimate for this thermal current. Every background multiplicity contributes at the same planar order, so a fixed-multiplicity on-shell amplitude is insufficient.
 
 Here a core map means auxiliary analytic connection data inherited from the full thermal problem. The physical retarded response is fixed by the exterior problem and ingoing horizon regularity; no independent reflection boundary condition at the future singularity is being introduced.
+
+[The thermal-winding test](../work/thermal-winding-test.md) examines a different possible mechanism. The local type-II Rindler thermal scalar has a Gaussian zero mode of proper width \(\ell_s\), but this does not fix its background amplitude or a current reflection factor. A thermodynamic loop is not automatically a leading planar current effect; a classical winding deformation and its exact R-current coupling would be additional data. The known cigar phase uses more than the local zero-mode equation. Winding remains possible, with no controlled AdS5 current construction obtained here.
 
 ## Perturbative ambiguity
 
@@ -158,6 +182,8 @@ The ambiguity persists under stronger spectral assumptions. [A second constructi
 [A propagation theorem](../work/polynomial-growth-obstruction.md) gives a stronger conditional test. A family holomorphic on one common domain, with locally polynomial growth in \(h^{-1}\) and a complete locally uniform power expansion on the physical strip, has every asymptotic coefficient holomorphic on that domain. Richardson extrapolation and harmonic-measure bounds prove this without assuming analyticity in \(h\).
 
 For \(h=\lambda^{-1/2}\), an affirmative current continuation with such an all-orders expansion and the singular classical leading term would therefore require superpolynomial growth on some compact subset of \(\Omega_\epsilon\). This is a compact-supremum, subsequential statement, not a claim about the value at the old bounce point. Neither the all-orders strip remainder nor a polynomial off-strip bound has been established for the actual current. The proposition explicitly permits unrestricted coupling growth, so it is not refuted by this theorem.
+
+[The Gevrey refinement](../work/gevrey-growth-obstruction.md) makes this obstruction quantitative. If the exact strip remainder obeys \(C A^q(q!)^s h^q\), a common holomorphic domain with a singular classical limit requires \(\|F_{h_n}\|_K\geq\exp(c h_n^{-1/s})\) on some compact set along a sequence. The proof uses extrapolation at parameter ratios in \([1/2,1]\), with controlled exponential amplification. A hypothetical Gevrey-\(4/3\) string expansion would therefore require at least \(\exp(c\lambda^{3/8})\) growth. An explicit entire approximation of a third-order pole shows that this scale is sharp and that the value at the old pole can still grow only polynomially. The actual current's Gevrey estimate remains unproved.
 
 [The exact cigar calibration](../work/cigar-coupling-growth.md) realizes the allowed behavior. In its fixed normalization, the entire finite-level transform has a complete inverse-level strip expansion but satisfies
 
@@ -183,8 +209,8 @@ This is a bounded investigation, not a claim of an exhaustive literature-status 
 
 The unresolved quantity is the exact finite-coupling planar response at arbitrarily high frequency, or an equivalent controlled continuation of its positive-time retarded germ. The most useful next steps are:
 
-1. Combine the exact Yukawa color bound with infrared screening or localized thermal estimates that survive the sphere-to-flat limit, then obtain connected and renormalized current bounds. The elementary interaction norm no longer requires an \(N^4\) loss.
+1. Use the derivative reformulation and the integrated-current zero-mode cancellation to obtain nonstatic screening-residue bounds without the blanket curvature-mass estimate. Keep the exact Yukawa color bound, gradient structure, and renormalized connected fluctuations together.
 2. Bound the complete continued trace branches, the thermal radial functional after channel monodromy, or the summed inversion measures with a shared strict exponential margin. Include moving trajectories, the infinite low-spin dimension sector, and thermally enhanced logarithmic mixing. A radial unitary alone does not establish the needed thermal norm comparison.
-3. Obtain exact finite-coupling current connection data or all-orders thermal information, including its coupling growth. A polynomial off-strip bound plus a complete strip expansion would refute a common domain; an affirmative completion must evade that growth condition. Neither has been proved for this current.
+3. Match the boundary-equivalent inner current perturbation to the full boundary Stokes response, then seek the all-order connection or thermal data needed beyond its range of validity. The exact first-order reduction removes the five-form matching gap. The Kasner reduction and winding candidate identify possible missing dynamics but determine neither the current kernel nor its coupling growth. The growth theorem remains a conditional test, not a verdict.
 
 The classical calculation, conditional theorem, and model construction are recorded with derivations. They have not undergone a separately commissioned independent review. The actual yes-or-no research target remains open in this unit.
