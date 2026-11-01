@@ -65,7 +65,7 @@ a_J=\int_1^\infty v^{-J}\,d\mu(v)
 \tag{4}
 \]
 
-Only finitely many omitted spins remain, and they can be added separately. Define, for small positive \(u\),
+Within this fixed-twist family only finitely many omitted spins remain, and they can be added separately. Across the complete spectrum those spin values can contain infinitely many dimensions, whose sum requires a separate bound. Define, for small positive \(u\),
 
 \[
 H_\sigma(u)=\sum_{\substack{J\geq J_*\\J\text{ even}}}
@@ -224,7 +224,7 @@ The adaptation is a derivation here, not a claimed spinning-correlator theorem i
 
 The angular contour deformation then uses only the two reflection symmetries above, holomorphy away from its specified real cuts, and a polynomial bound at large and small \(w\). If those hold for \(g_{\mathrm{tr}}\), the same kernel (1) is valid with \(g\) replaced by \(g_{\mathrm{tr}}\), and residues give \(T_{\Delta,J}\). The fixed-twist theorem applies to these coefficients directly, followed by division by three. Low-spin arcs must still be retained.
 
-The auxiliary quantization used to motivate angular analyticity introduces no intrinsic obstruction from the trace's lack of positivity. Wick rotation of a spatial coordinate expresses the trace as a finite signed sum of two-point matrix elements of Hermitian current components, with fixed Wick-rotation phases. Each component obeys the same Cauchy–Schwarz estimate; the triangle inequality bounds their trace. This works conditional on the auxiliary spectral lower bound and on suitable componentwise Euclidean bounds. It does not prove the spectral lower bound or polynomial angular growth that the source itself assumes.
+The auxiliary quantization used to motivate angular analyticity introduces no intrinsic obstruction from the trace's lack of positivity. Wick rotation of a spatial coordinate expresses the trace as a finite signed sum of two-point matrix elements of Hermitian current components, with fixed Wick-rotation phases. Each component obeys the same Cauchy–Schwarz estimate; the triangle inequality bounds their trace. A subsequent [causal screening argument](thermal-angular.md) establishes the needed spectral support on the finite-\(N\) current sector and gives a displaced-contour angular inversion at sufficiently high spin. The unresolved issue for this research target is transferring the local bounds through the planar limit, together with the subsequent residue and family sums.
 
 There is also an order-of-limits gap specific to this problem. The physical inputs assume existence and local uniformity of the spatially integrated planar correlator on the physical strip. They do not separately assume a locally controlled planar trace before spatial integration, nor bounds on that trace in the auxiliary angular continuation domain. Using trace inversion therefore requires establishing that local planar object and its angular bounds, or a controlled finite-\(N\) inversion whose limit supplies the same data. This requirement replaces the earlier proposed need for a separate spinning inversion kernel.
 
