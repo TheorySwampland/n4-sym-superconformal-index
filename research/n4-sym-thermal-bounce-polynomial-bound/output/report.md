@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-01 UTC, including six exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
+Research date: 2026-11-01 UTC, including seven exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
 
 ## Target and scope
 
@@ -253,6 +253,33 @@ A different [regulated Hamiltonian argument](../work/regulated-midpoint.md) now 
 
 This is a genuine regulated extension, but not a continuum bound. Its constants depend on confinement, mode count, and point evaluation. An exact free-cubic calculation shows why subtracting the coincident norm does not repair it: full vacuum Wick-ordering leaves a value $27$ times smaller than the actual separated midpoint correlator, so using that finite part as the positive upper bound would be false. The next estimate must retain noncoincident kernels and control renormalization and the flat limit together.
 
+The [separated-kernel analysis](../work/separated-midpoint.md) supplies such a noncoincident formulation, though not yet its interacting bound. With $O_f=\int f_\beta(t)O(t)\,dt$ and
+
+\[
+\widehat f_\beta(\omega)=\cosh(\beta\omega/2)^{-1/2},
+\]
+
+the exact KMS spectral identity is $G_\beta(\beta/2)=\langle O_f^2\rangle_\beta$. The real-time kernel is positive, normalized, and exponentially decaying. Separately, a two-sided field energy bound gives
+
+\[
+G_\beta(\beta/2)\leq
+\|(1+H)^{-s}O(1+H)^{-s}\|^2
+\langle(1+H)^{4s}\rangle_\beta,
+\]
+
+by Schatten Hölder, without a coincident subtraction or a partition-function ratio. For the normalized free cubic, an explicit proof gives $\|P(E)OP(E)\|\leq8E^3/\sqrt6$, independently of rank and an elementary ultraviolet cutoff. The interacting all-state constant and a local, rather than extensive, energy estimate are still missing.
+
+The thermodynamic step has also advanced. The [local-pressure argument](../work/local-moment-bound.md) proves a quantum second-moment bound uniform in volume at fixed positive mass. A [harmonic quantum theorem](../work/harmonic-quantum-moment.md) obtains uniform sixth moments even with arbitrary bounded noncommuting internal forces, using Gaussian source shifting and full-trace Schatten Hölder. It does not handle the commutator quartic or dynamical gauge transport.
+
+An alternative [spatial reflection-positivity theorem](../work/reflection-local-moment.md) does permit those terms. Assuming a chessboard inequality for the same full or physical Gibbs state, matrix heat-kernel domination bounds a global quadratic exponential moment by $e^{vA_N}$, with $A_N$ polynomial in rank. Chessboard dissemination removes the spatial volume $v$ from the local exponential moment. Integrating its tail gives
+
+\[
+\langle|q_x|^6\rangle_\beta
+\leq t^{-3}(A_N^3+3A_N^2+6A_N+6),
+\]
+
+uniformly in volume at fixed mass and cutoff. Spatial chessboard positivity is additional input; an exact stable two-site example shows it cannot be inferred from Hamiltonian positivity and site symmetry alone. It has not been established here for a regulator, Gauss projection, and boundary prescription realizing the actual SYM limit. Nor does this coordinate moment by itself control the renormalized filtered field. These are separate remaining conditions.
+
 ### Heavy-state comparison
 
 The [heavy-state calculation](../work/heavy-state-bound.md) gives a valid positive HHLL comparison along the selected branch, but with a severe cost. In the sphere-to-flat limit it multiplies a physical Euclidean value by approximately
@@ -270,7 +297,7 @@ An exact free-adjoint example shows why symmetry and energy density do not suffi
 
 The primary direction is to estimate the anomalous-dimension-weighted thermal mass $\mathcal W_N$, or a more cancellation-preserving bound on the same branch difference. The Riesz and transport criteria remain useful when cancellation is not centered at an even dimension. The dimension-eight analysis supplies a conditional low-sector mechanism, and the all-twist calculation supplies a uniform retained vacuum ingredient. The unresolved dynamical gap is control of connected thermal coincidence data and of complete matter-dependent sectors with growing stress number, including their exact remainders. Positive filtered norms or a vacuum cross-species norm do not determine those joint thermal products.
 
-The midpoint leg now has a polynomial finite-regulator Hamiltonian bound including fermions, but still needs a continuum thermal estimate for the actual local composite. A subtraction of a positive coincident norm does not preserve that estimate. Typical-state replacement and source convexity do not remove this uniformity task. Any commutator-based proof must also respect removal of the ultraviolet regulator before the selected continuation.
+The midpoint leg now has an exact filtered-field representation, a free ultraviolet energy-bound benchmark, and a conditional volume-uniform moment theorem at fixed mass and cutoff. The next steps are the actual interacting energy-bound constant, a suitable local thermal estimate for that field, and the required SYM spatial-positivity and limit identifications. A subtraction of a positive coincident norm does not supply them. Typical-state replacement and source convexity do not remove this task. Any commutator-based proof must also respect removal of the ultraviolet regulator before the selected continuation.
 
 The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. Extending a purely supergravity estimate through that range would require a bound on complete resonant heavy packets, not merely on isolated Konishi coefficients. The remaining tail must also be bounded; neither a polynomial crossover scale nor a finite set of blocks supplies this.
 

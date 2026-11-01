@@ -1,6 +1,6 @@
 # Research status
 
-Status as of 2026-11-01 UTC: **active; proposition unresolved**. The entry and full authoritative problem have been read, and six exploration batches have been recorded. There is no claimed proof or SYM counterexample.
+Status as of 2026-11-01 UTC: **active; proposition unresolved**. The entry and full authoritative problem have been read, and seven exploration batches have been recorded. There is no claimed proof or SYM counterexample.
 
 Start with the [report](output/report.md). The research objective and resource boundary remain in [ENTRY.md](ENTRY.md); the input authority is recorded in [input/README.md](input/README.md).
 
@@ -34,6 +34,10 @@ Start with the [report](output/report.md). The research objective and resource b
 | [Heavy-state bound](work/heavy-state-bound.md) | Quantitative HHLL positivity cost and a neutral nonthermal free-primary family |
 | [D3 escape](work/d3-escape.md) | Extensive homogeneous escape cost and absence of a real localized radial bubble within the stated probe ansatz |
 | [Two-scale smoothing](work/two-scale-smoothing.md) | Exact Gaussian example showing why a polynomial displacement and width do not fix growth at the original point |
+| [Separated midpoint](work/separated-midpoint.md) | Exact real-time filter, separated Schatten estimate, and a rank-independent free cubic energy bound |
+| [Local moment](work/local-moment-bound.md) | Volume-uniform quantum second moment and restricted higher-moment comparisons |
+| [Harmonic quantum moment](work/harmonic-quantum-moment.md) | Volume-uniform sixth moment with arbitrary bounded noncommuting internal forces, without path positivity |
+| [Reflection local moment](work/reflection-local-moment.md) | Conditional spatial-chessboard bound covering the quartic, noncommuting Yukawa, and compact gauge terms |
 
 ## Resume
 
@@ -47,6 +51,8 @@ Start with the [report](output/report.md). The research objective and resource b
 * Thermal inversion continues an angular variable, not the target radius; its KK positivity domain, low-spin arcs, and Mellin tail require additional estimates. Minimal-twist resummation also misses relevant lower-spin and matter-dependent data.
 * A positive ultraviolet regulator cannot be continued first and then removed without a new theorem; the free cubic example explicitly fails that interchange. A real bottom-component cubic source is unstable, so its free-energy convexity is not an available midpoint argument.
 * A new Hamiltonian argument does include fermions at a fixed stable regulator. Its continuum and flat-limit constants remain uncontrolled, and subtracting the coincident positive norm is demonstrably invalid.
+* The midpoint can instead be written exactly as a positive norm of the specified real-time-filtered field. Its interacting two-sided energy constant and a local thermal bound remain open; the free constant is proved uniformly in rank and ultraviolet cutoff.
+* A conditional spatial-chessboard theorem now removes volume from regulated local sixth moments at positive mass. Actual SYM reflection positivity for the same physical state, mass/UV limits, and transfer to the renormalized filtered field have not been established.
 * The positive HHLL comparison is valid on the inherited path but exponentially expensive in total heavy dimension. Arbitrary neutral heavy primaries are not thermal representatives.
 * Polynomial smoothing scales alone do not bound the original bounce point. The actual displacement and Stokes sector matter. Homogeneous D3 escape is volume suppressed, and the restricted real radial probe has no admissible localized stationary bubble.
 * Global energy averaging loses its smoothing width in the required flat limit. Local fluctuations need a calculated continued response kernel and a cumulant remainder; real-time covariance positivity alone does not give damping.
