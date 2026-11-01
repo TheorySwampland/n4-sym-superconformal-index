@@ -182,6 +182,6 @@ The round prescription removes exactly the on-shell logarithms singled out by th
 
 ## Scope and reproduction
 
-The new datum is the exact mixed rational kernel for the normalized reflected $44\otimes44$ component, its two channel residues, and its finite part in an explicit subtraction scheme. The $84$ NSNS component, the external RR component, their off-diagonal matrix elements, and the second-order degenerate-state correction remain to be combined. The mixed NSNS background insertion and fermionic completion remain separate terms. None of these are determined by setting the finite component (11) to zero.
+The datum in this note is the exact mixed rational kernel for the normalized reflected $44\otimes44$ component, its two channel residues, and its finite part in an explicit subtraction scheme. The subsequent [complete leading Konishi calculation](mixed-nsns-scalar-block.md) combines the $84$ NSNS component, interference, and external RR component. The second-order background and degenerate-state corrections and their common dictionary remain necessary for a physical mass. None of them is determined by setting the finite component (11) to zero.
 
 Run `uv run research/n4-sym-thermal-bounce-polynomial-bound/work/mixed-rr-four-point.py`. It uses exact rational Clifford algebra, checks all $9^4$ scalar-projector contractions, reproduces the same-null calibration polynomial, and computes both reflected and untwisted scalar traces.

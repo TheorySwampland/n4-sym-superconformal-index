@@ -6,6 +6,8 @@ The three-contraction term of the cubic $SU(3)$ probe has an explicit expression
 
 The thermal normalization subtraction is explicit in equation (5) below. In the physical Euclidean region its color bracket is nonpositive, and the first small-size correction is strictly nonzero away from the insertion cores. The center integral of this isolated correction is infrared divergent. The other three Wick/profile terms, infrared completion, nonzero-mode measure, and the prescribed complex continuation are still required. No nonzero complete correlator correction or polynomial bounce bound is claimed.
 
+The subsequent [complete Wick-pole calculation](caloron-wick-pole.md) resolves the highest pole of the full leading insertion on the paired axis: the no-contraction term contributes a nonzero $\Pi^{-10}$ coefficient, above the maximal orders of the other channels. Thus the contracted channel's divisor is not the highest pole of that full insertion. The integrated cycle and screened correlator remain unevaluated.
+
 ## Color reduction
 
 Use $T^a=\lambda^a/2$ with the standard Gell-Mann matrices and $\operatorname{tr}(T^aT^b)=\delta^{ab}/2$. The embedding in the upper $2\times2$ block decomposes the adjoint scalar kernel into a triplet $A$, a real four-dimensional doublet block, and a singlet $C$. The singlet is the commutant direction $T^8$ and has the free periodic kernel.

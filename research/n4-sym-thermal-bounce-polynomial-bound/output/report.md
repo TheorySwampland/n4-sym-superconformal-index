@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-01 UTC, including sixteen completed exploration batches. **Active after Owner's resume instruction; the proposition is unresolved.** The earlier quota-related pause is documented in [the checkpoint](../work/pause-checkpoint.md). This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The mathematical implications and model calculations below remain subject to separate review; incomplete transfers and provisional calculations are marked explicitly.
+Research date: 2026-11-01 UTC, including seventeen completed exploration batches. **Active after Owner's resume instruction; the proposition is unresolved.** The [current handoff](../work/continuation.md) records the next concrete steps; the earlier quota-related pause is documented in [the checkpoint](../work/pause-checkpoint.md). This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The mathematical implications and model calculations below remain subject to separate review; incomplete transfers and provisional calculations are marked explicitly.
 
 ## Target and scope
 
@@ -135,6 +135,10 @@ Here $B_a,B_p$ are rank-independent determinant functions. The quadratic terms p
 
 The [actual contracted thermal channel](../work/caloron-contracted.md) now reduces the $SU(3)$ color tensor to explicit periodic HS scalar kernels. Its paired-divisor pole survives that channel and the free partition subtraction. The [profile calculation](../work/caloron-profile.md) also combines the leading static tails of the Wick/profile terms: they leave a nonzero infrared tail, so a bare one-loop moduli integral is not yet finite. Screening the identified static matching component gives a finite convolution whose value on $\gamma$ is explicit. This does not complete the finite-distance Wick sum or justify the full collective-coordinate contour.
 
+The [complete highest-pole calculation](../work/caloron-wick-pole.md) resolves cancellation at the leading paired-axis divisor. With the [actual thermal scalar blocks](../work/caloron-axis.md), the term with no scalar contractions has a nonzero $\Pi^{-10}$ coefficient after all fermion coordinates are saturated. The other Wick terms have maximal orders eight, six, and four. They therefore cannot cancel this pole. The coefficient extends to every rank $N\geq3$ and is $O(N^{-2})$ after dividing by the common fixed-moduli Grassmann partition factor and fixing the probe's vacuum normalization. That conditional normalization is not the Gibbs normalization or the full instanton measure.
+
+The rank extension uses the [exact spectator generator](../work/caloron-rank-moment.md). For $M=N-2$ and the quartic coefficient $a$, it gives $Z_M(a,0)=a^{2M}(2M+2)!/2$ and $\langle F^{AB}F^{CD}\rangle=-M\epsilon^{ABCD}/(12a)$. Every fixed-degree spectator insertion has only a polynomial rank cost on compact complex moduli sets away from $a=0$. The remaining question is the inherited multidimensional cycle and screened integration, not cancellation of this particular highest Laurent coefficient.
+
 There is now an exact amplification mechanism for two stated profile-denominator models. The [BPST-shaped integral](../work/caloron-contour.md) has inherited residue growth $N^{5/2}e^{Nh_*}$ with $\operatorname{Re}h_* =\log(1+\pi^4/16)$. The [periodic HS model](../work/caloron-hs-contour.md) determines the actual moving residue cycle and gives $N^{-3/2}e^{Nh_0}$ with
 
 \[
@@ -145,6 +149,8 @@ There is now an exact amplification mechanism for two stated profile-denominator
 Their principal endpoint integrals remain bounded; the inherited residues cause the growth. The periodic model's saddle dominance is established by local Taylor bounds and an interval-arithmetic certificate. These are results for the defined models, not for the full probe numerator or the prescribed coupling sequence. Restoring the classical instanton action gives $N[\operatorname{Re}h-8\pi^2/\lambda]$, which is suppressive at sufficiently weak fixed coupling. Extrapolating that weak-coupling expression to $\lambda_N=\sqrt N$ is unjustified.
 
 The [strong-coupling D-instanton calculation](../work/caloron-strong-coupling.md) quantifies that limitation. The first corrected black-brane dilaton gives a suppressive real probe potential proportional to $N\lambda^{-5/2}(w+w^2/2+w^3/3)$. On fixed compact complex $w$-domains the displayed term is $O(N^{-1/4})$ along the chosen sequence. Its leading small-size coefficient is related to the thermal marginal one-point function; inserting the known weak free energy reproduces the weak $4N(\pi\rho T)^4$ term. This agreement does not protect the full fixed-size insertion or measure at all couplings. The omitted radial tail, string corrections, and thermal vertex remain necessary.
+
+The [growing-domain estimate](../work/dinstanton-domain.md) distinguishes two scales at the same known order. The thermal exponent correction tends to zero for $|w|=o(N^{1/12})$, while the bare $e^{-8\pi^2\sqrt N}$ suppression survives uniformly for the larger domain $|w|=o(N^{1/4})$. Action competition first occurs at the string-curvature core. The note supplies an explicit remainder criterion for an exact all-angle lower bound on the action. A conditional finite-rank OPE argument also identifies the required dilaton charge of a normalized fixed-size instanton insertion; the vacuum fermion zero modes and the saturator's coupling dependence prevent assuming that charge from the protected marginal two-point function alone.
 
 ### Resonant block
 
@@ -260,7 +266,14 @@ At second order, the [exact null-flux calculation](../work/plane-wave-second-ord
 
 The [weighted null-flux analysis](../work/weighted-flux-response.md) removes a level cutoff for real-parameter bounds on this completed benchmark. With $u=\sqrt{\alpha'}\mu$ and weight $e^{-s\sqrt n}$ on both sides, the operator norm is $O_s(u^2)$ and every finite Taylor remainder is uniform in level. An optimal truncation has upper scale $|u|^{-1/2}e^{-\sqrt2s/|u|}$. Nevertheless, the genuine mode-one branch points $u=\pm i/\sqrt{2n}$ accumulate at zero, excluding any common holomorphic disk. This concerns the flux parameter, not the boundary time, and does not identify the actual thermal source vector with the chosen mass weight.
 
-A [mixed RR four-point component](../work/mixed-rr-four-point.md) supplies additional direct data: the reflected $44\otimes44$ scalar gives a worldsheet kernel $4m^2/|z|^2$, with two massive-channel logarithms and no RR-collision logarithm in that component. Its round-subtraction finite part is zero and its scale dependence is explicit; this is not a scheme-independent mass correction. The [fermionic curvature calculation](../work/fermionic-curvature-contact.md) separately derives an ordered superparticle contact and positive radial resolvent. Its ordering cannot be imported unchanged into the massive string. The full Konishi component and the combined finite string correction remain open.
+A [mixed RR four-point component](../work/mixed-rr-four-point.md) supplies additional direct data: the reflected $44\otimes44$ scalar gives a worldsheet kernel $4m^2/|z|^2$, with two massive-channel logarithms and no RR-collision logarithm in that component. The [completed leading Konishi calculation](../work/mixed-nsns-scalar-block.md) now includes the three-form, interference, and external-RR components. Its combined reduced kernel is a positive Gram form, with angular average
+
+\[
+\overline{\mathcal K_K}(r)
+=m^2\left[\frac{953}{144}(r^{-4}+1)+32r^{-2}\right].
+\]
+
+The round-subtracted finite part is zero and its local-scale dependence is explicit. This completes the stated four-point polarization calculation, not the scheme-invariant kinetic mass: the accompanying NSNS background, first-order state correction, and common field dictionary remain necessary. The [fermionic curvature calculation](../work/fermionic-curvature-contact.md) separately derives an ordered superparticle contact and positive radial resolvent; its ordering cannot be imported unchanged into the massive string. No coefficient was fitted to the known Konishi mass expansion.
 
 The [complete radial-source kernel](../work/radial-source-kernel.md) now sums the invariant response exactly:
 
@@ -496,6 +509,8 @@ G_N(\beta/2)=O(c_N^{2a+6s\kappa})
 
 at fixed $\beta$, under the stated field-domain and local-state hypotheses. The proof uses thermal GNS norm summation and introduces no separate unknown thermal tail or total-volume factor. The two displayed SYM estimates remain unproved. A [free quantum benchmark](../work/free-filter-moment.md) also shows why commuting Gaussian hypercontractivity cannot simply be imported: for one real four-dimensional Wick cubic with this filter, the same moment grows at least as a constant times $p^4$, rather than obeying the commuting cubic's $p^3$ envelope.
 
+The [twisted-polarization calculation](../work/twisted-positive-moment.md) tests a protection-based replacement for the reference moments. R invariance does give an exact positive thermal two-point embedding containing the desired filtered cubic as one component. However, the actual physical adjoint leaves the common-supercharge family. The physical reflection-positive kernel is $[(1+st)/(s+t)]^6$, while the protected twisted kernel is constant. Explicit two- and four-point Gram tests give zero twisted norm with strictly positive physical norm, excluding their proposed uniform upper comparison. Origin–infinity chiral-ring norms remain valid, and an infinite positive frame reconstructs the two-point kernel; neither supplies the physical high-moment estimate needed here.
+
 The [ball modular calculation](../work/local-modular-renyi.md) adds an exact conformal estimate,
 
 \[
@@ -566,6 +581,16 @@ For the free scalar, [analytic Gaussian preparations](../work/analytic-thermal-p
 \]
 
 It completes this finite-order preparation/comparison mechanism in the free theory and states the required interacting budget precisely. The weighted local comparison and heat-map constants for the actual interacting SYM pair are still unproved.
+
+The [boundary Gibbs theorem](../work/boundary-gibbs-comparison.md) makes the exterior cancellation concrete in bounded finite-range interacting spin systems. Cutting the boundary interaction $V_\partial$ gives an operator-order comparison with budget
+
+\[
+\mathcal B_\beta
+=\beta\|V_\partial\|
++2\int_0^{\beta/2}\|e^{sH_0}V_\partial e^{-sH_0}\|\,ds.
+\]
+
+The spectator partition function cancels before taking the thermal limit. High-temperature estimates and a one-dimensional all-temperature extension bound this budget under explicit regulator hypotheses; neither is ultraviolet-uniform for SYM. The [relative-partition formulation](../work/relative-partition-collar.md) and [weighted-response criterion](../work/weighted-collar-response.md) isolate the additional local estimate. A noncommuting three-spin example has trace distance and ordinary relative entropy tending to zero, and partition ratio tending to one, while every fixed above-one Rényi comparison diverges. Thus ordinary clustering cannot replace the weighted estimate. A [harmonic-chain benchmark](../work/harmonic-collar-comparison.md) does give cutoff-uniform control for one central oscillator at fixed physical collar width, but not for all modes in a fixed continuum region.
 
 The [charged screening calculation](../work/charged-screening.md) gives a useful classical benchmark for localization: the scalar radial equation for the dimension-three $[0,3,0]$ KK probe obeys
 
@@ -640,7 +665,7 @@ The midpoint leg now has an exact filtered-field representation, a coupling-inde
 
 The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. The tree residue controls coupling-weighted multiplicity, and the complete flat NS–NS Konishi amplitude and invariant radial source provide concrete matching data. Constant-flux splitting is now controlled at every level to first order, and the exact null background supplies a second-order window. The next missing terms are the complete mixed quadratic operator and irreducible thermal source, followed by a uniform corrected radial response and finite-rank remainder. The exact transfer theorem removes inverse-gap costs once complete-block couplings, source vectors, and a spectral floor are controlled. On the stress side, the sharply timed local affine source has a proved ultraviolet obstruction. A useful replacement must preserve positivity through smoothing and renormalization, then transfer its moments to complete local probe-dependent packets and their tail.
 
-The caloron route has advanced from zero-mode counting to an actual classical thermal quartic, embedding overlaps, the one-loop real-size rate $F(x)$, and thermal numerator components. Exact denominator models exhibit exponential continued residues, while the actual static tail needs screening and the complete Wick sum may alter those residues. The next task is therefore the finite-distance screened insertion and its collective-coordinate cycle. The strong-coupling probe potential changes the rank scaling substantially; the marginal-one-point matching is a consistency relation between controlled endpoints, not an all-coupling theorem for the fixed-size measure. Both this coupling transfer and a quantitative remainder are required before either a positive or negative conclusion for the prescribed sequence.
+The caloron route has advanced from zero-mode counting to an actual classical thermal quartic, embedding overlaps, the one-loop real-size rate $F(x)$, and a nonzero highest pole of the complete leading Wick insertion at every rank. Exact denominator models exhibit exponential continued residues, but the actual multidimensional residue still requires its inherited cycle and screened integration. The next task is to combine that cycle with the computed local coefficient, retaining the full measure. The strong-coupling probe potential changes the rank scaling substantially; the marginal-one-point matching requires the specified saturated-insertion Ward identity before becoming an all-coupling theorem. Both this coupling transfer and a quantitative remainder are required before either a positive or negative conclusion for the prescribed sequence.
 
 The string route now has a full Kasner core asymptotic and its first surviving correction, but still needs an actual corrected response with the thermal external state, vertex, and complex cycle. The formal Milne relation does not bypass those tasks. The two-scale example also requires tracking the displaced center and Stokes sector at the original point; a polynomial width alone is insufficient. The simplest real D3 bubble ansatz supplies no alternative saddle. An arbitrarily chosen inner contour or an unquantified physical-strip expansion would not fill these gaps.
 
