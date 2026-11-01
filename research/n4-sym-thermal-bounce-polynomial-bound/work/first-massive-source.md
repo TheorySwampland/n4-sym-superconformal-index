@@ -2,6 +2,8 @@
 
 This calculation takes a concrete step beyond the coefficient hypothesis in [string-residue-bound.md](string-residue-bound.md). It evaluates the all-$\alpha'$ first-massive-level five-point sphere kernel on a symmetric kinematic slice, and nonzero polarized amplitudes including a pure $SO(9)$ scalar component. Separately, it derives the combination of local source coefficients that controls the classical black-brane one-point response and is unchanged by massive-field redefinitions. The calculated scalar is not the full Konishi superprimary projection, and the thermal invariant has not been determined numerically for type IIB. No finite-rank bound for [problem 117](../input/117-finite-n-thermal-bounce-polynomial-bound.md) is claimed.
 
+The subsequent [Konishi graviton calculation](konishi-graviton-source.md) completes the leading flat-limit primary projection for a different polarization choice with all four gravitons in AdS$_5$. It retains the background-field and thermal-matching limitations explained here.
+
 ## Five-point setup
 
 [Guillen–Johansson–Jusinskas–Schlotterer, arXiv:2104.03314v2, equations (15)–(17), (25), and (31)](https://arxiv.org/html/2104.03314v2#S4) expresses the first-massive-level type-II amplitude as
