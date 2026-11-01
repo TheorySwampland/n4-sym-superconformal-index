@@ -1,6 +1,6 @@
 # First corrected current equation in the inner scaling
 
-The strictly derived Maxwell/five-form equations of Waeber–Schäfer admit an exact first-order triangularization. The combination \(B=A+(2\gamma/3)C\) obeys a closed equation and has the same boundary source and response as the physical current field. This derives, at zero spatial momentum, the single equation that the source obtained by a separately qualified prescription. Its leading inner perturbation is proportional to \(\gamma\omega^4\), with monodromy logarithmic coefficients \(\pm65/2\). A rational differential transformation further reduces the complete first-order inner connection problem to a Bessel equation with shifted index, giving an explicit nonzero inner Stokes multiplier. Matching it to the complete boundary oscillatory coefficient and controlling the full string corrections remain open.
+The strictly derived Maxwell/five-form equations of Waeber–Schäfer admit an exact first-order triangularization. The combination \(B=A+(2\gamma/3)C\) obeys a closed equation and has the same boundary source and response as the physical current field. This derives, at zero spatial momentum, the single equation that the source obtained by a separately qualified prescription. Its leading inner perturbation is proportional to \(\gamma\omega^4\), with monodromy logarithmic coefficients \(\pm65/2\). A rational differential transformation further reduces the complete first-order inner connection problem to a Bessel equation with shifted index, giving an explicit nonzero inner Stokes multiplier. The subsequent [exact global monodromy calculation](current-monodromy-variation.md) establishes the boundary spectral correction at this order; uniform control of the exact SYM remainder and the full string completion remain open.
 
 ## Strict coupled equation
 
@@ -377,9 +377,9 @@ e^{-2iwX_s}=e^{-(1-i)\nu/2}
 
 at zeroth order in \(\gamma\). A local contour above this off-axis singularity takes the relative coordinate through a half-turn, the connection calculated in (14). This identifies the local candidate mechanism for the classical first-bounce sector.
 
-To promote that local connection to the full boundary coefficient, one still needs a matched complex-WKB construction for the boundary-equivalent equation: the outer ingoing solution must be followed on the selected sheet, the boundary Bessel matching retained, and errors in the isolated exponentially small sector controlled. On fixed outer paths away from the core, the first optical-length correction is of order \(\gamma w\), lower than \(\gamma w^4\). Subleading inner coefficients carry powers of \(w^{-4/3}\). These power counts support, but do not by themselves prove, dominance of (14) in the boundary oscillatory sector.
+The local calculation alone does not fix the boundary coefficient. A direct complex-WKB approach would require the outer ingoing solution on the selected sheet, boundary Bessel matching, and controlled errors in the exponentially small sector. On fixed outer paths away from the core, the first optical-length correction is of order \(\gamma w\), lower than \(\gamma w^4\). Subleading inner coefficients carry powers of \(w^{-4/3}\). These power counts motivated the following candidate; the [subsequent global calculation](current-monodromy-variation.md) proves it using an exact monodromy trace identity, which supplies the small exponential before ordinary-error endpoint matching is applied.
 
-If this exterior matching preserves the leading relative multiplier in (14), the candidate first-bounce factor is
+The resulting leading relative first-bounce factor is
 
 \[
 1-\frac{65\pi\sqrt3}{2}\gamma
@@ -388,14 +388,14 @@ If this exterior matching preserves the leading relative multiplier in (14), the
 \tag{15}
 \]
 
-Multiplying the known classical two-sided bounce tail by this factor would give a formal seventh-order leading singularity in the first correction. In the normalization \(C_\lambda=C_\infty+\gamma C_1+\cdots\), its coefficient would be
+Multiplying the known classical two-sided bounce tail by this factor suggests the formal seventh-order term
 
 \[
 C_1(z)\supset
 -\frac{975i\sqrt3}{8\pi}\frac1{(z-z_b)^7}.
 \]
 
-This last statement is conditional on the unproved exterior matching and a remainder sufficient to identify the singular term. It is not a finite-coupling pole claim, and the inner result alone does not establish it.
+The global calculation proves the precise approach statement \(\delta^7 C_1(z_b-i\delta)\to-975\sqrt3/(8\pi)\), with \(C_1\) defined by Fourier integrating the formal order-\(\gamma\) response. It does not establish meromorphy of the remainder or a locally uniform asymptotic expansion of the exact SYM family. This is a singularity of the formal first coefficient, not a finite-coupling pole claim.
 
 ## Frequency normalization and controlled scope
 
@@ -421,10 +421,10 @@ Changing from fixed horizon radius to fixed temperature adds lower-order-in-freq
 
 The following further steps have not been established:
 
-* Matching the explicit inner Stokes coefficient (14) to the complete boundary connection with an error controlled in the selected oscillatory sector.
+* A uniform spectral remainder that identifies the Fourier-integrated formal coefficient with an actual locally uniform strong-coupling coefficient on the physical strip.
 * Control of the higher string corrections at fixed finite coupling after \(|\varepsilon|\) becomes order one.
 
-Equations (11) and (14) are therefore not exact bounce-pole shifts, QNM shift formulas, or proofs of a surviving singularity. They are nonzero local perturbative data for an equation rigorously equivalent to the current boundary response at first order. The global five-form matching gap has been removed by (3), and the leading inner Stokes problem has been solved by (12)–(14); the exterior matching and all-order string gaps remain.
+Equations (11) and (14) are therefore not exact bounce-pole shifts, QNM shift formulas, or proofs of a surviving finite-coupling singularity. They are nonzero local perturbative data for an equation rigorously equivalent to the current boundary response at first order. The five-form reduction, inner Stokes problem, and first-order boundary spectral connection are now established. The exact-theory remainder and all-order string gaps remain.
 
 ## Conditional large-order implication
 
