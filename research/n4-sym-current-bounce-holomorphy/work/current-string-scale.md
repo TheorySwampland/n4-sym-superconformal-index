@@ -178,6 +178,8 @@ The exact cigar result in the supplied [stringy-resolution source](../input/arxi
 
 ## Consequence for the continuation problem
 
-The calculation isolates the physical regime needed by an exact spectral proof. One needs the current's full connection data across the string-scale region, including possible mixing with other string modes, and a high-frequency estimate at fixed finite coupling that justifies the selected time continuation. A finite number of higher-curvature terms, the flat radial Penrose limit, or the scale \(\lambda^{3/8}\) alone gives none of that data.
+The retarded boundary response is fixed by the thermal exterior problem and its ingoing horizon condition. This calculation does not add an independent reflection boundary condition at the future spacelike singularity. A core connection map in complex WKB is auxiliary analytic continuation data inherited from that full problem; an exact exterior frequency representation could bypass a separate core model.
+
+Within the complex-matching route, the calculation isolates the regime where the current's connection data, including mixing with other string modes, require full string control. A high-frequency estimate at fixed finite coupling must justify the selected time continuation. A finite number of higher-curvature terms, the flat radial Penrose limit, or the scale \(\lambda^{3/8}\) alone gives none of that data. [The string-amplitude analysis](string-amplitude-limit.md) distinguishes this connection problem from an on-shell flat-space reflection amplitude.
 
 This route has therefore identified where the approximation loses control and why the simplest tidal-worldsheet mechanism is insufficient in this channel. It has not produced either a surviving finite-coupling singularity or a common holomorphic extension.
