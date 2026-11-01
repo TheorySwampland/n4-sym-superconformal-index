@@ -171,7 +171,7 @@ The Abel-summation mechanism is the one used for the local scalar thermal OPE in
 
 ## Spatial integration gap
 
-The local-scalar theorem starts at zero spatial separation with a Euclidean series that converges for real separation \(0<r<\beta\). It does not directly control an integral over all spatial separations. The current also has tensor OPE structures, so replacing its components by a scalar formula requires an actual tensor derivation.
+The local-scalar theorem starts at zero spatial separation with a Euclidean series that converges for real separation \(0<r<\beta\). It does not directly control an integral over all spatial separations. The required tensor derivation is now supplied in [the conserved-current projection](current-tensor.md): the complete zero-momentum spatial-current retarded germ is one third of the retarded Euclidean trace. This gives a scalar harmonic expansion for inversion, conditional on its angular analyticity and growth assumptions. It does not provide the missing planar limit or sum-integral bounds.
 
 Microcausality offers a useful change of observable: on the real positive-time axis the commutator vanishes for \(|\mathbf x|>u\), so the retarded spatial integral is restricted to the causal ball. This is the representation in [OPE = QNM](../input/arxiv-2607.24909v1/source/draft.tex), source lines 291–340. It still requires control of the lightcone boundary \(|\mathbf x|=u\), including distributional terms, in order to interchange the OPE sum, the discontinuity, and the spatial integral. The spin-dependent angular factors and their sum also have to be controlled. Convergence of the local Euclidean series at \(\mathbf x=0\) proves none of these interchanges.
 

@@ -1,6 +1,6 @@
 # Planar current bounce holomorphy research status
 
-The proposition in [Physics Atlas 116](../input/116-planar-n4-current-bounce-holomorphy.md) remains **undecided**. This exploration has established an exactly normalized classical benchmark, a conditional retarded continuation theorem, and explicit spectral models showing why perturbative information does not decide the question. None is an affirmative theorem or a counterexample for the exact finite-coupling SYM current.
+The proposition in [Physics Atlas 116](../input/116-planar-n4-current-bounce-holomorphy.md) remains **undecided**. The strongest current result is a reduction of the zero-momentum spatial-current response to the Euclidean current trace, together with conditional theorems that continue controlled spin families through the bounce corridor. The classical benchmark and spectral ambiguity constructions identify what these theorems must add to perturbative information. None establishes an affirmative theorem or a counterexample for the complete finite-coupling SYM response.
 
 The entry and source-authority statement were read in full at the start of this exploration. The observable, order of limits, selected corridor, and finite-coupling quantifiers remain those in the input. In particular, the goal is a common continuation domain for the whole strong-coupling tail; no coupling-uniform amplitude bound is required.
 
@@ -49,7 +49,35 @@ I_{\Delta,J}=\pi2^{\Delta-3}(J+1)
 
 This weight can grow nearly as \(2^\Delta\), so compact causal support does not preserve the local Euclidean OPE radius. [The causal integration calculation](../work/causal-integration.md) proves the formula, derives a spin-weighted summability condition, and distinguishes ordinary integrable terms from lightcone distributions and logarithmic resonances. A current tensor projection is essential: even the vacuum identity contributes more than one angular harmonic. The vacuum projection reproduces the normalized retarded coefficient \(\pi^2/(3t^3)\).
 
-The next missing estimate is therefore specific: control of the complete projected current coefficients with their causal integration weights, including the endpoint and resonant sectors. Bounds for local scalar coefficients at zero spatial separation do not supply it.
+The tensor projection has now been derived explicitly, as described below. The remaining estimate concerns its complete thermal coefficients, including endpoint and resonant sectors. Bounds for local scalar coefficients at zero spatial separation do not supply it.
+
+## Current trace reduction
+
+The [conserved tensor calculation](../work/current-tensor.md) gives a simpler exact formulation. If \(T_{\Delta,J}\) is the coefficient of \(\rho^{\Delta-6}U_J(\tau/\rho)\) in the Euclidean current trace, its integrated positive-time retarded coefficient is
+
+\[
+\mathfrak b_{\Delta,J}=\frac13W_{\Delta,J}T_{\Delta,J},
+\qquad
+W_{\Delta,J}=2\sin\pi(\Delta/2-3)\,I_{\Delta,J},
+\]
+
+with distributional limits at resonances. At the level of the complete response, the integrated charge-density commutator vanishes for positive time and spatial isotropy leaves three equal spatial-current components. Thus the target is one third of the retarded trace. No finite density susceptibility is needed for this statement.
+
+The trace has the pure scalar harmonic expansion used in thermal inversion. Consequently a separate spinning inversion kernel is unnecessary: the existing contour argument applies if its angular analyticity and growth hypotheses hold for the trace. These hypotheses and a controlled local planar trace are additional inputs; the problem assumes only the integrated planar physical-strip limit. The full Ward derivation also shows that current conservation does not automatically cancel the exponential high-spin integration cost.
+
+## Spin sum continuation
+
+[The fixed-twist theorem](../work/large-spin-thermal.md) proves right-half-plane continuation when the exact trace coefficients are controlled Mellin moments supported on \([1,\infty)\). A beta integral sums the even-spin series into a rational kernel proportional to \((1-X^2)/(1+X^2)^2\), with \(X=2ux/v\). Its singularities lie only at imaginary \(u\). Finite low-spin subtractions and finite endpoint derivatives are included. A controlled remainder supported on \(v\geq2\) supplies \(2^{-J}\) suppression and gives absolute convergence at least for \(|u|<1\).
+
+[The moving-spin theorem](../work/spin-resummation.md) handles exact analytic spin interpolations with subexponential positive-real-spin growth and sufficiently small vertical exponential type. It yields a common sector containing \(u_b=(1+i)/2\). A logarithmically growing twist contributes no positive vertical exponential type under the stated complex-spin asymptotic hypothesis, although its real-spin behavior alone does not prove that hypothesis.
+
+These results show that the radius-\(1/2\) obstruction of a raw high-spin series can be bypassed by controlled summation. They do not establish the required exact trace representations, the moving-trajectory residue bounds, or normal convergence of the sum over all twists and families. That complete sum can be singular even when every individual family continues.
+
+## Scalar OPE and thermal data
+
+[The current OPE calculation](../work/current-ope.md) fixes the scalar-singlet contribution to the high-frequency spectral power tail, including its gamma-function coefficient and vacuum normalization. It proves that every finite collection of cutoff power or logarithmic tails, with the full KMS factor retained, is holomorphic on each prescribed \(\Omega_\epsilon\). An unprotected-operator tail can dominate the classical oscillatory exponential on the real frequency axis without settling bounce holomorphy.
+
+The kinematic coefficient grows factorially with dimension. A controlled sum therefore needs the actual thermal OPE products, not just the vacuum dimensions. The thermal trace samples diagonal heavy-state matrix elements at dimensions of order \(N^2(RT)^4\) in the plasma limit. Fixed-charge vacuum integrability data do not provide this ensemble. The available massive-field one-point estimate also lacks uniform validity over the fixed-coupling string tower, because its saddle reaches string-scale curvature.
 
 ## Perturbative ambiguity
 
@@ -76,8 +104,8 @@ This is a bounded investigation, not a claim of an exhaustive literature-status 
 
 The unresolved quantity is the exact finite-coupling planar response at arbitrarily high frequency, or an equivalent controlled continuation of its positive-time retarded germ. The most useful next steps are:
 
-1. Establish the derived spin-weighted summability bound for the actual current coefficients, retaining lightcone distributions and resonant logarithmic terms. Large-spin thermal inversion data are a possible source of the required suppression; no such estimate has been established here.
-2. Identify a theory-specific constraint on the large-index QNM distribution or complex-frequency indicator. The thermal product assumptions alone have now been shown insufficient in the model class above.
-3. Seek a theory-specific sectorial estimate or nonperturbative reconstruction that controls the complete OPE background and the exponentially small bounce sector together.
+1. Establish angular analyticity and growth bounds for the exact planar current trace, or a finite-\(N\) trace inversion with sufficient control to take the required limit.
+2. Apply that inversion to exact fixed or moving spin families, including resonant logarithmic terms, and bound their complete twist sum on a common corridor. The single-family continuation machinery is now available.
+3. In parallel, identify a theory-specific constraint on the large-index QNM distribution or an exact spectral remainder. Thermal product assumptions and finite collections of OPE tails have both proved insufficient by themselves.
 
 The classical calculation, conditional theorem, and model construction are recorded with derivations. They have not undergone a separately commissioned independent review. The actual yes-or-no research target remains open in this unit.

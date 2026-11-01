@@ -204,6 +204,8 @@ The current problem supplies no such spin restriction or equivalent coefficient 
 
 ## Current tensor projection and resonance
 
+The full conserved tensor projection has subsequently been derived in [current-tensor.md](current-tensor.md). It reduces the final zero-momentum coefficient to one third of the scalar harmonic weight times the Euclidean trace coefficient. The projected-harmonic discussion below explains the endpoint and resonance issues retained in that reduction.
+
 The target is \(j_1j_1\), so the scalar harmonic coefficient in (1) must be obtained from the actual tensor OPE. Define the spatial angular average
 
 \[
