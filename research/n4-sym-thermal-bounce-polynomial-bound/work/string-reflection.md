@@ -2,6 +2,8 @@
 
 This batch asks whether string propagation in a Penrose limit can supply the missing finite-coupling envelope in [bounce-scaling.md](bounce-scaling.md). It produces a concrete oscillator problem and a useful obstruction: the exactly radial null Penrose limit is flat, while a nearby nonradial limit is singular and requires extra matching data. Neither limit currently determines the exact correlator of #117.
 
+The follow-up [bounce-contour.md](bounce-contour.md) derives a natural outer affine lift from the classical retarded contour and proves that its decaying quadratic Jost connection has no oscillator mixing. The local singular matching prescriptions discussed below do not implement that outer lift. This later result narrows the remaining question to the actual string-state identification and corrections beyond the quadratic model.
+
 ## Radial limit
 
 Set the AdS and horizon radii to one. The classical ten-dimensional background is

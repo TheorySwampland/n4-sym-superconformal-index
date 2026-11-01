@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-01 UTC, including the initial exploration and its first continuation. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
+Research date: 2026-11-01 UTC, including three exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
 
 ## Target and scope
 
@@ -102,6 +102,17 @@ The elementary rational residue calculation was performed symbolically from the 
 
 Under those hypotheses, a block of width $O(c_N^{-1})$, total variation $O(c_N)$, and bounded completed weight has an $O(1)$ pairing cost and continued contribution. If its first centered moment approaches the nonzero logarithmic coefficient, its sharp partial-sum norm is nevertheless $\Omega(c_N)$. This is a concrete conditional realization of the cancellation mechanism, tied to known N=4 vacuum data. It does not establish uniform control over a growing number of multistress sectors or the remaining exact OPE.
 
+The [growing double-trace analysis](../work/growing-double-trace.md) goes beyond a fixed block on the vacuum side. The published all-twist supergravity matrices obey the exact retained-model norm
+
+\[
+\sup_{t\leq T,\,\ell}\|\Gamma^{(0)}_{t,\ell}\|
+=\frac{(T-1)_4(T)_4}{180N^2}=O(T^8/N^2).
+\]
+
+The first known string correction has relative size $O(T^6/\lambda^{3/2})$, becoming competitive at $T\sim N^{1/8}$. The dimension shifts there remain only $O(N^{-1})$: string sensitivity precedes order-one gravitational spectral widths. Positivity of the negative anomalous-dimension matrix and known light-species averages also improve the $p=2\leftrightarrow3$ matrix and evolution estimate to $O(t^3/N^2)$, with a cutoff-independent $O(N^{-2})$ direct-sum bound when fixed radial damping is included.
+
+These are uniform inequalities for the retained vacuum coefficients, not for their exact remainder. Growing double-trace twist also differs from growing stress number: positive-derivative quadratic operators have zero disconnected thermal expectation in a homogeneous state. Their connected coincidence coefficients require new control; fixed-order stress factorization does not supply it.
+
 ### Heavy-string exchange
 
 The [heavy-string calculation](../work/heavy-string-ope.md) combines a planar fixed-charge vacuum structure constant with a sourced massive-scalar thermal model. Away from their resonance poles, the displayed exponential factors are
@@ -135,7 +146,17 @@ so taking zero momentum before approaching the singularity loses a singular effe
 
 For the correlated local-wave momentum $k=\kappa\omega^{1/3}$, $\eta=\kappa^{-1/2}\lambda^{-1/2}\omega^{4/3}$. This reproduces the candidate $\lambda^{3/8}$ onset from a mode equation. Its inner solutions have Bessel indices $5/6,1/6,1/6$.
 
-The mode equation does not determine damping. Different singular matching prescriptions have different frequency conversion, and the selected boundary arc has not been mapped to a controlled full-string integration cycle. Moreover, ambient curvature is already string-scale at onset, so no uniform error estimate justifies retaining only the quadratic Penrose approximation. These are concrete missing data, not a demonstrated failure of the polynomial proposition.
+The [contour calculation](../work/bounce-contour.md) now follows the specified boundary arc into the classical radial problem. It selects passage below the physical horizon and a continuously tracked scalar argument rotating by $3\pi/2$, reproducing the classical reflection coefficient $R=-2$. Continuing a nonzero-radius detour from zero momentum gives a candidate outer affine lift, outside the emerging fourth-quadrant turning point.
+
+On that outer lift, the quadratic oscillator has a different connection. Its two asymptotic ends belong to the same decaying sector of $e^{-ihy}$. A Volterra estimate proves that the normalized decaying Jost state has connection coefficients $A(h)=1$, $B(h)=0$ for every fixed $h>0$. Thus this candidate nonzero-mode oscillator mechanism supplies no damping; a numerical connection calculation on the same contour is unnecessary.
+
+The actual Hartle-Hawking string state and dimension-three vertex have not been identified with that Jost problem, and zero modes, additional saddles, and a full determinant remain outside the calculation. Moreover, ambient curvature is already string-scale at onset, so no uniform error estimate justifies the quadratic Penrose truncation. The result rules out an inference of damping from this particular connection, not the polynomial proposition.
+
+### Thermal fluctuation
+
+The [thermal-fluctuation analysis](../work/thermal-fluctuation.md) tests an independent smoothing mechanism. Under ordinary extensive plasma thermodynamics, a global microcanonical-temperature fluctuation in the canonical ensemble has fractional width $C_V^{-1/2}\sim[c_N(R/\beta)^3]^{-1/2}$. It disappears in the prescribed sphere-to-flat limit at each fixed rank. Even a prescribed Gaussian finite-part average of a quartic pole scales as $C_V^2$, leaving a coefficient that diverges as $(R/\beta)^6$. Global canonical averaging therefore cannot provide a standalone volume-uniform regulator in this formulation.
+
+Local fluctuations survive the flat limit, but their continued influence functional contains a bilinear noise contraction $J\mathcal N J$, not the positive form $J^*\mathcal N J$. Its real part has no fixed sign. In the simple temperature-rescaling model the bounce shift produces a pure phase, rather than Gaussian damping, for real frequency. This does not exclude a controlled oscillatory estimate. It identifies the missing response kernel, continuation prescription, and all-cumulant remainder that would be needed to obtain one.
 
 ### Full phase space
 
@@ -145,10 +166,10 @@ Vacuum dispersion bounds may reduce the vacuum norm to low-dimensional vacuum da
 
 ## Next research step
 
-The primary direction is to estimate cancellation-preserving thermal spectral data for this probe. A concrete target is either a fixed-order Riesz norm or the direct transport cost above. The fixed dimension-eight analysis now supplies a conditional low-sector mechanism and genuine vacuum matrix data. The next gap is uniform control when the number of stress constituents and the dimension increase with rank, including all leading thermal directions. Vacuum double-trace mixing alone does not determine these higher-particle thermal blocks.
+The primary direction is to estimate cancellation-preserving thermal spectral data for this probe. A concrete target is either a fixed-order Riesz norm or the direct transport cost above. The dimension-eight analysis supplies a conditional low-sector mechanism, and the all-twist calculation supplies a uniform retained vacuum ingredient. The unresolved dynamical gap is control of connected thermal coincidence data and of sectors with growing stress number, including their exact remainders. A vacuum cross-species norm does not determine those thermal vectors.
 
 The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. Extending a purely supergravity estimate through that range would require a bound on complete resonant heavy packets, not merely on isolated Konishi coefficients. The remaining tail must also be bounded; neither a polynomial crossover scale nor a finite set of blocks supplies this.
 
-The classical route remains viable if a resummed string response can be derived in the near-singularity scaling variables, with uniform momentum control and a remainder bound on the selected continuation. A physical-strip expansion alone cannot replace that remainder estimate. No such resummation is currently available in this work.
+The string route now needs information beyond the trivial outer quadratic oscillator connection: the actual thermal external state, zero modes, corrected geometry, or higher worldsheet interactions, with uniform momentum and remainder control. An arbitrarily chosen inner contour would change the model rather than fill this gap. A physical-strip expansion alone cannot replace the required continued remainder estimate.
 
-The fundamental unresolved quantity is therefore a rank-uniform bound on the exact thermal overlaps or on their continued sum. The exploration has made that missing estimate more specific, connected it to actual low-sector vacuum data, and derived a candidate string oscillator problem. It has not determined the truth value of the proposition.
+The fundamental unresolved quantity is therefore a rank-uniform bound on the exact thermal overlaps or on their continued sum. The exploration has connected that estimate to actual vacuum data, established growing-window bounds in a retained coefficient model, and resolved the candidate outer oscillator connection. It has not determined the truth value of the proposition.

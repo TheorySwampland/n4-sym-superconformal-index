@@ -1,6 +1,6 @@
 # Research status
 
-Status as of 2026-11-01 UTC: **active; proposition unresolved**. The entry and full authoritative problem have been read, and two exploration batches have been recorded. There is no claimed proof or SYM counterexample.
+Status as of 2026-11-01 UTC: **active; proposition unresolved**. The entry and full authoritative problem have been read, and three exploration batches have been recorded. There is no claimed proof or SYM counterexample.
 
 Start with the [report](output/report.md). The research objective and resource boundary remain in [ENTRY.md](ENTRY.md); the input authority is recorded in [input/README.md](input/README.md).
 
@@ -20,13 +20,18 @@ Start with the [report](output/report.md). The research objective and resource b
 | [Heavy-string OPE](work/heavy-string-ope.md) | Favorable exponential balance from planar/model formulas, with resonance and uniformity limits |
 | [String reflection](work/string-reflection.md) | Derived correlated Penrose oscillator equation and the missing complex matching prescription |
 | [Phase-space bound](work/phase-space-bound.md) | Local CFT trace-cost example, energy-bound limitation, and vacuum-factor reduction |
+| [Growing double trace](work/growing-double-trace.md) | Uniform bounds for retained vacuum matrices, first string crossover, and the remaining thermal-vector gap |
+| [Bounce contour](work/bounce-contour.md) | Classical branch tracking and exact absence of mixing in the candidate outer quadratic Jost problem |
+| [Thermal fluctuation](work/thermal-fluctuation.md) | Global averaging fails the flat-limit order; local complex noise has no positivity-based damping sign |
 
 ## Resume
 
 * Re-read the entry in full when resuming after an interruption, as it requests.
 * Prioritize a theory-specific estimate of a fixed-order Riesz norm or the direct transport cost. The current work proves implications, not their SYM hypotheses.
-* The dimension-eight block now has concrete vacuum matrix data and a conditional cancellation estimate. The next task is uniform control of growing multistress blocks and their thermal directions, not another fixed-block toy calculation.
-* The heavy-string and Penrose notes give formulas worth developing, but neither an isolated heavy coefficient nor a freely chosen singular string matching prescription determines the exact local correlator.
+* The dimension-eight block has concrete vacuum data and a conditional cancellation estimate; all-twist retained vacuum bounds are now available. Connected thermal coincidence data, growing stress number, and exact remainder control remain missing.
+* The candidate outer Penrose connection is solved analytically: it has no nonzero-mode mixing under its Jost-state assumption. Do not run a numerical calculation of that same connection without a new purpose. A different inner contour is not the inherited lift.
+* Heavy resonant packets and full string dynamics remain possible directions, but an isolated coefficient or an arbitrary string matching prescription does not determine the exact local correlator.
+* Global energy averaging loses its smoothing width in the required flat limit. Local fluctuations need a calculated continued response kernel and a cumulant remainder; real-time covariance positivity alone does not give damping.
 * Retain exact dimension grouping and the specified continuation path. The integer-dimension resonance makes sharp sector splits and noninteger monodromy shortcuts unreliable.
 * Preserve the spectral construction as an obstruction to generic arguments, not as a counterexample to the selected gauge theory.
 * Do not repeat independent baseline review without a new concrete issue. The input source claims are used within the authority specified by the problem.
