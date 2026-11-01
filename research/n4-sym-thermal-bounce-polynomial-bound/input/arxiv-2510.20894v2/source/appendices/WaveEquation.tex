@@ -1,0 +1,161 @@
+\section{Numerical solution of the wave equation}
+\label{app:NumericalSolutionOfTheWaveEquation}
+
+In this section we review the solution of the wave equation in AdS, with a focus on the thermal scalar two-point function for an integer external dimension. 
+The AdS$_{d+1}$ black brane metric is given in \eqref{eq:metric} where we set the AdS radius to one. The wave equation for a massive field in this background takes the form \eqref{eq:EOM}.
+
+\paragraph{Method.}
+\label{subsec:Method}
+
+Near the boundary, the field behaves as
+%
+\begin{align}
+    \Phi(z,\tau,x)=z^{d-\Delta_\phi}\phi_1(\tau,x)+\cdots+z^{\Delta_\phi}\phi_2(\tau,x)+\cdots \,,
+\end{align}
+%
+and depending on the external dimension and the chosen boundary conditions, the boundary two-point function can be extracted from the ratio of the two leading terms.
+The thermal correlator at zero spatial separation is then given by
+%
+\begin{equation}
+    \vev{\phi(0)\phi(\tau)}_\beta
+    =
+    \lim_{z \to 0} z^{-\min(\Delta_\phi,\,d-\Delta_\phi)} \Phi(z,\tau,0)\,.
+    \label{eq:ThermalCorrelatorFromAdS2}
+\end{equation}
+%
+Following \cite{Parisini:2023nbd,Buric:2025fye,Buric:2025anb}, we decompose the scalar field as
+%
+\begin{align}
+    \Phi(z,\tau,x)=\Psi(z,\tau,x)+\tilde G(z,\tau,x)\,,
+\end{align}
+%
+where $\tilde G$ is built from the bulk-to-boundary propagator in pure AdS,
+%
+\begin{align}
+    G_{\text{AdS}}(z,\tau,x)=\frac{z^{\Delta_\phi}}{\big(\tau^2+x^2+z^2\big)^{\Delta_\phi}} \ ,
+\end{align}
+%
+modified by replacing $\tau^2$ with a periodic function $f(\tau)$. For the purposes of this numerical evaluation any periodic function of period $\beta$ and reproducing the correct singularities would work. We used the one also employed in \cite{Buric:2025anb}, which already proved to be reliable in extracting leading OPE coefficients.
+This ensures that $\tilde G$ reproduces the correct short-distance divergence. On the boundary ($z=0$) and at zero spatial separation ($x=0$), the contribution to the two-point function contains only the expected UV divergence at small $\tau$, corrected by higher-order terms as proposed in \cite{Buric:2025fye}.
+
+The remaining piece $\Psi$ has the same asymptotics as the full field
+%
+\begin{align}
+    \Psi(z,\tau,x)=z^{d-\Delta_\phi}\psi_1(\tau,x)+\cdots+z^{\Delta_\phi}\psi_2(\tau,x)+\cdots \,.
+\end{align}
+%
+Thus, the full field can be written as 
+%
+\begin{align}
+    \Phi(z,\tau,x)=z^{d-\Delta_\phi}\psi_1(\tau,x)+\cdots+z^{\Delta_\phi}\left[\psi_2(\tau,x)+\left.\left(z^{-\Delta_\phi} \tilde G(z,\tau,x)\right)\right|_{z \to 0}\right]+\cdots \,.
+\end{align}
+%
+We further define the auxiliary function $H(z,\tau,x)$
+%
+\begin{align}
+    \Psi(z,\tau,x)=z^{d-\Delta_\phi}H(z,\tau,x) \,.
+\end{align}
+%
+For $0 \leq d-\Delta_\phi < \Delta_\phi$, the boundary conditions are \cite{Parisini:2023nbd}:
+\begin{itemize}
+    \item $H|_{z=0}=0$, which enforces $\psi_1=0$;
+    \item $\partial_z H|_{z=1}=0$, corresponding to regularity at the tip of the black brane cigar geometry;
+    \item $\partial_x H|_{x=0}=0$, imposing regularity at the boundary origin;
+    \item $H|_{x\to\infty}=0$, ensuring that the $\delta$-function source vanishes at infinity.
+\end{itemize}
+%
+For $0 \leq \Delta_\phi < d-\Delta_\phi$, $H(z,\tau,x)$ is instead defined as follows
+\begin{align}
+    \Psi(z,\tau,x)=z^{\Delta_\phi}H(z,\tau,x) \,,
+\end{align}
+with boundary conditions
+\begin{itemize}
+    \item $\partial_z H|_{z=0}=0$, enforcing $\psi_2=0$;
+    \item $\partial_z H|_{z=1}=0$, regularity at the tip of the cigar;
+    \item $\partial_x H|_{x=0}=0$, regularity at the boundary origin;
+    \item $H|_{x\to\infty}=0$, vanishing of the $\delta$-function source at infinity.
+\end{itemize}
+In both cases, periodic boundary conditions along the $\tau$ direction must also be imposed.
+
+These ingredients allow one to numerically solve the wave equation.\footnote{In practice, it is sometimes convenient to multiply the equation by suitable powers of $z$ and $1-z$ to better enforce the boundary conditions.} 
+We employ \texttt{NDSolve} in \texttt{Mathematica}.  
+A precise estimate of the numerical errors is beyond the scope of this paper. Nonetheless, since higher conformal dimensions $\Delta_\phi$ require higher derivatives of $H$, and numerical derivatives are less and less accurate, we expect the results for lower $\Delta_\phi$ to be more reliable.
+
+We solve the wave equation in the following cases:
+%
+\begin{itemize}
+    \item[$\star$] $d=4$, $\Delta_\phi = 1$: the simplest case in four dimensions, corresponding to a free scalar field;
+    \item[$\star$] $d=4$, $\Delta_\phi = 3$: the simplest non-trivial case, proposed in this paper as a benchmark. In the main text we show the agreement between our analytic proposal and the numerical solution.
+\end{itemize}
+
+\paragraph{$d = 4$ and $\Delta_\phi = 1$.}
+
+We now turn to the case $d=4$ with $\Delta_\phi = 1$. 
+We set $f_0 = 1$, which corresponds to choosing $\beta = \pi$, and in this case no derivatives of $H$ are needed. 
+The thermal two-point function has the analytic form
+%
+\begin{equation}
+    g(\tau) = \frac{\pi^2}{\beta^2} \csc^2\left(\frac{\pi \tau}{\beta} \right) \,.
+\end{equation}
+%
+This result arises naturally from the bootstrap construction but it also independently coincides with the two-point function of a free scalar in four dimensions. 
+It is straightforward to show that a scalar operator of dimension $\Delta_\phi=1$ necessarily satisfies the free equation of motion. 
+Using the conformal algebra, one finds
+%
+\begin{equation}
+    \Box \phi(x)\,|0\rangle \;=\; \boldsymbol P_\mu \boldsymbol P^\mu \phi(x)\,|0\rangle 
+    \;\sim\; (\Delta-1)\,\phi(x)\,|0\rangle \;=\; 0 \,,
+\end{equation}
+%
+which implies that $\Box \phi(x) = 0$. 
+Thus the field $\phi$ is free.
+
+The comparison between the analytic expression and the numerical solution is shown in Figure~\ref{fig:comparisontpD1}. 
+We observe excellent agreement with a relative discrepancy below $0.25\%$.
+
+\begin{figure}[t]
+    \centering
+        \includegraphics[scale=.25]{figures/D12p.pdf}
+    \caption{ Comparison between the bootstrapped two-point function for $\Delta_\phi = 1$ ($g_{\text{exp}}(\tau)$) and the boundary limit of the numerical solution of the AdS$_5$ wave equation ($g_{\text{num}}(\tau)$) and relative discrepancy between $g_{\text{exp}}(\tau)$ and $g_{\text{num}}(\tau)$ for $\beta = \pi$. 
+    The discrepancy remains below $0.25\%$ for $\tau \in (0,\beta)$.}
+    \label{fig:comparisontpD1}
+\end{figure} 
+
+\paragraph{Comments on the numerical accuracy.}
+Even though a detailed analysis of the numerical errors in solving the wave equation is beyond the scope of this paper, it is still useful to gain some intuition and check that the numerical solution indeed reproduces the expected behaviour. 
+A validation case was discussed above ($d = 4$, $\Delta_\phi = 1$), but the lightest non-trivial correlator we are ultimately interested in is $d = 4$, $\Delta_\phi = 3$.\footnote{The case $\Delta_\phi=2$ is in principle non-trivial as well but its principal contribution does not include $a_T$.
+Therefore we consider $\Delta_\phi=3$ to be a stronger check.}
+For this correlator, knowledge of $H$ alone is not sufficient: its first and second derivatives are also required to compute the thermal two-point function. 
+
+A simple way to estimate the accuracy of the numerical solution is to quantify how well it satisfies the original differential equation. 
+Since derivatives of $H$ enter into the computation, we also examine the behaviour of the first two derivatives of this numerical discrepancy. 
+The quality of the solution is relatively good, especially away from the singular points of the correlator. 
+However, the error increases significantly with the number of derivatives. 
+This is expected: even functions that are numerically small may exhibit large derivatives. 
+
+In particular, since the correlator in the case $\Delta_\phi = 3$ in $d = 4$ is a linear combination of the first and second derivatives of $H$, this explains why the simpler case $\Delta_\phi = 1$, which does not require derivatives of $H$, displays a better numerical behaviour. 
+This also suggests that the discrepancy of order $\sim 1\%$ shown in the main text is plausibly inside the numerical accuracy of the solution of the wave equation and further terms are therefore difficult to be detected numerically.
+
+\begin{figure}[t]
+    \centering
+    \begin{minipage}{.48\textwidth}
+        \includegraphics[scale=.19]{figures/derrro.pdf}
+    \end{minipage}%
+    \begin{minipage}{.48\textwidth}
+        \includegraphics[scale=.19]{figures/dererr.pdf}
+    \end{minipage}
+    \caption{\textbf{Left:} Numerical errors estimated by acting with the differential operator $(\Box-m^2)$ on the numerical solution, shown as a function of the variable $\rho = \sqrt{1-z}$. We are particularly interested in the region close to the boundary ($z \to 0$). 
+    \textbf{Right:} Numerical errors estimated by computing $(\Box-m^2)\Phi$ (denoted $\delta \Phi$) and its first two derivatives with respect to $\rho = \sqrt{1-z}$, close to the boundary correlator and at small spatial separation ($x \sim 0.01$, $z \sim 0.01$).}
+    \label{fig:errorsnum}
+\end{figure}
+
+\paragraph{The spherical black hole case.}
+
+The same procedure can also be applied to the case of the spherical black hole. 
+However, in this case $\tilde{f}_0$ must be given by~\eqref{eq:newtildef}, which expresses it as a function of the ratio $\beta/R$, and the metric must be modified accordingly to describe a spherical horizon. 
+Moreover, the boundary conditions require an additional adjustment: for $d = 4$ and $\Delta_\phi = 3$, the boundary condition at $R$ must be replaced by the requirement of periodicity on the sphere. 
+The resulting problem is a well-defined partial differential equation and can, in principle, be solved numerically. 
+Nevertheless, the reality condition on $\tilde{f}_0$ constrains the ratio $\beta/R$ to be bounded from above. 
+In addition, numerical analysis indicates that the solution is less accurate than in the planar case -- likely due to the more intricate structure of the differential equation and the subtleties of the boundary conditions -- which results in a poorer overall numerical convergence.
+
+It would be interesting to obtain more precise numerical estimates in order to perform a quantitative comparison with the principal contributions to the full correlators \eqref{eq:CorrelatorFiniteV1}-\eqref{eq:CorrelatorFiniteV5}, and provide an independent confirmation of the results presented in this work.

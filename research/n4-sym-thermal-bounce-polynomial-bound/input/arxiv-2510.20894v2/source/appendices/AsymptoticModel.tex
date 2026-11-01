@@ -1,0 +1,113 @@
+\section{The asymptotic model }
+\label{app:TheAsymptoticModel}
+
+In this appendix, we reformulate the content of \cite{Buric:2025anb} in the language of Section \ref{sec:BlackBraneBackground}.
+
+\paragraph{Spectrum.}
+We focus on the case where the external operators have dimension $\Delta_\phi = 3/2$ and $d=4$.
+In this case, the spectrum of the correlator is
+%
+\begin{align}
+    & \mathds{1}: && \Delta = 0, \quad J= 0\,, \notag \\
+    & [T^n]: && \Delta_n = 4n\,, \quad J=0, 2, \ldots, 2n\,, \label{eq:SpectrumAsymptotic} \\
+    & [\phi \phi]_{n,J}: && \Delta = 3 + 2n + J\,. \notag
+\end{align}
+%
+The multi-stress tensor and double-trace operators' conformal dimensions are never equal in this scenario, hence their OPE coefficients are never degenerate in the sense determined by  \eqref{eq:OPEx0}. Most importantly, the poles in the OPE coefficients do not pose any problem in this scenario, hence there is no need to regularize higher contributions. The OPE breaks down into three separate contributions
+%
+\begin{equation}
+    g(\tau)
+     =
+    \frac{1}{\tau^3} \left[ 1 + \sum_n a_{[T^n]} \left( \frac{\tau}{\beta}\right)^{4n} + \sum_{\Delta(n,J)} a_{[\phi\phi]_{\Delta}}  \left( \frac{\tau}{\beta}\right)^{\Delta} \right]\,.
+    \label{eq:CorrelatorStructureAsymptotic}
+\end{equation}
+%
+The model is called asymptotic because it assumes this formula for the OPE coefficients of all the multi-stress tensor operators \cite{Ceplak:2024bja,Buric:2025anb}
+%
+\begin{equation}
+    a_{[T^n]} = - \alpha_0 \frac{96 \sqrt{\pi}}{175} (-4)^n\,,
+    \label{eq:OPECoeffsTnAsymptotic}
+\end{equation}
+%
+with $\alpha_0 \sim 1$.\footnote{The value of $\alpha_0$ is not known but it was shown in~\cite{Ceplak:2024bja} to be close to $1$ at large $\Delta$.}
+In a generic holographic model, this formula corresponds to the leading asymptotic for $a_{[T^n]}$ at large $n$.
+
+\paragraph{Expansion into GFF blocks.}
+We can apply the dispersion relation to the spectrum in the form of the GFF expansion in Equation~\eqref{eq:ExpansionInGFFtau}.
+We find that the identity and all multi-stress tensor operators contribute to the discontinuity, while the double-trace operators drop, explicitly 
+%
+\begin{equation}
+    g (\tau)
+    =
+    g_\text{GFF} (3, \tau)
+    +
+    \sum_{n \geq 1} a_{[T^n]} \beta^{4n} g_\text{GFF} (3 - 4n, \tau)
+    +
+    g_\text{arcs}(\tau)\,.
+    \label{eq:AsymptoticAfterDR}
+\end{equation}
+%
+It is important to understand that this expression is expected to nevertheless recreate the spectrum of double-trace operators in the OPE~\eqref{eq:thermal OPE}.
+Explicitly, the multi-stress tensor sector is given by
+%
+\begin{equation}
+    \sum_{n \geq 1} a_{[T^n]} \beta^{4n} g_\text{GFF} (3 - 4n, \tau)
+    =
+    - \frac{\alpha_0}{\beta^3} \frac{96 i \sqrt{\pi}}{175} \left( \frac{1}{\frac{\tau}{\beta} - \frac{1+i}{2}} - \frac{1}{\frac{\tau}{\beta} - \frac{1-i}{2}} \right)\,,
+    \label{eq:AsymptoticAfterDRTn}
+\end{equation}
+%
+which is also found in~\cite{Buric:2025anb} taking images over the single blocks.
+
+\paragraph{Unphysical pole, arcs, and uniqueness.}
+The first two terms in the right-hand side of Equation \eqref{eq:AsymptoticAfterDR} cannot be the final answer, since they present poles located at
+%
+\begin{equation}
+    \tau = \frac{\beta \pm i \beta}{2}\,.
+    \label{eq:UnphysicalPole}
+\end{equation}
+%
+These poles are unphysical, as discussed in \cite{Buric:2025anb}.
+In fact, their presence violates our assumption of boundedness in Equation~\eqref{eq:boundess}.
+Notice that in \cite{Barrat:2025nvu} the authors proved that $g_\text{arcs}$ is a single constant if the function is bounded and periodic on the real axis (see Appendix A of \cite{Barrat:2025nvu}).
+However, as observed in \cite{Buric:2025anb,Ceplak:2024bja}, the sum over multi-stress tensor operators produces an additional pole which prevents $g_\text{arcs}(\tau)$ from being an entire function.
+This is a violation of the assumption of \cite{Barrat:2025nvu} and, as a consequence, the arcs cannot be only a constant.
+Since the arcs have to present a pole themselves to compensate the unphysical poles, an infinite number of operators has to contribute to $g_\text{arcs}(\tau)$: in accordance with the principle of OPE compatibility, the arc contribution has to allow for an OPE decomposition; however, only the sum of an infinite amount of OPE terms can produce a divergence.
+In holographic theories this extra, unphysical pole, is associated with the bouncing singularity in the holographic dual. 
+
+It was noted in \cite{Buric:2025anb} that the problem of determining the arc contribution can be solved by subtracting the spurious pole and summing over images, which results in
+%
+\begin{equation}
+    g_\text{arcs} (\tau) = \alpha_0 \frac{192 \pi^{3/2}}{175 \beta^3} \left( \frac{1}{1 + e^{\pi (2 i \tau/\beta + 1)}} - \frac{1}{1 + e^{\pi (2 i \tau/\beta - 1)}} \right)\,.
+    \label{eq:ArcsAsymptotic}
+\end{equation}
+%
+This procedure produces a consistent correlator as it is now free of poles and bounded in the sense of \eqref{eq:boundess}.
+Moreover, the new correlator satisfies all the properties required and, by using the same argument as in Appendix A of \cite{Barrat:2025nvu}, one can show that additional arcs are at most constant.
+This constant can be fixed to zero by using clustering in real time, thus this correlator is \textit{the only one} that satisfies our consistency conditions, given the input.
+
+
+It is worth emphasizing a major advantage of the method presented here. 
+Each multi-stress tensor coefficient corresponds to a distinct block in the GFF expansion. 
+Since the arc contributions are associated with the poles generated by the infinite sum over multi-stress tensor coefficients, they depend only on the asymptotic behavior of the OPE data, not on their detailed low-lying structure. 
+Consequently, modifying a finite number of OPE coefficients does not affect any fundamental property of the two-point function. 
+Indeed, the GFF blocks are intrinsically KMS invariant, their analytic structure is independent of the OPE coefficients, and we have just argued that $g_\text{arcs}(\tau)$ depends solely on the asymptotic behavior of $a_{[T^n]}$. 
+This implies that the asymptotic model can, in principle, be systematically improved by replacing the lowest-lying $a_{[T^n]}$ with their exact values, which can be computed using the techniques of~\cite{Ceplak:2024bja,Fitzpatrick:2019zqz}. 
+Such refinements can also be incorporated following the method of~\cite{Buric:2025fye}; in fact, a similar strategy (without the asymptotic tail) was successfully implemented in~\cite{Buric:2025anb}.
+
+\paragraph{Implications for asymptotic approximations.}
+It was observed in~\cite{Buric:2025anb} that the OPE coefficients associated with the correlator~\eqref{eq:AsymptoticAfterDRTn} do not exhibit the analytic behavior at large conformal dimension $\Delta \to \infty$ predicted in~\cite{Marchetto:2023xap}. 
+This discrepancy can already be traced back to the input data: the multi-stress tensor OPE coefficients themselves display alternating signs, in contrast with the monotonic behavior expected from the analysis of~\cite{Marchetto:2023xap}. 
+
+To understand the origin of this difference, it is instructive to revisit the proof of the asymptotic prediction given in~\cite{Barrat:2025nvu}. 
+A key assumption in that argument is that the sum over GFF correlators yields a function with the correct analytic structure, so that the arc contributions are at most constant. 
+However, this assumption is violated in the asymptotic model of~\cite{Buric:2025anb}, due to the presence of the bouncing singularities: in essence, the expression~\eqref{eq:AsymptoticAfterDR} implicitly includes an infinite number of operators in the arc contribution. 
+
+Nevertheless, the asymptotic behavior derived in~\cite{Marchetto:2023xap} still holds \emph{on average}: 
+if one averages the thermal OPE density over a finite window in conformal dimension (of width $\delta \Delta \sim 2$, in the language of~\cite{Marchetto:2023xap}), the result continues to satisfy the expected asymptotic form. 
+From the perspective of~\cite{Barrat:2025nvu}, this can be understood as follows: the contribution of double-trace operators also effectively captures the next multi-stress tensor correction, approximating the gap in conformal dimension between the two as negligible. 
+
+On the other hand, the approximation of~\cite{Marchetto:2023xap} coincides -- at least in some examples, such as the three-dimensional Ising model -- with the large-spin perturbation theory of~\cite{Iliesiu:2018fao} (for a detailed explanation of this correspondence, see~\cite{Miscioscia:2025pjh}). 
+A breakdown of large-spin perturbation theory could imply that the correlator is not Regge-bounded, and consequently that the OPE coefficients fail to be analytic in spin. 
+The alternating sign pattern observed in~\eqref{eq:OPECoeffsTnAsymptotic} could be a manifestation of this phenomenon, although a more detailed analysis at non-zero spatial separation is required to determine whether the dominant contribution to the alternation arises from large or small spin. 
+We plan to return to this question in future work.

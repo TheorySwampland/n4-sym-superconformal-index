@@ -1,0 +1,87 @@
+\section{Introduction}
+\label{sec:Introduction}
+
+Black holes are among the most fascinating objects in gravitational physics, providing natural laboratories for exploring the interplay between geometry, thermodynamics, and quantum theory.
+Within the framework of the AdS/CFT correspondence~\cite{Maldacena:1997re}, black holes in asymptotically Anti-de Sitter (AdS) space are understood as holographic duals of thermal states in  conformal field theories (CFTs)~\cite{Witten:1998zw,Aharony:1999ti}.
+In particular, planar black holes (or black branes) in AdS$_{d+1}$ spacetime correspond to CFTs at finite temperature, or equivalently CFTs on $S^1_\beta\times\mathbb{R}^{d-1}$ with inverse temperature $\beta=1/T$~\cite{Matsubara:1955ws}, while spherically symmetric black holes correspond to CFTs on $S^1_\beta\times S^{d-1}_R$, with $R$ the radius of the sphere.
+A striking manifestation of this duality is the Hawking–Page transition between thermal AdS and the spherical black hole~\cite{Hawking:1982dh}, which on the CFT side corresponds to the confinement–deconfinement transition~\cite{Witten:1998zw}.\footnote{This correspondence is subtle due to the presence of complex saddles in the partition function, which can lead to \textit{delayed deconfinement}~\cite{Copetti:2020dil}.}
+
+Since its modern revival~\cite{Rattazzi:2008pe}, the conformal bootstrap has become an indispensable tool for studying and classifying CFTs~\cite{Poland:2018epd}.
+The analytic bootstrap program at zero temperature marked a major conceptual advance by revealing the underlying simplicity of CFT data in the large-spin regime~\cite{Fitzpatrick:2012yx,Komargodski:2012ek,Alday:2016njk,Caron-Huot:2017vep,Simmons-Duffin:2017nub}.
+Building on these insights, recent progress has extended these techniques to settings where conformal symmetry is partially broken~\cite{Liendo:2012hy,Billo:2016cpy,Mazac:2018biw,Barrat:2022psm,Bianchi:2022ppi,Cuomo:2024vfk}.
+For CFTs at finite temperature, the bootstrap strategy relies on two central principles~\cite{Iliesiu:2018fao}: (1) the operator product expansion (OPE) remains valid locally, allowing correlation functions to be expressed in terms of one-point function OPE coefficients~\cite{Katz:2014rla,Petkou:2018ynm}, (2) thermal correlators satisfy a periodicity relation formulated in the form of the Kubo–Martin–Schwinger (KMS) condition along the thermal circle~\cite{Kubo:1957mj,Martin:1959jp}, which plays the role of a crossing equation by relating the OPE data in one channel to an infinite sum of operators in the other~\cite{El-Showk:2011yvt}.
+These constraints have been successfully implemented numerically, most notably in the determination of thermal one-point functions in $3d$ $\mathrm{O}(N)$ models~\cite{Iliesiu:2018zlz,Barrat:2025wbi}.
+On the analytic side, a framework based on the Lorentzian inversion formula and dispersion relations has recently been developed for perturbative CFTs~\cite{Alday:2020eua,Barrat:2025nvu}.
+In particular, in the zero spatial separation limit, thermal two-point functions of identical scalars can systematically be expanded in generalized free field (GFF) correlators, providing strong analytic control.
+
+Parallel developments have taken place on the gravitational side, focusing on boundary correlators in black hole backgrounds (schematically illustrated in Figure~\ref{fig:Setup}). On the gravity side,\footnote{Weakly-coupled gravity corresponds to strong coupling on the CFT side.
+In this paper we consider CFTs in the large $N$ limit with infinite 't~Hooft coupling $\lambda = g_\text{YM}^2 N$ (see Section \ref{subsec:StringyCorrectionsBB} for comments on corrections in $1\lambda$).} it has been established that for identical scalar operators that the spectrum consists of double-trace states together with an infinite tower of multi-stress tensor exchanges, corresponding to gravitons that generate the non-trivial background~\cite{Fitzpatrick:2014vua}.
+In momentum space, closed-form expressions for these correlators have been obtained in terms of the $4d$ $\mathcal{N}=2$ partition functions in the Nekrasov–Shatashvili limit, allowing their analytic structure to be explored~\cite{Aminov:2020yma,Dodelson:2022yvn,Dodelson:2023vrw,Bhattacharya:2025vyi,Grozdanov:2025ulc}.
+In position space, analytic progress has been made to understand the contributions of the multi-stress tensors for non-integer external dimensions $\Delta_\phi$, whereas the treatment of double-trace operators remains more delicate due to subtleties in implementing boundary conditions~\cite{Fitzpatrick:2019zqz,Rodriguez-Gomez:2021pfh,Parisini:2022wkb,Karlsson:2022osn,Parisini:2023nbd,Esper:2023jeq,Ceplak:2024bja}.
+
+Combining the lessons from both sides of the AdS/CFT correspondence, namely by using the asymptotic form of multi-stress tensor coefficients together with the KMS condition, the double-trace sector has been approximated for non-integer $\Delta_\phi$~\cite{Buric:2025anb,Niarchos:2025cdg,Buric:2025fye}.
+However, at integer values of $\Delta_\phi$ this approach breaks down because the contributions from double-trace operators and from graviton exchanges overlap in such a way that the divergent part of their coefficients must cancel precisely for consistency.
+This delicate cancellation has so far obstructed a complete determination of two-point functions at integer $\Delta_\phi$.
+Complementing these analytic results, numerical studies of the scalar wave equation in black hole backgrounds have been carried out both in momentum and in position space~\cite{Bonelli:2022ten,Parisini:2023nbd,Dodelson:2022yvn}.
+
+\begin{figure}[t]
+    \centering
+    \begin{tabularx}{\textwidth}{lr}
+        \BlackHole & \qquad \ThermalCircle
+    \end{tabularx}
+    \caption{Depiction of the setup considered in this paper.  
+    \textbf{Left:} In the AdS/CFT framework, we study correlation functions of two scalar operators in a finite temperature CFT dual to a black hole background. The connecting line represents the propagator, which is non-trivial due to the presence of the horizon. 
+    \textbf{Right:} We focus on the case where both operators lie on the same thermal circle, corresponding to zero spatial separation.}
+    \label{fig:Setup}
+\end{figure}
+
+\bigskip
+
+In this work, we employ analytic bootstrap techniques to study two-point functions of scalar operators with integer scaling dimensions $\Delta_\phi$ in AdS black brane and spherical black hole backgrounds.
+Specializing to the zero spatial separation limit depicted in Figure~\ref{fig:Setup}, we show that the correlators can be obtained by considering three contributions: (1) the KMS inversion of the low-lying multi-stress tensor operators (satisfying $\Delta<2\Delta_\phi$), (2) an infinite number of multi-stress tensor operators (satisfying $\Delta\geq\Delta_\phi$) which can be approximated using the asymptotic form of the thermal OPE coefficients, similarly to what done in ~\cite{Buric:2025anb,Buric:2025fye}, (3) and arc contributions, responsible for cancelling spurious poles created by the resummation of the infinite tower of operators in (2). These spurious poles are the bouncing singularities.
+We demonstrate how all three terms can be computed (or approximated when necessary) by making use of the following expansion in terms of GFF correlators:
+%
+\small
+\begin{equation}
+   \langle \phi(\tau) \phi(0)\rangle_\beta
+    =
+    \sum_{\Delta < 2\Delta_\phi} \frac{a_\Delta}{\beta^{\Delta}} g_\text{GFF}\left(\Delta_\phi-\frac{\Delta}{2},\tau\right)
+    - 2
+    \sum_{\Delta \geq 2\Delta_\phi} \frac{  
+    \text{Res}_{\Delta_\phi} a_\Delta}{\beta^{\Delta}} g^{(1,0)}_\text{GFF}\left(\Delta_\phi-\frac{\Delta}{2},\tau\right)
+    +
+    g_{\text{arcs}}(\tau) \,,
+    \label{eq:IntroEq}
+\end{equation}%
+\normalsize
+where $g_\text{GFF}^{(1,0)} (\Delta,\tau)$ is the derivative of the GFF correlator with respect to scaling dimensions while $\text{Res}_{\Delta_\phi} a_{\Delta}$ is the residue of the OPE coefficient at specific integer $\Delta_\phi$.
+Importantly, the only input needed consists of multi-stress tensor OPE coefficients: a finite number for the first term and an infinite number for the second one.
+The first sum encodes the information about the leading operators in the OPE, and for this reason we expect it to be dominant in real $\tau$ (imaginary time) around $\tau \sim 0$ and $\tau \sim \beta$.
+We calculate this contribution exactly for the black brane and spherically symmetric black hole.
+The second sum generates logarithmic terms and we treat it by approximating the multi-stress tensor OPE coefficient by its asymptotic values.
+Finally, the arcs admit an elegant formulation in terms of GFF correlators with shifted $\tau$, as we show in detail in the paper.
+For the black brane we compare our results to numerical solutions of the scalar wave equation and find good agreement, surprisingly revealing that the first term in~\eqref{eq:IntroEq} seems to be dominant everywhere for real $\tau$.
+We also present evidence that the analytic bootstrap expansion presented above admits a natural interpretation as an expansion in graviton modes around the thermal AdS background.
+Finally, we comment on how higher-curvature corrections also fit into our framework by appropriately modifying the multi-stress tensor OPE coefficients.
+
+\bigskip
+
+The remainder of the paper is organized as follows.  
+Section~\ref{sec:BlackBraneBackground} reviews the thermal analytic bootstrap for identical scalars at zero spatial separation and applies it to black brane backgrounds.
+We compare the resulting correlators with numerical holographic solutions and provide an AdS interpretation in terms of Witten diagrams, computed explicitly up to second order in graviton modes.
+Additionally, we show that higher-curvature corrections can also be captured by our method.
+Section~\ref{sec:BlackHoleBackground} extends the analysis to spherical black holes, deriving the first term in \eqref{eq:IntroEq} by using a new dispersion relation for CFTs on $S^1_\beta \times S^{d-1}_R$.
+Finally, Section~\ref{sec:Conclusions} summarizes our results and discusses possible extensions.
+A set of appendices provides technical details and supplementary material. In Appendix~\ref{app:SphericalGFF} we report the details of the derivation of the GFF correlator on the manifold $S^{1}_\beta \times S^{d-1}_R$.
+In Appendix~\ref{app:ONModelAtLargeN} we provide results for the thermal correlator in the 3$d$ large $N$ vector model.
+In Appendix~\ref{app:TheAsymptoticModel} we comment on the applicability of our method for the case of $\Delta_\phi$ being half-integer.
+We show in particular how the results of~\cite{Buric:2025anb} for the asymptotic model can be interpreted in the analytic bootstrap formalism of~\cite{Barrat:2025nvu}.
+In Appendix~\ref{app:NumericalSolutionOfTheWaveEquation} we provide details on the numerical computation of the non-perturbative thermal correlators through holography, i.e., by solving the wave equation in the AdS black brane background.
+Finally, in Appendix~\ref{app:DetailsOnWittenDiagrams}, we report additional details needed to perform the Witten diagrams computation.
+
+\bigskip
+
+\textbf{Note added:}{ \emph{In the first version of this preprint the contributions coming from the regularization of the diverging OPE coefficients were not taken into account.
+We updated this paper with a systematic way to approximate this contribution, together with arcs as a natural consequence.
+We thank Simon Caron-Huot for bringing this to our attention.
+}}

@@ -1,0 +1,356 @@
+\section{Black hole background}
+\label{sec:BlackHoleBackground}
+
+We now apply the analytic bootstrap framework to holographic thermal correlators in spherically symmetric black hole backgrounds.
+We first extend the analysis of the analytic properties of thermal two-point functions to the case of correlators at finite temperature and finite volume, namely on the geometry $S_\beta^1 \times S_R^{d-1}$, which has seen interesting developments in recent years from a finite temperature point of view \cite{Shaghoulian:2016gol,Gobeil:2018fzy,Alkalaev:2024jxh,Allameh:2024qqp,Buric:2024kxo,David:2024pir,Belin:2025nqd,Buric:2025uqt}. 
+We show that the two-point function in the zero spatial separation limit admits an expansion in finite volume GFF correlators, which is the analogue of~\eqref{eq:ExpansionInGFFtau}. 
+This decomposition is valid for theories whose spectrum contains only operators of integer conformal dimension.
+We specialize this formula to the study of holographic correlators and obtain analytic results for the principal contribution in the case $d=4$.
+
+\subsection{Thermal two-point functions}
+\label{subsec:ThermalTwoPointFunctions2}
+
+We study two-point functions of identical scalar operators at finite temperature and finite volume.
+More precisely, we consider correlators on the geometry $S^1_\beta \times S^{d-1}_R$.
+We denote by $R$ the radius of the $(d-1)$-dimensional sphere. 
+As in the infinite volume case it is convenient to define 
+%
+\begin{equation}
+    g_{\bR}(\tau,x)=\vev{\phi(0,0)\, \phi(\tau,x)}_{\beta/R} \equiv \vev{\phi(0,0)\, \phi(\tau,x)}_{S_\beta^1 \times S_R^{d-1}}\,.
+    \label{eq:gDefinitionR}
+\end{equation}
+%
+We focus on the limit in which the two operators have zero spatial separation and denote the correlator by $g_{\bR}(\tau) \equiv g_{\bR}(\tau,0)$. 
+
+\bigskip
+
+In this section we discuss the adaptation of the bootstrap axioms of Section~\ref{subsec:ThermalTwoPointFunctions} to the finite volume case. 
+
+\paragraph{OPE.} 
+The OPE remains valid on the geometry $S^1_\beta \times S^{d-1}_R$ but converges only when $\tau^2 + x^2 < \min\!\left(\beta^2,\, 4 \pi^2 R^2\right)$.
+In the limit $x=0$, the two-point function admits the following expansion in thermal blocks:
+%
+\begin{equation}
+    g_{\bR}  (\tau)
+    =
+    \frac{1}{\beta^{2\Delta_\phi}}
+    \sum_{\Delta} a_\Delta (\beta/R)\left[\frac{1}{2}\left( \frac{\beta}{R} \right)\text{csch}\left(\frac{\tau}{2 R}\right)\right]^{2 \Delta_\phi-\Delta}\,,
+    \label{eq:OPEFiniteV}
+\end{equation}
+%
+with
+%
+\begin{equation}
+    a_\Delta (\beta/R) = \sum_{\Om:\, \Delta_\Om = \Delta}  f_{\phi\phi \Om} b_\Om (\beta/R) \left(\frac{J!}{2^J (\nu)_J}\right) C^{(\nu)}_{J}(1) \,.
+\end{equation}
+%
+The decomposition is justified by the fact that~\eqref{eq: 1ptfunction} generalizes as follows 
+\cite{Iliesiu:2018fao}:
+%
+\begin{equation}
+    \vev{\mathcal{O}^{\mu_1\ldots \mu_J}}_{\beta/R}=\frac{b(\beta/R)}{\beta^{\Delta}}\left(e^{\mu_1}\ldots e^{\mu_J}-\text{traces}\right)\,.
+\end{equation}
+%
+Starting from this expression, it is possible to express the OPE similarly to the infinite volume case. Then, using finite volume variables leads to the expansion~\eqref{eq:OPEFiniteV}.
+
+\paragraph{KMS condition.}
+The two-point function of identical scalars satisfies the KMS condition which, associated with time reversal symmetry, reads~\cite{Kubo:1957mj,Martin:1959jp}
+%
+\begin{equation}
+    g_\bR(\tau) = g_\bR(\beta-\tau)\,.
+\end{equation}
+%
+At finite volume there is an additional periodicity coming from the sphere geometry $S_R^{d-1}$.
+In this work we focus on correlators at zero-spatial coordinates and thus leave the implication of this condition for future studies.
+
+\begin{figure}[t]
+    \centering
+    \AnalyticStructureTauPolesV
+    \caption{
+    Analytic structure at finite temperature and finite volume for integer spectrum, when the OPE coefficients do not contain poles.
+    Due to the periodicity, poles are now located at every $m \beta$, $m \in \mathbb{Z}$, in the real direction and every $2\pi n R$, $n \in \mathbb{Z}$, in the imaginary direction.
+    The principal part of the correlator is given by the sum of residues of these poles.
+    }
+    \label{fig:AnalyticStructureV}
+\end{figure}
+
+\paragraph{Analytic structure and GFF expansion.}
+In~\cite{Barrat:2025nvu} the authors discuss the analytic structure of finite temperature correlators at infinite volume.
+Here we extend the conclusions to include the case in which the geometry is $S_\beta^1 \times S_R^{d-1}$.
+We focus on the case in which the spectrum consists only of operators of integer dimensions, i.e., we restrict here our analysis to the principal contribution of the correlators, in the sense defined in Section~\ref{subsec:ExactTwoPointFunctionsForIntegerDeltaBB}.
+In the following we describe the associated analytic structure in the complex $\tau$-plane and its consequences.
+
+The restriction to integer conformal dimensions (and no pole in the OPE coefficients) implies that only poles are allowed in the $\tau$-plane.
+Because of the compact space, the poles are replicated not only along the real $\tau$-axis but also along the imaginary $\tau$-axis, together with their Matsubara images.
+This can be seen by noticing that the zero-temperature finite volume two-point function is given by 
+%
+\begin{equation}
+    \langle \phi(\tau)\phi(0) \rangle_{\mathbb{R} \times S_R^{d-1}} 
+    = \left[\frac{1}{2R}\text{csch}\left( \frac{\tau}{2 R}\right)\right]^{2\Delta_\phi}\,,
+\end{equation}
+%
+which has poles on the imaginary $\tau$-axis corresponding to UV images located at $i \tau = 2 \pi R k$, $k \in \mathbb{Z}$. 
+Equivalently, this follows from the observation that
+%
+\begin{equation}
+    \text{d}s^2_{\mathbb{R}^{d}} = \text{d}r^2+ r^2\, \text{d}s^2_{S_R^{d-1}} 
+    = \frac{e^{2\tau/R}}{R^2} \left(\text{d}\tau^2+ R^2 \text{d}s^2_{S_R^{d-1}}\right) 
+    = \frac{e^{2\tau/R}}{R^2}\, \text{d}s^2_{\mathbb{R}\times S_{R}^{d-1}}\,.
+\end{equation}
+%
+We conclude that the analytic structure of the principal part of thermal correlators at finite volume for integer $\Delta_\phi$ is the one presented in Figure~\ref{fig:AnalyticStructureV}.
+
+It is now straightforward to apply Cauchy's integral formula to rewrite the correlator as
+%
+\begin{equation}
+    g_{\bR}(\tau) = \oint_{\mathcal{C}_0} \frac{\text{d}\tau'}{2\pi i}\, \frac{g_{\bR}(\tau')}{\tau'-\tau}\,,
+\end{equation}
+%
+which can then be expressed as a sum over residues:
+%
+\begin{equation}
+    g_{\bR}(\tau)
+    =
+    - \sum_{m=-\infty}^\infty \sum_{n=-\infty}^\infty 
+    \underset{\tau'=0}{\text{Res}} \left[ \frac{g_{\bR}(\tau')}{\tau'-\tau+m\beta+2\pi i nR} \right] 
+    + g_\text{arcs}(\tau)\,.
+\end{equation}
+%
+The next step is to substitute the OPE into this expression, which yields
+%
+\begin{align}
+    g_{\bR}(\tau)
+    &=
+    -\frac{1}{\beta^{2\Delta_\phi}}\sum_{\Delta} a_\Delta (\beta/R)\left( \frac{\beta}{2R} \right)^{2 \Delta_\phi-\Delta} \sum_{m=-\infty}^\infty \sum_{n=-\infty}^\infty 
+    \underset{\tau'=0}{\text{Res}} \left[ \frac{\sinh^{2 \Delta_\phi-\Delta}\left(\frac{\tau'}{2 R}\right)}{\tau'-\tau+m\beta+2\pi i nR} 
+    \right] \notag \\
+    & \phantom{=\ } + g_\text{arcs}(\tau)\,.
+\end{align}
+%
+The residues reduce to propagators in the complex $\tau$-plane, shifted along both the real and imaginary directions.
+Moreover, they give a non-zero contribution only for $\Delta \leq 2\Delta_\phi-1$. 
+After performing the sum over images, we identify each block accompanying an OPE coefficient with a GFF correlator, producing the decomposition
+%
+\begin{equation}
+    g_\text{pr} (\tau)
+    =
+    \sum_{\Delta} \frac{a_\Delta}{\beta^{\Delta}} g_{\text{GFF}}\left(\Delta_\phi - \frac{\Delta}{2}, \tau\right) 
+    +
+    g_\text{arcs}(\tau)\,,
+    \label{eq:ExpansionInGFFtauV}
+\end{equation}
+%
+where the GFF blocks are defined as (see Equations~\eqref{eq: GFF result} and~\eqref{eq: coeff c})
+%
+\begin{equation} \label{eq:Gfffinitevol}
+    g_{\text{GFF},\bR} (\Delta,\tau)
+    =
+     \frac{1}{\beta^{2\Delta}\Gamma(2\Delta)} \sum_{\ell=1}^{\Delta} \left(\frac{\beta^2}{R^2} \right)^{\Delta-\ell}c(\Delta, \ell) \left[ \psi_{e^{- \beta/R}}^{(2 \ell-1)}\left(\frac{\tau}{\beta}\right)+\psi_{e^{- \beta/R}}^{(2 \ell-1)}\left(1-\frac{\tau}{\beta}\right) \right]  \ ,
+\end{equation}
+%
+where $\psi^{(n)}_q (z)$ is the $n$-th derivative of the $q$-Polygamma function defined as
+%
+\begin{equation}
+    \psi^{(n)}_q (z)
+    =
+    \frac{\pd^n \psi_q (z)}{\pd z^n}\,, \qquad
+    \psi_q (z)
+    =
+     \frac{\pd }{\pd z}\log \Gamma_q (z)\,,
+\end{equation}
+%
+with $\Gamma_q (z)$ the $q$-Gamma function.\footnote{The $q$-Gamma function can be defined as $\Gamma_q(x) = (1-q)^{1-x}\prod_{i}\left(1-q^{i+1}\right)/(1-q^{i+x})$.} The derivation of the thermal finite volume GFF correlators and their basic properties can be found in Appendix~\ref{app:SphericalGFF}.
+As a consistency check, in Appendix~\ref{app:ONModelAtLargeN}, we show that the two-point function of lightest scalars in the large $N$ limit of the $3d$ $\mathrm O(N)$ model satisfies the expansion in~\eqref{eq:ExpansionInGFFtauV}.
+
+The black hole correlators are expected to additionally consist of regularized and arc contributions, as discussed in Section~\ref{subsec:ExactTwoPointFunctionsForIntegerDeltaBB} for the black brane.
+We reserve the study of these contributions to future work, however we note that there is no apparent obstacle in developing a strategy similar to the one used for the black brane background.
+
+\paragraph{Boundedness conditions.}
+As in the infinite volume case, the correlator is bounded in the complex $\tau$-plane by its value on the real axis,
+%
+\begin{equation}\label{eq:boundessBH}
+   |g(\tau)| \;\geq\; |g(\tau + i \eta)|\,, 
+   \qquad \tau, \eta \in \mathbb{R}\,,
+\end{equation}
+%
+and also by its value on the imaginary axis,
+%
+\begin{equation}\label{eq:boundessBH2}
+   |g(i \eta)| \;\geq\; |g(\tau + i \eta)|\,, 
+   \qquad \tau, \eta \in \mathbb{R}\,.
+\end{equation}
+%
+The proofs are available in the literature for the infinite volume case~\cite{Fidkowski:2003nf,Barrat:2025nvu} and can be straightforwardly adapted to the finite volume case.
+
+\paragraph{Clustering condition.}
+At finite volume the clustering condition no longer holds.
+Additionally the real-time correlators (such as the Wightman correlator) is periodic in $t=i\tau$ and thus the limit  $t\to\infty$ is not sufficient to fix the arc contributions.
+Fixing the arcs is a very interesting problem on its own and we leave this to future work.\footnote{For the sake of clarity, note that the arcs are unique up to a constant with respect to the position of the operator.
+This constant is however a function of the dimensionless radius $\beta/R$.}
+
+\subsection{Holographic thermal correlators}
+\label{subsec:HolographicThermalCorrelators2}
+
+We consider, as before, a free massive scalar field in the bulk, described by the action \eqref{eq:gravityaction}, with the difference that the spatial integral is now over the spatial sphere.
+The black hole background corresponding to a spherical horizon can be written as
+%
+\begin{equation}
+    \text{d}s^2 =
+    \left(1+\frac{f(z)}{z^2}\right) \text{d}\tau^2
+    + \frac{\text{d}z^2}{z^4 \bigl(1+h(z)/z^2\bigr)}
+    + \frac{\text{d}\Omega_{d-1}^2}{z^2}\,,
+    \label{eq:metricBH}
+\end{equation}
+%
+where $\text{d}\Omega_{d-1}^2$ is the metric on the $(d-1)$-dimensional sphere.  
+The asymptotic AdS boundary conditions again constrain the functions $f(z)$ and $h(z)$ as
+%
+\begin{equation}
+    f(z) = 1 - f_0 z^d + \ldots, 
+    \qquad 
+    h(z) = 1 - h_0 z^d + \ldots\,.
+    \label{eq:fandhBH}
+\end{equation}
+%
+In~\cite{Fitzpatrick:2019zqz} it was shown that conformal invariance on the boundary requires $f_0 = h_0$ as for the black brane.
+
+\paragraph{Black hole spectrum.}
+The operator spectrum in the black hole background differs slightly from the black brane case presented in~\eqref{eq:BlackBraneSpectrum}. 
+In addition to the multi-stress tensor operators $[T^n]$, operators of the schematic form $\partial^\ell T^{n}$ must also be included, where the derivatives are arranged such that they produce conformal primaries. 
+A list of the lightest such operators can be found in Table~6 of~\cite{Fitzpatrick:2019zqz}. 
+Starting at $\Delta = 10$, additional operators of this type appear in the spectrum of the black hole background with respect to the black brane.
+
+For the low-lying spectrum, i.e., $\Delta \leq 8$, the OPE coefficients coincide with the black brane ones given in~\eqref{eq:a42}--\eqref{eq:a80} when expressed in terms of $f_0$.
+However, to make contact with the finite temperature and volume CFT, in the black hole background the dimensionless quantity $\tilde{f}_0$ should be replaced by
+%
+\begin{align} 
+    \tilde{f}_0 = \frac{1}{4} \left(-\frac{\beta^4}{R^4} 
+    - 2\pi^2 \frac{\beta^2}{R^2}
+    \pm 2\pi^3 \sqrt{\pi^2 - 2\frac{\beta^2}{R^2}} 
+    + 2\pi^4\right)\,,
+    \label{eq:newtildef}
+\end{align}
+%
+which we obtain by resolving the black hole singularity, i.e.,
+%
+\begin{align}
+    \frac{R}{\beta}
+    =
+    \left.
+    \frac{1}{4\pi}
+    \frac{\mathrm{d}(f(z)/z^2)}{\mathrm{d}z}
+    \right|_{z=z_\text{H}}\;,
+\end{align}
+%
+and ensuring that $\tilde f_0$ reduces to the black brane expression given in \eqref{eq:f0} as we take $R\to\infty$. In Equation \eqref{eq:newtildef} the two signs correspond to the two possible solutions, associated to a \textit{small} black hole ($-$) and a \textit{large} black hole ($+$).
+Although in the following we are agnostic about the choice of solution, we mention that the small black hole is known to be unstable thermodynamically while the large one is stable~\cite{Hawking:1982dh,Witten:1998zw,Jokela:2015sza}.
+
+It should be noticed that, while in the black brane case $\tilde{f}_0$ (and thus the one-point functions of multi-stress tensor operators) is a constant, in the black hole case $\tilde{f}_0$ becomes a \textit{function} of the dimensionless ratio $\beta/R$. 
+Consequently, the thermal one-point functions of the multi-stress tensor operators also depend non-trivially on $\beta/R$.
+
+In the following we apply the analytic bootstrap framework (of which Equation~\eqref{eq:ExpansionInGFFtauV} is the keystone) to holographic setups in the strong-coupling regime in order to derive the principal contribution to two-point functions of scalar operators.
+As already mentioned, additional operators of the schematic form $\partial^\ell T^{n}$ with conformal dimensions $\Delta = dn + \ell$ also appear. 
+The method of~\cite{Fitzpatrick:2019zqz} can be extended to compute the associated OPE coefficients.\footnote{See in particular Appendix~A therein, in which exact expressions were obtained for the operators up to dimension $\Delta = 10$ (see Equations~(5.25)--(5.30)), which consist of two stress tensors and two derivatives.}
+
+\subsection{Two-point functions for integer $\Delta_\phi$ in $4d$}
+\label{subsec:ExactTwoPointFunctionsForIntegerDeltaBH}
+
+As noted in~\cite{Fitzpatrick:2019zqz} and reviewed above, the OPE coefficients for the multi-stress tensor sector for the black brane and spherical black hole can be computed directly from the equations of motion in AdS.
+We can therefore immediately expand in GFF blocks, following the same logic as in Section~\ref{sec:BlackBraneBackground}, in order to derive the principal contributions to the associated correlators.
+We focus again on the integer $\Delta_\phi$ case.\footnote{For the non-integer case it would be interesting to develop a finite-volume approximation similar to the asymptotic model of~\cite{Buric:2025fye}.}
+
+Using the finite-volume GFF correlator given in Appendix~\ref{app:SphericalGFF} we define to streamline the notation the object
+%
+\begin{equation}
+    \mathcal{B}_{\beta/R}^{(\ell)}(\tau)=\psi _{e^{-\beta/R}}^{(\ell)}\left(\frac{\tau}{\beta} \right)+\psi _{e^{-\beta/R}}^{(\ell)}\left(1-\frac{\tau}{\beta} \right) \,.
+\end{equation}
+%
+We readily obtain the following expressions: 
+%
+{\allowdisplaybreaks
+\begin{align}
+    &\Delta_\phi = 1: \quad && g_{\text{pr},\bR} (\tau) = \frac{1}{\beta^2} \mathcal{B}_{\beta/R}^{(1)}(\tau) 
+    \,, \label{eq:CorrelatorFiniteV1} \\[6pt]
+    &\Delta_\phi = 2: && g_{\text{pr},\bR} (\tau) =  \frac{1}{\beta^4} \left[\frac{1}{6} \mathcal{B}_{\beta/R}^{(3)}(\tau) -\frac{1}{6} \left(\frac{\beta}{R}\right)^2 \mathcal{B}_{\beta/R}^{(1)}(\tau)\right] 
+    \,, \\[6pt]
+    &\Delta_\phi = 3: && g_{\text{pr},\bR} (\tau) = \frac{1}{\beta^6} \left[\frac{1}{120} \mathcal{B}_{\beta/R}^{(5)}(\tau)-\frac{1}{24} \left(\frac{\beta}{R}\right)^2 \mathcal{B}_{\beta/R}^{(3)}(\tau)+ \frac{1}{30} \left(\frac{\beta}{R}\right)^4 \mathcal{B}_{\beta/R}^{(1)}(\tau)\right] \notag \\
+    & && \phantom{g_{\bR} (\tau) =\ } + {\textcolor{orange}{a_T\left(\beta/R\right)}} \frac{1}{\beta^6}  \mathcal{B}_{\beta/R}^{(1)}(\tau)  
+    \,, \\[6pt]
+    &\Delta_\phi = 4: && g_{\text{pr},\bR} (\tau) = \frac{1}{\beta^8}\left[\frac{1}{5040}\mathcal{B}_{\beta/R}^{(7)}(\tau)-\frac{1}{360} \left(\frac{\beta}{R}\right)^2 \mathcal{B}_{\beta/R}^{(5)}(\tau)+\frac{7}{720} \left(\frac{\beta}{R}\right)^4 \mathcal{B}_{\beta/R}^{(3)}(\tau)\right. \notag \\
+    &  && \phantom{g_{\bR} (\tau) =\ } \left. -\frac{1}{140} \left(\frac{\beta}{R}\right)^6 \mathcal{B}_{\beta/R}^{(1)}(\tau)\right] + {\textcolor{orange}{a_T\left(\beta/R\right)}} \frac{1}{\beta^8}  \left[\frac{1}{6} \mathcal{B}_{\beta/R}^{(3)}(\tau)\right. \notag\\
+    & && \phantom{g_{\bR} (\tau) =\ } \left. -\frac{1}{6} \left(\frac{\beta}{R}\right)^2 \mathcal{B}_{\beta/R}^{(1)}(\tau)\right]
+    \,, \\
+    &\Delta_\phi = 5: && g_{\text{pr},\bR} (\tau) = \frac{1}{\beta^{10}}
+    \left[
+    \frac{1}{362880}\mathcal{B}_{\beta/R}^{(9)}(\tau)
+    - \frac{1}{12096} \left(\frac{\beta}{R}\right)^2 \mathcal{B}_{\beta/R}^{(7)}(\tau) \right. \notag \\
+    &  && \phantom{g_{\bR} (\tau) =\ } \left.
+    +\frac{13}{17280} \left(\frac{\beta}{R}\right)^4 \mathcal{B}_{\beta/R}^{(5)}(\tau)
+    -\frac{41}{18144} \left(\frac{\beta}{R}\right)^6 \mathcal{B}_{\beta/R}^{(3)}(\tau) \right. \notag \\
+    &  && \phantom{g_{\bR} (\tau) =\ } \left.
+    +\frac{1}{630} \left(\frac{\beta}{R}\right)^8 \mathcal{B}_{\beta/R}^{(1)}(\tau)
+    \right]
+    + {\textcolor{orange}{a_T\left(\beta/R\right)}} \frac{1}{\beta^{10}} \left[\frac{1}{120} \mathcal{B}_{\beta/R}^{(5)}(\tau)-\frac{1}{24} \left(\frac{\beta}{R}\right)^2 \right. \notag \\
+    &  && \phantom{g_{\bR} (\tau) =\ } \left. \mathcal{B}_{\beta/R}^{(3)}(\tau)+ \frac{1}{30} \left(\frac{\beta}{R}\right)^4 \mathcal{B}_{\beta/R}^{(1)}(\tau)\right]
+    + {\textcolor{purple}{a_{[T^2]}\left(\beta/R\right)}} \frac{1}{\beta^{10}} \mathcal{B}_{\beta/R}^{(1)}(\tau) \notag \\
+    &  && \phantom{g_{\bR} (\tau) =\ }.
+    \label{eq:CorrelatorFiniteV5}
+\end{align}
+}%
+This reproduces the pattern observed for the black brane background in~\eqref{eq:ExpansionGFFDelta1ff}--\eqref{eq:ExpansionGFFDelta5ff}. 
+The final closed form of these principal contributions can be found by using~\eqref{eq:newtildef} to obtain
+%
+\begin{align}
+    {\textcolor{orange}{a_T\left(\beta/R\right)}}
+    &=
+    \frac{\Delta_\phi }{160} \left(-\frac{\beta^4}{R^4} 
+    - 2\pi^2 \frac{\beta^2}{R^2}
+    \pm 2\pi^3 \sqrt{\pi^2 - 2\frac{\beta^2}{R^2}} 
+    + 2\pi^4\right)\,, \\
+    {\textcolor{purple}{a_{[T^2]}\left(\beta/R\right)}}
+    &=
+    {\textcolor{orange}{a_T\left(\beta/R\right)}}^2
+    \frac{63 \Delta_\phi ^4-413 \Delta_\phi ^3+672 \Delta_\phi ^2-88 \Delta_\phi +144}{126 \Delta_\phi(\Delta_\phi -4) (\Delta_\phi -3) (\Delta_\phi -2) }\,.
+\end{align}
+%
+The principal contributions of the correlators can be obtained by inserting these values in~\eqref{eq:CorrelatorFiniteV1}--\eqref{eq:CorrelatorFiniteV5}.
+Results for higher $\Delta_\phi$ can be derived in the same way, provided sufficient knowledge of multi-stress tensor OPE coefficients.
+
+It would be of fundamental importance to compute the regularized and arc contributions for the black hole case as well, similarly to the black brane case in Section~\ref{subsec:ExactTwoPointFunctionsForIntegerDeltaBB}.
+However, the lack of an asymptotic form for the OPE coefficients prevents us from studying the arc contributions, whose starting point is the location of the bouncing singularity in the complex $\tau$-plane.
+Secondly, although we expect the higher multi-stress tensor contributions to be regularized as in Equation~\eqref{eq: greg}, the formula~\eqref{eq:Gfffinitevol} prevents an exact computation of the derivative of the GFF block for the time being.
+Finally, finite volume correlators do not satisfy the clustering property~\eqref{eq:clustering} and, as a result, the arc contributions cannot be completely fixed.
+Future work will be dedicated to a deeper understanding of correlators in the black hole background.
+
+A non-trivial check is the fact that the two-point function at finite volume should reproduce the one at infinite volume, i.e., the black brane, in the infinite volume limit.
+Since our thermal two-point functions are made by a finite sum over GFF correlators it is enough to show that this is the case for the GFF correlator.
+This is discussed in~Appendix \ref{app:SphericalGFF}, and indeed the correlators in this section reduce to the ones listed in \eqref{eq:CorrelatorFiniteV1}-- \eqref{eq:CorrelatorFiniteV5}.
+This limit additionally provides a constraint or a check on the expected regularized and arc contributions.
+
+In the case of the black brane, we successfully compared our approximate analytic solution with the numerical solution of the wave equation. 
+However, for the spherical black hole case, there are additional limitations which we discuss now. 
+First, obtaining an accurate numerical solution is technically more challenging due to the increased complexity of the wave equation.
+Second, the analytic solutions for the black hole background contains an ambiguity encoded in an arbitrary function $\kappa_{\Delta_\phi}(\beta/R)$. 
+By fixing $\beta$ and $R$, one could in principle tune this function to match the numerical result; however, such procedure reduces the discrepancy in an (almost) arbitrary way. 
+For this reason, we do not consider the numerical solution of the wave equation as a meaningful consistency check in this case.\footnote{It would be interesting to develop a more stable and precise way to solve the wave equation numerically.} Note that the fact that the solution is unique up to a constant in the kinematics is already a check of our correlators.
+
+The Witten diagram interpretation discussed in Section~\ref{subsec:BulkInterpretationInWittenDiagramsBB} also differs in the black hole case. 
+The expansion proposed in Section~\ref{subsec:BulkInterpretationInWittenDiagramsBB} effectively corresponds to a large $\beta$ expansion, which is less meaningful in the black hole background since solutions exist only for $\beta^2 < \pi^2 R^2 / 2$.\footnote{This can be seen from the fact that the square root in Equation~\eqref{eq:newtildef} is real only for these values of $\beta/R$.}
+Whether an alternative bulk interpretation of these blocks exists remains an open question, which we plan to revisit in future work.
+
+Let us also comment that, according to the ETH, the thermal two-point function is related to a zero-temperature four-point function of the form
+%
+\begin{equation}
+    g_{\bR}(\tau,x) \sim \vev{\mathcal{O}_H (\infty) \phi(z,\zb) \phi(1) \mathcal{O}_H(0)}\,,
+\end{equation}
+%
+where the dimension of the heavy operator $\Delta_H$ is taken to be large and $z, \zb$ are flat four-point cross-ratios. 
+The holographic realization of this correspondence has been extensively studied in~\cite{Kulaxizi:2018dxo,Karlsson:2019dbd,Li:2019zba,Karlsson:2019qfi,Parnachev:2020fna,Li:2020dqm,Karlsson:2020ghx,Karlsson:2021duj,Dodelson:2022yvn}.
+However, the case in which the dimension of the light scalar operator $\Delta_\phi$ is an integer turns out to be more subtle and technically challenging, and only limited data are currently available~\cite{Li:2019zba,Li:2020dqm}.
+Having analytic expressions for thermal two-point functions may thus prove useful, as they can be directly compared with heavy–heavy–light–light correlator data. 
+This provides an additional motivation to further investigate the thermal two-point function at non-zero spatial separation, where the degeneracy in spin is lifted.
+In this regime, one could also identify which contributions are perturbative and which are non-perturbative in the large-spin expansion, potentially allowing new predictions for these correlation functions.
+
+Finally, as discussed in Section~\ref{subsec:StringyCorrectionsBB}, it is also possible to include higher-curvature corrections in the computation of the correlation functions. 
+As in the black brane case, the operator spectrum remains unchanged; the only difference is that the OPE coefficients of the multi-stress tensor operators now depend on the Wilson coefficients multiplying the higher-curvature terms, or equivalently on the parameters $f_4, h_4, \ldots$. 
+Since the procedure to compute these corrections is identical to that described in Section~\ref{subsec:StringyCorrectionsBB}, and the resulting expressions are not particularly illuminating, we do not report them here.

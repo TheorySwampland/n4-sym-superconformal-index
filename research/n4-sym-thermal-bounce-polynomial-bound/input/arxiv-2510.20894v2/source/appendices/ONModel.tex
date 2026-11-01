@@ -1,0 +1,106 @@
+\section{$3d$ vector model at large $N$ on $S_\beta \times S_R^2$}
+\label{app:ONModelAtLargeN}
+
+The goal of this appendix is to show that the expansion in~\eqref{eq:ExpansionInGFFtauV} applies to the $\mathrm{O}(N)$ model at large $N$ for $d=3$.
+After performing the Hubbard–Stratonovich transformation, the Lagrangian of the model can be written as
+%
+\begin{equation}
+    \mathcal{L} = \frac{1}{2} (\partial_\mu \phi_i)^2 + \frac{1}{2} \sigma\, \phi_i \phi_i\,,
+\end{equation}
+%
+where $\sigma$ is the Hubbard–Stratonovich field. 
+The corresponding thermal two-point function $\vev{\phi \phi}_{\beta/R}$ reads
+%
+\begin{equation}\label{eq:ONmodelcorre}
+    g_{\beta/R}(\tau) = \frac{1}{4\pi R^2 \beta} 
+    \sum_{n=-\infty}^\infty \sum_{l=0}^\infty 
+    \frac{(2l+1)\, e^{\frac{2\pi i n \tau}{\beta}}}
+    {\frac{(2\pi n)^2}{\beta^2} + \frac{l(l+1)}{R^2} + m_\text{th}^2(\beta/R)}\,,
+\end{equation}
+where $m_\text{th}^2(\beta/R) = \vev{\sigma}_{\beta/R}$ is the thermal mass. 
+
+We now establish two facts:  
+(i) the two-point function in~\eqref{eq:ONmodelcorre} can be decomposed as a sum over GFF two-point functions;  
+(ii) the coefficients of such an expansion can be interpreted as thermal OPE coefficients (at finite volume, thus depending on the dimensionless ratio $\beta/R$) corresponding to the operators appearing in the $\phi \times \phi$ OPE.
+
+\paragraph{GFF decomposition.}
+Starting from~\eqref{eq:ONmodelcorre}, one can observe -- by analogy with the infinite volume case -- that the expansion of the correlator in powers of $m_\text{th}^2$ is equivalent to an OPE expansion. 
+Indeed,
+%
+\begin{equation}\label{eq:GFFexpansion}
+    g_{\bR}(\omega_n) 
+    = \sum_{m} \frac{m_\text{th}^{2m}(\beta/R)}{\Gamma(2m+1)}\, 
+    g_{\text{GFF},\bR}(1-2m,\omega_n)\,,
+\end{equation}
+%
+where
+%
+\begin{equation}
+    g_{\text{GFF},\bR}(1-2m,\omega_n)
+    = (-1)^m \Gamma(2m+1)
+    \sum_{l=0}^\infty 
+    \frac{2l+1}
+    {\left(\frac{\omega_n^2}{\beta^2} + \frac{l(l+1/2)}{R^2}\right)^{m+1}}\,,
+\end{equation}
+%
+following the general result obtained in Section 2.4.2 of \cite{Barrat:2025nvu}.
+
+\paragraph{Interpretation of the coefficients.}
+The interpretation of the coefficients in~\eqref{eq:GFFexpansion} follows as in the infinite volume case.
+Since the spectrum does not change, the operators contributing to the OPE remain the same:
+%
+\begin{align}\label{eq:operatorONlargeN}
+    &\text{Double-twist operators } [\phi \phi]_{n,J}: && 
+    \Delta_{n,J} = 2\Delta_\phi + 2n + J\,, \notag \\[4pt]
+    &\text{Scalar operators } \sigma^m: && 
+    \Delta_{\sigma^m} = 2m\,.
+\end{align}
+%
+The identity operator is of course also present. 
+Other operators, related to those above by the equations of motion, may also appear.
+For example, $\phi \sigma \phi$ is equivalent to $\phi \Box \phi=[\phi \phi]_{1,0}$, since the equations of motion imply $\Box \phi \sim \sigma \phi$. 
+Operators such as $\phi \sigma \partial_\mu \partial_\nu \phi$ have dimension $\Delta = 2\Delta_\phi + 2$ and are degenerate with $\phi \Box \partial_\mu \partial_\nu \phi=[\phi \phi]_{1,2}$; even reinstating spatial dependence (and hence spin) does not lift this degeneracy. 
+Therefore, the relevant operators can all be recast as those in~\eqref{eq:operatorONlargeN} (plus degenerate descendants). 
+
+Since the double-twist operators do not contribute, since their momentum space blocks vanish, the operators appearing in~\eqref{eq:GFFexpansion} must correspond to $\sigma^m$. 
+The corresponding OPE coefficients are directly read from the expansion:
+%
+\begin{equation}\label{eq:sigmam}
+    a_{\sigma^m}(\beta/R) = \frac{m_\text{th}^{2m}(\beta/R)}{\Gamma(2m+1)}\,.
+\end{equation}
+%
+The dependence of these one-point functions on the dimensionless ratio $\beta/R$ is encoded in the thermal mass $m_\text{th}$, which acquires a finite volume correction depending on the sphere radius. 
+For large $R$, the expansion found in~\cite{David:2024pir} reads
+%
+\begin{equation}
+    m_\text{th}(\beta/R) = \frac{1}{\beta} 
+    \left(\log\varphi^2 + \frac{1}{24 \log\varphi^2}\, \frac{\beta^2}{R^2} + \frac{55 + 32 \sqrt{5}\log\varphi^2}{28800\log^3\varphi^2}\frac{\beta^4}{R^4}+\ldots \right)\,.
+\end{equation}
+%
+It would be interesting to recover the OPE coefficients~\eqref{eq:sigmam} independently; this has already been done in~\cite{David:2024pir} for the lowest-lying operators.
+
+For completeness, we note that obtaining a closed-form expression for~\eqref{eq:ONmodelcorre} in position space is difficult, even in the infinite volume limit, where only a Bessel function expansion is known. 
+However, when the correlator is restricted to the thermal circle, a closed form for $g_{\beta/R}(\omega_n)$ can be derived. 
+Finally, we can perform the sum over the spherical modes labelled by $l$. We define $\tilde{m}_{\text{th}}^2=m_{\text{th}}^2-\frac{1}{4 R^2}$ to rewrite the series as follows
+\begin{equation}
+    \frac{1}{4\pi R^2 \beta}\sum_{l=0}^{\infty}\frac{2l+1}
+     {\frac{(2\pi n)^2}{\beta^2} + \frac{(l+1/2)^2}{R^2} + \tilde{m}_\text{th}^2}=\frac{1}{16\pi \beta}\sum_{l=0}^{\infty}\frac{2l+1}
+     {\frac{R^2}{4}\left[\frac{(2\pi n)^2}{\beta^2}+ \tilde{m}_\text{th}^2\right] + (2l+1)^2 }
+\end{equation}
+If we define $a=\frac{R^2}{4}\left[\frac{(2\pi n)^2}{\beta^2}+ \tilde{m}_\text{th}^2\right]$, then the series to solve can be rewritten as 
+\begin{equation}
+   \frac{1}{4\pi R^2 \beta} \sum_{l=0}^{\infty}\frac{2l+1}
+     {\frac{(2\pi n)^2}{\beta^2} + \frac{(l+1/2)^2}{R^2} + \tilde{m}_\text{th}^2}=\frac{1}{16\pi \beta}\sum_{l=0}^{\infty}\frac{2l+1}
+     {a + (2l+1)^2} \, .
+\end{equation}
+We can resum the series by noticing that
+\begin{align}
+    \sum_{l=0}^{\infty}\frac{2l+1}
+     {a + (2l+1)^2}&=\frac{1}{4}\sum_{l=0}^{\infty}\left(\frac{1}
+     {l+\frac{1+i \sqrt{a}}{2}}+\frac{1}
+     {l+\frac{1-i \sqrt{a}}{2}}\right)\\&=-\frac{1}{4} \left[ \psi\left(\frac{1+i \sqrt{a}}{2} \right)+\psi\left(\frac{1-i \sqrt{a}}{2} \right)\right] \ ,
+\end{align}
+where $\psi$ is the Digamma function. Putting everything together, the result is 
+\begin{equation}
+    g_{\beta/R}(\omega_n)=-\frac{e^{ i \omega_n \tau}}{64\pi \beta} \left[ \psi\left(\frac{1}{2}+i\frac{R}{4} \sqrt{\omega_n^2+\tilde{m}_{\text{th}}^2}\right)+\psi\left(\frac{1}{2}-i\frac{R}{4} \sqrt{\omega_n^2+\tilde{m}_{\text{th}}^2}\right)\right] \ .
+\end{equation}

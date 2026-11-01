@@ -1,0 +1,479 @@
+\section{Details on Witten diagrams}
+\label{app:DetailsOnWittenDiagrams}
+
+In this appendix we gather details about the calculation of the Witten diagrams up to $\mathrm{O} (\veps^{2d})$ performed as support for the statements of Section \ref{subsec:BulkInterpretationInWittenDiagramsBB}. We start by defining the zero-temperature bulk-to-boundary and bulk-to-bulk propagators,
+%
+%
+\begin{align}
+    K^{(\text{AdS})}_\Delta (z_1, \tau_{12}, x_{12})
+    &=
+    \Cm_\Delta \left( \frac{z_1}{z_1^2 + \tau_{12}^2 + x_{12}^2} \right)^\Delta\,,
+    \label{eq:AdSBulkToBoundaryPropagator} \\
+    G^{(\text{AdS})}_\Delta (z_{12}, \tau_{12}, x_{12})
+    &=
+    2^\Delta \tilde{\Cm}_\Delta \xi_{12}^\Delta\, _2F_1 \left( \frac{\Delta}{2}, \frac{\Delta + 1}{2}; \Delta + 1 - \frac{d}{2}; \xi_{12}^2 \right)\,,
+    \label{eq:AdSBulkToBulkPropagator}
+\end{align}
+%
+as well as the normalization constants
+%
+\begin{align}
+    \left. \Cm_\Delta \right|_{\Delta > d/2}
+    &=
+    \frac{\Gamma(\Delta)}{\pi^{d/2} \Gamma(\Delta-d/2)}\,,
+    \label{eq:Cm} \\
+    \Cm_{d/2}
+    &= \frac{\Gamma(d/2)}{2 \pi^{d/2}}\,,
+    \label{eq:CmSpecial} \\
+    \tilde{\Cm}_\Delta
+    &=
+    \frac{\Gamma(\Delta) \Gamma(\Delta - d/2 - 1/2)}{(4 \pi)^{(d+1)/2} \Gamma(2\Delta -d + 1)}\,,
+    \label{eq:tildeCm}
+\end{align}
+%
+and the kinematic variable
+%
+\begin{equation}
+    \xi_{12}
+    =
+    \frac{2 z_1 z_2}{z_1^2 + z_2^2 + \tau_{12}^2 + x_{12}^2}\,,
+    \label{eq:xiDefinition}
+\end{equation}
+%
+which satisfies $|\xi_{12}| \leq 1$. To perform explicit computations, it will be useful to use the Fefferman--Graham (FG) metric, which takes the form
+%
+\begin{equation}
+    \text{d}s^2
+    =
+    \frac{\ell^2}{\rho^2}
+    \left(
+    \text{d}\rho^2 + (1+a)^{4/d-2} (1-a)^2 \text{d}\tau^2 + (1+a)^{4/d} \text{d}x^2
+    \right)\,,
+    \label{eq:FGMetric}
+\end{equation}
+%
+where we have defined the variable
+%
+\begin{equation}
+    \rho
+    =
+    z
+    \left(
+    \frac{2}{1+\sqrt{1-f_0 z^d}}
+    \right)^{2/d}\,,
+    \label{eq:rhoDefinition}
+\end{equation}
+%
+as well as
+%
+\begin{equation}
+    a
+    =
+    \frac{f_0}{4} \rho^d\,.
+    \label{eq:aDefinition}
+\end{equation}
+%
+In the following subsections, we present the details of the metric that appear in the expansion \eqref{eq:ExpandedMetric}, give the integral identities, and  compute the diagrams order by order in $\varepsilon^d$.
+
+\paragraph{Metric identities.}
+\label{subsec:MetricIdentities}
+
+We present in this section useful results and identities for the expanded metric in the FG gauge.
+In general, the determinant of the metric takes the following form:
+%
+\begin{equation}
+    \sqrt{g}
+    =
+    \sqrt{g_\text{AdS}}
+    \left[
+    1 + \frac{1}{2} \veps^{2d} \left( h^{(2d)} - \frac{1}{2} h^{(d)}_{MN} h^{(d)\, MN} \right) + \ldots
+    \right]\,,
+    \label{eq:DetExpansion}
+\end{equation}
+%
+where we have not used an explicit form for $h$ yet but anticipated that the first correction $h^{(d)}$ is traceless.
+The determinant of the AdS metric is given by
+%
+\begin{equation}
+    \sqrt{g_\text{AdS}}
+    =
+    \left( \frac{\ell}{\rho} \right)^{d+1}\,.
+    \label{eq:DetAdS}
+\end{equation}
+%
+The first-order correction to the AdS metric can be determined by expanding the metric at small temperature.
+We find for the first-order correction and its inverse
+%
+\begin{align}
+    h^{(d)\, MN} &= \left( \frac{\rho}{\ell} \right)^{d+2} \left( \frac{4 \pi}{d} \right)^d \frac{1}{d}\ \text{diag}\, \left( 0, -(d-1), 1, \ldots, 1) \right)^{MN}\,,
+    \label{eq:MetricFirstOrder} \\
+    h^{(d)}_{MN} &= \left( \frac{\rho}{\ell} \right)^{d-2} \left( \frac{4 \pi}{d} \right)^d \frac{1}{d}\ \text{diag}\, \left( 0, -(d-1), 1, \ldots, 1) \right)_{MN}\,.
+    \label{eq:InverseMetricFirstOrder}
+\end{align}
+%
+Note that, as mentioned above, it is manifest that
+%
+\begin{equation}
+    h^{(d)} = 0\,.
+    \label{eq:FirstOrderTrace}
+\end{equation}
+%
+It is also useful for our purposes to calculate the product of two $h^{(d)}$:
+%
+\begin{equation}
+    h^{(d)\, M}_{\phantom{(d)\, M}P}\, h^{(d)\, PN}
+    =
+    \left( \frac{\rho}{\ell} \right)^{2d+2} \left( \frac{4 \pi}{d} \right)^{2d} \frac{1}{d^2}\ \text{diag}\, \left( 0, (d-1)^2, 1, \ldots, 1 \right)^{MN}\,.
+    \label{eq:ProductOfTwoh}
+\end{equation}
+%
+The second-order correction is given by
+%
+\begin{align}
+    h^{(2d)\, MN} &= \left( \frac{\rho}{\ell} \right)^{2d+2} \left( \frac{4 \pi}{d} \right)^{2d} \frac{1}{8d^2}\ \text{diag}\, \left( 0, 4(d^2+1)-9d , 4-d, \ldots, 4-d) \right)^{MN}\,,
+    \label{eq:MetricSecondOrder} \\
+    h^{(2d)}_{MN} &= \left( \frac{\rho}{\ell} \right)^{2d-2} \left( \frac{4 \pi}{d} \right)^{2d} \frac{1}{8d^2}\ \text{diag}\, \left( 0, 4(d^2+1)-9d , 4-d, \ldots, 4-d) \right)_{MN}\,.
+    \label{eq:InverseMetricSecondOrder}
+\end{align}
+%
+This order is not traceless:
+%
+\begin{equation}
+    h^{(2d)} = \left( \frac{\rho}{\ell} \right)^{2d} \left( \frac{4 \pi}{d} \right)^{2d} \frac{3d-4}{8d}\,.
+    \label{eq:SecondOrderTrace}
+\end{equation}
+%
+Additional useful identities involving $h^{(2d)}$ are
+%
+\begin{align}
+    \frac{1}{2} \left( h^{(2d)} - \frac{1}{2} h^{(d)}_{MN} h^{(d)\, MN} \right)
+    &=
+    - \frac{1}{16} \left( \frac{\rho}{\ell} \right)^{2d} \left( \frac{4 \pi}{d} \right)^{2d}\,,
+    \label{eq:AdditionalIdentity1} \\
+    h^{(d)\, M}_{\phantom{(d)\, M}P} h^{(d)\, PN} - h^{(2d)\, MN}
+    &=
+    \left( \frac{\rho}{\ell} \right)^{2d+2} \left( \frac{4 \pi}{d} \right)^{2d} \frac{1}{8d^2} \notag \\
+    &\phantom{=\ } \times\
+    \text{diag}\, \left( 0, 4d^2-7d+4, d+4, \ldots, d+4 \right)^{MN}\,.
+    \label{eq:AdditionalIdentity2}
+\end{align}
+
+\subsection{Integrals}
+\label{subsec:Integrals}
+
+We now give the integrals useful for calculating the diagrams.
+To compute the contact diagrams, we need
+%
+\begin{equation}
+    I_k (\tau_{12}, x_{12})
+    =
+    \int_\beta \frac{\text{d}^{d+1}y_3}{\rho_3^{d+1}} \left( \frac{\rho_3}{\ell} \right)^k\,
+    K^\text{(AdS)}_{\Delta_\phi} (\rho_3, \tau_{13}, x_{13})
+    K^\text{(AdS)}_{\Delta_\phi} (\rho_3, \tau_{23}, x_{23})\,.
+    \label{eq:FirstIntegralDefinition}
+\end{equation}
+%
+This is a standard AdS integral \cite{Freedman:1998tz}.
+It takes the kinematic form
+%
+\begin{equation}
+    I_k (\tau_{12}, x_{12})
+    =
+    \frac{\alpha(d,\Delta_\phi,k)}{\ell^k (\tau_{12}^2 + x_{12}^2)^{(2\Delta_\phi-k)/2}}\,,
+    \label{eq:FirstIntegralResult}
+\end{equation}
+%
+where the coefficient is found to be
+%
+\begin{equation}
+    \alpha(d,\Delta_\phi,k)
+    =
+    \frac{\Gamma(\Delta_\phi - k/2) \Gamma^2(k/2) \Gamma(\Delta_\phi + (k-d)/2)}{2 \pi^{d/2} \Gamma(k) \Gamma^2(\Delta_\phi - d/2)}\,.
+    \label{eq:FirstIntegralCoefficient}
+\end{equation}
+In the exchange diagram we encounter a more general version of the same integral:
+%
+\begin{equation}
+    I_k^{(\Delta_1, \Delta_2)}
+    =
+    \int_\beta \frac{\text{d}^{d+1}y_3}{\rho_3^{d+1}} \left( \frac{\rho_3}{\ell} \right)^k\,
+    K^\text{(AdS)}_{\Delta_1} (\rho_3, \tau_{13}, x_{13})
+    K^\text{(AdS)}_{\Delta_2} (\rho_3, \tau_{23}, x_{23})\,.
+    \label{eq:IntermediateIntegralDefinition}
+\end{equation}
+%
+This is also a well-known integral \cite{Freedman:1998tz}, for which the result is
+%
+\begin{equation}
+    I^{(\Delta_1, \Delta_2)}_k (\tau_{12}, x_{12})
+    =
+    \frac{\alpha(d, \Delta_1, \Delta_2, k)}{\ell^k (\tau_{12}^2 + x_{12}^2)^{(2\Delta_\phi-k)/2}}\,.
+    \label{eq:IntermediateIntegralResult}
+\end{equation}
+%
+with
+%
+\begin{equation}
+    \alpha(d, \Delta_1, \Delta_2, k)
+    =
+    \frac{\Gamma( \Delta_{123}/2 ) \Gamma( \Delta_{231}/2 ) \Gamma( \Delta_{312}/2 ) \Gamma((\Delta_1 + \Delta_2 + \Delta_3 - d)/2)}{2 \pi^{d/2} \Gamma(\Delta_1 - d/2) \Gamma(\Delta_2 - d/2) \Gamma(\Delta_3)}\,.
+    \label{eq:IntermediateIntegralCoefficient}
+\end{equation}
+%
+and
+%
+\begin{equation}
+    \Delta_{ijk} = \Delta_i + \Delta_j - \Delta_k\,.
+    \label{eq:DeltaijkDefinition}
+\end{equation}
+
+We now move our attention to the most challenging integral of this work, which is the exchange integral defined as
+%
+\begin{equation}
+    \begin{split}
+    J_k (\tau_{12}, x_{12})
+    &=
+    \int_\beta \frac{\text{d}^{d+1} y_3}{\rho_3^{d+1}} \left( \frac{\rho_3}{\ell} \right)^k
+    K^\text{(AdS)}_{\Delta_\phi} (\rho_3, \tau_{13}, x_{13}) \\
+    &\phantom{=\ } \times
+    \int_\beta \frac{\text{d}^{d+1} y_4}{\rho_4^{d+1}} \left( \frac{\rho_4}{\ell} \right)^k
+    K^\text{(AdS)}_{\Delta_\phi} (\rho_4, \tau_{24}, x_{24})
+    G^\text{(AdS)}_{\Delta_\phi} (\rho_{34}, \tau_{34}, x_{34})\,.
+    \end{split}
+    \label{eq:SecondIntegralDefinition}
+\end{equation}
+%
+It can be seen to take the kinematic form
+%
+\begin{equation}
+    J_k (\tau_{12}, x_{12})
+    =
+    \frac{\beta(d, \Delta_\phi, k)}{\ell^{2k} (\tau_{12}^2 + x_{12}^2)^{\Delta_\phi-k}}\,.
+    \label{eq:SecondIntegralResult}
+\end{equation}
+%
+To determine the coefficient $\beta(d, \Delta_\phi, k)$, we use the split representation of the bulk-to-bulk propagator \cite{DHoker:1999mqo,Costa:2014kfa}:
+%
+\begin{equation}
+    \begin{split}
+    G^\text{(AdS)}_{\Delta_\phi} (\rho_{34}, \tau_{34}, x_{34})
+    &=
+    \frac{1}{4\pi} 
+    \int_{-\infty}^\infty \frac{\text{d}\nu}{\nu^2 + (\Delta - d/2)^2} \\
+    &\phantom{=\ } \times
+    \int_\beta \text{d}^d x_0\,
+    K^\text{(AdS)}_{d/2 + i\nu} (\rho_3, \tau_{03}, x_{03})
+    K^\text{(AdS)}_{d/2 - i \nu} (\rho_4, \tau_{04}, x_{04})\,.
+    \end{split}
+    \label{eq:SplitRepresentation}
+\end{equation}
+%
+We can then use \eqref{eq:IntermediateIntegralResult}.
+The next step is to solve the standard massless Feynman integral
+%
+\begin{equation}
+    \begin{split}
+    \int \frac{\text{d}^d x_0}{(\tau_{03}^2 + x_{03}^2)^A (\tau_{03}^2 + x_{03}^2)^B}
+    &=
+    \frac{\pi^{d/2} \Gamma(A+B-d/2) \Gamma(d/2-A) \Gamma(d/2-B)}{\Gamma(A) \Gamma(B) \Gamma(d - A - B)} \\
+    &\phantom{=\ } \times \frac{1}{(\tau_{12}^2 + x_{12}^2)^{A+B-d/2}}\,.
+    \end{split}
+    \label{eq:StandardFeynmanIntegral}
+\end{equation}
+%
+Specializing the calculation to our case of interest ($d=4$, $k=d+2=6$), we find
+%
+\begin{equation}
+    \begin{split}
+    \beta(4,\Delta_\phi,6)
+    &=
+    \frac{\Gamma(\Delta_\phi-6)}{460800 \pi^2 \Gamma(8 - \Delta_\phi) \Gamma^2(\Delta_\phi - 2)}
+    \int_{-\infty}^\infty \frac{\text{d}\nu}{\nu^2 + (\Delta_\phi - 2)^2} \frac{\nu (\nu^2 + (\Delta_\phi - 6)^2) \sinh (\pi \nu)}{\cosh(\pi \nu) - \cos (\pi \Delta_\phi)} \\
+    &\phantom{=\ } \times
+    \frac{\Gamma(4 - (\Delta_\phi + i\nu)/2) \Gamma(4 - (\Delta_\phi - i\nu)/2) \Gamma^2 ((\Delta_\phi + i\nu + 4)/2) \Gamma^2 ((\Delta_\phi - i\nu + 4)/2)}{\Gamma ((\Delta_\phi + i\nu - 4)/2) \Gamma ((\Delta_\phi - i\nu - 4)/2)}\,.
+    \end{split}
+    \label{eq:BetaAsAnIntegral}
+\end{equation}
+%
+We could not solve the remaining one-dimensional integral analytically, but it is observed to agree numerically with the function
+%
+\begin{equation}
+    \beta(4,\Delta_\phi,6)
+    =
+    \frac{\Delta_\phi (\Delta_\phi^3 (7 \Delta_\phi - 15) + 8)}{100800 \pi^2 (\Delta_\phi-3) (\Delta_\phi-4) (\Delta_\phi-5) (\Delta_\phi-6)}\,.
+    \label{eq:SecondIntegralCoefficient}
+\end{equation}
+%
+We tested this result for a wide range of values of $\Delta_\phi$ and did not observe a discrepancy.
+
+\subsection{Calculation of diagrams}
+\label{subsec:CalculationOfDiagrams}
+
+We are now ready to calculate the diagrams presented in~\eqref{eq:WittenDiagrams}.
+
+\subsubsection{Order $\mathrm{O}(\veps^d)$}
+\label{subsubsec:FirstOrder}
+
+The first-order correction consists of the single contact diagram
+%
+\begin{equation*}
+    \WittenDiagramTwo\ .
+\end{equation*}
+%
+After performing the Wick contractions, the diagram is given by
+%
+\begin{equation}
+    \begin{split}
+        \WittenDiagramTwo\
+        &=
+        \frac{\ell^2}{d} \left( \frac{4\pi}{d} \right)^d ((d-1) \pd_{\tau_1} \pd_{\tau_2} - \pd_{x_1} \cdot \pd_{x_2})
+        \sum_{m_1 = -\infty}^\infty \sum_{m_2 = -\infty}^\infty \int_0^{\rho_3} \left( \frac{\rho_3}{\ell} \right)^{d+2} \frac{\text{d}\rho_3}{\rho_3^{d+1}} \\
+        &\phantom{=\ } \times
+        \int_0^\beta \text{d}\tau_3 \int \text{d}^{d-1} x_3\,
+        K_{\Delta_\phi} (\rho_3, \tau_{13} + m_1\beta, x_{13}) K_{\Delta_\phi} (\rho_3, \tau_{23}+ m_2\beta, x_{23})\,,
+    \end{split}
+\end{equation}
+%
+where we have defined $\tau = |\tau_{12}|$ and $x = x_{12}$.
+Here and thereafter we drop the subscript for the propagators since they are all meant to refer to~\eqref{eq:AdSBulkToBoundaryPropagator}-\eqref{eq:AdSBulkToBulkPropagator}.
+One can trade one sum and the $\tau$-integral from $0$ to $\beta$ for a $\tau$-integral from $-\infty$ to $+\infty$.
+To see that, shift $\tau_3 \to \tau_3 + m_2 \beta$, absorb $m_2$ in $m_1$, and perform the sum over $m_2$.
+We then have
+%
+\begin{equation}
+    \begin{split}
+        \WittenDiagramTwo\
+        &=
+        \frac{\ell^{1-d}}{d} \left( \frac{4\pi}{d} \right)^d ((d-1) \pd_{\tau_1} \pd_{\tau_2} - \pd_{x_1} \cdot \pd_{x_2}) \\
+        &\phantom{=\ } \times \sum_{m = -\infty}^\infty
+        \int \text{d}^{d+1} y_3\, \frac{\rho_3}{\ell}
+        K_{\Delta_\phi} (\rho_3, \tau_{13} + m\beta, x_{13}) K_{\Delta_\phi} (\rho_3, \tau_{23}, x_{23})\,.
+    \end{split}
+\end{equation}
+%
+We finally obtain
+%
+\begin{equation}
+    \WittenDiagramTwo\ =
+    - \frac{\ell^2}{d} \left( \frac{4 \pi}{d} \right)^d \sum_{m=-\infty}^\infty \left( (d-1) \pd_\tau^2 - \pd_x^2 \right) I_{d+2} (\tau + m \beta, x)\,,
+\end{equation}
+%
+which exactly matches the form~\eqref{eq:GMIFromWittenDiagrams} for $n=1$ when spelled out explicitly using~\eqref{eq:FirstIntegralDefinition}--\eqref{eq:FirstIntegralCoefficient}.
+
+\subsubsection{Order $\mathrm{O}(\veps^{2d})$}
+\label{subsubsec:SecondOrder}
+
+At second order, the correlator~\eqref{eq:WittenDiagrams} consists of two diagrams: one contact and one exchange.
+
+\paragraph{Contact diagram.}
+We first compute the contact diagram
+%
+\begin{equation}
+    \WittenDiagramThree\ = \Lambda_1 + \Lambda_2\,,
+\end{equation}
+%
+which we have split for convenience into two terms corresponding to the trace and non-trace parts of~\eqref{eq:VertexTwo}.
+
+We now calculate $\Lambda_1$.
+Performing the Wick contractions and turning one sum into a zero-temperature integral as for the first-order contact diagram, we obtain
+%
+\begin{equation}
+    \begin{split}
+        \Lambda_1
+        &=
+        - \frac{\ell^{1-d}}{16} \left( \frac{4\pi}{d} \right)^{2d} \sum_{m=-\infty}^\infty
+        \int \text{d}^{d+1} y_3\, \left( \frac{\rho_3}{\ell} \right)^{d-1} \\
+        &\phantom{=\ } \times
+        \left\lbrace
+        g_\text{AdS}^{MN} \pd_M K_{\Delta_\phi} (\rho_3, \tau_{13} + m\beta, x_{13}) \pd_N K_{\Delta_\phi} (\rho_3, \tau_{23}, x_{23}) \right. \\
+        &\phantom{=\ } \left.
+        +
+        m^2 K_{\Delta_\phi} (\rho_3, \tau_{13} + m\beta, x_{13}) K_{\Delta_\phi} (\rho_3, \tau_{23}, x_{23}) 
+        \right\rbrace\,.
+    \end{split}
+\end{equation}
+%
+We can use the equation of motion for $K_{\Delta_\phi}$ to eliminate the mass term via
+%
+\begin{equation}
+    \begin{split}
+    g_\text{AdS}^{MN} \pd_M K_{\Delta_\phi} (1,3) \pd_N K_{\Delta_\phi} (2,3) 
+    &=
+    g_\text{AdS}^{MN} \nabla_{3\, M} \nabla_{3\, N} (K_{\Delta_\phi} (1,3) K_{\Delta_\phi} (2,3)) \\
+    &\phantom{=\ }
+    - m^2 K_{\Delta_\phi} (1,3) K_{\Delta_\phi} (2,3)\,,
+    \end{split}
+\end{equation}
+%
+where we used the shorthand notation
+%
+\begin{equation}
+    K_{\Delta_\phi} (1,3)
+    =
+    K_{\Delta_\phi} (\rho_3, \tau_{13}, x_{13})\,.
+\end{equation}
+%
+Using integration by parts, we end up with
+%
+\begin{equation}
+    \begin{split}
+        \Lambda_1
+        &=
+        - \frac{d^2 \ell^{-d-1}}{32} \left( \frac{4\pi}{d} \right)^{2d} \sum_{m=-\infty}^\infty
+        \int \text{d}^{d+1} y_3\, \left( \frac{\rho_3}{\ell} \right)^{d-1}
+        K_{\Delta_\phi} (\rho_3, \tau_{13} + m\beta, x_{13}) K_{\Delta_\phi} (\rho_3, \tau_{23}, x_{23})\,, 
+    \end{split}
+\end{equation}
+%
+which can be recast as
+%
+\begin{equation}
+    \Lambda_1 =
+    - \frac{d^2}{16} \left( \frac{4\pi}{d} \right)^{2d}
+    \sum_{m=-\infty}^\infty I_{2d} (\tau + m\beta, x)\,.
+    \label{eq:Lambda1Result}
+\end{equation}
+
+The calculation of $\Lambda_2$ is similar to the order $\mathrm{O}(\veps^d)$ presented above, with different expressions for the metric.
+We find
+%
+\begin{equation}
+    \Lambda_2
+    =
+    \frac{\ell^2}{8d^2} \left( \frac{4\pi}{d} \right)^{2d}
+    \sum_{m=-\infty}^\infty \left( -(4d^2-7d+4) \pd_\tau^2 - (d+4) \pd_x^2 \right) I_{2d+2} (\tau+m\beta, x)\,.
+    \label{eq:Lambda2Result}
+\end{equation}
+
+\paragraph{Exchange diagram.}
+We now compute the exchange diagram
+%
+\begin{equation}
+    \WittenDiagramFour\,.
+\end{equation}
+%
+After performing the Wick contractions, we have
+%
+\begin{equation}
+    \begin{split}
+        \WittenDiagramFour\ &=
+        \ell^4 \sum_{m_i} \int_0^\infty \frac{d\rho_3}{\rho_3^{d+1}} \int_0^\infty \frac{d\rho_4}{\rho_4^{d+1}} h_{3 \mu \nu}^{(d)} h_{4 \rho \sigma}^{(d)} \\
+        &\phantom{=\ } \times
+        \int_0^\beta d\tau_3 \int d^{d-1}x_3 \int_0^\beta d\tau_4 \int d^{d-1}x_4\
+        \pd_3^\mu K_{\Delta_\phi} (\rho_3, \tau_{13} + m_1 \beta, x_{13}) \\
+        &\phantom{=\ } \times
+        \pd_4^\sigma K_{\Delta_\phi} (\rho_4, \tau_{24} + m_2 \beta, x_{24}) \pd_3^\mu \pd_4^\rho G_{\Delta_\phi} (\rho_{34}, \tau_{34} + m_3 \beta, x_{34})\,.
+    \end{split}
+\end{equation}
+%
+Using similar tricks as for the other integrals, this can be rewritten as
+%
+\begin{equation}
+    \WittenDiagramFour\ =
+    \frac{\ell^4}{d^2} \left( \frac{4\pi}{d} \right)^{2d}
+    \sum_{m=-\infty}^\infty \left( -(d-1) \pd_\tau^2 + \pd_x^2 \right)^2 J_{d+2} (\tau+m\beta,x)\,,
+    \label{eq:ExchangeResult}
+\end{equation}
+%
+with $J_k(\tau,x)$ defined in~\eqref{eq:SecondIntegralDefinition} and solved in~\eqref{eq:SecondIntegralCoefficient} for our case of interest.
+Remarkably, summing~\eqref{eq:Lambda1Result},~\eqref{eq:Lambda2Result}, and~\eqref{eq:ExchangeResult} we obtain the second order version of Equation~\eqref{eq:GMIFromWittenDiagrams}, i.e., for $n=2$.

@@ -1,0 +1,304 @@
+
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{100}
+
+\bibitem{Barrat:2025nvu}
+J.~Barrat, D.~N. Bozkurt, E.~Marchetto, A.~Miscioscia and E.~Pomoni, \emph{{The analytic bootstrap at finite temperature}},  \href{https://arxiv.org/abs/2506.06422}{{\ttfamily 2506.06422}}.
+
+\bibitem{Maldacena:1997re}
+J.~M. Maldacena, \emph{{The Large N limit of superconformal field theories and supergravity}}, \href{https://doi.org/10.4310/ATMP.1998.v2.n2.a1}{\emph{Adv. Theor. Math. Phys.} {\bfseries 2} (1998) 231} [\href{https://arxiv.org/abs/hep-th/9711200}{{\ttfamily hep-th/9711200}}].
+
+\bibitem{Witten:1998zw}
+E.~Witten, \emph{{Anti-de Sitter space, thermal phase transition, and confinement in gauge theories}}, \href{https://doi.org/10.4310/ATMP.1998.v2.n3.a3}{\emph{Adv. Theor. Math. Phys.} {\bfseries 2} (1998) 505} [\href{https://arxiv.org/abs/hep-th/9803131}{{\ttfamily hep-th/9803131}}].
+
+\bibitem{Aharony:1999ti}
+O.~Aharony, S.~S. Gubser, J.~M. Maldacena, H.~Ooguri and Y.~Oz, \emph{{Large N field theories, string theory and gravity}}, \href{https://doi.org/10.1016/S0370-1573(99)00083-6}{\emph{Phys. Rept.} {\bfseries 323} (2000) 183} [\href{https://arxiv.org/abs/hep-th/9905111}{{\ttfamily hep-th/9905111}}].
+
+\bibitem{Matsubara:1955ws}
+T.~Matsubara, \emph{A new approach to quantum-statistical mechanics}, \href{https://doi.org/10.1143/ptp.14.351}{\emph{Progress of Theoretical Physics} {\bfseries 14} (1955) 351}.
+
+\bibitem{Hawking:1982dh}
+S.~W. Hawking and D.~N. Page, \emph{{Thermodynamics of Black Holes in anti-De Sitter Space}}, \href{https://doi.org/10.1007/BF01208266}{\emph{Commun. Math. Phys.} {\bfseries 87} (1983) 577}.
+
+\bibitem{Copetti:2020dil}
+C.~Copetti, A.~Grassi, Z.~Komargodski and L.~Tizzano, \emph{{Delayed deconfinement and the Hawking-Page transition}}, \href{https://doi.org/10.1007/JHEP04(2022)132}{\emph{JHEP} {\bfseries 04} (2022) 132} [\href{https://arxiv.org/abs/2008.04950}{{\ttfamily 2008.04950}}].
+
+\bibitem{Rattazzi:2008pe}
+R.~Rattazzi, V.~S. Rychkov, E.~Tonni and A.~Vichi, \emph{{Bounding scalar operator dimensions in 4D CFT}}, \href{https://doi.org/10.1088/1126-6708/2008/12/031}{\emph{JHEP} {\bfseries 12} (2008) 031} [\href{https://arxiv.org/abs/0807.0004}{{\ttfamily 0807.0004}}].
+
+\bibitem{Poland:2018epd}
+D.~Poland, S.~Rychkov and A.~Vichi, \emph{{The Conformal Bootstrap: Theory, Numerical Techniques, and Applications}}, \href{https://doi.org/10.1103/RevModPhys.91.015002}{\emph{Rev. Mod. Phys.} {\bfseries 91} (2019) 015002} [\href{https://arxiv.org/abs/1805.04405}{{\ttfamily 1805.04405}}].
+
+\bibitem{Fitzpatrick:2012yx}
+A.~L. Fitzpatrick, J.~Kaplan, D.~Poland and D.~Simmons-Duffin, \emph{{The Analytic Bootstrap and AdS Superhorizon Locality}}, \href{https://doi.org/10.1007/JHEP12(2013)004}{\emph{JHEP} {\bfseries 12} (2013) 004} [\href{https://arxiv.org/abs/1212.3616}{{\ttfamily 1212.3616}}].
+
+\bibitem{Komargodski:2012ek}
+Z.~Komargodski and A.~Zhiboedov, \emph{{Convexity and Liberation at Large Spin}}, \href{https://doi.org/10.1007/JHEP11(2013)140}{\emph{JHEP} {\bfseries 11} (2013) 140} [\href{https://arxiv.org/abs/1212.4103}{{\ttfamily 1212.4103}}].
+
+\bibitem{Alday:2016njk}
+L.~F. Alday, \emph{{Large Spin Perturbation Theory for Conformal Field Theories}}, \href{https://doi.org/10.1103/PhysRevLett.119.111601}{\emph{Phys. Rev. Lett.} {\bfseries 119} (2017) 111601} [\href{https://arxiv.org/abs/1611.01500}{{\ttfamily 1611.01500}}].
+
+\bibitem{Caron-Huot:2017vep}
+S.~Caron-Huot, \emph{{Analyticity in Spin in Conformal Theories}}, \href{https://doi.org/10.1007/JHEP09(2017)078}{\emph{JHEP} {\bfseries 09} (2017) 078} [\href{https://arxiv.org/abs/1703.00278}{{\ttfamily 1703.00278}}].
+
+\bibitem{Simmons-Duffin:2017nub}
+D.~Simmons-Duffin, D.~Stanford and E.~Witten, \emph{{A spacetime derivation of the Lorentzian OPE inversion formula}}, \href{https://doi.org/10.1007/JHEP07(2018)085}{\emph{JHEP} {\bfseries 07} (2018) 085} [\href{https://arxiv.org/abs/1711.03816}{{\ttfamily 1711.03816}}].
+
+\bibitem{Liendo:2012hy}
+P.~Liendo, L.~Rastelli and B.~C. van Rees, \emph{{The Bootstrap Program for Boundary CFT$_d$}}, \href{https://doi.org/10.1007/JHEP07(2013)113}{\emph{JHEP} {\bfseries 07} (2013) 113} [\href{https://arxiv.org/abs/1210.4258}{{\ttfamily 1210.4258}}].
+
+\bibitem{Billo:2016cpy}
+M.~Bill\`o, V.~Goncalves, E.~Lauria and M.~Meineri, \emph{{Defects in conformal field theory}}, \href{https://doi.org/10.1007/JHEP04(2016)091}{\emph{JHEP} {\bfseries 04} (2016) 091} [\href{https://arxiv.org/abs/1601.02883}{{\ttfamily 1601.02883}}].
+
+\bibitem{Mazac:2018biw}
+D.~Maz\'a\v{c}, L.~Rastelli and X.~Zhou, \emph{{An analytic approach to BCFT$_{d}$}}, \href{https://doi.org/10.1007/JHEP12(2019)004}{\emph{JHEP} {\bfseries 12} (2019) 004} [\href{https://arxiv.org/abs/1812.09314}{{\ttfamily 1812.09314}}].
+
+\bibitem{Barrat:2022psm}
+J.~Barrat, A.~Gimenez-Grau and P.~Liendo, \emph{{A dispersion relation for defect CFT}}, \href{https://doi.org/10.1007/JHEP02(2023)255}{\emph{JHEP} {\bfseries 02} (2023) 255} [\href{https://arxiv.org/abs/2205.09765}{{\ttfamily 2205.09765}}].
+
+\bibitem{Bianchi:2022ppi}
+L.~Bianchi and D.~Bonomi, \emph{{Conformal dispersion relations for defects and boundaries}}, \href{https://doi.org/10.21468/SciPostPhys.15.2.055}{\emph{SciPost Phys.} {\bfseries 15} (2023) 055} [\href{https://arxiv.org/abs/2205.09775}{{\ttfamily 2205.09775}}].
+
+\bibitem{Cuomo:2024vfk}
+G.~Cuomo, L.~Rastelli and A.~Sharon, \emph{{Moduli spaces in CFT: bootstrap equation in a perturbative example}}, \href{https://doi.org/10.1007/JHEP12(2024)144}{\emph{JHEP} {\bfseries 12} (2024) 144} [\href{https://arxiv.org/abs/2406.02679}{{\ttfamily 2406.02679}}].
+
+\bibitem{Iliesiu:2018fao}
+L.~Iliesiu, M.~Kolo\u{g}lu, R.~Mahajan, E.~Perlmutter and D.~Simmons-Duffin, \emph{{The Conformal Bootstrap at Finite Temperature}}, \href{https://doi.org/10.1007/JHEP10(2018)070}{\emph{JHEP} {\bfseries 10} (2018) 070} [\href{https://arxiv.org/abs/1802.10266}{{\ttfamily 1802.10266}}].
+
+\bibitem{Katz:2014rla}
+E.~Katz, S.~Sachdev, E.~S. S\o{}rensen and W.~Witczak-Krempa, \emph{{Conformal field theories at nonzero temperature: Operator product expansions, Monte Carlo, and holography}}, \href{https://doi.org/10.1103/PhysRevB.90.245109}{\emph{Phys. Rev. B} {\bfseries 90} (2014) 245109} [\href{https://arxiv.org/abs/1409.3841}{{\ttfamily 1409.3841}}].
+
+\bibitem{Petkou:2018ynm}
+A.~C. Petkou and A.~Stergiou, \emph{{Dynamics of Finite-Temperature Conformal Field Theories from Operator Product Expansion Inversion Formulas}}, \href{https://doi.org/10.1103/PhysRevLett.121.071602}{\emph{Phys. Rev. Lett.} {\bfseries 121} (2018) 071602} [\href{https://arxiv.org/abs/1806.02340}{{\ttfamily 1806.02340}}].
+
+\bibitem{Kubo:1957mj}
+R.~Kubo, \emph{{Statistical mechanical theory of irreversible processes. 1. General theory and simple applications in magnetic and conduction problems}}, \href{https://doi.org/10.1143/JPSJ.12.570}{\emph{J. Phys. Soc. Jap.} {\bfseries 12} (1957) 570}.
+
+\bibitem{Martin:1959jp}
+P.~C. Martin and J.~S. Schwinger, \emph{{Theory of many particle systems. 1.}}, \href{https://doi.org/10.1103/PhysRev.115.1342}{\emph{Phys. Rev.} {\bfseries 115} (1959) 1342}.
+
+\bibitem{El-Showk:2011yvt}
+S.~El-Showk and K.~Papadodimas, \emph{{Emergent Spacetime and Holographic CFTs}}, \href{https://doi.org/10.1007/JHEP10(2012)106}{\emph{JHEP} {\bfseries 10} (2012) 106} [\href{https://arxiv.org/abs/1101.4163}{{\ttfamily 1101.4163}}].
+
+\bibitem{Iliesiu:2018zlz}
+L.~Iliesiu, M.~Kolo\u{g}lu and D.~Simmons-Duffin, \emph{{Bootstrapping the 3d Ising model at finite temperature}}, \href{https://doi.org/10.1007/JHEP12(2019)072}{\emph{JHEP} {\bfseries 12} (2019) 072} [\href{https://arxiv.org/abs/1811.05451}{{\ttfamily 1811.05451}}].
+
+\bibitem{Barrat:2025wbi}
+J.~Barrat, E.~Marchetto, A.~Miscioscia and E.~Pomoni, \emph{{Thermal Bootstrap for the Critical O(N) Model}}, \href{https://doi.org/10.1103/PhysRevLett.134.211604}{\emph{Phys. Rev. Lett.} {\bfseries 134} (2025) 211604} [\href{https://arxiv.org/abs/2411.00978}{{\ttfamily 2411.00978}}].
+
+\bibitem{Alday:2020eua}
+L.~F. Alday, M.~Kologlu and A.~Zhiboedov, \emph{{Holographic correlators at finite temperature}}, \href{https://doi.org/10.1007/JHEP06(2021)082}{\emph{JHEP} {\bfseries 06} (2021) 082} [\href{https://arxiv.org/abs/2009.10062}{{\ttfamily 2009.10062}}].
+
+\bibitem{Fitzpatrick:2014vua}
+A.~L. Fitzpatrick, J.~Kaplan and M.~T. Walters, \emph{{Universality of Long-Distance AdS Physics from the CFT Bootstrap}}, \href{https://doi.org/10.1007/JHEP08(2014)145}{\emph{JHEP} {\bfseries 08} (2014) 145} [\href{https://arxiv.org/abs/1403.6829}{{\ttfamily 1403.6829}}].
+
+\bibitem{Aminov:2020yma}
+G.~Aminov, A.~Grassi and Y.~Hatsuda, \emph{{Black Hole Quasinormal Modes and Seiberg{\textendash}Witten Theory}}, \href{https://doi.org/10.1007/s00023-021-01137-x}{\emph{Annales Henri Poincare} {\bfseries 23} (2022) 1951} [\href{https://arxiv.org/abs/2006.06111}{{\ttfamily 2006.06111}}].
+
+\bibitem{Dodelson:2022yvn}
+M.~Dodelson, A.~Grassi, C.~Iossa, D.~Panea~Lichtig and A.~Zhiboedov, \emph{{Holographic thermal correlators from supersymmetric instantons}}, \href{https://doi.org/10.21468/SciPostPhys.14.5.116}{\emph{SciPost Phys.} {\bfseries 14} (2023) 116} [\href{https://arxiv.org/abs/2206.07720}{{\ttfamily 2206.07720}}].
+
+\bibitem{Dodelson:2023vrw}
+M.~Dodelson, C.~Iossa, R.~Karlsson and A.~Zhiboedov, \emph{{A thermal product formula}}, \href{https://doi.org/10.1007/JHEP01(2024)036}{\emph{JHEP} {\bfseries 01} (2024) 036} [\href{https://arxiv.org/abs/2304.12339}{{\ttfamily 2304.12339}}].
+
+\bibitem{Bhattacharya:2025vyi}
+J.~Bhattacharya, N.~Padhi, A.~Sharma and S.~Singha, \emph{{Thermal product formula for shear modes}}, \href{https://doi.org/10.1007/JHEP08(2025)170}{\emph{JHEP} {\bfseries 08} (2025) 170} [\href{https://arxiv.org/abs/2504.17781}{{\ttfamily 2504.17781}}].
+
+\bibitem{Grozdanov:2025ulc}
+S.~Grozdanov and M.~Vrbica, \emph{{Thermal field theory correlators in the large-$N$ limit and the spectral duality relation}},  \href{https://arxiv.org/abs/2509.18074}{{\ttfamily 2509.18074}}.
+
+\bibitem{Fitzpatrick:2019zqz}
+A.~L. Fitzpatrick and K.-W. Huang, \emph{{Universal Lowest-Twist in CFTs from Holography}}, \href{https://doi.org/10.1007/JHEP08(2019)138}{\emph{JHEP} {\bfseries 08} (2019) 138} [\href{https://arxiv.org/abs/1903.05306}{{\ttfamily 1903.05306}}].
+
+\bibitem{Rodriguez-Gomez:2021pfh}
+D.~Rodriguez-Gomez and J.~G. Russo, \emph{{Correlation functions in finite temperature CFT and black hole singularities}}, \href{https://doi.org/10.1007/JHEP06(2021)048}{\emph{JHEP} {\bfseries 06} (2021) 048} [\href{https://arxiv.org/abs/2102.11891}{{\ttfamily 2102.11891}}].
+
+\bibitem{Parisini:2022wkb}
+E.~Parisini, K.~Skenderis and B.~Withers, \emph{{Embedding formalism for CFTs in general states on curved backgrounds}}, \href{https://doi.org/10.1103/PhysRevD.107.066022}{\emph{Phys. Rev. D} {\bfseries 107} (2023) 066022} [\href{https://arxiv.org/abs/2209.09250}{{\ttfamily 2209.09250}}].
+
+\bibitem{Karlsson:2022osn}
+R.~Karlsson, A.~Parnachev, V.~Prilepina and S.~Valach, \emph{{Thermal stress tensor correlators, OPE and holography}}, \href{https://doi.org/10.1007/JHEP09(2022)234}{\emph{JHEP} {\bfseries 09} (2022) 234} [\href{https://arxiv.org/abs/2206.05544}{{\ttfamily 2206.05544}}].
+
+\bibitem{Parisini:2023nbd}
+E.~Parisini, K.~Skenderis and B.~Withers, \emph{{The ambient space formalism}}, \href{https://doi.org/10.1007/JHEP05(2024)296}{\emph{JHEP} {\bfseries 05} (2024) 296} [\href{https://arxiv.org/abs/2312.03820}{{\ttfamily 2312.03820}}].
+
+\bibitem{Esper:2023jeq}
+C.~Esper, K.-W. Huang, R.~Karlsson, A.~Parnachev and S.~Valach, \emph{{Thermal stress tensor correlators near lightcone and holography}}, \href{https://doi.org/10.1007/JHEP11(2023)107}{\emph{JHEP} {\bfseries 11} (2023) 107} [\href{https://arxiv.org/abs/2306.00787}{{\ttfamily 2306.00787}}].
+
+\bibitem{Ceplak:2024bja}
+N.~{\v{C}}eplak, H.~Liu, A.~Parnachev and S.~Valach, \emph{{Black hole singularity from OPE}}, \href{https://doi.org/10.1007/JHEP10(2024)105}{\emph{JHEP} {\bfseries 10} (2024) 105} [\href{https://arxiv.org/abs/2404.17286}{{\ttfamily 2404.17286}}].
+
+\bibitem{Buric:2025anb}
+I.~Buri\'c, I.~Gusev and A.~Parnachev, \emph{{Thermal holographic correlators and KMS condition}},  \href{https://arxiv.org/abs/2505.10277}{{\ttfamily 2505.10277}}.
+
+\bibitem{Niarchos:2025cdg}
+V.~Niarchos, C.~Papageorgakis, A.~Stratoudakis and M.~Woolley, \emph{{Deep Finite Temperature Bootstrap}},  \href{https://arxiv.org/abs/2508.08560}{{\ttfamily 2508.08560}}.
+
+\bibitem{Buric:2025fye}
+I.~Buri{\'c}, I.~Gusev and A.~Parnachev, \emph{{Holographic Correlators from Thermal Bootstrap}},  \href{https://arxiv.org/abs/2508.08373}{{\ttfamily 2508.08373}}.
+
+\bibitem{Bonelli:2022ten}
+G.~Bonelli, C.~Iossa, D.~Panea~Lichtig and A.~Tanzini, \emph{{Irregular Liouville Correlators and Connection Formulae for Heun Functions}}, \href{https://doi.org/10.1007/s00220-022-04497-5}{\emph{Commun. Math. Phys.} {\bfseries 397} (2023) 635} [\href{https://arxiv.org/abs/2201.04491}{{\ttfamily 2201.04491}}].
+
+\bibitem{Fidkowski:2003nf}
+L.~Fidkowski, V.~Hubeny, M.~Kleban and S.~Shenker, \emph{{The Black hole singularity in AdS / CFT}}, \href{https://doi.org/10.1088/1126-6708/2004/02/014}{\emph{JHEP} {\bfseries 02} (2004) 014} [\href{https://arxiv.org/abs/hep-th/0306170}{{\ttfamily hep-th/0306170}}].
+
+\bibitem{Marchetto:2023fcw}
+E.~Marchetto, A.~Miscioscia and E.~Pomoni, \emph{{Broken (super) conformal Ward identities at finite temperature}}, \href{https://doi.org/10.1007/JHEP12(2023)186}{\emph{JHEP} {\bfseries 12} (2023) 186} [\href{https://arxiv.org/abs/2306.12417}{{\ttfamily 2306.12417}}].
+
+\bibitem{Fitzpatrick:2015zha}
+A.~L. Fitzpatrick, J.~Kaplan and M.~T. Walters, \emph{{Virasoro Conformal Blocks and Thermality from Classical Background Fields}}, \href{https://doi.org/10.1007/JHEP11(2015)200}{\emph{JHEP} {\bfseries 11} (2015) 200} [\href{https://arxiv.org/abs/1501.05315}{{\ttfamily 1501.05315}}].
+
+\bibitem{Li:2019zba}
+Y.-Z. Li, \emph{{Heavy-light Bootstrap from Lorentzian Inversion Formula}}, \href{https://doi.org/10.1007/JHEP07(2020)046}{\emph{JHEP} {\bfseries 07} (2020) 046} [\href{https://arxiv.org/abs/1910.06357}{{\ttfamily 1910.06357}}].
+
+\bibitem{Alday:2016htq}
+L.~F. Alday and A.~Bissi, \emph{{Unitarity and positivity constraints for CFT at large central charge}}, \href{https://doi.org/10.1007/JHEP07(2017)044}{\emph{JHEP} {\bfseries 07} (2017) 044} [\href{https://arxiv.org/abs/1606.09593}{{\ttfamily 1606.09593}}].
+
+\bibitem{Alday:2017xua}
+L.~F. Alday and A.~Bissi, \emph{{Loop Corrections to Supergravity on $AdS_5 \times S^5$}}, \href{https://doi.org/10.1103/PhysRevLett.119.171601}{\emph{Phys. Rev. Lett.} {\bfseries 119} (2017) 171601} [\href{https://arxiv.org/abs/1706.02388}{{\ttfamily 1706.02388}}].
+
+\bibitem{Castro:2024cmf}
+A.~Castro and P.~J. Martinez, \emph{{Revisiting extremal couplings in AdS/CFT}}, \href{https://doi.org/10.1007/JHEP12(2024)157}{\emph{JHEP} {\bfseries 12} (2024) 157} [\href{https://arxiv.org/abs/2409.15410}{{\ttfamily 2409.15410}}].
+
+\bibitem{Bobev:2025gzu}
+N.~Bobev and H.~Paul, \emph{{Holographic correlators beyond maximal supersymmetry}}, \href{https://doi.org/10.1007/JHEP09(2025)087}{\emph{JHEP} {\bfseries 09} (2025) 087} [\href{https://arxiv.org/abs/2505.20400}{{\ttfamily 2505.20400}}].
+
+\bibitem{Festuccia:2005pi}
+G.~Festuccia and H.~Liu, \emph{{Excursions beyond the horizon: Black hole singularities in Yang-Mills theories. I.}}, \href{https://doi.org/10.1088/1126-6708/2006/04/044}{\emph{JHEP} {\bfseries 04} (2006) 044} [\href{https://arxiv.org/abs/hep-th/0506202}{{\ttfamily hep-th/0506202}}].
+
+\bibitem{Buric:2025uqt}
+I.~Buri{\'c}, F.~Mangialardi, F.~Russo, V.~Schomerus and A.~Vichi, \emph{{Heavy-Heavy-Light Asymptotics from Thermal Correlators}},  \href{https://arxiv.org/abs/2506.21671}{{\ttfamily 2506.21671}}.
+
+\bibitem{Afkhami-Jeddi:2025wra}
+N.~Afkhami-Jeddi, S.~Caron-Huot, J.~Chakravarty and A.~Maloney, \emph{{Imprint of the black hole singularity on thermal two-point functions}},  \href{https://arxiv.org/abs/2510.21673}{{\ttfamily 2510.21673}}.
+
+\bibitem{Marchetto:2023xap}
+E.~Marchetto, A.~Miscioscia and E.~Pomoni, \emph{{Sum rules \& Tauberian theorems at finite temperature}}, \href{https://doi.org/10.1007/JHEP09(2024)044}{\emph{JHEP} {\bfseries 09} (2024) 044} [\href{https://arxiv.org/abs/2312.13030}{{\ttfamily 2312.13030}}].
+
+\bibitem{Caron-Huot:2009ypo}
+S.~Caron-Huot, \emph{{Asymptotics of thermal spectral functions}}, \href{https://doi.org/10.1103/PhysRevD.79.125009}{\emph{Phys. Rev. D} {\bfseries 79} (2009) 125009} [\href{https://arxiv.org/abs/0903.3958}{{\ttfamily 0903.3958}}].
+
+\bibitem{Manenti:2019wxs}
+A.~Manenti, \emph{{Thermal CFTs in momentum space}}, \href{https://doi.org/10.1007/JHEP01(2020)009}{\emph{JHEP} {\bfseries 01} (2020) 009} [\href{https://arxiv.org/abs/1905.01355}{{\ttfamily 1905.01355}}].
+
+\bibitem{Policastro:2002se}
+G.~Policastro, D.~T. Son and A.~O. Starinets, \emph{{From AdS / CFT correspondence to hydrodynamics}}, \href{https://doi.org/10.1088/1126-6708/2002/09/043}{\emph{JHEP} {\bfseries 09} (2002) 043} [\href{https://arxiv.org/abs/hep-th/0205052}{{\ttfamily hep-th/0205052}}].
+
+\bibitem{Amado:2008ji}
+I.~Amado, C.~Hoyos-Badajoz, K.~Landsteiner and S.~Montero, \emph{{Hydrodynamics and beyond in the strongly coupled N=4 plasma}}, \href{https://doi.org/10.1088/1126-6708/2008/07/133}{\emph{JHEP} {\bfseries 07} (2008) 133} [\href{https://arxiv.org/abs/0805.2570}{{\ttfamily 0805.2570}}].
+
+\bibitem{Lovelock:1971yv}
+D.~Lovelock, \emph{{The Einstein tensor and its generalizations}}, \href{https://doi.org/10.1063/1.1665613}{\emph{J. Math. Phys.} {\bfseries 12} (1971) 498}.
+
+\bibitem{Myers:2009ij}
+R.~C. Myers, M.~F. Paulos and A.~Sinha, \emph{{Holographic Hydrodynamics with a Chemical Potential}}, \href{https://doi.org/10.1088/1126-6708/2009/06/006}{\emph{JHEP} {\bfseries 06} (2009) 006} [\href{https://arxiv.org/abs/0903.2834}{{\ttfamily 0903.2834}}].
+
+\bibitem{Camanho:2009vw}
+X.~O. Camanho and J.~D. Edelstein, \emph{{Causality constraints in AdS/CFT from conformal collider physics and Gauss-Bonnet gravity}}, \href{https://doi.org/10.1007/JHEP04(2010)007}{\emph{JHEP} {\bfseries 04} (2010) 007} [\href{https://arxiv.org/abs/0911.3160}{{\ttfamily 0911.3160}}].
+
+\bibitem{deBoer:2009gx}
+J.~de~Boer, M.~Kulaxizi and A.~Parnachev, \emph{{Holographic Lovelock Gravities and Black Holes}}, \href{https://doi.org/10.1007/JHEP06(2010)008}{\emph{JHEP} {\bfseries 06} (2010) 008} [\href{https://arxiv.org/abs/0912.1877}{{\ttfamily 0912.1877}}].
+
+\bibitem{Shaghoulian:2016gol}
+E.~Shaghoulian, \emph{{Modular Invariance of Conformal Field Theory on $S^1×S^3$ and Circle Fibrations}}, \href{https://doi.org/10.1103/PhysRevLett.119.131601}{\emph{Phys. Rev. Lett.} {\bfseries 119} (2017) 131601} [\href{https://arxiv.org/abs/1612.05257}{{\ttfamily 1612.05257}}].
+
+\bibitem{Gobeil:2018fzy}
+Y.~Gobeil, A.~Maloney, G.~S. Ng and J.-q. Wu, \emph{{Thermal Conformal Blocks}}, \href{https://doi.org/10.21468/SciPostPhys.7.2.015}{\emph{SciPost Phys.} {\bfseries 7} (2019) 015} [\href{https://arxiv.org/abs/1802.10537}{{\ttfamily 1802.10537}}].
+
+\bibitem{Alkalaev:2024jxh}
+K.~Alkalaev and S.~Mandrygin, \emph{{One-point thermal conformal blocks from four-point conformal integrals}}, \href{https://doi.org/10.1007/JHEP10(2024)241}{\emph{JHEP} {\bfseries 10} (2024) 241} [\href{https://arxiv.org/abs/2407.01741}{{\ttfamily 2407.01741}}].
+
+\bibitem{Allameh:2024qqp}
+K.~Allameh and E.~Shaghoulian, \emph{{Modular invariance and thermal effective field theory in CFT}}, \href{https://doi.org/10.1007/JHEP01(2025)200}{\emph{JHEP} {\bfseries 01} (2025) 200} [\href{https://arxiv.org/abs/2402.13337}{{\ttfamily 2402.13337}}].
+
+\bibitem{Buric:2024kxo}
+I.~Buric, F.~Russo, V.~Schomerus and A.~Vichi, \emph{{Thermal one-point functions and their partial wave decomposition}}, \href{https://doi.org/10.1007/JHEP12(2024)021}{\emph{JHEP} {\bfseries 12} (2024) 021} [\href{https://arxiv.org/abs/2408.02747}{{\ttfamily 2408.02747}}].
+
+\bibitem{David:2024pir}
+J.~R. David and S.~Kumar, \emph{{The large N vector model on S$^{1}$ \texttimes{} S$^{2}$}}, \href{https://doi.org/10.1007/JHEP03(2025)169}{\emph{JHEP} {\bfseries 03} (2025) 169} [\href{https://arxiv.org/abs/2411.18509}{{\ttfamily 2411.18509}}].
+
+\bibitem{Belin:2025nqd}
+A.~Belin, S.~Bintanja, A.~Castro and W.~Knop, \emph{{Symmetric product orbifold universality and the mirage of an emergent spacetime}}, \href{https://doi.org/10.1007/JHEP05(2025)190}{\emph{JHEP} {\bfseries 05} (2025) 190} [\href{https://arxiv.org/abs/2502.01734}{{\ttfamily 2502.01734}}].
+
+\bibitem{Jokela:2015sza}
+N.~Jokela, A.~P{\"o}nni and A.~Vuorinen, \emph{{Small black holes in global AdS spacetime}}, \href{https://doi.org/10.1103/PhysRevD.93.086004}{\emph{Phys. Rev. D} {\bfseries 93} (2016) 086004} [\href{https://arxiv.org/abs/1508.00859}{{\ttfamily 1508.00859}}].
+
+\bibitem{Kulaxizi:2018dxo}
+M.~Kulaxizi, G.~S. Ng and A.~Parnachev, \emph{{Black Holes, Heavy States, Phase Shift and Anomalous Dimensions}}, \href{https://doi.org/10.21468/SciPostPhys.6.6.065}{\emph{SciPost Phys.} {\bfseries 6} (2019) 065} [\href{https://arxiv.org/abs/1812.03120}{{\ttfamily 1812.03120}}].
+
+\bibitem{Karlsson:2019dbd}
+R.~Karlsson, M.~Kulaxizi, A.~Parnachev and P.~Tadi{\'c}, \emph{{Leading Multi-Stress Tensors and Conformal Bootstrap}}, \href{https://doi.org/10.1007/JHEP01(2020)076}{\emph{JHEP} {\bfseries 01} (2020) 076} [\href{https://arxiv.org/abs/1909.05775}{{\ttfamily 1909.05775}}].
+
+\bibitem{Karlsson:2019qfi}
+R.~Karlsson, M.~Kulaxizi, A.~Parnachev and P.~Tadi{\'c}, \emph{{Black Holes and Conformal Regge Bootstrap}}, \href{https://doi.org/10.1007/JHEP10(2019)046}{\emph{JHEP} {\bfseries 10} (2019) 046} [\href{https://arxiv.org/abs/1904.00060}{{\ttfamily 1904.00060}}].
+
+\bibitem{Parnachev:2020fna}
+A.~Parnachev, \emph{{Near Lightcone Thermal Conformal Correlators and Holography}}, \href{https://doi.org/10.1088/1751-8121/abec16}{\emph{J. Phys. A} {\bfseries 54} (2021) 155401} [\href{https://arxiv.org/abs/2005.06877}{{\ttfamily 2005.06877}}].
+
+\bibitem{Li:2020dqm}
+Y.-Z. Li and H.-Y. Zhang, \emph{{More on heavy-light bootstrap up to double-stress-tensor}}, \href{https://doi.org/10.1007/JHEP10(2020)055}{\emph{JHEP} {\bfseries 10} (2020) 055} [\href{https://arxiv.org/abs/2004.04758}{{\ttfamily 2004.04758}}].
+
+\bibitem{Karlsson:2020ghx}
+R.~Karlsson, M.~Kulaxizi, A.~Parnachev and P.~Tadi{\'c}, \emph{{Stress tensor sector of conformal correlators operators in the Regge limit}}, \href{https://doi.org/10.1007/JHEP07(2020)019}{\emph{JHEP} {\bfseries 07} (2020) 019} [\href{https://arxiv.org/abs/2002.12254}{{\ttfamily 2002.12254}}].
+
+\bibitem{Karlsson:2021duj}
+R.~Karlsson, A.~Parnachev and P.~Tadi{\'c}, \emph{{Thermalization in large-N CFTs}}, \href{https://doi.org/10.1007/JHEP09(2021)205}{\emph{JHEP} {\bfseries 09} (2021) 205} [\href{https://arxiv.org/abs/2102.04953}{{\ttfamily 2102.04953}}].
+
+\bibitem{Balasubramanian:1999re}
+V.~Balasubramanian and P.~Kraus, \emph{{A Stress tensor for Anti-de Sitter gravity}}, \href{https://doi.org/10.1007/s002200050764}{\emph{Commun. Math. Phys.} {\bfseries 208} (1999) 413} [\href{https://arxiv.org/abs/hep-th/9902121}{{\ttfamily hep-th/9902121}}].
+
+\bibitem{Skenderis:2002wp}
+K.~Skenderis, \emph{{Lecture notes on holographic renormalization}}, \href{https://doi.org/10.1088/0264-9381/19/22/306}{\emph{Class. Quant. Grav.} {\bfseries 19} (2002) 5849} [\href{https://arxiv.org/abs/hep-th/0209067}{{\ttfamily hep-th/0209067}}].
+
+\bibitem{Chang:2024whx}
+C.-H. Chang, V.~Dommes, R.~S. Erramilli, A.~Homrich, P.~Kravchuk, A.~Liu et~al., \emph{{Bootstrapping the 3d Ising stress tensor}}, \href{https://doi.org/10.1007/JHEP03(2025)136}{\emph{JHEP} {\bfseries 03} (2025) 136} [\href{https://arxiv.org/abs/2411.15300}{{\ttfamily 2411.15300}}].
+
+\bibitem{David:2023uya}
+J.~R. David and S.~Kumar, \emph{{Thermal one-point functions: CFT\textquoteright{}s with fermions, large d and large spin}}, \href{https://doi.org/10.1007/JHEP10(2023)143}{\emph{JHEP} {\bfseries 10} (2023) 143} [\href{https://arxiv.org/abs/2307.14847}{{\ttfamily 2307.14847}}].
+
+\bibitem{Barrat:2024aoa}
+J.~Barrat, B.~Fiol, E.~Marchetto, A.~Miscioscia and E.~Pomoni, \emph{{Conformal line defects at finite temperature}}, \href{https://doi.org/10.21468/SciPostPhys.18.1.018}{\emph{SciPost Phys.} {\bfseries 18} (2025) 018} [\href{https://arxiv.org/abs/2407.14600}{{\ttfamily 2407.14600}}].
+
+\bibitem{future2}
+J.~Barrat, D.~Bozkurt, E.~Marchetto, A.~Miscioscia and E.~Pomoni , \emph{in preparation}.
+
+\bibitem{Giombi:2017cqn}
+S.~Giombi, R.~Roiban and A.~A. Tseytlin, \emph{{Half-BPS Wilson loop and AdS$_2$/CFT$_1$}}, \href{https://doi.org/10.1016/j.nuclphysb.2017.07.004}{\emph{Nucl. Phys. B} {\bfseries 922} (2017) 499} [\href{https://arxiv.org/abs/1706.00756}{{\ttfamily 1706.00756}}].
+
+\bibitem{Liendo:2018ukf}
+P.~Liendo, C.~Meneghelli and V.~Mitev, \emph{{Bootstrapping the half-BPS line defect}}, \href{https://doi.org/10.1007/JHEP10(2018)077}{\emph{JHEP} {\bfseries 10} (2018) 077} [\href{https://arxiv.org/abs/1806.01862}{{\ttfamily 1806.01862}}].
+
+\bibitem{Cavaglia:2021bnz}
+A.~Cavagli\`a, N.~Gromov, J.~Julius and M.~Preti, \emph{{Integrability and conformal bootstrap: One dimensional defect conformal field theory}}, \href{https://doi.org/10.1103/PhysRevD.105.L021902}{\emph{Phys. Rev. D} {\bfseries 105} (2022) L021902} [\href{https://arxiv.org/abs/2107.08510}{{\ttfamily 2107.08510}}].
+
+\bibitem{Ferrero:2021bsb}
+P.~Ferrero and C.~Meneghelli, \emph{{Bootstrapping the half-BPS line defect CFT in N=4 supersymmetric Yang--Mills theory at strong coupling}}, \href{https://doi.org/10.1103/PhysRevD.104.L081703}{\emph{Phys. Rev. D} {\bfseries 104} (2021) L081703} [\href{https://arxiv.org/abs/2103.10440}{{\ttfamily 2103.10440}}].
+
+\bibitem{Barrat:2021tpn}
+J.~Barrat, P.~Liendo, G.~Peveri and J.~Plefka, \emph{{Multipoint correlators on the supersymmetric Wilson line defect CFT}}, \href{https://doi.org/10.1007/JHEP08(2022)067}{\emph{JHEP} {\bfseries 08} (2022) 067} [\href{https://arxiv.org/abs/2112.10780}{{\ttfamily 2112.10780}}].
+
+\bibitem{Artico:2024wnt}
+D.~Artico, J.~Barrat and Y.~Xu, \emph{{Perturbative bootstrap of the Wilson-line defect CFT: Bulk-defect-defect correlators}}, \href{https://doi.org/10.1007/JHEP03(2025)191}{\emph{JHEP} {\bfseries 03} (2025) 191} [\href{https://arxiv.org/abs/2410.08273}{{\ttfamily 2410.08273}}].
+
+\bibitem{Artico:2024wut}
+D.~Artico, J.~Barrat and G.~Peveri, \emph{{Perturbative bootstrap of the Wilson-line defect CFT: multipoint correlators}}, \href{https://doi.org/10.1007/JHEP02(2025)190}{\emph{JHEP} {\bfseries 02} (2025) 190} [\href{https://arxiv.org/abs/2410.08271}{{\ttfamily 2410.08271}}].
+
+\bibitem{Bonomi:2024lky}
+D.~Bonomi and V.~Forini, \emph{{Dispersion relation from Lorentzian inversion in 1d CFT}}, \href{https://doi.org/10.1007/JHEP10(2024)181}{\emph{JHEP} {\bfseries 10} (2024) 181} [\href{https://arxiv.org/abs/2406.10220}{{\ttfamily 2406.10220}}].
+
+\bibitem{Cavaglia:2024dkk}
+A.~Cavagli{\`a}, N.~Gromov, J.~Julius, M.~Preti and N.~S. Sokolova, \emph{{Probing line defect CFT with mixed-correlator bootstrability}}, \href{https://doi.org/10.1007/JHEP06(2025)165}{\emph{JHEP} {\bfseries 06} (2025) 165} [\href{https://arxiv.org/abs/2412.07624}{{\ttfamily 2412.07624}}].
+
+\bibitem{Miscioscia:2025pjh}
+A.~Miscioscia, \emph{{Thermal effects in conformal field theories}},  {Ph.D.} thesis, 8, 2025.
+
+\bibitem{Freedman:1998tz}
+D.~Z. Freedman, S.~D. Mathur, A.~Matusis and L.~Rastelli, \emph{{Correlation functions in the CFT(d) / AdS(d+1) correspondence}}, \href{https://doi.org/10.1016/S0550-3213(99)00053-X}{\emph{Nucl. Phys. B} {\bfseries 546} (1999) 96} [\href{https://arxiv.org/abs/hep-th/9804058}{{\ttfamily hep-th/9804058}}].
+
+\bibitem{DHoker:1999mqo}
+E.~D'Hoker, D.~Z. Freedman and L.~Rastelli, \emph{{AdS / CFT four point functions: How to succeed at z integrals without really trying}}, \href{https://doi.org/10.1016/S0550-3213(99)00526-X}{\emph{Nucl. Phys. B} {\bfseries 562} (1999) 395} [\href{https://arxiv.org/abs/hep-th/9905049}{{\ttfamily hep-th/9905049}}].
+
+\bibitem{Costa:2014kfa}
+M.~S. Costa, V.~Goncalves and J.~Penedones, \emph{{Spinning AdS Propagators}}, \href{https://doi.org/10.1007/JHEP09(2014)064}{\emph{JHEP} {\bfseries 09} (2014) 064} [\href{https://arxiv.org/abs/1404.5625}{{\ttfamily 1404.5625}}].
+
+\end{thebibliography}\endgroup
