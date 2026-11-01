@@ -79,6 +79,12 @@ The planar step is still separate. A concrete sufficient estimate is a uniform c
 
 It would transfer the angular bounds, provided the local planar correlator is identified on a Euclidean set. The constant may depend on coupling. Vacuum current normalization fixes the finite-\(N\) ultraviolet asymptotic but does not make its onset uniform in \(N\); the stipulated zero-momentum strip limit does not bound the full local KK measure.
 
+## Thermal source test
+
+[The source analysis](../work/thermal-source-bound.md) tests whether thermodynamics can supply that uniform bound. For the specified generator, the exact half-BPS tower \((\operatorname{Tr}Z^2)^m\) has \(Q^T=m\) and sphere energy \(2m/R\). Its positive Gibbs contribution diverges at \(|\mu|\geq2/R\). A genuine homogeneous chemical-potential neighborhood therefore shrinks to zero in the prescribed flat limit. This blocks a source-analyticity shortcut; it does not invalidate the zero-source canonical state or imply a divergent susceptibility.
+
+Localized sources remain a possible route. A uniform zero-free bidisk and an \(O(C_J)\) bound on the connected source functional would bound separated normalized current correlations by Cauchy's estimate. A color-independent Sobolev inequality prevents the classical bosonic runaway for sufficiently small localized \(L^3\) source norm. The full quantum bound, including fermions, renormalization, localization of the free-energy change, and scale dependence, remains unproved. Zero-source pressure and static susceptibility do not supply it.
+
 ## Spin sum continuation
 
 [The fixed-twist theorem](../work/large-spin-thermal.md) proves right-half-plane continuation when the exact trace coefficients are controlled Mellin moments supported on \([1,\infty)\). A beta integral sums the even-spin series into a rational kernel proportional to \((1-X^2)/(1+X^2)^2\), with \(X=2ux/v\). Its singularities lie only at imaginary \(u\). Finite low-spin subtractions within each fixed-twist family and finite endpoint derivatives are included. A controlled remainder supported on \(v\geq2\) supplies \(2^{-J}\) suppression and gives absolute convergence at least for \(|u|<1\).
@@ -101,6 +107,8 @@ where \(M_\sigma\) includes the total measure variation of every family at that 
 
 An alternative formula sums the sector into a primitive of a second-sheet discontinuity of the complete trace. At the bounce it probes \(|v\bar z|\leq1/2\), but on continued angular sheets. Ordinary Euclidean radial convergence does not control that object. A direct interchange with the original real-domain inversion integral fails an absolute-convergence test because its dimension Mellin kernel grows exponentially in both vertical directions.
 
+[The continued-cut geometry](../work/continued-cut-geometry.md) shows why the direct positive norm estimate cannot simply replace the missing bound. The second discontinuity contains four continued branch values, while the two physical Wightman orderings control only their direct tubes. At the bounce, the two relevant \(\bar z\) paths end at the same coordinate with arguments \(3\pi/2\) and \(-\pi/2\), differing by a full winding. Continuing the spectral representation along the crossed path requires a positive exponential moment rather than its controlled damping. No thermal-image local-OPE norm patch covers this endpoint. This rules out that shortcut, not the desired continuation.
+
 The omitted low-spin sector still contains infinitely many scaling dimensions. Logarithmic and endpoint terms must also be retained. The classical resummation demonstrates why: nonzero high-order retarded coefficients coexist with vanishing discontinuity of regular pure protected blocks. Thermally enhanced mixing can preserve logarithmic contributions even when anomalous dimensions vanish as \(N\to\infty\); the actual current mixing coefficients and their complete sum remain unknown.
 
 ## Scalar OPE and thermal data
@@ -108,6 +116,14 @@ The omitted low-spin sector still contains infinitely many scaling dimensions. L
 [The current OPE calculation](../work/current-ope.md) fixes the scalar-singlet contribution to the high-frequency spectral power tail, including its gamma-function coefficient and vacuum normalization. It proves that every finite collection of cutoff power or logarithmic tails, with the full KMS factor retained, is holomorphic on each prescribed \(\Omega_\epsilon\). An unprotected-operator tail can dominate the classical oscillatory exponential on the real frequency axis without settling bounce holomorphy.
 
 The kinematic coefficient grows factorially with dimension. A controlled sum therefore needs the actual thermal OPE products, not just the vacuum dimensions. The thermal trace samples diagonal heavy-state matrix elements at dimensions of order \(N^2(RT)^4\) in the plasma limit. Fixed-charge vacuum integrability data do not provide this ensemble. The available massive-field one-point estimate also lacks uniform validity over the fixed-coupling string tower, because its saddle reaches string-scale curvature.
+
+## String propagation test
+
+[The radial null calculation](../work/radial-string-limit.md) finds a flat classical Penrose limit, with vanishing limiting five-form and free quadratic string modes. It therefore supplies no universal \(\omega\log\omega\) phase that would remove the bounce. Nonradial rays have inverse-square tidal profiles, but that limit does not commute with setting the boundary momentum to zero and leaves singular-endpoint matching undetermined.
+
+[The current wave equation](../work/current-string-scale.md) identifies a different regime. Its near-singularity potential is \(-5/[36(r_*-r_{*,s})^2]\). The matching radius scales as \(r_\nu/r_h\asymp|\nu|^{-1/3}\), so \(\alpha'|\mathcal C|\asymp\lambda^{-1/2}|\nu|^{4/3}\). Classical matching necessarily loses low-curvature control around \(|\nu|\asymp\lambda^{3/8}\). The corresponding core lies at proper time of order \(\ell_s\), with a spacelike Kasner asymptotic that retains order-one string corrections.
+
+This is a breakdown scale, not a prediction of the exact smoothing width or displaced pole. Other string effects may matter earlier. The exact current connection data through the completed core, including its complex-frequency growth, are still missing. Neither the flat radial plane wave nor a selected nonsingular metric supplies them.
 
 ## Perturbative ambiguity
 
@@ -134,8 +150,8 @@ This is a bounded investigation, not a claim of an exhaustive literature-status 
 
 The unresolved quantity is the exact finite-coupling planar response at arbitrarily high frequency, or an equivalent controlled continuation of its positive-time retarded germ. The most useful next steps are:
 
-1. Obtain the uniform local KK spectral bound, or another controlled route from finite-\(N\) angular inversion to the exact planar trace. The finite-\(N\) causal screening obstacle is now resolved.
-2. Bound the complete continued trace discontinuity, or the summed inversion measures with a shared strict exponential margin. Include moving trajectories, the infinite low-spin dimension sector, and thermally enhanced logarithmic mixing before taking limits.
-3. Seek theory-specific high-order thermal OPE or spectral data capable of determining the corresponding finite-coupling Borel singularities and remainder. The exact classical reconstruction supplies a concrete target for this route.
+1. Develop the localized quantum source bound needed for uniform KK control. The homogeneous chemical-potential route is obstructed, while the classical localized stability estimate leaves a possible route for the selected plasma.
+2. Bound the complete continued trace branches, or the summed inversion measures with a shared strict exponential margin. Include moving trajectories, the infinite low-spin dimension sector, and thermally enhanced logarithmic mixing. Direct spectral positivity alone does not control the required winding.
+3. Obtain exact finite-coupling current connection data or high-order thermal OPE information that determines its Borel singularities and remainder. The relevant string-scale core is beyond both a finite derivative truncation and the classical radial Penrose approximation.
 
 The classical calculation, conditional theorem, and model construction are recorded with derivations. They have not undergone a separately commissioned independent review. The actual yes-or-no research target remains open in this unit.
