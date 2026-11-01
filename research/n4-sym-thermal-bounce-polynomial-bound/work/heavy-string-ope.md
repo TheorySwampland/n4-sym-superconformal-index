@@ -2,6 +2,8 @@
 
 Research date: 2026-11-01 UTC. This route combines a known planar vacuum structure constant with a sourced massive-scalar thermal model. The resulting exponential balance is favorable at the specified bounce radius, but the matching is **not a controlled estimate of the exact finite-rank SYM thermal coefficient**. It supplies neither a proof nor a counterexample to [problem 117](../input/117-finite-n-thermal-bounce-polynomial-bound.md).
 
+The follow-up [string-residue bound](string-residue-bound.md) replaces a separate Hagedorn count by an exact coupling-weighted level identity and identifies a uniform higher-curvature source criterion. Exact thermal packet mixing and finite-rank remainders remain unresolved.
+
 ## Scale and vacuum coefficient
 
 Put $\Lambda=\lambda^{1/4}$. The first massive string level contains the Konishi superprimary, with planar strong-coupling dimension

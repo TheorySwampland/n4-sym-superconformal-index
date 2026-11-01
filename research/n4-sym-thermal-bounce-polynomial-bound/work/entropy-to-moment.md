@@ -2,6 +2,8 @@
 
 The exact midpoint filter in [separated-midpoint.md](separated-midpoint.md) writes the desired observable as a positive thermal expectation, $G_\beta(\beta/2)=\operatorname{Tr}(\rho A)$ with $A=O_{f_\beta}^{\dagger}O_{f_\beta}$. A relative entropy of order slightly greater than one, together with sufficiently controlled high moments in a reference state, would give a polynomial bound. This note proves that criterion, identifies its additional hypotheses, and gives a canonical anharmonic Gibbs example in which every such Rényi divergence against a Gaussian reference is infinite although ordinary relative entropy is finite. The example does not establish this behavior for SYM.
 
+The later [conformal moment and localization theorem](conformal-moment-localization.md) derives the required vacuum moments from an all-state energy coefficient and handles the exact filter's noncompact time support by a compact Gevrey partition. The remaining local Rényi estimate is examined in [local-modular-renyi.md](local-modular-renyi.md). Neither required SYM bound is established.
+
 ## Weighted Hölder estimate
 
 Work first with density operators on a regulated Hilbert space. Let $\sigma$ be faithful, let $\rho$ be a state, and let $A\geq0$. For $q>1$ put

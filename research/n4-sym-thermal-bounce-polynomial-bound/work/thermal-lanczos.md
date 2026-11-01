@@ -100,6 +100,63 @@ g_{\rm YM}^2\nu_NN^{5/2}=O(g_{\rm YM}^2N)=O(\sqrt N).
 
 This is not a lower bound on the exact renormalized commutator norm: the complete protected combination can have cancellations. It explains why small $g_{\rm YM}^2$ alone supplies no rank-uniform estimate on the nested chain.
 
+## Finite-rank polynomial nonclosure
+
+The nonclosure can be established at every order in the canonical principal symbol, even at fixed rank. This excludes a finite linear system of polynomial operators with numerical coefficients obtained merely by applying finite-rank trace identities. It does not exclude nonlinear differential equations, a nonpolynomial invariant space, or a new dynamical estimate of the full hierarchy.
+
+Embed the following three matrices into the upper $3\times3$ block of $\mathrm{SU}(N)$, for any $N\geq3$:
+
+\[
+S=\frac{\operatorname{diag}(1,1,-2)}{\sqrt6},
+\qquad T=\frac{\operatorname{diag}(1,-1,0)}{\sqrt2},
+\qquad E=\frac{e_{12}+e_{21}}{\sqrt2}.
+\]
+
+They obey $\operatorname{tr}S^2=\operatorname{tr}T^2=\operatorname{tr}E^2=1$, $[S,T]=[S,E]=0$, and $-\operatorname{tr}[T,E]^2=2$. Consider homogeneous classical scalar configurations
+
+\[
+X^1=uS+xT,\qquad X^3=yE,
+\]
+
+with the other scalars, spatial gauge fields, and fermions set to zero. Momenta in the same matrix directions satisfy Gauss's law. The scalar equations preserve this slice, because both relevant double commutators return to the displayed matrix directions. The full sphere action and curvature mass are given in [Kim–Klose–Plefka, hep-th/0306054v2, equation (4)](https://arxiv.org/pdf/hep-th/0306054). After canonical zero-mode normalization, its Hamiltonian on this slice has the form
+
+\[
+h=\frac12(p_u^2+p_x^2+p_y^2)
++\frac{\omega_0^2}{2}(u^2+x^2+y^2)
++\frac{\eta}{2}x^2y^2,
+\qquad \omega_0=R^{-1},\quad\eta>0.
+\]
+
+Here $\eta$ includes the coupling and zero-mode volume convention. The argument uses only its strict positivity at each finite $N$ and $R$. The exact probe has a nonzero canonical principal symbol proportional to
+
+\[
+Q=C_N(3ux^2-u^3),\qquad C_N\ne0,
+\]
+
+since $\operatorname{tr}(uS+xT)^3=(3ux^2-u^3)/\sqrt6$. No claim is made that this classical slice is a quantum thermal subsector or that its Gibbs state computes the SYM correlator; it only tests a proposed polynomial operator identity.
+
+Let $D=\{\,\cdot\,,h\}$ denote Lorentzian Hamiltonian differentiation. For every $k\geq1$, the coefficient of $ux^2y^{2k}$ in $D^{2k}Q$ after setting the initial momenta to zero is
+
+\[
+\boxed{
+3C_N(-1)^k2^{2k-1}\eta^k\ne0.
+}
+\tag{1a}
+\]
+
+To obtain this coefficient, omit the curvature term, which has lower polynomial weight, and expand the classical trajectory at small initial $x$. At vanishing initial momenta,
+
+\[
+u(t)=u,\qquad y(t)=y+O(x^2),\qquad
+x(t)=x\cos(\sqrt\eta\,yt)+O(x^3).
+\]
+
+Thus the term quadratic in the initial $x$ is $3C_Nux^2\cos^2(\sqrt\eta\,yt)$, and differentiating $\cos^2a t=(1+\cos2at)/2$ proves (1a). Feedback into $y(t)$ contributes higher powers of the initial $x$ and cannot change this coefficient. For $\eta=2g^2$, the corresponding coefficients for $D^{2k}(ux^2)$ at $k=1,2,3,4$ are $-4g^2,32g^4,-256g^6,2048g^8$; direct symbolic differentiation gives the same values.
+
+Assign weight one to $u,x,y$ and weight two to their momenta. The quartic and kinetic parts of $h$ have weight four, and their Poisson action raises weight by one. Equation (1a) therefore supplies a nonzero component of weight $3+2k$ in every $D^{2k}Q$. Lower iterates have smaller maximal weight, so these principal symbols are linearly independent. Canonical quantum ordering corrections have lower weight; the leading bosonic symbol is also unaffected by setting the fermionic and spatial fields to their invariant zero configuration. Consequently the canonical polynomial commutator hierarchy has no finite linear closure containing this probe at nonzero coupling.
+
+Cayley–Hamilton identities can rewrite the displayed powers using multitraces, for example through powers of $\operatorname{tr}[(X^3)^2]$, but do not bound those powers. This all-order obstruction strengthens the second-commutator observation above. It supplies no estimate of the thermal expectations of these operators and no bound on the selected continuation.
+
 ## Local operator-growth theorem and continuum limit
 
 A direct bounded-lattice estimate makes the missing assumptions explicit. Let $H=\sum_Xh_X$, with $\|h_X\|\leq J$, at most $q>1$ sites in each term, and at most $\zeta$ incident terms per site. If $A$ initially has support on $s$ sites, a nonzero commutator sequence can enlarge its support by at most $q-1$ sites at each step. Counting incident terms and using $\|[B,A]\|\leq2\|B\|\|A\|$ gives

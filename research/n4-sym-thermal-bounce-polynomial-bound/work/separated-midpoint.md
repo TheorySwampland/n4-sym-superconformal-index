@@ -4,6 +4,8 @@ This note retains the separation between the two insertions instead of replacing
 
 The later [protected-family calculation](protected-sector-energy.md) transfers the free constant to the complete interacting block of half-BPS scalar conformal families. It does not bound the remaining operator blocks or the full thermal midpoint. The [form-factor criterion](form-factor-energy-bound.md) specifies a possible all-state extension and the infrared obstacle to its bare perturbative implementation.
 
+The [localization theorem](conformal-moment-localization.md) supplies a further conditional route: a polynomial full energy coefficient and a local near-one Rényi estimate control the exact midpoint filter, including its complete time tail, without a total-volume factor.
+
 ## Exact thermal filter
 
 Start with a finite regulator, $\rho=e^{-\beta H}/Z$, and a Hermitian operator $O$. Define

@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-01 UTC, including nine exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
+Research date: 2026-11-01 UTC, including ten exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
 
 ## Target and scope
 
@@ -142,6 +142,10 @@ These are uniform inequalities for the retained vacuum coefficients, not for the
 
 The [growing stress-number analysis](../work/multistress-number.md) identifies a separate limitation of known all-order resummations. Minimal-twist control excludes the scalar and spin-two terms that produce the first local logarithm. Moreover, allowed neutral quadratic probe–curvature interactions change the physical dimension-three coefficients while vanishing for the specially solvable negative external dimensions. Those special solutions therefore cannot determine the necessary matter-dependent resonant packet bound. This is an EFT scope statement; the example couplings have not been identified with exact values in the specified SYM theory.
 
+The [metric-source calculation](../work/metric-cumulant.md) supplies an all-order connected criterion. A uniform zero-free complex source disk and a local bound $\log|Z[g+sf]/Z[g]|\leq Ac_N$ imply $|\kappa_k(f)|\leq Cc_Nk!K^k$ for all orders. Bell-polynomial counting then bounds normalized source moments by
+$M^n\exp[O(n^2/c_N)/(1-Kn/(Mc_N))]$.
+The relative enhancement is bounded through $n=O(\sqrt{c_N})$ and polynomial through $n=O(\sqrt{c_N\log c_N})$, at fixed source norm. This does not make the raw $M^n$ factor polynomial. A genuine point-source limit worsens the window, and metric contact terms differ from renormalized local multistress primaries. Zero-freeness, coincidence/mixing control, and the mixed probe couplings remain additional SYM inputs.
+
 ### Heavy-string exchange
 
 The [heavy-string calculation](../work/heavy-string-ope.md) combines a planar fixed-charge vacuum structure constant with a sourced massive-scalar thermal model. Away from their resonance poles, the displayed exponential factors are
@@ -155,6 +159,19 @@ b_{\Delta_K}^{\rm model}\propto(\pi/\sqrt2)^{\Delta_K},
 Their product is $(\pi/4)^{\Delta_K}$, with $\Delta_K\sim2N^{1/8}$. Thus these known factors favor suppression, rather than growth, for an isolated nonresonant first massive-string exchange. A uniform version of this envelope would overcome a single-string Hagedorn density of order $\exp[O(\Delta/N^{1/8})]$; the note proves that conditional sum estimate.
 
 Neither the massive-scalar thermal model nor the fixed-level vacuum formula is uniform over string level, spin, resonances, and rank. The thermal saddle itself enters a string-scale region. These qualifications prevent transferring the favorable exponent to the exact SYM coefficient or discarding the whole heavy spectrum. In particular, no lower bound on the real sine denominators follows just from $\Delta_K\sim2N^{1/8}$.
+
+The [string-residue calculation](../work/string-residue-bound.md) gives a stronger all-level vacuum input. Positive partial waves of the tree-level Virasoro–Shapiro residue satisfy
+
+\[
+\sum_\ell f_{n\ell}=1,\qquad
+\sum_\ell f_{n\ell}\ell(\ell+2)=3nH_{n-1}.
+\]
+
+Degenerate species are already summed in these coupling weights, so no additional Hagedorn count belongs in that weighted norm. At quadratic curvature order, the massive scalar thermal source is proportional to its two-graviton coupling; its aggregate contribution can consequently be bounded by vacuum residue norms.
+
+The remaining source problem is concrete. A term $\alpha_2\Phi(W^2)^2$, invisible to the four-massless-string residue, changes the modeled one-point function by a leading ratio $a_{2,n}n^2/8$ if $\alpha_2/\alpha_1=a_{2,n}\alpha'^2$. It is not suppressed by large coupling at fixed string level. A proved sufficient bound on the full restricted source family is
+$\|\boldsymbol\alpha_{p,n}\|\leq A_nB^{p-1}\alpha'^{2p-2}\|\boldsymbol\alpha_{1,n}\|$.
+If $A_n$ is polynomial, the source sum costs only $\exp[O(\sqrt n)]$ and preserves the favorable $\exp[-2\log(4/\pi)\lambda^{1/4}\sqrt n]$ envelope. The actual higher source norm, spinning responses, resonant transfer, and finite-rank remainder are unproved. The monodromy factor cancels the vacuum sine pole, but the thermal multistress pole still requires complete packet mixing.
 
 ### String reflection
 
@@ -221,6 +238,8 @@ The [thermal-fluctuation analysis](../work/thermal-fluctuation.md) tests an inde
 
 Local fluctuations survive the flat limit, but their continued influence functional contains a bilinear noise contraction $J\mathcal N J$, not the positive form $J^*\mathcal N J$. Its real part has no fixed sign. In the simple temperature-rescaling model the bounce shift produces a pure phase, rather than Gaussian damping, for real frequency. This does not exclude a controlled oscillatory estimate. It identifies the missing response kernel, continuation prescription, and all-cumulant remainder that would be needed to obtain one.
 
+The [localized backreaction study](../work/local-backreaction.md) checks the more recent self-force mechanism directly. Its flat approximation has vanishing parallel-null self-contraction. Classical fixed-sphere-profile and ten-dimensional local-loop power counts become strong after the candidate string scale; neither supplies an earlier controlled regulator. Recent real bulk-cone self-force formulas explicitly exclude the high-curvature higher-dimensional bounce, while two-dimensional canonical formulas require their own rotated frequency cycle. No actual complex AdS$_5$ response kernel or damping sign has been obtained.
+
 ### D3 configuration
 
 The [D3 analysis](../work/d3-escape.md) tests a possible nonperturbative enhancement mechanism. The leading neutral probe potential rises from the horizon to an escape density $\pi^2NT^4/4$. Homogeneous escape therefore costs an action of order $NV_3T^3$; replacing it by a bare $e^{-aN}$ factor would omit the volume suppression relevant to the required flat limit.
@@ -255,6 +274,8 @@ The [form-factor route](../work/form-factor-energy-bound.md) specifies one possi
 The [thermal-inversion analysis](../work/thermal-inversion.md) simplifies the four-dimensional kernel and checks whether spacetime locality provides the missing bound. Its angular continuation keeps $z\bar z=r^2$ real, while the requested local path has $z=\bar z=\gamma(s)$ and ends at $z\bar z=-i/2$. The compactified-theory positive-energy tube used for inversion also excludes that endpoint. An explicit free local correlator illustrates why removing the spatial regulator after complex continuation cannot preserve the raw positive-norm interpretation.
 
 Low-spin arcs and the inverse-Mellin continuation carry further uncontrolled costs. Even finitely many affected spins encode infinitely many dimensions. The formula therefore does not presently turn the selected endpoint into a uniformly bounded functional of ordinary Gibbs spectral data. Its useful byproduct is the direct monodromy criterion above, which retains the missing radial branch difference explicitly.
+
+The [spatial-detour calculation](../work/locality-detour.md) follows locality beyond that first tube. An explicit spacelike path reaches the regular opposite-ordering branch and obeys the midpoint bound $8H_N(1/2)$. Its squared-separation variable $q=\tau^2+\mathbf x^2$ differs by one winding from the prescribed path. Exchanged anomalous dimensions retain this distinction despite external dimension three. A weak-coupling Konishi calculation exhibits a nonzero half-turn jump in actual SYM, so locality and the integer external dimension do not kinematically identify the two branches. No claim of a maximal several-variable envelope is made.
 
 ### Commutator and midpoint
 
@@ -325,6 +346,29 @@ A [near-one Rényi criterion](../work/entropy-to-moment.md) supplies one precise
 
 If $q_N=1+c_N^{-\kappa}$, the Rényi divergence is $O(c_N^\kappa)$, and the reference moment is $O(c_N^a p_N^b)$, this proves a midpoint bound $O(c_N^{a+\kappa b})$. Both hypotheses must hold uniformly through the required limits. They are not consequences of ordinary entropy or protected two-point normalization. An exact confining anharmonic oscillator has finite ordinary entropy but infinite Rényi divergence of every order greater than one against a harmonic Gibbs reference. A free reference therefore requires a separate dynamical comparison.
 
+The [energy-to-moment theorem](../work/conformal-moment-localization.md) now reduces the reference-moment and infinite-time-support tasks to explicit local hypotheses. If the full Minkowski energy compression obeys $\|P(E)O_NP(E)\|\leq K_NE^3$, the exact analytic filter satisfies
+$\langle|O_f|^{2p}\rangle_{\rm vac}^{1/p}\leq CK_N^2p^6$.
+For compact Gevrey pieces of order $s>1$, the power is $p^{6s}$. An exponentially summable partition of the exact filter into time translates of one fixed compact interval then gives
+
+\[
+K_N=O(c_N^a),\quad
+\widetilde D_{1+c_N^{-\kappa}}(\rho_{N,B}\Vert\omega_{N,B})
+=O(c_N^\kappa)
+\quad\Longrightarrow\quad
+G_N(\beta/2)=O(c_N^{2a+6s\kappa})
+\]
+
+at fixed $\beta$, under the stated field-domain and local-state hypotheses. The proof uses thermal GNS norm summation and introduces no separate unknown thermal tail or total-volume factor. The two displayed SYM estimates remain unproved. A [free quantum benchmark](../work/free-filter-moment.md) also shows why commuting Gaussian hypercontractivity cannot simply be imported: for one real four-dimensional Wick cubic with this filter, the same moment grows at least as a constant times $p^4$, rather than obeying the commuting cubic's $p^3$ envelope.
+
+The [ball modular calculation](../work/local-modular-renyi.md) adds an exact conformal estimate,
+
+\[
+\|\Delta_B^{-a}e^{-bH}\|\leq1,\qquad
+b\geq R\tan(\pi a),\qquad0<a<\frac12.
+\]
+
+It follows from a positive-energy $SL(2,\mathbb R)$ semigroup factorization, with an exact conformal-character formula for its Schatten norms. It does not upper-bound the needed sandwiched Rényi divergence: that quantity contains a supremum over relative modular operators, and the controlled vacuum modular norm is only one term below that supremum. An actual free four-dimensional thermal state has infinite local divergence above a ball-size-dependent order despite finite modular energy. This does not rule out the required near-one interval at fixed $R/\beta$, but specifies an additional domain condition that a SYM proof must establish.
+
 The [charged screening calculation](../work/charged-screening.md) gives a useful classical benchmark for localization: the scalar radial equation for the dimension-three $[0,3,0]$ KK probe obeys
 
 \[
@@ -373,6 +417,8 @@ There is a proved sufficient Fourier condition: if exact grouped exponents have 
 
 The [thermal Lanczos analysis](../work/thermal-lanczos.md) treats the complete nested-commutator chain. For the actual protected cubic, the midpoint scalar Taylor radius is exactly $\beta/2$, fixed by the normalized ultraviolet singularities. The associated positive thermal Hilbert-space vector has an exponential-evolution radius $\beta/4$. The selected endpoint is outside both domains. The microscopic cubic degree also does not close a finite operator chain: a quintic scalar word already enters the second time derivative, with an isolated planar norm cost of order $g_{\rm YM}^2N=\sqrt N$. This does not negate the protection of the full renormalized descendant.
 
+The nonclosure extends to every order at fixed rank: an invariant homogeneous SU(3) classical configuration has nonzero terms $ux^2y^{2k}$ in every even derivative of the cubic. Their strictly growing canonical polynomial weights exclude a finite linear system of polynomial operators with numerical coefficients. This principal-symbol argument does not exclude nonlinear or nonpolynomial identities; it closes only the proposed finite-rank trace-algebra shortcut.
+
 There is a stronger obstruction to approximate reconstruction. Starting from the free cubic spectral measure, a relative perturbation $e^{-aN^2}$ supported in a unit frequency window near $N^2$, with $0<a<1/2$, changes every even moment and every Lanczos coefficient by at most an exponentially small relative amount, uniformly over the entire chain. Yet its normalized continued endpoint grows at least as a constant times $N^{10}e^{(1/2-a)N^2}$. This positive KMS model is not a local SYM realization. It proves that even uniform control of the whole Lanczos chain at that accuracy does not provide a stable off-strip bound. A successful reconstruction needs a stronger, branch-sensitive remainder estimate.
 
 ### Heavy-state comparison
@@ -392,9 +438,9 @@ An exact free-adjoint example shows why symmetry and energy density do not suffi
 
 The primary direction is to estimate the anomalous-dimension-weighted thermal mass $\mathcal W_N$, or a more cancellation-preserving bound on the same branch difference. The new supermultiplet identity isolates long-multiplet twist phases and permits complete finite multiplets to be kept together. It still requires a justified full spectral organization and control of the joint thermal products. The Riesz and transport criteria remain useful when cancellation is not centered at an even dimension. The dimension-eight analysis supplies a conditional low-sector mechanism, and the all-twist calculation supplies a uniform retained vacuum ingredient. The unresolved dynamical gap is control of connected thermal coincidence data and of complete matter-dependent sectors with growing stress number, including their exact remainders. Positive filtered norms, vacuum superblocks, and homogeneous supersymmetric Ward identities cannot substitute for those products in the ordinary thermal state.
 
-The midpoint leg now has an exact filtered-field representation, a coupling-independent energy bound on the complete protected conformal-family block, and a volume-uniform moment theorem for an explicit massive reflection-positive regulator. The direct operator route must control the remaining blocks involving unprotected families. The regulator route has an explicit counterterm space and weak-coupling compatibility check, but still needs the tuned continuum identification, a mass-independent local estimate, and transfer to the renormalized filtered field in the prescribed thermal limit. The classical dimension lift supplies full Euclidean kernel control beyond the screening gap, but no uniform finite-rank remainder. The near-one Rényi criterion offers another sufficient route, with its independent faithful-reference and growing-moment hypotheses. Any commutator-based proof must respect removal of the ultraviolet regulator before the selected continuation; all-order moment or Lanczos accuracy in the physical strip is insufficient by itself.
+The midpoint leg now has an exact filtered-field representation, a coupling-independent energy bound on the complete protected conformal-family block, and a volume-uniform moment theorem for an explicit massive reflection-positive regulator. The direct operator route must control the remaining blocks involving unprotected families. The local moment theorem then reduces the midpoint task to a polynomial full energy coefficient and a quantitative local Rényi interval, with the exact filter's time tail handled by Gevrey partition. Vacuum modular contraction alone supplies neither missing bound. The regulator route still needs the tuned continuum identification, a mass-independent local estimate, and transfer to the renormalized filtered field. The classical dimension lift supplies full Euclidean kernel control but no uniform finite-rank remainder. Any commutator-based proof must respect removal of the ultraviolet regulator before the selected continuation; all-order moment or Lanczos accuracy in the physical strip is insufficient by itself.
 
-The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. Extending a purely supergravity estimate through that range would require a bound on complete resonant heavy packets, not merely on isolated Konishi coefficients. The remaining tail must also be bounded; neither a polynomial crossover scale nor a finite set of blocks supplies this.
+The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. The exact tree-level residue now controls the coupling-weighted multiplicity of each string level. The next direct string input is a uniform norm bound on its complete thermal source and resonant transfer, including higher-point vertices and higher spin, with a finite-rank remainder. On the stress side, a zero-free local metric functional would control growing smeared cumulants, but its conversion to normalized local probe-dependent packets and the complementary tail remains open. Neither a polynomial crossover scale nor a finite set of blocks supplies these estimates.
 
 The string route now has a full Kasner core asymptotic and its first surviving correction, but still needs an actual corrected response with the thermal external state, vertex, and complex cycle. The formal Milne relation does not bypass those tasks. The two-scale example also requires tracking the displaced center and Stokes sector at the original point; a polynomial width alone is insufficient. The simplest real D3 bubble ansatz supplies no alternative saddle. An arbitrarily chosen inner contour or an unquantified physical-strip expansion would not fill these gaps.
 

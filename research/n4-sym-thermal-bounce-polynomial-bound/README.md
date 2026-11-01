@@ -1,6 +1,6 @@
 # Research status
 
-Status as of 2026-11-01 UTC: **active; proposition unresolved**. The entry and full authoritative problem have been read, and nine exploration batches have been recorded. There is no claimed proof or SYM counterexample.
+Status as of 2026-11-01 UTC: **active; proposition unresolved**. The entry and full authoritative problem have been read, and ten exploration batches have been recorded. There is no claimed proof or SYM counterexample.
 
 Start with the [report](output/report.md). The research objective and resource boundary remain in [ENTRY.md](ENTRY.md); the input authority is recorded in [input/README.md](input/README.md).
 
@@ -57,6 +57,13 @@ Start with the [report](output/report.md). The research objective and resource b
 | [Cartan fluctuation](work/cartan-fluctuation.md) | Gauss-reduced lattice bosonic spectrum and split Wilson–Majorana branches used in the matching calculation |
 | [Supersymmetric spectral pairing](work/supersymmetric-spectral-pairing.md) | Exact transition and inverse-charge identities; a supersymmetric algebraic example showing the unclosed thermal defect |
 | [Packet frame](work/packet-frame.md) | Exact finite-packet reconstruction, a proved physical-angular frame criterion, and the role of growing near-degenerate multiplicity |
+| [String residue bound](work/string-residue-bound.md) | Exact coupling-weighted string-level sum, quadratic-curvature thermal bridge, and a uniform higher-source criterion |
+| [Metric cumulant](work/metric-cumulant.md) | Zero-free local source criterion, all-order connected bound, and growing-order Bell estimate with coincidence costs |
+| [Locality detour](work/locality-detour.md) | Explicit bounded spacelike detour, its different squared-separation winding, and actual weak-coupling Konishi monodromy |
+| [Local backreaction](work/local-backreaction.md) | Local gravitational power counts and the scope of recent real-ray and two-dimensional self-force kernels |
+| [Conformal moment localization](work/conformal-moment-localization.md) | Energy-bound-to-high-moment theorem and compact Gevrey partition of the exact midpoint filter |
+| [Local modular Rényi](work/local-modular-renyi.md) | Exact conformal modular contraction and character norm; the unresolved relative-modular supremum and a four-dimensional thermal domain example |
+| [Free filter moment](work/free-filter-moment.md) | Quantum time-filtered real Wick cubic with a $p^4$ moment lower bound, excluding the commuting Gaussian $p^3$ shortcut |
 
 ## Resume
 
@@ -70,8 +77,11 @@ Start with the [report](output/report.md). The research objective and resource b
 * The dimension-eight block has concrete vacuum data and a conditional cancellation estimate; all-twist retained vacuum bounds are now available. Connected thermal coincidence data, growing stress number, and exact remainder control remain missing.
 * The candidate outer Penrose connection is solved analytically: it has no nonzero-mode mixing under its Jost-state assumption. Do not run a numerical calculation of that same connection without a new purpose. A different inner contour is not the inherited lift.
 * Heavy resonant packets and full string dynamics remain possible directions, but an isolated coefficient or an arbitrary string matching prescription does not determine the exact local correlator.
+* The full tree-level string residue now gives $\sum_\ell f_{n\ell}=1$, already including degenerate species. The remaining task is a uniform thermal source norm and exact resonant transfer, not an additional Hagedorn count. Higher source vertices invisible to the four-massless amplitude contribute unsuppressed at string mass; the geometric coefficient criterion in string-residue-bound.md would retain exponential suppression if proved.
 * The full string-scale Kasner asymptotic has a nonzero surviving type-II correction. Its formal toroidal Milne duality is not a global completion of the actual background or probe.
 * Thermal inversion continues an angular variable, not the target radius; its KK positivity domain, low-spin arcs, and Mellin tail require additional estimates. Minimal-twist resummation also misses relevant lower-spin and matter-dependent data.
+* The explicit several-variable spacelike detour reaches the regular branch and differs from the prescribed arc by one winding of $\tau^2+\mathbf x^2$. Weak-coupling Konishi exchange exhibits the surviving monodromy in actual SYM. Do not identify the detour's midpoint bound with a bound on the selected branch.
+* A uniform zero-free complex metric-source disk would give all-order smeared stress cumulants and a controlled Bell-polynomial window. Real pressure scaling and fixed-order factorization do not imply that disk. Contact terms, local coincidence, primary normalization, and the mixed cubic coupling remain separate.
 * A positive ultraviolet regulator cannot be continued first and then removed without a new theorem; the free cubic example explicitly fails that interchange. A real bottom-component cubic source is unstable, so its free-energy convexity is not an available midpoint argument.
 * A new Hamiltonian argument does include fermions at a fixed stable regulator. Its continuum and flat-limit constants remain uncontrolled, and subtracting the coincident positive norm is demonstrably invalid.
 * The midpoint can instead be written exactly as a positive norm of the specified real-time-filtered field. Its interacting two-sided energy constant and a local thermal bound remain open; the free constant is proved uniformly in rank and ultraviolet cutoff.
@@ -81,12 +91,17 @@ Start with the [report](output/report.md). The research objective and resource b
 * The candidate's generic-rank onsite tuning space has eighteen coefficients, all compatible with the reflection decomposition. A formal one-loop Cartan calculation finds negative critical bare mass shifts stabilized by a positive matching quartic along commuting directions at fixed-rank weak coupling. This does not control the quantum phase, all-order tuning, or the strong 't Hooft sequence.
 * Ordinary adjoint gradient-source Gaussian domination does not immediately remove the mass: a constant color source remains gauge-covariantly nonconstant, and a bare adjoint linear field is not a physical observable. A Duhamel second-moment estimate would also leave the sixth moment open.
 * Ordinary relative entropy and a bounded energy second moment cannot control the filtered cubic even in a genuine neutral free-field state family. Near-one Rényi control plus growing reference moments is a useful sufficient alternative, but free Gaussian reference divergences can be infinite for canonical anharmonic Gibbs states.
+* The new high-moment/localization theorem reduces this alternative to the full point-field energy constant $K_N$ and a near-one local thermal Rényi bound on one fixed double cone. A compact Gevrey partition then controls the exact filter's entire time tail; no separate thermal tail assumption is needed under those hypotheses.
+* The exact conformal estimate $\|\Delta_B^{-a}e^{-bH}\|\leq1$ holds for $b\geq R\tan(\pi a)$, with a precise character formula for Schatten norms. It controls only one term in the relative-modular supremum defining sandwiched Rényi divergence, so it does not close the local thermal estimate. The allowed Rényi interval must track $R/\beta$.
+* The commuting Gaussian cubic's $p^3$ moment growth does not apply automatically to time-smeared quantum fields. A single real free conformal cubic with the actual midpoint filter has a proved $p^4$ lower bound; no SU(N) tensor-positivity extension is asserted.
 * The classical charged KK screening equation has an order-temperature gap with explicit bounds. A screening pole alone supplies neither a residue bound nor control of the local, all-Matsubara midpoint.
 * The new dimension lift does provide full classical midpoint control: the normalized boundary kernel is a positive Green function on $\mathbb R^3$ times a smooth compact manifold. Its real Euclidean heat-kernel bound is not an exact finite-rank estimate and cannot be continued as a positive bound to the bounce.
 * The complete Lanczos chain can be uniformly exponentially close to a bounded reference while the continued endpoint is exponentially large. Do not treat physical-strip moment accuracy, linear Lanczos growth, or the exact UV Taylor radius as an off-strip remainder estimate.
+* At every finite rank $N\geq3$, an SU(3) principal-symbol configuration excludes finite linear closure of the canonical polynomial commutator hierarchy at all orders. It does not exclude nonlinear or nonpolynomial equations.
 * The positive HHLL comparison is valid on the inherited path but exponentially expensive in total heavy dimension. Arbitrary neutral heavy primaries are not thermal representatives.
 * Polynomial smoothing scales alone do not bound the original bounce point. The actual displacement and Stokes sector matter. Homogeneous D3 escape is volume suppressed, and the restricted real radial probe has no admissible localized stationary bubble.
 * Global energy averaging loses its smoothing width in the required flat limit. Local fluctuations need a calculated continued response kernel and a cumulant remainder; real-time covariance positivity alone does not give damping.
+* The localized self-force route also lacks the complex curved response kernel. Its available gravitational power counts become strong after the candidate string scale; real bulk-cone and two-dimensional formulas do not provide a controlled AdS$_5$ bounce phase.
 * Retain exact dimension grouping and the specified continuation path. The integer-dimension resonance makes sharp sector splits and noninteger monodromy shortcuts unreliable.
 * Preserve the spectral construction as an obstruction to generic arguments, not as a counterexample to the selected gauge theory.
 * Do not repeat independent baseline review without a new concrete issue. The input source claims are used within the authority specified by the problem.
