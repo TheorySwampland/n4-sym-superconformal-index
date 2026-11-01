@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-01 UTC, including three exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
+Research date: 2026-11-01 UTC, including four exploration batches. **The proposition is unresolved.** This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The new mathematical implications and model constructions below have complete derivations in the linked notes and remain subject to separate review.
 
 ## Target and scope
 
@@ -18,7 +18,24 @@ Finite-rank continuation and the supplied Abel bound are adopted as baseline kno
 
 ## Main advance
 
-The most useful sufficient condition found is a smoothed version of the signed OPE bound. For a fixed integer $k\geq0$, define
+The sharpest endpoint-specific criterion found so far compares the selected branch with the regular point $-z_b=(1-i)/2$. The [monodromy note](../work/monodromy-bound.md) derives the exact dimension-ordered identity
+
+\[
+H_N^\gamma(z_b)-H_N(-z_b)
+=\sum_{\delta>0}a_{\delta,N}z_b^\delta(1-e^{-i\pi\delta}),
+\]
+
+and, when the following weighted sum is finite,
+
+\[
+\boxed{|H_N^\gamma(z_b)|\leq8H_N(1/2)+\mathcal W_N,\qquad
+\mathcal W_N=\sum_{\delta>0}|a_{\delta,N}|r_b^\delta
+|1-e^{-i\pi\delta}|.}
+\]
+
+Polynomial bounds on the midpoint amplitude and $\mathcal W_N$ prove the proposition without an auxiliary-radius loss. This is not a KMS replacement: the sum retains the entire difference between the branches. The factor obeys $|1-e^{-i\pi\delta}|\leq\pi\operatorname{dist}(\delta,2\mathbb Z)$, so a near-even-integer block with width $O(c_N^{-1})$ and total variation $O(c_N)$ has bounded cost. Taking the even-integer planar dimensions before resolving the growing coefficients would incorrectly discard the resonant logarithm. Neither required full-sequence bound has been proved.
+
+A complementary sufficient condition uses smoothed signed OPE cutoffs. For a fixed integer $k\geq0$, define
 
 \[
 \mathcal M_{k,N}(r_0)
@@ -113,6 +130,8 @@ The first known string correction has relative size $O(T^6/\lambda^{3/2})$, beco
 
 These are uniform inequalities for the retained vacuum coefficients, not for their exact remainder. Growing double-trace twist also differs from growing stress number: positive-derivative quadratic operators have zero disconnected thermal expectation in a homogeneous state. Their connected coincidence coefficients require new control; fixed-order stress factorization does not supply it.
 
+The [growing stress-number analysis](../work/multistress-number.md) identifies a separate limitation of known all-order resummations. Minimal-twist control excludes the scalar and spin-two terms that produce the first local logarithm. Moreover, allowed neutral quadratic probe–curvature interactions change the physical dimension-three coefficients while vanishing for the specially solvable negative external dimensions. Those special solutions therefore cannot determine the necessary matter-dependent resonant packet bound. This is an EFT scope statement; the example couplings have not been identified with exact values in the specified SYM theory.
+
 ### Heavy-string exchange
 
 The [heavy-string calculation](../work/heavy-string-ope.md) combines a planar fixed-charge vacuum structure constant with a sourced massive-scalar thermal model. Away from their resonance poles, the displayed exponential factors are
@@ -152,6 +171,25 @@ On that outer lift, the quadratic oscillator has a different connection. Its two
 
 The actual Hartle-Hawking string state and dimension-three vertex have not been identified with that Jost problem, and zero modes, additional saddles, and a full determinant remain outside the calculation. Moreover, ambient curvature is already string-scale at onset, so no uniform error estimate justifies the quadratic Penrose truncation. The result rules out an inference of damping from this particular connection, not the polynomial proposition.
 
+The [full core scaling](../work/string-scale-core.md) keeps the transverse geometry in string units. With $\epsilon=\alpha'/L^2=N^{-1/4}$ and
+
+\[
+r=\epsilon^{1/4}y,\quad t=\epsilon^{3/4}T,\quad
+\mathbf x=\epsilon^{1/4}\mathbf X,
+\]
+
+the classical local limit is
+
+\[
+d\hat s^2=-y^2dy^2+y^{-2}dT^2+y^2d\mathbf X^2+d\mathbf Y^2.
+\]
+
+It is a curved Kasner geometry, with $\hat R_{abcd}\hat R^{abcd}=72/y^8$. The known type-II $R^4$ term survives the scaling and produces the asymptotic dilaton tail $\varphi=-15\zeta(3)y^{-12}/64+\cdots$. Thus the uncorrected constant-dilaton geometry is not a justified full string background at $y=O(1)$.
+
+A formal toroidal T/S-duality chain and eleven-dimensional lift maps the classical exponents to locally flat Milne space. It does not solve the core: the required circles are not global circles of the actual geometry, auxiliary radii fix the quotient parameter, corrected duality maps are missing, and even the probe's momentum maps to KK-monopole charge rather than a free graviton. The nonzero IIB correction cannot be discarded by appealing to a flat covering metric.
+
+If a correctly matched reflected response had a uniformly integrable full-core limit, the local frequency/momentum rescaling would give the candidate prefactor $\epsilon^{-3}=N^{3/4}\asymp c_N^{3/8}$. Uniform integrability, outer matching, and the complementary remainder are still unproved.
+
 ### Thermal fluctuation
 
 The [thermal-fluctuation analysis](../work/thermal-fluctuation.md) tests an independent smoothing mechanism. Under ordinary extensive plasma thermodynamics, a global microcanonical-temperature fluctuation in the canonical ensemble has fractional width $C_V^{-1/2}\sim[c_N(R/\beta)^3]^{-1/2}$. It disappears in the prescribed sphere-to-flat limit at each fixed rank. Even a prescribed Gaussian finite-part average of a quartic pole scales as $C_V^2$, leaving a coefficient that diverges as $(R/\beta)^6$. Global canonical averaging therefore cannot provide a standalone volume-uniform regulator in this formulation.
@@ -164,12 +202,18 @@ The [phase-space analysis](../work/phase-space-bound.md) tests the stronger inpu
 
 Vacuum dispersion bounds may reduce the vacuum norm to low-dimensional vacuum data. They still leave the thermal functional unbounded. This route therefore sharpens the distinction between a manageable vacuum factor and the missing cancellation-sensitive thermal estimate; it supplies no target bound.
 
+### Thermal inversion
+
+The [thermal-inversion analysis](../work/thermal-inversion.md) simplifies the four-dimensional kernel and checks whether spacetime locality provides the missing bound. Its angular continuation keeps $z\bar z=r^2$ real, while the requested local path has $z=\bar z=\gamma(s)$ and ends at $z\bar z=-i/2$. The compactified-theory positive-energy tube used for inversion also excludes that endpoint. An explicit free local correlator illustrates why removing the spatial regulator after complex continuation cannot preserve the raw positive-norm interpretation.
+
+Low-spin arcs and the inverse-Mellin continuation carry further uncontrolled costs. Even finitely many affected spins encode infinitely many dimensions. The formula therefore does not presently turn the selected endpoint into a uniformly bounded functional of ordinary Gibbs spectral data. Its useful byproduct is the direct monodromy criterion above, which retains the missing radial branch difference explicitly.
+
 ## Next research step
 
-The primary direction is to estimate cancellation-preserving thermal spectral data for this probe. A concrete target is either a fixed-order Riesz norm or the direct transport cost above. The dimension-eight analysis supplies a conditional low-sector mechanism, and the all-twist calculation supplies a uniform retained vacuum ingredient. The unresolved dynamical gap is control of connected thermal coincidence data and of sectors with growing stress number, including their exact remainders. A vacuum cross-species norm does not determine those thermal vectors.
+The primary direction is to estimate the anomalous-dimension-weighted thermal mass $\mathcal W_N$, or a more cancellation-preserving bound on the same branch difference. The Riesz and transport criteria remain useful when cancellation is not centered at an even dimension. The dimension-eight analysis supplies a conditional low-sector mechanism, and the all-twist calculation supplies a uniform retained vacuum ingredient. The unresolved dynamical gap is control of connected thermal coincidence data and of complete matter-dependent sectors with growing stress number, including their exact remainders. A vacuum cross-species norm does not determine those thermal vectors.
 
 The first massive-string dimensions already occur at $N^{1/8}$, before the candidate wave-curvature scale $N^{3/16}$. Extending a purely supergravity estimate through that range would require a bound on complete resonant heavy packets, not merely on isolated Konishi coefficients. The remaining tail must also be bounded; neither a polynomial crossover scale nor a finite set of blocks supplies this.
 
-The string route now needs information beyond the trivial outer quadratic oscillator connection: the actual thermal external state, zero modes, corrected geometry, or higher worldsheet interactions, with uniform momentum and remainder control. An arbitrarily chosen inner contour would change the model rather than fill this gap. A physical-strip expansion alone cannot replace the required continued remainder estimate.
+The string route now has a full Kasner core asymptotic and its first surviving correction, but still needs an actual corrected response with the thermal external state, vertex, and complex cycle. The formal Milne relation does not bypass those tasks. An arbitrarily chosen inner contour would change the model rather than fill the gap, and a physical-strip expansion alone cannot replace the required continued remainder estimate.
 
-The fundamental unresolved quantity is therefore a rank-uniform bound on the exact thermal overlaps or on their continued sum. The exploration has connected that estimate to actual vacuum data, established growing-window bounds in a retained coefficient model, and resolved the candidate outer oscillator connection. It has not determined the truth value of the proposition.
+The fundamental unresolved quantity is therefore a rank-uniform bound on the exact thermal overlaps or on their continued sum. The exploration has isolated the branch-sensitive coefficient norm, connected cancellation estimates to actual vacuum data, and derived both the candidate oscillator connection and the corrected core asymptotic. It has not determined the truth value of the proposition.

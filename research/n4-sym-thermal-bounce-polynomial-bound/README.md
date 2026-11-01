@@ -1,6 +1,6 @@
 # Research status
 
-Status as of 2026-11-01 UTC: **active; proposition unresolved**. The entry and full authoritative problem have been read, and three exploration batches have been recorded. There is no claimed proof or SYM counterexample.
+Status as of 2026-11-01 UTC: **active; proposition unresolved**. The entry and full authoritative problem have been read, and four exploration batches have been recorded. There is no claimed proof or SYM counterexample.
 
 Start with the [report](output/report.md). The research objective and resource boundary remain in [ENTRY.md](ENTRY.md); the input authority is recorded in [input/README.md](input/README.md).
 
@@ -8,6 +8,7 @@ Start with the [report](output/report.md). The research objective and resource b
 
 | Note | Purpose |
 | --- | --- |
+| [Monodromy bound](work/monodromy-bound.md) | Direct endpoint criterion weighting exact OPE coefficients by their half-turn phase difference |
 | [Riesz bound](work/riesz-bound.md) | Exact sufficient bound using smoothed dimension cutoffs; preserves near-degenerate cancellation |
 | [Transport bound](work/transport-bound.md) | Exact endpoint and Riesz criteria in terms of paired signed OPE weight |
 | [Spectral obstruction](work/spectral-obstruction.md) | Positive KMS spectral models with superpolynomial continuation; explicitly not SYM counterexamples |
@@ -23,14 +24,19 @@ Start with the [report](output/report.md). The research objective and resource b
 | [Growing double trace](work/growing-double-trace.md) | Uniform bounds for retained vacuum matrices, first string crossover, and the remaining thermal-vector gap |
 | [Bounce contour](work/bounce-contour.md) | Classical branch tracking and exact absence of mixing in the candidate outer quadratic Jost problem |
 | [Thermal fluctuation](work/thermal-fluctuation.md) | Global averaging fails the flat-limit order; local complex noise has no positivity-based damping sign |
+| [Thermal inversion](work/thermal-inversion.md) | Four-dimensional inversion kernel, KK domain, low-spin arcs, and radial continuation cost |
+| [Multistress number](work/multistress-number.md) | Limits of all-order minimal-twist resummation and probe-matter dependence at dimension three |
+| [String-scale core](work/string-scale-core.md) | Full Kasner scaling, surviving type-II correction, and the formal Milne duality connection |
 
 ## Resume
 
 * Re-read the entry in full when resuming after an interruption, as it requests.
-* Prioritize a theory-specific estimate of a fixed-order Riesz norm or the direct transport cost. The current work proves implications, not their SYM hypotheses.
+* Prioritize a theory-specific estimate of the monodromy-weighted mass, or a signed bound on the exact branch difference. Riesz and transport estimates remain complementary. The current work proves implications, not their full SYM hypotheses.
 * The dimension-eight block has concrete vacuum data and a conditional cancellation estimate; all-twist retained vacuum bounds are now available. Connected thermal coincidence data, growing stress number, and exact remainder control remain missing.
 * The candidate outer Penrose connection is solved analytically: it has no nonzero-mode mixing under its Jost-state assumption. Do not run a numerical calculation of that same connection without a new purpose. A different inner contour is not the inherited lift.
 * Heavy resonant packets and full string dynamics remain possible directions, but an isolated coefficient or an arbitrary string matching prescription does not determine the exact local correlator.
+* The full string-scale Kasner asymptotic has a nonzero surviving type-II correction. Its formal toroidal Milne duality is not a global completion of the actual background or probe.
+* Thermal inversion continues an angular variable, not the target radius; its KK positivity domain, low-spin arcs, and Mellin tail require additional estimates. Minimal-twist resummation also misses relevant lower-spin and matter-dependent data.
 * Global energy averaging loses its smoothing width in the required flat limit. Local fluctuations need a calculated continued response kernel and a cumulant remainder; real-time covariance positivity alone does not give damping.
 * Retain exact dimension grouping and the specified continuation path. The integer-dimension resonance makes sharp sector splits and noninteger monodromy shortcuts unreliable.
 * Preserve the spectral construction as an obstruction to generic arguments, not as a counterexample to the selected gauge theory.
