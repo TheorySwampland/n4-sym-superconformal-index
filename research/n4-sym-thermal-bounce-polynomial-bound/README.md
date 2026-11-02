@@ -1,6 +1,6 @@
 # Research status
 
-Status as of 2026-11-02 UTC: **active after Owner's resume instruction; proposition unresolved**. Eighteen exploration batches have been recorded. Start a continuation with the [current handoff](work/continuation.md); the earlier quota-related pause remains in [the checkpoint](work/pause-checkpoint.md). There is no claimed proof or SYM counterexample.
+Status as of 2026-11-02 UTC: **paused at Owner's quota threshold; proposition unresolved**. Nineteen exploration batches have been recorded. Start a continuation with the [current handoff](work/continuation.md); the quota stop and pending work are recorded in [the checkpoint](work/pause-checkpoint.md). There is no claimed proof or SYM counterexample.
 
 Start with the [report](output/report.md). The research objective and resource boundary remain in [ENTRY.md](ENTRY.md); the input authority is recorded in [input/README.md](input/README.md).
 
@@ -153,10 +153,20 @@ Start with the [report](output/report.md). The research objective and resource b
 | [Harmonic region spectrum](work/harmonic-region-spectrum.md) | High-precision full-region diagnostic through 65 modes, with [script](work/harmonic-region-spectrum.py) and [data](work/harmonic-region-spectrum.json) |
 | [Dirichlet heat obstruction](work/dirichlet-heat-margin-obstruction.md) | Actual boundary profile outside every positive global Dirichlet heat range |
 | [Supercharge homotopy](work/supercharge-homotopy.md) | Exact long-primary Ward loop showing why a positive supercharge gap does not bound the off-BPS field map |
+| [Caloron size integrability](work/caloron-size-integrability.md) | Small-size bounded-center and large-size polynomial estimates, with the unresolved simultaneous corner explicit |
+| [Caloron angle divisor](work/caloron-angle-divisor.md) | Completed contracted-channel pole classification and the unfinished mean-profile extension |
+| [Caloron global difference](work/caloron-global-difference.md) | Physical comparison contour and angular collision classification; complete identity remains conditional |
+| [Konishi covariant background](work/konishi-covariant-background.md) | Full differential background and momentum-frame terms attained at the quota stop |
+| [Konishi Gram conjugation](work/konishi-gram-conjugation.md) | Canonical RR frame correction with mixed and self-null flux orders separated |
+| [Momentum polarization frame](work/momentum-polarization-frame.md) | Explicit boost/reflection jets and NSNS frame cancellation, with [script](work/momentum-polarization-frame.py) |
+| [Local purity boundary range](work/local-purity-boundary-range.md) | Actual thermal half-power range obstruction and the remaining smaller-fraction criterion |
+| [Thermal crossmap obstruction](work/thermal-crossmap-range-obstruction.md) | Purification/strip proof excluding boundary profiles from the square-root local purity-gap range |
+| [Fractional gap trace transfer](work/fractional-gap-trace-transfer.md) | Conditional fractional-range/linearized trace estimate with the nonlinear positive remainder retained |
+| [Local purity profile](work/local-purity-profile.md) | Actual fractional-gap profile diagnostic, with [script](work/local-purity-profile.py) and [data](work/local-purity-profile.json) |
 
 ## Resume
 
-* Owner resumed the goal after the quota-related pause. The exact target remains unresolved. Pending extensions are explicitly marked in their notes; the active batch addresses their missing transfers.
+* Owner requested a pause after the current natural batch when weekly quota reached about 1%. The latest successful read showed 0%; the nineteenth batch was closed with its incomplete passages explicit. The exact target remains unresolved. Resume only when Owner requests it.
 * Re-read the entry in full when resuming after an interruption, as it requests.
 * Prioritize a theory-specific estimate of the monodromy-weighted mass, or a signed bound on the exact branch difference. Riesz and transport estimates remain complementary. The current work proves implications, not their full SYM hypotheses.
 * Complete finite supermultiplets have a common monodromy phase determined by superprimary twist. Exactly short and semishort multiplets drop out of the branch difference. The infinite regrouping, copy degeneracy, and long-multiplet thermal coefficients still need control; do not replace them by vacuum superblock weights.

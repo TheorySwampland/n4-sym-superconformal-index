@@ -198,3 +198,90 @@ The [reproduction script](caloron-determinant-continuation.py) checks (3) and th
 \]
 
 These decimal values are not interval-certified and are not used to prove nonvanishing. The analytic argument (5)–(11) supplies that conclusion. The exact rank exponent and the remaining Wick hierarchy are treated in the linked residue note, separately from this rank-independent factor.
+
+## Large-size estimate
+
+The same integral supplies a quantitative input to the full size integration. Uniformly as $|y|\to\infty$ in every closed sector of $\Omega$,
+
+\[
+\boxed{\Delta B(y)=\log y+\kappa_B+O(|y|^{-1}),\qquad
+\mathcal D(y)=e^{4\kappa_B}y^4[1+O(|y|^{-1})].}
+\tag{17}
+\]
+
+The logarithm is continued from positive real $y$. This is derived from the exact determinant integral, not a fit to a real-size asymptotic.
+
+Let $\mathcal K(u,y)$ be the complete radial integrand of (14), including $u^2D(u)/2$. Its fixed-$u$ limit as $|y|\to\infty$ is
+
+\[
+\mathcal K_\infty(u)=\frac{u^2D(u)}2
+\left[\frac1{u^2}+\operatorname{csch}^2u
++\frac{2(1-\coth u)}u\right].
+\tag{18}
+\]
+
+Indeed the angular average of $f$ is exactly $2/u$. Near zero, $\mathcal K_\infty(u)=3u/2+O(u^2)$; at infinity it is $u^{-1}+O((1+u)e^{-u})$. Therefore the constant
+
+\[
+\boxed{\kappa_B=
+\int_0^1\mathcal K_\infty(u)\,du
++\int_1^\infty[\mathcal K_\infty(u)-u^{-1}]\,du
++\log2-\frac{11}{6}}
+\tag{19}
+\]
+
+is well defined.
+
+Here is a uniform remainder argument. For $u\geq1$ the estimates (6) hold pointwise in the thermal angle. Put $F_y(v)=(yv/(1+yv))^4$. In a closed slit-plane sector both $F_y(v)$ and its logarithmic $v$ derivative are uniformly bounded for $v>0$. Replacing $f$ by $2/u$, $k$ by $u^{-2}$ and $D$ by $2/u$ gives
+
+\[
+\left|\mathcal K(u,y)-\frac1u
+\left(\frac{2y}{u+2y}\right)^4\right|
+\leq C(1+u)^2e^{-u}.
+\tag{20}
+\]
+
+The bound is independent of $|y|$. Moreover, after subtracting the limiting difference $\mathcal K_\infty(u)-1/u$, its right side improves to $C(1+u)^3e^{-u}/|y|$ for $|y|\geq1$. To see this, use $|F_y(2/u)-1|\leq C\min\{1,u/|y|\}$ and the same estimate for its logarithmic derivative; the relative error $f/(2/u)-1$ is exponentially small. On $0<u<1$, $f\geq2\tanh(1/2)>0$, and the integrable limiting kernel bounds the error by $C/|y|$. These statements also follow directly before angular integration and do not depend on cancellation between numerically large terms in (14).
+
+The remaining model tail is exactly (15) with $U=1$. Writing $X=2y/(1+2y)$, it is
+
+\[
+\log(1+2y)-X-X^2/2-X^3/3
+=\log y+\log2-11/6+O(|y|^{-1}).
+\]
+
+Together with (20) this proves (17)–(19). The script's `--asymptotic` mode evaluates only this new calculation and gives the illustrative values
+
+\[
+\kappa_B\simeq-0.5971030487105151,\qquad
+e^{4\kappa_B}\simeq0.09177528952829676.
+\tag{21}
+\]
+
+The proof needs only finiteness of the integral constant; these decimal values are not certified bounds.
+
+For real $y\geq0$, combine (17), continuity at zero and positivity of (4). The complete rank-independent size multiplier from [caloron-residue-weight.md](caloron-residue-weight.md) consequently satisfies
+
+\[
+\boxed{
+c\frac{y^5}{(1+y)^4}
+\leq b(y):=\frac{y^5\mathcal D(y)}{(1+y/2)^4(1+2y)^4}
+\leq C\frac{y^5}{(1+y)^4},
+\qquad0<c<C<\infty.
+}
+\tag{22}
+\]
+
+In particular $b(y)\sim e^{4\kappa_B}y$ at large positive size. The determinant and core measure introduce no hidden exponential size growth.
+
+As a useful tail consequence, let $P\geq0$ be fixed and let $Y\geq1$. The real rate $\mathfrak F(y)=4y-2\log(1+2y)$ obeys $\mathfrak F'(y)\geq8/3$ for $y\geq1$. Equation (22) therefore gives, uniformly for integer $N\geq1$,
+
+\[
+\boxed{
+\int_Y^\infty (1+y)^P b(y)e^{-N\mathfrak F(y)}\,dy
+\leq\frac{C_P(1+Y)^{P+1}}N e^{-N\mathfrak F(Y)}.
+}
+\tag{23}
+\]
+
+For example, set $y=Y+t$, use $1+Y+t\leq(1+Y)(1+t)$ and rescale $t$ by $N$. This proves the bound with a finite integral of $(1+t)^{P+1}e^{-8t/3}$. It controls the common large-size tail whenever the remaining subtracted insertion has a fixed polynomial size envelope. The actual envelope, small-size corner, and complete global contour identity are separate tasks; (23) does not assume they are already proved.
