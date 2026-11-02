@@ -255,7 +255,7 @@ C^2G_\beta(x-a)G_\beta(a-y).
 
 For $N=3$, (17) is $+240\pi^2\kappa_3^2\rho^2C^2G_xG_y/u_\rho$, while (19) is $-600\pi^2\kappa_3^2\rho^2C^2G_xG_y$. The often smaller coefficient $-100$ denotes the corrected color product before its Wick factor six; it cannot be compared directly with (17).
 
-Adding (17) and (19) proves (1). The no-contraction and one-contraction terms contain six and four scalar profiles, respectively, and hence decay at least as $r^{-6}$ and $r^{-4}$. Propagator corrections in the two-contraction term are also subleading. Subleading profiles can generate $r^{-3}$ terms, but none can cancel the coefficient of the linear infrared divergence. Explicitly,
+Adding (17) and (19) proves (1). The no-contraction and one-contraction terms contain six and four scalar profiles, respectively, and hence decay at least as $r^{-6}$ and $r^{-4}$. Propagator corrections in the two-contraction term are also subleading. The subsequent [infrared branch-difference calculation](caloron-infrared-difference.md) proves that core Grassmann grading removes the possible $r^{-3}$ profile term, and computes the complete logarithmic contribution from the three-propagator channel. Explicitly,
 
 \[
 \int_0^\beta da_0\int_{|\mathbf a|<L}d^3\mathbf a\,
