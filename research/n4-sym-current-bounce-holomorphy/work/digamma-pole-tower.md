@@ -53,6 +53,65 @@ D(x)=-2\sum_{k=1}^{\infty}\zeta(2k+1)x^{2k}.
 
 The convergent Taylor series of the flat amplitude is compatible with a divergent radial derivative expansion after evaluating an unbounded differential operator. These are different expansions.
 
+### The gravity-subtracted forward kernel
+
+The complete forward derivative also gives a pole sum whose mass weight matches the first type-II higher-derivative interaction. Remove the supergravity part before taking the forward limit, and divide out the common four-point kinematic tensor. In dimensionless Mandelstam variables,
+
+\[
+\begin{aligned}
+\mathcal F(x)
+&=\lim_{y\to0}
+\frac{\mathcal V(x,y,-x-y)-1}{xy(-x-y)}\\
+&=-\frac{D(x)}{x^2}
+=2\sum_{\ell\geq1}\frac1{\ell(\ell^2-x^2)}\\
+&=\sum_{\ell\geq1}\ell^{-2}
+\left[\frac1{\ell-x}+\frac1{\ell+x}\right].
+\end{aligned}
+\tag{3a}
+\]
+
+This is an exact meromorphic identity for the scalar dressing, with normally convergent pole sums off their poles. In particular,
+
+\[
+\mathcal F(x)=2\sum_{k\geq0}\zeta(2k+3)x^{2k},
+\qquad |x|<1.
+\tag{3b}
+\]
+
+Restoring \(x=hs\), \(h=\alpha'/4\), the gravity-subtracted amplitude divided by its fixed gravitational normalization and kinematic tensor has the forward coefficient
+
+\[
+\boxed{
+h^3\mathcal F(hs)
+=h^2\sum_{\ell\geq1}\ell^{-2}
+\left[\frac1{\ell/h-s}+\frac1{\ell/h+s}\right].}
+\tag{3c}
+\]
+
+The two crossed channels give \(2\zeta(3)h^3\) at low energy. Crossing removes the intervening odd powers of \(s\). This uses the known full type-II dressing; it does not append a Hagedorn factor to residues that have already summed the intermediate states.
+
+One Euclidean channel admits the positive operator realization
+
+\[
+\mathcal U_h
+=h^2\sum_{\ell\geq1}\ell^{-2}(\ell/h+P)^{-1}
+=h^3\sum_{\ell\geq1}\ell^{-3}(1+hP/\ell)^{-1}.
+\tag{3d}
+\]
+
+It is a Schur kernel with \(D_\ell^2=\ell\) and the explicitly chosen source \((V_hJ)_\ell=hJ/\ell\). Hence
+
+\[
+\|D^{-1}V_hJ\|^2=h^2\zeta(3)\|J\|^2,
+\qquad
+\mathcal U_h=h^3\zeta(3)1+\text{controlled derivative remainder}.
+\tag{3e}
+\]
+
+This realizes the scaling and weighted norm of [the massive Schur criterion](massive-schur-interface.md) for a particular scalar pole kernel directly motivated by the exact amplitude. Its full derivative coefficients are \((-1)^k\zeta(k+3)h^{k+3}P^k\), with the same finite-resolvent remainder argument as below.
+
+The interpretation has an essential boundary: factoring out the on-shell kinematic tensor and choosing (3d) does not determine an off-shell current vertex or its contact completion. The physical forward residue includes that tensor evaluated on each pole. Its complete background-field and gauge-constrained factorization cannot be inferred from the stripped positive scalar weights alone. Equation (3c) is exact amplitude data; equation (3d) is an explicit compatible one-channel realization, not an identification of the thermal IIB Schur operator.
+
 ## Positive radial realization
 
 Use the Friedrichs operator and Hilbert space of [the massive resolvent calculation](massive-resolvent-scale.md),

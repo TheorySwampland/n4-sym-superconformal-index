@@ -625,3 +625,113 @@ in (35) proves
 The constants may depend on the fixed profile in units of \(L\). For a fixed finite-order source zero \(a(D^2)=a_kD^{2k}+O(D^{2k+2})\), the same weighted estimate transfers the corresponding \(M^{-4-4k}\) Mellin coefficient with relative \(O((ML)^{-2})\) error.
 
 Equation (38) closes the local-to-global comparison for this scalar diagonal operator, smooth optical mass mixing, and unit-flux classical current at fixed positive energy. It neither makes the estimate uniform when energy or spin grows with mass nor identifies the full GS/current vertex. The mass-weighted tower condition in the horizon-source note is now applicable to this exact-geometry model once its couplings and error constants are controlled across the chosen channel family.
+
+## A logarithmic real-energy window
+
+An elementary estimate extends (38) to a restricted logarithmic window. It does not give the unrestricted large-order Bessel estimate that would be needed for every logarithmic cutoff in the analytic-continuation argument.
+
+Let \(s=\mu L\), fix \(\eta_0>0\), and choose
+
+\[
+\boxed{\eta_0\le\eta=E/\kappa\le A\log s,
+\qquad 0<A<2/\pi.}
+\tag{39}
+\]
+
+Define the explicit order factor
+
+\[
+\gamma(\eta)=\frac1{|\Gamma(1+i\eta)|}
+=\sqrt{\frac{\sinh\pi\eta}{\pi\eta}}.
+\]
+
+The [real-line integral for \(K\)](https://dlmf.nist.gov/10.32#E9) gives
+
+\[
+K_{i\eta}(z)=\int_0^\infty e^{-z\cosh t}\cos(\eta t)dt,
+\qquad
+|K_{i\eta}(z)|\le\frac{e^{-z}}\eta.
+\]
+
+The second estimate follows by integrating the cosine once by parts. Combining it with \(|K_{i\eta}|\le K_0\le C z^{-1/2}e^{-z}\) gives
+
+\[
+|K_{i\eta}(z)|\le C_{\eta_0}
+\frac{e^{-z}}{\sqrt{1+z}}
+\quad (z>0,\ \eta\ge\eta_0).
+\tag{40}
+\]
+
+The [power series for \(I\)](https://dlmf.nist.gov/10.25#E2), together with
+\(|(1+i\eta)_k|\ge k!\), gives
+
+\[
+|I_{i\eta}(z)|\le\gamma(\eta)I_0(z)
+\le C\gamma(\eta)\frac{e^z}{\sqrt{1+z}}.
+\tag{41}
+\]
+
+These bounds make every order-dependent constant in the preceding Volterra argument explicit. From (15),
+
+\[
+L\|\mathcal V_E\|_1+L^2\|\mathcal V_E\|_\infty
+\le C(1+\eta^2).
+\]
+
+The envelope operator therefore has norm at most
+
+\[
+\alpha_s=C\,s^{-1}\gamma(\eta)(1+\eta^2)
+=O_A\!\left(s^{-1+\pi A/2}(\log s)^{3/2}\right).
+\tag{42}
+\]
+
+It tends to zero uniformly in (39), so \(|Z_\mu|\ge1/2\) and the normalized comparison remains valid. Keeping the single factor \(\gamma\) from (41) gives
+
+\[
+|\widehat\chi-f_\mu|
+\le C\gamma(\eta)\frac{\|\mathcal V_E\|_\infty}{\mu^2}
+(1+\mu D)e_\mu(D).
+\tag{43}
+\]
+
+Division by the Mellin leading coefficient contributes one more factor \(\gamma\), since \(|\Gamma(1-i\eta)|=\gamma^{-1}\).
+
+The actual current input introduces no hidden exponential in \(\eta\). On the fixed near-horizon support, its Jost equation for
+\(f_E(x)=\sqrt E\,e^{iEx}\psi_J(x)\)
+has kernel \((e^{2iE(x-y)}-1)/(2iE)\). For real \(E\ge\kappa\eta_0\), its modulus is at most \(1/E\), and
+\(\int_{-\infty}^{x(D)}|V_J(y)|dy=O(D^2)\).
+The resulting uniform amplitude bound and the geometric relation
+\(x=\kappa^{-1}\log(\kappa D)+\mathrm{constant}+O(D^2)\)
+give
+
+\[
+|b_E(D^2)-1|\le C(1+\eta)D^2/L^2.
+\]
+
+The source and metric error in the Mellin overlap is consequently bounded relatively by \(Cs^{-2}\gamma(\eta)(1+\eta)\). The normalized heavy error is bounded by the larger quantity \(Cs^{-2}\gamma(\eta)^2(1+\eta^2)\). Hence
+
+\[
+\boxed{
+\mathcal P_M^{(2)}
+=\frac{|v(E)q|^2}{M^4}
+\left[1+O_A\!\left(s^{-2+\pi A}\log s\right)\right],
+\qquad \eta_0\le E/\kappa\le A\log s,
+\quad A<2/\pi.}
+\tag{44}
+\]
+
+In particular, for sufficiently large mass there is a uniform polynomial bound
+\(\mathcal P_M^{(2)}\le C|v(E)q|^2/M^4\)
+throughout this window. The estimate permits the explicit polynomial frequency dependence of \(v(E)\); it does not assume that the vertex is bounded over a string tower.
+
+The restriction \(A<2/\pi\) is a sufficient restriction imposed by these elementary envelopes, not an optimal physical threshold. At \(A=2/\pi\), (42) no longer tends to zero. No assertion for arbitrary fixed \(A\), for a complex-frequency contour, or for growing spin follows from this proof.
+
+The conversion to a heavy-field expansion parameter is important. Since \(\nu=\beta E=2\pi\eta\) and \(\mu L\asymp h^{-1/2}\), (39) gives only
+
+\[
+\boxed{\nu\le K\log(1/h)+O(1),\qquad K<2.}
+\tag{45}
+\]
+
+This does not close the full EFT/continuation interchange. For example, if a strip-tail estimate supplies \(e^{-\delta\nu}\), forcing an error \(O(h^p)\) from that tail generally requires a cutoff coefficient \(K>p/\delta\), before accounting for any additional mass weights. Such coefficients need not lie below two and become arbitrarily large as a compact set approaches the strip boundary. Moreover, the real-axis flux identity used here is not an estimate on the complex frequency line required by a contour argument. Equation (44) is therefore a proved narrower real-energy mass-weighted bound; extending it to the transfer requirements remains additional work.

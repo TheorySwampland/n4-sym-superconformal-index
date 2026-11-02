@@ -1,0 +1,37 @@
+# Pause checkpoint
+
+Owner requested continued work until weekly quota reached approximately 1%, followed by completion of the current natural batch, a goal pause, and a check of subagent activity. The session record reached 1% at 2026-11-02 00:25:34 UTC; the subsequent closure record showed 0% at 00:26:28 UTC. No new research route was opened after the trigger.
+
+The proposition remains undecided. The authoritative synthesis is [research status](../output/research-status.md). The preceding substantial batch was committed and synchronized as `32a60d5`; this checkpoint accompanies the final closure batch.
+
+## Preserved result
+
+* The exact classical folded-string trajectory has a controlled Hardy-space remainder and hence a finite-variation spin moment after a cutoff. Exact finite-coupling QSC and thermal coefficient norms remain unproved.
+* The actual scalar black-brane horizon overlap has a logarithmic real-energy window, with an explicit cutoff restriction. It does not cover the larger complex-frequency window needed for the current continuation argument.
+* The exact gravity-subtracted flat-string forward kernel has the expected \(2\zeta(3)(\alpha'/4)^3\) coefficient and a compatible weighted Schur realization. Its off-shell thermal interpretation remains separate.
+* The cubic-vertex route was extending fixed-momentum bounds to Euclidean momentum and a source with two fixed inputs. Only results explicitly written in its final note or completion record should be treated as established; unfinished extensions are not inputs to the synthesis.
+
+## Resume target
+
+Read [ENTRY.md](../ENTRY.md) in full before resuming. Preserve the observable, order of limits, and common-domain quantifiers. Do not repeat the completed model calculations as independent reviews.
+
+The highest-value remaining input is an invariant IIB source/operator comparison on the smooth exterior, including RR background, derivative norms, physical projection, and boundary source normalization. The alternative continuation route needs exact finite-coupling thermal coefficient and transported-branch norms. The known weak-coupling Konishi descendant is nonzero, so it cannot be removed by a redundancy argument.
+
+## Cubic extension handoff
+
+The final cubic synthesis was interrupted at quota closure; its children had finished. The following derived formulas are preserved as continuation material, rather than silently promoted to a completed curved-background theorem.
+
+For the existing cubic maps, \(p_0+p_1+p_\infty=0\), \(S=\sum_i|p_i|^2\), oscillator weight \(t\), and \(z=(e^tq/3)^2\), the momentum calculation gives
+
+\[
+\|b_t\|^2=\frac{\alpha'}2S[\log(1+z)-2\log(1-z)],
+\qquad Z_0=\exp[-\tfrac{\alpha'}2\log(3/(2q))\sum_i p_i^2].
+\]
+
+At \(q=1/8\), \(t_0=\log(6/5)\), the matter estimate has real-momentum damping constant \(1.23855535718\) and imaginary-momentum growth constant \(1.24635129260\), multiplying \(\alpha'\sum|p_i|^2\). Allowing slack for the finite PCO polynomial leaves constants \(0.61927767859\) and \(1.86562897119\), respectively. The additional logarithmic complex-momentum factor is \(e^{O(h\log^2(1/h))}\). Completing the weighted Sobolev convolution theorem and the physical background/source map remains pending.
+
+For two fixed inputs and one arbitrary NSNS output, the unstubbed \(q=1\) superghost column has a positive level margin \(\tau=\tfrac12\log(6/5)\). Its exact squared norm is \((301+\sqrt{86761})/663<1\); the full PCO disk bound is \(0.96580313117<1\). The no-PCO RR–RR to NSNS output has Hilbert–Schmidt bound \(\sqrt{10}/6<1\). The updated [kernel script](cubic-superghost-kernel.py) records these calculations. A full source-specific theorem combining every matter, ghost, momentum, and duality factor was not finalized before interruption.
+
+The subagent audit at closure found the cubic parent interrupted and its children completed; the other research branches were completed. No active research route is left intentionally running.
+
+Other research units have concurrent work. Commit and synchronize only this unit's changes, and do not move or discard their files. This checkpoint records a quota-directed pause, not completion of the research goal.

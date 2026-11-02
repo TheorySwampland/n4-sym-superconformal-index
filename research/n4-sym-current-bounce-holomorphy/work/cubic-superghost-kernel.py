@@ -48,6 +48,16 @@ kernel divided by q is
 The square roots equal 3 at the origin.  On |u|,|v|<=s<3 this kernel has
 magnitude <=s/(9-s*s).  No Ramond zero-mode sum is used: the inputs are
 fixed, and the output superghost modes are positive half-integers.
+
+For two fixed NSNS inputs and one output, q=1 is also controlled.  The
+same-leg kernel K[0,0] has rank at most two.  At y=exp(i*pi/3), put
+a=i/sqrt(3).  Then K=f(u)+b(u)*g(v), where f=u/(u*u-9), b=1/(u*u-9),
+and g=(v+9*a)/(1+a*v).  The coefficient vectors f and b have opposite
+parity, so their weighted Gram matrix is diagonal.  This yields the
+explicit two-by-two squared-singular-value matrix printed at the end.
+Its norm is below one for the positive weight tau=log(6/5)/2, including
+a complex PCO neighborhood of radius 1/100.  This single-output estimate
+does not require applying an inverse stub field map.
 """
 
 import math
@@ -127,6 +137,30 @@ def pco_neighborhood_bound(s: float, pco_radius: float) -> tuple[float, float]:
     return cross, diagonal
 
 
+def unstubbed_output_gram(x: sp.Expr) -> sp.Matrix:
+    """Squared-singular-value matrix for q=1, x=exp(2*tau)<3."""
+    denominator = 81 - x * x
+    return sp.Matrix(
+        [
+            [x * x, sp.sqrt(27 * x**3)],
+            [sp.sqrt(27 * x**3), x * (81 + 21 * x) / (3 - x)],
+        ]
+    ) / denominator
+
+
+def unstubbed_pco_eigenvalue_bound(x: float, pco_radius: float) -> float:
+    """Uniform bound when |y-exp(+/-i*pi/3)|<=pco_radius."""
+    magnitude = 1 / math.sqrt(3) + 2 * pco_radius / (3 * (1 - pco_radius))
+    denominator = 81 - x * x
+    h11 = x * x / denominator
+    h22 = x / denominator * (
+        81 * magnitude**2
+        + (1 + 9 * magnitude**2) ** 2 * x / (1 - magnitude**2 * x)
+    )
+    h12 = 9 * magnitude * x**1.5 / denominator
+    return (h11 + h22 + math.sqrt((h11 - h22) ** 2 + 4 * h12 * h12)) / 2
+
+
 def main() -> None:
     for i, row in enumerate(regular_kernel()):
         for j, value in enumerate(row):
@@ -162,6 +196,19 @@ def main() -> None:
     print(f"q={q}, R={rr_radius}, tau={rr_tau}, sigma={rr_sigma}")
     print(f"One-chirality weighted Hilbert--Schmidt bound: {rr_hs:.15f}")
     print(f"Closed normalized superghost weighted l1 bound: {rr_l1_bound:.15f}")
+
+    x_exact = sp.Rational(6, 5)
+    gram = unstubbed_output_gram(x_exact)
+    eigenvalue = (301 + sp.sqrt(86761)) / 663
+    print("Unstubbed single NSNS output: q=1, tau=log(6/5)/2")
+    print(f"Squared-singular-value matrix: {gram}")
+    print(f"Largest squared singular value: {eigenvalue}")
+    print(f"Operator norm: {float(sp.sqrt(eigenvalue)):.15f}")
+    neighborhood_eigenvalue = unstubbed_pco_eigenvalue_bound(6 / 5, 1 / 100)
+    print(f"For PCO radius 1/100, squared norm <= {neighborhood_eigenvalue:.15f}")
+    print(f"Uniform operator norm <= {math.sqrt(neighborhood_eigenvalue):.15f}")
+    print("Unstubbed fixed RR inputs, NS output: R=sqrt(3), tau=log(6/5)/2")
+    print(f"Weighted beta-gamma HS bound: sqrt(10)/6 = {math.sqrt(10)/6:.15f}")
 
 
 if __name__ == "__main__":
