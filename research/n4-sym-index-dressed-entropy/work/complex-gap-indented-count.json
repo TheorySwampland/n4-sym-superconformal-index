@@ -4,7 +4,7 @@
   "arithmetic": "python-flint 0.9.0, analytic Picard disk and Cauchy Taylor tail",
   "precision_bits": 512,
   "taylor_degree": 80,
-  "anchor": "/Users/Reiko/Project/Research/n4-sym-superconformal-index/research/n4-sym-index-dressed-entropy/work/complex-gap-boundary-anchor-ball.json",
+  "anchor": "/Users/Reiko/Project/Research/Topic/n4-sym-superconformal-index/research/n4-sym-index-dressed-entropy/work/complex-gap-boundary-anchor-ball.json",
   "geometry": {
     "outer_half_width": 8,
     "outer_half_height": "pi",

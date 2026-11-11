@@ -1,6 +1,6 @@
 {
   "status": "certified_upper_notch_seed",
-  "source": "/Users/Reiko/Project/Research/n4-sym-superconformal-index/research/n4-sym-index-dressed-entropy/work/complex-gap-indented-count.json",
+  "source": "/Users/Reiko/Project/Research/Topic/n4-sym-superconformal-index/research/n4-sym-index-dressed-entropy/work/complex-gap-indented-count.json",
   "source_vertex_index": 8,
   "point": "w=1/16+i*(pi-1/16), t=1+exp(w)",
   "precision_bits": 512,
