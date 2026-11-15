@@ -346,14 +346,14 @@ At \(x_N=r_Ne^{i\theta_x}\), \(r_N=e^{-\tau/N^2}\), the scalar factor has unifor
 More generally, the same conclusion follows from
 \(-\log(1-r_N)=o(N)\). Thus division by \(D_N\) changes no quadratic torus-pressure upper estimate on these radius sequences. It still does not justify identifying the two local coefficient arrays.
 
-The pinned [total-variation theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/total-variation-pressure.md) identifies the exact pressure of (25), on balanced transverse radii \(t\), with the full common-measure functional \(J(t)\). The pinned [four-moment certificate](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/common-moment-obstruction.md) proves
+The pinned [total-variation theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/total-variation-pressure.md) identifies the exact pressure of (25), on balanced transverse radii \(t\), with the full common-measure functional \(J(t)\). The pinned [four-moment certificate](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/common-moment-obstruction.md) proves
 
 \[
 \inf_{0<t<1}\{-6\log t+J(t)\}>6.15327079>S_*.
 \tag{28}
 \]
 
-Combining those imported results with the new finite-rank inequality (26) shows that the Borel-current modulus estimator inherits the same obstruction. The cache's [radial-symmetry theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/radial-symmetry.md) extends that scope to its independent transverse radii and single-electric-boundary choices. These cache conclusions retain their recorded evidence status; no certificate was rerun here.
+Combining those imported results with the new finite-rank inequality (26) shows that the Borel-current modulus estimator inherits the same obstruction. The cache's [radial-symmetry theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/radial-symmetry.md) extends that scope to its independent transverse radii and single-electric-boundary choices. These cache conclusions retain their recorded evidence status; no certificate was rerun here.
 
 Equation (28) is a lower bound on an upper estimator. Neither (26) nor (28) is an original-index lower bound or an entropy counterexample. A signed evaluation of (1), a different gauge contour with its complete boundary terms, or another coefficient method is not ruled out.
 

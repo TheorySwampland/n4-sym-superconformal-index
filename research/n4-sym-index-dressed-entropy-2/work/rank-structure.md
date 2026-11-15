@@ -26,8 +26,8 @@ For a charge \(k=(k_1,k_2,k_3,k_4)\), its positive physical grading is
 
 The imported results are used at their recorded evidence status, without rerunning their proofs or numerical certificates:
 
-* The pinned [Newton assembly](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/newton-rank-assembly.md) gives the exact rank-independent kernels \(B_\ell\), coefficientwise scalar polynomiality, and the complete finite-rank assembly.
-* The pinned [low-Newton-layer estimate](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/newton-macroscopic-entropy.md), equations (3)–(6), bounds the sum of the separate low-layer coefficient norms, before cancellation.
+* The pinned [Newton assembly](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/newton-rank-assembly.md) gives the exact rank-independent kernels \(B_\ell\), coefficientwise scalar polynomiality, and the complete finite-rank assembly.
+* The pinned [low-Newton-layer estimate](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/newton-macroscopic-entropy.md), equations (3)–(6), bounds the sum of the separate low-layer coefficient norms, before cancellation.
 * The pinned [exterior-factor cumulative bound](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/cumulative-exterior-factor-42.md), equations (10)–(15), bounds the complete original absolute signed coefficient sum. In particular, with \(e=(1,1,1,0)\),
     \[
     \limsup_{a\downarrow0}\frac{s_+(ae)}{a^{5/4}}

@@ -32,7 +32,7 @@ I_N=\sum_{\ell(\lambda)\le N}\mathcal J_{N,\lambda},
 
 where $a_\lambda=[P_\lambda]\mathcal T_hP_\lambda$ and $\mathcal T_hp_m=h_mp_m$. All modes are present. At fixed original transverse grading $H=b+c+d$, only $|\lambda|\le H$ occurs, so (2) is coefficientwise finite.
 
-The Hall–Littlewood norm and trace formula underlying (2) are the standard identities stated in [Huang, Section 2.2–2.3](https://arxiv.org/html/2610.18452v1#S2.SS2), already imported in the pinned [joint rank and insertion reduction](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/joint-rank-source-reduction.md). They are used with the recorded evidence status of those inputs.
+The Hall–Littlewood norm and trace formula underlying (2) are the standard identities stated in [Huang, Section 2.2–2.3](https://arxiv.org/html/2610.18452v1#S2.SS2), already imported in the pinned [joint rank and insertion reduction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/joint-rank-source-reduction.md). They are used with the recorded evidence status of those inputs.
 
 For an integer $K\ge0$, define
 

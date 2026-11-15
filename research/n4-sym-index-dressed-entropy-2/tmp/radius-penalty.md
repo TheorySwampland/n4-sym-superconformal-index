@@ -36,7 +36,7 @@ The same lower floor applies to the simplified continuous-flow functional obtain
 
 ## Input and exact witness
 
-The inherited input is the pinned [common-moment obstruction](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/common-moment-obstruction.md), linked by its pinned attempt report. It supplies the actual positive density
+The inherited input is the pinned [common-moment obstruction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/common-moment-obstruction.md), linked by its pinned attempt report. It supplies the actual positive density
 
 \[
  d\rho_4(\varphi)

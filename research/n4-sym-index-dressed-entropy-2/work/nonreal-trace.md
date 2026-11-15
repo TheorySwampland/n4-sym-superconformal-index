@@ -35,7 +35,7 @@ For a possibly rank-dependent subset \(\Lambda_N\subset\{0,\ldots,N\}\), let
  \tag{2}
 \]
 
-The full choice gives the original index. The kernels and their polynomial degree bounds are imported from the pinned [joint rank and source reduction](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/joint-rank-source-reduction.md), with that note's recorded evidence status. No new assertion about the unit scalar principal-part projection is made here.
+The full choice gives the original index. The kernels and their polynomial degree bounds are imported from the pinned [joint rank and source reduction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/joint-rank-source-reduction.md), with that note's recorded evidence status. No new assertion about the unit scalar principal-part projection is made here.
 
 Fix the explicit transverse polydisk of equations (37)–(39) in the preceding note. In particular there is a number \(T<1\), independent of rank, such that
 

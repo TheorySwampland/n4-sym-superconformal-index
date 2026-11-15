@@ -4,7 +4,7 @@ Date: 2026-10-28. This record maps the completed second-batch derivations and th
 
 ## Authority and organization
 
-The unit [entry](../ENTRY.md), [input record](../input/README.md), authoritative [Physics Atlas 81 problem](../input/81-n4-sym-index-dressed-entropy.md), and existing [report](../output/report.md) fix the task. The previous unit remains read-only evidence at `fa83ee2114784bf15feb4deebdc192b9a7d71d37`; the research-cache attempt remains pinned at `3849a09b2b61bb6bf30c028093dedc8b27f6e213`. Imported conclusions retain their recorded evidence status. Their presence in this inventory is not a new verification.
+The unit [entry](../ENTRY.md), [input record](../input/README.md), authoritative [Physics Atlas 81 problem](../input/81-n4-sym-index-dressed-entropy.md), and existing [report](../output/report.md) fix the task. The previous unit remains read-only evidence at `fa83ee2114784bf15feb4deebdc192b9a7d71d37`; the research-atlas-cache attempt remains pinned at `3849a09b2b61bb6bf30c028093dedc8b27f6e213`. Imported conclusions retain their recorded evidence status. Their presence in this inventory is not a new verification.
 
 The research-led organization is limited to three levels: the research lead, analytic route leads, and specialists assigned to concrete subproblems, with at most 32 concurrent agents. The continuation developed phase coverage, signed source remainders, complex trace bounds, root structure, contour deformation, flavor character, singlet compression, giant-graviton assembly, rank transport, noncancellation, and cohomology in parallel. Report integration and source integration are separate assignments. No independent-review assignment was commissioned; the emphasis remains analytic exploration.
 

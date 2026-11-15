@@ -222,7 +222,7 @@ Thus, adopting the cache's stated analytic estimates, (2) and (9) may be applied
  \qquad J_N=o(N),\quad R_N=o(N^2).                        \tag{14}
 \]
 
-The error estimates used here are [source insertion](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/source-insertion-entropy.md), [joint rank and source reduction](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/joint-rank-source-reduction.md), and their referenced earlier elimination theorem. Their evidence status is inherited; they are not independently re-certified here. The local recovery theorem (2) and heat-kernel identity (10) do not depend on those imported estimates.
+The error estimates used here are [source insertion](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/source-insertion-entropy.md), [joint rank and source reduction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/joint-rank-source-reduction.md), and their referenced earlier elimination theorem. Their evidence status is inherited; they are not independently re-certified here. The local recovery theorem (2) and heat-kernel identity (10) do not depend on those imported estimates.
 
 ## Fixed-strength variational formula
 
