@@ -52,6 +52,8 @@ Grassi–Jia reconstruct a scalar thermal retarded correlator from a Borel-resum
 
 ## Next decisive input
 
+The directly relevant RR construction [Cho–Gomide–Scheinpflug–Yin, arXiv:2507.12921v1](https://arxiv.org/abs/2507.12921v1) builds the vacuum \(AdS_5\times S^5\) string-field solution through third order in RR flux and studies its pp-wave limit. It does not establish a convergent all-order thermal background or its R-current source map. [The background-domain analysis](curved-background-source.md) identifies the actual polynomial source profiles and the missing local-to-global norm. The new [all-valence matter estimate](string-background-valence.md) supplies a quantitative part of a possible construction, while leaving the ghost/PCO top-form and complex source transport open. A targeted search for an exact finite-coupling current completion supplied no additional decisive input; this remains a bounded search, not an exhaustive literature-status claim.
+
 An affirmative route needs an exact finite-\(\lambda\) representation whose tails admit suitable contour deformation or analytically controlled OPE subtraction on one common tube. The decay constants and function bounds may depend on \(\lambda\); the problem requires a common domain, not a normal family as \(\lambda\to\infty\).
 
 A negative route needs exact surviving singularities for arbitrarily large finite coupling. Perturbative displacement, finite-mode numerics, or asymptotic QNM locations without residues and arc estimates do not supply this. No such decisive input was obtained in this bounded search.
