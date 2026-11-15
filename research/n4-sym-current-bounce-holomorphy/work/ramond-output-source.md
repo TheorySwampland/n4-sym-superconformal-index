@@ -4,6 +4,8 @@ The missing fixed-input cubic sector can be bounded in a specified restricted fl
 
 Oscillator grade alone does not give a finite partition sum over an unrestricted Ramond superghost zero-mode Fock space. The restricted output picture-changing operators instead select only zero-mode degrees zero and one in each chirality. An explicit native kernel controls all nonzero oscillators and these required zero-mode coefficients. This is a flat source theorem, without an inverse stub or an inverse picture-changing map. The thermal source and operator comparison remains separate.
 
+The subsequent [massive kinetic contraction](ramond-kinetic-source.md) handles the inverse-picture factors in the same restricted flat formulation and proves the proper-mass-weighted exchange bound. It does not add a curved thermal background estimate.
+
 ## Specified string product
 
 Use the \(q=1\) cyclic Möbius coordinates from [the vertex calculation](stubbed-cubic-vertex-bound.md). Fix massless input oscillator states in the standard NSNS picture \((-1,-1)\) and RR picture \((-1/2,-1/2)\). Testing against an RR state of picture \((-1/2,-1/2)\) gives total picture \((-2,-2)\), so the cubic functional itself has no PCO.

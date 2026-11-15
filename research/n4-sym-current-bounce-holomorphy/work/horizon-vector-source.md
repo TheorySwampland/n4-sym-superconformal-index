@@ -6,6 +6,8 @@ For a massive Proca field, the longitudinal source \(J=d\phi_n\) has the exactly
 
 These are exact covariant model results. They show why the fractional-power sharpness example in [the scalar cutoff estimate](horizon-source-cutoff.md) cannot be assigned to a physical tensor source solely from its component power law. They do not establish the kinetic or source map for a warped type-IIB black brane.
 
+The subsequent [warped two-form theorem](warped-two-form-source.md) extends the specified model to the actual AdS black-brane exterior, with its weighted curl domain, source lift, and boundary response retained. Its identification with an allowed physical IIB channel remains separate.
+
 ## Geometry and analytic pairing
 
 Use

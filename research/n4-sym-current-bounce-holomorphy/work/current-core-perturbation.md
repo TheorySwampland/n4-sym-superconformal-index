@@ -2,6 +2,8 @@
 
 The strictly derived Maxwell/five-form equations of Waeber–Schäfer admit an exact first-order triangularization. The combination \(B=A+(2\gamma/3)C\) obeys a closed equation and has the same boundary source and response as the physical current field. This derives, at zero spatial momentum, the single equation that the source obtained by a separately qualified prescription. Its leading inner perturbation is proportional to \(\gamma\omega^4\), with monodromy logarithmic coefficients \(\pm65/2\). A rational differential transformation further reduces the complete first-order inner connection problem to a Bessel equation with shifted index, giving an explicit nonzero inner Stokes multiplier. The subsequent [exact global monodromy calculation](current-monodromy-variation.md) establishes the boundary spectral correction at this order; uniform control of the exact SYM remainder and the full string completion remain open.
 
+[The fixed-mass KK source calculation](current-kk-source.md) subsequently identifies the homogeneous \(C\) operator with the adjoint vector mass \(M^2L^2=24\), proves a polynomial bound for the known source on the complex frequency line, and gives a controlled two-field model completion of these first-order data. No exact higher-order SYM completion is inferred.
+
 ## Strict coupled equation
 
 Start from [1804.01912v3, equations labelled `finaleq1` and `finaleq2`](../input/arxiv-1804.01912v3/source/paperv3.tex), derived by varying the corrected Maxwell/five-form system. The single equation labelled `eq:eomfinal` will be recovered below from this strict system, rather than assumed on the strength of its separately qualified derivation in the source.

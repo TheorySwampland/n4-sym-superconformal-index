@@ -13,9 +13,16 @@ The entry and authoritative problem were read in full again. The continuation pr
 * [Ramond output source](ramond-output-source.md) controls the missing mixed NSNS–RR cubic source in the specified restricted flat formulation. The zero-mode projection retains only four coefficients, and the full momentum/output sum is bounded without stubs.
 * [Covariant horizon source](horizon-vector-source.md) gives an exact Proca scalar-curl reduction and a two-form coupling to a Maxwell field on product Rindler geometry. Covariant cancellations improve the source remainder to an integer inverse-mass expansion; the individual component Friedrichs domain would select the wrong continuation.
 
-The most useful continuation is the covariant curved source/operator comparison, with tensor horizon domains, RR mixing, background multiplicity, source normalization, and local terms retained together. The immediate model target is extension of the two-form curl reduction to the warped black brane with an admissible physical domain. Repeating flat degeneracy, momentum, or fixed-input RR output sums already controlled in these notes would not address that gap. On the OPE route, the new target is a grouped thermal source norm rather than separate analyticity of every QSC eigenvalue.
+The following batch, after those notes, completed four further steps:
 
-The first continuation batch was committed and synchronized as `883e8a9`. The vector and Ramond extensions form the next natural batch. All spawned research branches finished their assigned notes; no background computation is required to resume. The overall research goal remains active.
+* [Warped two-form source](warped-two-form-source.md) establishes the exact weighted curl reduction on the actual AdS black-brane exterior, an energy-space Schur estimate, and a complete model boundary-response comparison. This closes the immediate warped-model target above.
+* [Ramond kinetic source](ramond-kinetic-source.md) cancels the inverse-picture operators in the same restricted flat source contraction and controls the massive exchange, its proper-mass-weighted source norms, and its complex momentum tube. It retains BRST contact terms and does not infer a favorable string-power scaling.
+* [Current KK source](current-kk-source.md) identifies the actual known four-form correction with the fixed-mass adjoint vector \(M^2L^2=24\), proves a polynomial source/solution bound, and constructs a positive two-field model matching the known first-order data. Its R-symmetry selection rule excludes substituting the ordinary supergravity two-form tensors for the current channel.
+* [Thermal cluster functional](thermal-cluster-functional.md) supplies a principal-branch positive norm on trimmed reconstruction regions under a local relativistic KMS hypothesis. The transported branch and full endpoint remain uncontrolled; complex beta deformation cannot make the auxiliary screening norm finite with a vanishing regulator.
+
+The most useful continuation now needs exact theory-specific input: a summable background-dependent IIB source/vertex estimate with its physical projection and local completion, or a norm for the transported thermal branch and crossed endpoint. Further isolated quadratic-model estimates would not remove that gap. Fixed AdS masses, including the actual adjoint vector, must remain distinct from the string-mass tower. The flat RR kinetic contraction and the warped two-form model should not be reopened without a concrete new issue.
+
+The first continuation batches were committed and synchronized as `883e8a9` and `4c0c700`. The four notes in the latest batch are finished and need no background computation to resume. The overall research goal remains active.
 
 ## Historical pause
 
