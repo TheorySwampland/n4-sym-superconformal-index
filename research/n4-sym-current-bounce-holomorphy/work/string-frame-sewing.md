@@ -6,7 +6,7 @@ A fixed-length sewing face admits a complementary geometric construction: compon
 
 Ramond sewing has a concrete additional requirement. Its odd dimension exceeds the sum of the component odd dimensions by one per Ramond seam. A component block frame is therefore rank deficient. A Schur formula isolates the missing collar residue, and a long-cylinder estimate shows that its fixed geometric normalization cannot be uniformly conditioned against the canonical \(L^2\) norm as the neck length diverges.
 
-These results distinguish smooth linear constraints from the superdensity and BV sewing problem. No full vertical correction or inverse Ramond picture map is supplied.
+These results distinguish smooth linear constraints from the superdensity and BV sewing problem. The subsequent [finite odd-slice theorem](string-finite-odd-slice.md) bounds the local finite Wess–Zumino superdensity, including mixed seagull terms and all odd coefficients, in adapted frozen charts. Thus the remaining issue here is quantitative transition, Berezinian transport, and BV sewing, rather than existence of a controlled local nonlinear action. No full vertical correction or inverse Ramond picture map is supplied.
 
 [The finite local odd-slice theorem](string-finite-odd-slice.md) bounds the actual local Wess–Zumino action and all its odd coefficients, including the mixed contact term. The remaining issue here is its quantitative Berezinian transition and physical sewing, rather than the existence of a controlled local finite action.
 
@@ -214,6 +214,8 @@ A cutoff of the constant Ramond supertranslation pairs with this zero Fourier co
 Fixed factors of \(L\) in another geometric convention do not change the \(T^{-1/2}\) behavior. Any square analysis matrix containing this unrescaled row has its least singular value at most that row norm. Its inverse norm must therefore grow at least as \(\sqrt{LT}\). Equivalently, the new-direction Schur complement cannot stay uniformly bounded below in that normalization.
 
 This is not a claim that Ramond factorization fails. It says that the canonical \(L^2\) normalization and the fixed geometric odd gluing coordinate have a nonuniform conversion on arbitrarily long necks; its Berezinian/propagator factor must be retained. A collar-normalized sampling frame can remain bounded by rescaling or spreading its representative, but then it is not the unrescaled geometric coordinate. Equations (15)–(16) do not obstruct the finite collar repair at a zero-length elementary sewing face.
+
+The subsequent [Ramond sewing-kernel calculation](ramond-sewing-kernel.md) carries out that normalization step: the rescaled supercurrent and beta delta function cancel exactly, including the length-dependent pseudoform term. It also supplies a weighted fixed-face kernel and a massive long-cylinder bound in the specified restricted formulation. The component-frame conditioning statement remains true, but no residual cylinder power follows for the complete odd sewing insertion.
 
 ## Why convex patching is not yet BV patching
 
