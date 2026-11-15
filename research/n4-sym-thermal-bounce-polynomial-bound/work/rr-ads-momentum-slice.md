@@ -1,5 +1,7 @@
 # RR background on an AdS momentum slice
 
+The subsequent [product-gauge calculation](rr-product-gauge.md) removes the coordinate anisotropy responsible for the nonconstant scalar expression below by an explicit harmonic, divergence-free cubic diffeomorphism. In that representative the scalar raw metric coefficient is constant on $p_S=0$, but its [off-packet image](rr-offpacket.md) is nonzero. The split-coordinate formulas here remain valid in their stated frame; their momentum dependence is no longer the unresolved obstruction. The remaining dynamical task is the enlarged coupled scalar channel.
+
 The specified raw RR background operator can now be compressed beyond rest on the full timelike slice with vanishing sphere momentum. The intrinsic current part becomes independent of the AdS momentum after the mixed and two self-null backgrounds are added. The frame part retains explicit momentum dependence. This separates an actual cancellation from the remaining scalar-action identification.
 
 Set $p_S=0$, $q=-p^2>0$, and

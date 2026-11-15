@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-15 UTC, including twenty-one exploration batches. **Active; the proposition is unresolved.** The [current handoff](../work/continuation.md) records the next concrete steps; the earlier quota-related pause is documented in [the checkpoint](../work/pause-checkpoint.md). This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The mathematical implications and model calculations below remain subject to separate review; incomplete transfers and provisional calculations are marked explicitly.
+Research date: 2026-11-15 UTC, including twenty-two exploration batches. **Active; the proposition is unresolved.** The [current handoff](../work/continuation.md) records the next concrete steps; the earlier quota-related pause is documented in [the checkpoint](../work/pause-checkpoint.md). This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The mathematical implications and model calculations below remain subject to separate review; incomplete transfers and provisional calculations are marked explicitly.
 
 ## Target and scope
 
@@ -188,6 +188,20 @@ All fixed dilaton and theta derivatives retain polynomial prefactors times this 
 
 The [saturated Ward calculation](../work/saturated-instanton-ward.md) also fixes an ambiguity in the proposed coupling transfer. The reduced weak instanton measure retains $g^8$, while actual normalized saturators and separated marginal insertions have compensating, prescription-dependent contact terms. Rescaling a saturator cannot remove its normalized Ward response. The known protected coefficient has charge $-\tfrac12-S_0K_0(S_0)/K_1(S_0)$, strictly between $-S_0-\tfrac12$ and $-S_0$. The new thermal vertex realizes this same Bessel response at its stated order. A fixed-size all-coupling insertion and a uniform continued remainder remain unproved.
 
+The subsequent [KK lift](../work/kk-scalar-lift.md) now fixes the actual dimension-three metric/five-form mode and its normalization on any five-dimensional Einstein factor, including the black brane. The Hessian metric term extends by Ricci covariance, so no extra Weyl-dependent linear mixing is needed at two derivatives. The standard IIB five-form is four times the LMRS reduced convention. The [eight-derivative Hessian](../work/kk-eight-derivative-hessian.md) retains the completion: its background first derivative in the five-form tensor vanishes, eliminating the second five-form jet, but its first jet is nonzero and contributes to the quadratic action.
+
+The [complete principal vertex](../work/kk-principal-vertex.md) gives the actual on-shell four-external-derivative class
+
+\[
+\delta\mathcal K^{\rm prin}_{[8]}=-48\gamma w^2Q^2,
+\qquad Q=\sum_{i=1}^3p_{\hat i}^2,
+\qquad \gamma=\frac{\mathfrak E_{3/2}}{16(4\pi N)^{3/2}}.
+\]
+
+The angular coefficient before canonical normalization is $5760$, split into $3744$ from curvature and $2016$ from the five-form. Thus a metric-only calculation would miss a nonzero part. The [background kernel](../work/kk-scalar-background.md) separately supplies the full frequency/momentum metric-shift contribution and the fixed-temperature dilation term $15(\hat\omega\partial_{\hat\omega}+\hat p\cdot\partial_{\hat p}-2)\mathcal G_0$. The complete same-frame correction still has four uncomputed lower-derivative radial functions. Its source-response formula retains the nonlinear leading solution, or equivalently the background shift, once rather than omitting or double-counting it.
+
+In the [correlated bounce variables](../work/kk-principal-bounce-scaling.md), $r=\omega^{-1/3}y$ and $k=\kappa\omega^{1/3}$, this known principal term gives $\delta V/\omega^2\sim48\gamma\kappa^4\omega^4y^{-14}$. Its tree coefficient is $6\zeta(3)\kappa^4(\omega/\lambda^{3/8})^4$, reproducing the candidate wave scale for the actual probe. Its radial-null zero removes only this principal class; lower-derivative curvature terms can contribute at the same scale even at zero spatial momentum. No cutoff, damping sign, or bound on the continued local momentum integral follows.
+
 ### Resonant block
 
 The [resonant-block calculation](../work/resonant-block.md) imports explicit strong-coupling vacuum double-trace mixing matrices from the N=4 supergravity literature and identifies the conformal-primary descendants relevant to dimension eight. These data give splittings and off-diagonal matrix elements of order $N^{-2}$ in fixed finite sectors. They do not by themselves determine ordinary thermal one-point functions.
@@ -324,7 +338,17 @@ The [non-rest AdS slice](../work/rr-ads-momentum-slice.md) now gives the exact s
 \qquad u=\frac{|\mathbf p_A|^2}{-p^2}.
 \]
 
-This remaining momentum dependence is a concrete unfinished scalar-action matching problem. The [finite RR kernel](../work/rr-frame-kernel.md) specifies the canonical overlap, current insertion, and final off-packet projection at general timelike momentum. Its full numerical implementation is not claimed. The new symbolic slice script verifies the displayed contraction; no compensating contact has been presumed to restore the earlier intrinsic number.
+This momentum dependence belongs to the split-coordinate representative. The subsequent [product-invariant TT gauge](../work/rr-product-gauge.md) constructs an explicit harmonic, divergence-free cubic diffeomorphism of the same curvature. It removes the preferred sphere direction and makes the raw scalar compression constant on $p_S=0$. The [finite RR kernel](../work/rr-frame-kernel.md) retains the general-momentum pairing and projection; no compensating contact has been presumed to restore the earlier intrinsic number.
+
+The [off-packet calculation](../work/rr-offpacket.md) now evaluates the full physical RR metric image in that product gauge:
+
+\[
+Y=k\left[\frac{488}{567}|R\rangle+
+\frac{2888\sqrt{70}}{2835}|W\rangle\right],
+\qquad \langle R,W\rangle=0,\quad\|W\|=1.
+\]
+
+The frame and intrinsic off-packet terms reinforce with ratio $11/350$. The [subgroup projectors](../work/rr-subgroup-decomposition.md) resolve six invariant closed RR channels. Thus the coordinate anisotropy is resolved, while scalar closure remains a concrete coupled-channel problem. The next missing interaction is the constant-flux map of the explicit state $W$ and its off-diagonal quadratic entries. This raw source calculation is not a physical mass extraction.
 
 The [complete radial-source kernel](../work/radial-source-kernel.md) now sums the invariant response exactly:
 
@@ -673,6 +697,16 @@ The [Gaussian continuity theorem](../work/gaussian-collar-continuity.md) further
 
 The [widening-cube theorem](../work/massless-cube-convergence.md) now supplies that common fractional estimate: at fixed inner cube and temperature, $\|S_{\theta,L}\|_1=O(L^{-1+\theta})$ for a fixed sufficiently small $\theta>0$. Consequently one fixed $q>1$ gives $\widetilde D_q(\rho_I\Vert\sigma_{I,L})=O(L^{-q(1-\theta)})$. The closing global Dirichlet gap is retained in the source estimate, rather than assumed harmless. The [zero-frequency asymptotic](../work/massless-cube-asymptotic.md) identifies the positive leading covariance term $A|1\rangle\langle1|/(\beta L)$, with $A\simeq0.0695333859$, and a positive $L^{-3}$ linear-profile term; the momentum correction is exponentially small. These are unweighted covariance asymptotics and do not assert a sharp Rényi rate.
 
+The interacting route now has an explicit [thermal-scale marginal connection](../work/thermal-scale-marginal-dressing.md), with kernel $k_\beta(t)=-\operatorname{sgn}(t)/(e^{2\pi|t|/\beta}+1)$. At a common regulator it turns the global Gibbs tangent into exactly $-\beta\varrho^{1/2}V^c\varrho^{1/2}$, without an inverse spectral-gap bound. The vacuum residual is exponentially energy damped. For the actual protected logarithmic-coupling primary, its all-coupling norm satisfies
+
+\[
+\|r_\beta(w)\|^2\leq\frac{\pi^2c_N}{60\beta^3}\|w\|_2^2.
+\]
+
+Causal decomposition removes the common interior commutator and the commuting exterior part, leaving a conditional thermal midpoint insertion and a causal boundary source. The connection itself has a divergent vacuum norm, so a continuum unitary equivalence is not inferred. The [separated-source estimate](../work/separated-marginal-connection.md) uses microcausality to remove its short-time jump at positive spatial distance, proving an ordinary vacuum response bound of order $\sqrt{c_N}$ with exponential distance decay and no spectator-volume factor. It does not control the near-boundary or inverse-modular weighted term.
+
+The [small-ball response](../work/small-ball-marginal-response.md) also computes the selected stress/marginal quadratic contributions at escort order one in terms of the thermal pressure and its logarithmic-coupling derivatives. Their displayed leading strong-coupling responses scale as $N^{5/4}(R/\beta)^8$ and $N^{1/2}(R/\beta)^8$ on the target sequence. Other singlet sectors, the uniform small-ball remainder, and the above-one escort response remain unbounded; the selected coefficients are not a Rényi upper bound.
+
 ### Classical midpoint kernel
 
 The [geometric midpoint calculation](../work/geometric-midpoint.md) goes beyond the screening pole within the classical scalar problem. For horizon radius one, $\beta=\pi$, and $f(z)=1-z^4$, substituting $\phi=z^3\psi$ lifts the boundary correlator to the Green function of $-\Delta+9z^2$ on $\mathbb R^3\times M$, where
@@ -740,7 +774,9 @@ The first massive-string dimensions already occur at $N^{1/8}$, before the candi
 
 The caloron route now has the full global asymptotic of its specified Gaussian weighted-reference coefficient, including the complete measure, the nonzero determinant, the integrated paired saddle, and the polynomial zero-size boundary correction. Its remaining task is the screened exact insertion, coupling-dependent continuation, and exact remainder. The strong-coupling probe potential changes the rank scaling substantially; the marginal-one-point matching requires the specified saturated-insertion Ward identity before becoming an all-coupling theorem. The weak Gaussian exponential cannot be extrapolated unchanged to the prescribed sequence.
 
-The free collar route now has a full massless three-dimensional fixed-order quantum Rényi theorem and quantitative widening convergence. Further free covariance estimates do not substitute for the remaining interacting task: control the actual SYM paired marginal modular response or another weighted local-state comparison, and the full cubic energy coefficient. For the instanton route, the explicit thermally saturated protected vertex makes its quadratic variation in the actual dimension-three KK probe a concrete next calculation; it must retain the metric/five-form mixture and the completion's nonzero variations. Even that finite derivative order needs a controlled continued remainder before it can decide the proposition. For the string route, self-null normal terms and both all-momentum derivative orders are now matched in a specified equation frame; the multiplication function, off-packet image, and local action pairing remain necessary.
+The free collar route has a full massless three-dimensional fixed-order quantum Rényi theorem and quantitative widening convergence. The interacting transfer now has a gap-independent common connection and polynomial protected vacuum residual; its next targets are the conditional thermal midpoint source, the near-boundary source in the paired modular norm, and the above-one escort interval. A separated ordinary vacuum response bound or the selected order-one small-ball coefficients do not supply those estimates. The full cubic energy coefficient remains independent.
+
+For the actual dimension-three probe, the linear KK lift, background-shift kernel, and complete principal eight-derivative symbol are now computed. The next bounded task is to evaluate the four lower-derivative radial functions in the same nonlinear field/source convention and assemble the fixed-temperature response. Even a complete fixed-order result still requires a controlled continued remainder to decide the proposition. For the massive string route, an explicit product-gauge diffeomorphism resolves the earlier anisotropy. The new source $W$ gives a concrete next interaction calculation: its constant-flux map and off-diagonal quadratic entries, followed by scalar-action identification without a fitted mass.
 
 The string route now has a full Kasner core asymptotic and its first surviving correction, but still needs an actual corrected response with the thermal external state, vertex, and complex cycle. The formal Milne relation does not bypass those tasks. The two-scale example also requires tracking the displaced center and Stokes sector at the original point; a polynomial width alone is insufficient. The simplest real D3 bubble ansatz supplies no alternative saddle. An arbitrarily chosen inner contour or an unquantified physical-strip expansion would not fill these gaps.
 
