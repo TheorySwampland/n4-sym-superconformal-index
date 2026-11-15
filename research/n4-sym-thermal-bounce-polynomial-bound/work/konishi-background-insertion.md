@@ -171,17 +171,17 @@ This constant shift has zero intrinsic scalar matrix element at rest, because $J
 
 ## RR entry in the canonical rest frame
 
-The RR transfer uses an operator statement and the chosen canonical dual, rather than only equality of representation indices. The metric action (3) is defined before choosing NS or R boundary conditions. At closed level $(1,1)$ its intrinsic projection retains only the rotation-current zero mode on each chiral side. A nonzero current mode changes that side's level; the accompanying bosonic factors in a connection term cannot restore both chiral levels. The bosonic and connection contractions therefore assemble into (4) in the Ramond sector as well. Here $J_F$ includes the Ramond zero-mode spin action and the nonzero-mode fermion contribution. Its antisymmetry removes possible scalar anticommutator terms from the zero modes.
+The RR transfer uses an operator statement and the chosen canonical dual, rather than only equality of representation indices. The metric action (3) is defined before choosing NS or R boundary conditions. At closed level $(1,1)$ its intrinsic projection retains the Lorentz-current zero mode on each chiral side, including boost components. A nonzero current mode changes that side's level; the accompanying bosonic factors in a connection term cannot restore both chiral levels. The bosonic and connection contractions therefore assemble into (4) in the Ramond sector as well. Here $J_F$ includes the Ramond zero-mode spin action and the nonzero-mode fermion contribution. Its antisymmetry removes possible scalar anticommutator terms from the zero modes. The earlier version of this section omitted the boost-current contribution; [rr-intrinsic-boost.md](rr-intrinsic-boost.md) derives the correction.
 
 Use the explicit dual-picture branch and rest-energy Gram computed in [projected-state-shift.md](projected-state-shift.md). The spatial Lorentz currents commute with the flat BRST operator and the picture map at rest. The dual-picture preimage can thus be chosen $SO(9)$-equivariantly, and the canonical Gram does not change the representation matrices of the zero-mode current operator. This refers to a chosen analytic preimage on the picture-map image. It is not a literal inverse of the worldsheet Ramond supercurrent on its physical kernel.
 
-The physical gamma-traceless vector-spinor representation has $(d_{128},I_{128})=(128,64)$. Its index follows from $16\cdot2+9\cdot4-4=64$ after removing the gamma-trace spinor. Equation (6) consequently gives the same current scalar matrix element $-4k$. The RR marginal is isotropic in this canonical scalar state, so the diagonal of the tidal term (5) vanishes by $\sum_PH_{PP00}=0$; mixed left-right quadrupoles change both levels and have zero projected matrix element.
+The physical gamma-traceless vector-spinor representation has $(d_{128},I_{128})=(128,64)$. Its index follows from $16\cdot2+9\cdot4-4=64$ after removing the gamma-trace spinor. Equation (6) consequently gives the spatial-current scalar matrix element $-4k$. The full current operator also has the nonzero inverse-picture boost contraction $\langle\widetilde R,J_L^{0i}J_R^{0j}R\rangle=77r_i\delta_{ij}/324$, giving an additional $154k/81$. The tidal diagonal is zero in this pairing: the dual selects the fermionic-oscillator $B\otimes B$ sector, and the normal-ordered bosonic quadratic cannot preserve and return to that sector. Thus the RR intrinsic entry is $-170k/81$ in the specified raw full-Lorentz operator.
 
 In precisely this fixed rest frame the result extends to
 
 \[
 \boxed{P_{44,84,R}\mathsf U_{h,\mathrm{intrinsic}}P_{44,84,R}
-=-4k\,\mathbf1.}
+=k\operatorname{diag}\left(-4,-4,-\frac{170}{81}\right).}
 \tag{11}
 \]
 
@@ -189,4 +189,4 @@ The NSNS background preserves the worldsheet sector, so it has no NSNS/RR off-di
 
 ## Reproduction
 
-Run `uv run research/n4-sym-thermal-bounce-polynomial-bound/work/konishi-background-insertion.py`. It checks the new TT Hessian, the normalized current contractions, the scalar matrices (8), (11), the vanishing tidal trace, and the displayed current-image datum. The RR dual-picture Gram itself is the separate calculation linked above; it is not recomputed by the representation-index check.
+Run `uv run research/n4-sym-thermal-bounce-polynomial-bound/work/konishi-background-insertion.py` for the TT Hessian, spatial-current contractions, NSNS scalar matrix (8), vanishing tidal trace, and spatial-current image datum. Its RR representation-index check covers only the spatial part of the corrected (11). The full Lorentz correction and its non-rest contraction are reproduced by `uv run research/n4-sym-thermal-bounce-polynomial-bound/work/rr-scalar-slice.py`. The canonical dual-picture derivation is supplied by the linked notes.

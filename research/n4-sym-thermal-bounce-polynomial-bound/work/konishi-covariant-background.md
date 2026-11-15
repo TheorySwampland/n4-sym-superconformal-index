@@ -2,7 +2,7 @@
 
 Keeping the center-of-mass terms gives an explicit differential background operator, rather than only the intrinsic scalar compression of the previous batch. Its canonical RR scalar-Gram conversion has now been calculated: the induced local term vanishes for the mixed background at rest, but each self-null background contributes $-8\mu^2$ on the RR component. The rotationless-boost calculation also gives zero for the local spatial-frame term on the two NSNS scalar states in the mixed background.
 
-These results do not yet complete the covariant Konishi mass. The RR polarization-bundle derivatives and the remaining normal/tangential matching are still needed. In particular, the fixed-frame subtotal in [konishi-quadratic-combination.md](konishi-quadratic-combination.md) is not promoted here to a physical $1/L^2$ mass correction, and no term is fitted to $20/L^2$.
+These results do not complete the covariant Konishi mass. Subsequent work computes the [self-null RR frame](rr-self-null-frame.md), the [equation-frame derivative match](rr-equation-frame.md), and an [AdS momentum slice](rr-ads-momentum-slice.md). Retaining the full Lorentz currents in the raw operator below also exposes an omitted intrinsic boost term: [rr-intrinsic-boost.md](rr-intrinsic-boost.md) corrects the old RR intrinsic entry and its mixed subtotal. The multiplication function, off-packet image and local scalar-action identification remain open. No term is fitted to $20/L^2$.
 
 ## Background operator before scalar compression
 

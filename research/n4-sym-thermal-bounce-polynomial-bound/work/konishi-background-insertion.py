@@ -86,7 +86,8 @@ assert trace_84 == -42
 assert scalar_entry(index_44, dimension_44) == -4
 assert scalar_entry(-trace_84, len(triples)) == -4
 
-# Representation data for the canonical RR Ward transfer in the note.
+# Spatial-current representation data for the canonical RR pairing.
+# The full-Lorentz boost correction is evaluated in rr-scalar-slice.py.
 # The dual-picture Gram is computed in projected-state-shift.md; this
 # representation check does not recompute its momentum dependence.
 index_spinor = 16 // 4
@@ -113,6 +114,6 @@ print("NSNS indices/dimensions:", (22, 44), (42, 84))
 print("Intrinsic NSNS scalar compression in (44,84): diag(-4k,-4k)")
 print("Projected 44-to-84 intrinsic entry: zero")
 print("RR representation index/dimension:", (64, 128))
-print("RR intrinsic scalar value in the equivariant canonical rest frame:", scalar_entry(64, 128), "k")
+print("RR spatial-current subtotal (boost term excluded):", scalar_entry(64, 128), "k")
 print("84 HJJ image eigenvalue counts:", dict(sorted(image_84.items())))
 print("84 HJJ image norm squared: 230k^2/7; mean -4k")

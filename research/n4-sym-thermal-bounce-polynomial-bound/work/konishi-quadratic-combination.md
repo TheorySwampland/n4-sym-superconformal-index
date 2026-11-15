@@ -1,6 +1,6 @@
 # Combining the quadratic Konishi contributions
 
-The completed [mixed four-point kernel](mixed-nsns-scalar-block.md) is now accompanied by two direct calculations needed in the same quadratic fluctuation equation: an explicit NSNS background insertion and the projected first-order state correction. Their flux orders must be kept distinct. The full Freund–Rubin state-correction contribution is $5f^2/8$, whereas its mixed $F_+F_-$ part is $5f^2/16$. The mixed background's intrinsic scalar compression is $-f^2/4$ in the canonical rest frame described below. Together with the zero round finite four-point component, this gives a fixed-frame intrinsic mixed subtotal $f^2/16$.
+The completed [mixed four-point kernel](mixed-nsns-scalar-block.md) is accompanied by an explicit background insertion and the projected first-order state correction. Their flux orders must be kept distinct. The full Freund–Rubin state-correction contribution is $5f^2/8$, whereas its mixed $F_+F_-$ part is $5f^2/16$. The [RR boost-current correction](rr-intrinsic-boost.md) supersedes the earlier common intrinsic background matrix: its RR entry is $-170k/81$, with $k=f^2/16$, while both NSNS entries remain $-4k$. On a bright state this corrects the intrinsic mixed subtotal from $k$ to $158k/81$, before the separate frame terms.
 
 These are specified contributions, not yet a complete covariant Konishi kinetic mass. The background is a differential operator on center-of-mass wavefunctions and momentum-dependent polarizations. Its conversion to the same canonical RR field frame cannot be replaced by adding a few on-shell numbers. No known strong-coupling dimension is used to fit an omitted term.
 
@@ -104,11 +104,11 @@ Equation (7) is a compression, not invariance of this two-dimensional space. The
 
 The intrinsic external-RR entry follows from the same operator identity (6) in the specified canonical dual-picture frame. The spatial Lorentz currents commute with the flat BRST operator and with the Ramond picture map at rest. Its dual-picture preimage can therefore be chosen $SO(9)$-equivariantly, and the canonical RR Gram preserves the spatial-current representation. This uses a chosen preimage on the picture-map image, not an inverse of the worldsheet supercurrent on physical states.
 
-The gamma-traceless vector-spinor representation has dimension $128$ and generator index $64$, so its normalized reflected scalar current matrix is the same as the two NSNS representations. The tidal quadrupole has an isotropic marginal trace in that scalar, and again contracts to zero with $H_{PP00}$. Hence the intrinsic compression in this frame is
+The gamma-traceless vector-spinor representation has dimension $128$ and spatial generator index $64$, so its spatial-current compression equals that of the two NSNS representations. The full Lorentz operator additionally contains the inverse-picture boost contraction evaluated in [rr-intrinsic-boost.md](rr-intrinsic-boost.md), which adds $154k/81$ to the RR entry. Its tidal diagonal is zero in the selected fermionic-oscillator pairing. Hence the corrected intrinsic compression in this frame is
 
 \[
 \boxed{P_{44,84,R}\mathsf W^\times_{\rm intrinsic}P_{44,84,R}
-=-4k\,\mathbf1.}
+=k\operatorname{diag}\left(-4,-4,-\frac{170}{81}\right).}
 \tag{7a}
 \]
 
@@ -194,13 +194,13 @@ At unit subtraction radius, the three calculated intrinsic pieces on a bright st
 \[
 \boxed{\delta M^2_{\rm intrinsic,mixed}
 =\underbrace{5k}_{\text{projected state}}
-\underbrace{-4k}_{\text{intrinsic background}}
+\underbrace{-247k/81}_{\text{intrinsic background}}
 \underbrace{0}_{\text{round four-point finite part}}
-=k=\frac{f^2}{16}.}
+=\frac{158}{81}k.}
 \tag{13}
 \]
 
-Equation (13) is a subtotal in the specified rest-frame oscillator compression. It is not a claim that the complete mixed contribution to the covariant AdS mass is $1/L^2$. The uncompressed center-of-mass and momentum-bundle terms can change the extraction of that mass coefficient; they must be transformed together with (12). Likewise, self-null quadratic pieces cannot be imported from a different momentum prescription without the corresponding dictionary.
+Equation (13) is a corrected subtotal in the specified rest-frame oscillator compression. The bright RR weight is one half, explaining its intrinsic background value $-247k/81$. Including only the additional local mixed frame term gives $724k/405$, as detailed in the correction note. Neither is a covariant AdS mass. The uncompressed center-of-mass and momentum-bundle terms must be transformed together with (12), and self-null pieces must use the same dictionary.
 
 What remains is the background insertion as a full covariant operator in the same canonical field frame, including spatial polarization derivatives and center-of-mass terms. Until that operator is combined with the displayed pieces, the scheme-invariant quadratic Konishi mass coefficient is not determined. In particular the known $20/L^2$ value has not been used to fill this remaining calculation.
 
