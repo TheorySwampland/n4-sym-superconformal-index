@@ -4,6 +4,8 @@ Two elementary reductions clarify the remaining local purity-gap problem. Constr
 
 This bounded calculation uses the local reference purity gap. It does not replace it by global Dirichlet heat or by singular-value decay of the covariance correction. The new derivations remain subject to independent review.
 
+The subsequent [fractional-purity theorem](fractional-purity-range.md) completes the profile approximation proposed below for the actual massive Dirichlet collar, including the full Matsubara trace budget and a fixed-order spectral margin. The [fractional-power trace theorem](fractional-power-trace.md) then controls the positive nonlinear remainder (17) at a sufficiently small fixed order. Together these close the full massive one-dimensional Gaussian collar criterion. The open-status statements below record the earlier intermediate stage; a separate comparative-resolvent hypothesis is no longer required once the raw fractional trace factorization is established.
+
 ## A constructive fractional-range lemma
 
 Let $G$ be an injective positive contraction on a Hilbert space. Suppose a vector $h$ has approximants $h_N\in\operatorname{Ran}G^{1/2}$, $N\geq0$, with

@@ -1,10 +1,10 @@
 # Global Gaussian caloron branch difference
 
-## Status at the quota stop
+## Current status
 
-The global contour reduction has been organized for the actual leading Gaussian insertion. An explicit nonsingular contour reaches the physical comparison point $-z_b=(1-i)/2$. The moving center roots identify the inherited paired-divisor cycle as the only finite-modulus inside/outside collision on the prescribed arc. Its actual contribution was already evaluated in [caloron-inserted-cycle.md](caloron-inserted-cycle.md).
+The global contour reduction is complete for the specified leading Gaussian weighted-reference insertion. An explicit nonsingular contour reaches the physical comparison point $-z_b=(1-i)/2$. The moving center roots identify the inherited paired-divisor cycle as the only finite-modulus inside/outside collision on the prescribed arc. Its contribution was evaluated in [caloron-inserted-cycle.md](caloron-inserted-cycle.md).
 
-The full size-integrated global identity is **not yet proved**. Two passages remain explicit: the angular classification of the three mean-profile channels and a uniform estimate at the simultaneous small-size and far-center corner. The final [angle-divisor note](caloron-angle-divisor.md) certifies the subtracted three-contraction channel and preserves the proposed mean-field extension as unfinished. [caloron-size-integrability.md](caloron-size-integrability.md) proves bounded-center small-size estimates and large-size polynomial estimates, but those separate results do not justify exchanging the size integral, infrared subtraction and continuation at the joint corner. Work stopped at Owner's quota threshold before the uniform corner and global limit passage were completed. No result below extrapolates the Gaussian approximation to $\lambda_N=\sqrt N$.
+The resumed [angular proof](caloron-angle-divisor.md) covers all four channels, and the [joint-corner estimate](caloron-joint-corner.md) assembles the full integrable size/center envelope. The [global cycle theorem](caloron-global-cycle.md) supplies the remaining passage, with a necessary correction to the originally proposed formula: an additional zero-size boundary term is retained. It is $O(\sqrt N)$ and cannot cancel the exponential paired period. This note fixes the reference convention and comparison geometry; the linked theorem gives the complete proof. No result extrapolates the Gaussian approximation to $\lambda_N=\sqrt N$.
 
 ## Specified reference germ
 
@@ -22,7 +22,7 @@ The dimensionless free propagator $\mathcal C$ is used only in the infrared refe
 \mathcal T_N(z;a_0,r,y),
 \tag{2}
 \]
-where $\Gamma_z$ is the real period for real physical $z$, and is continued with the physical germ otherwise. The candidate size-integrated reference is
+where $\Gamma_z$ is the real period for real physical $z$, and is continued with the physical germ otherwise. The size-integrated reference is
 \[
 \begin{aligned}
 \mathcal F_N(z)
@@ -45,17 +45,17 @@ b(y)=\frac{y^5e^{4\Delta B(y)}}{(1+y/2)^4(1+2y)^4},
 \quad \Delta B(y)=B_a(\sqrt y)-B_p(\sqrt y).
 \tag{4}
 \]
-The normalization follows from [caloron-residue-weight.md](caloron-residue-weight.md). At each fixed positive size the center subtraction converges by [caloron-infrared-difference.md](caloron-infrared-difference.md): both nonintegrable tails are proportional to $\mathcal C(z)^2$, and their remainder is $O(a^{-4})$. The unrestricted size integration in (3) is the remaining issue.
+The normalization follows from [caloron-residue-weight.md](caloron-residue-weight.md). At each fixed positive size the center subtraction converges by [caloron-infrared-difference.md](caloron-infrared-difference.md): both nonintegrable tails are proportional to $\mathcal C(z)^2$, and their remainder is $O(a^{-4})$. The joint-corner theorem now justifies the unrestricted size integral in (3).
 
-The proposed exact identity for this specified Gaussian germ is
+The corrected exact identity for this specified Gaussian germ is
 \[
 \boxed{
 \mathcal F_N^\gamma(z_b)
-=\mathcal F_N(-z_b)+\mathcal V_{N,+-}^{\rm pair,0}(z_b).
+=\mathcal F_N(-z_b)+\mathcal V_{N,+-}^{\rm pair,0}(z_b)+\mathcal B_N(z_b).
 }
 \tag{5}
 \]
-The superscript $0$ removes the same fugacity from the evaluated paired-cycle period. The reference contributes no period because $\mathcal C(z)^2$ is single-valued and $\mathcal C(-z_b)^2=\mathcal C(z_b)^2$. Equation (5) is the target conditional identity, not a completed theorem.
+The superscript $0$ removes the same fugacity from the evaluated paired-cycle period. The reference contributes no period because $\mathcal C(z)^2$ is single-valued and $\mathcal C(-z_b)^2=\mathcal C(z_b)^2$. The boundary differential formula for $\mathcal B_N$ is equation (11) of [caloron-global-cycle.md](caloron-global-cycle.md), which proves (5) and $|\mathcal B_N(z_b)|\leq C\sqrt N$. Its vanishing is not assumed.
 
 ## Physical comparison contour
 
@@ -123,11 +123,11 @@ a=v\operatorname{arcosh}c=-i\pi zv,\qquad 0\leq v\leq1.
 \]
 At the endpoint this is exactly the actual paired cycle previously evaluated. Its sign is the inherited $-2\pi i$ size residue. Analytic numerators and higher pole multiplicities change the form, not the oriented crossing number.
 
-Fixed $w=0$ or $w=\infty$ poles in an intermediate Laurent representation do not cross at finite moduli. Their endpoint behavior and cancellation of bare image divisors nevertheless belong in a full angular classification. For the subtracted three-contraction channel, [caloron-angle-divisor.md](caloron-angle-divisor.md) proves that the only finite-angle poles are the four caloron roots, with endpoint order at most two. Its subtracted bracket is $O(w)$ at zero and $O(w^{-1})$ at infinity, so the center one-form has no additional endpoint pole. Apparent $\tau=\mp2ir+n\beta$ poles in completed formulas are removable.
+Fixed $w=0$ or $w=\infty$ poles in an intermediate Laurent representation do not cross at finite moduli. The complete [angular classification](caloron-angle-divisor.md) proves that the only finite-angle poles in all four channels are the four caloron roots, with order at most $5-r_c$ at each insertion for $r_c$ cross contractions. The subtracted bracket is $O(w)$ at zero and $O(w^{-1})$ at infinity, so the center one-form has no additional endpoint pole. Apparent $\tau=\mp2ir+n\beta$ poles in completed formulas are removable.
 
-For the remaining mean-profile channels, the angle-divisor note preserves a candidate regular ADHM argument using completed Hilbert/cotangent/cosecant moments. That extension is unfinished at the stop, so the completed three-contraction result does not yet certify the full insertion's angular classification. Even a completed pointwise classification would still require the uniform simultaneous small-size/far-center estimate before exchanging the contour deformation with the moduli limits.
+For the mean-profile channels, explicit off-axis ADHM rows reduce every remaining contraction to finite cotangent/cosecant divided differences. The regular ADHM frame and normal convergence prove bare-image cancellation. This classification combines with the joint-corner estimate to permit the moduli limits. The zero-size relative face still contributes when higher-order poles meet it; this is the boundary term retained in (5).
 
-## Reference bound and missing corner
+## Reference bound
 
 The normalized finite-degree Gaussian insertion has largest coefficient rank degree zero before the common measure, by the moment/color grading in the residue-weight note. Fixed-order moduli derivatives preserve those degrees. The common Gamma ratio is $O(\sqrt N)$.
 
@@ -152,7 +152,7 @@ O(1),&p<2.
 \]
 Pole order five occurs only in the classical channel, where $k\geq1$; the one-contraction channel has order at most four and $k\geq0$. The worst bounded-center restored density is therefore $O(y^3)$, up to harmless logarithms. Estimate (9) transfers this count to the complex comparison. The size-integrability note gives the more detailed bounds.
 
-A sufficient final estimate is an $N$-independent envelope for the entire weighted-reference center integral:
+The joint-corner theorem establishes an $N$-independent envelope for the entire weighted-reference center integral:
 \[
 \begin{aligned}
 &\int_0^\infty a^2da\,
@@ -167,16 +167,16 @@ A sufficient final estimate is an $N$-independent envelope for the entire weight
 \end{aligned}
 \tag{16}
 \]
-uniformly for $N\geq3$, with corresponding compact-contour domination during continuation. It would imply
+uniformly for $N\geq3$, with far-center domination uniform on bounded complex-time contour families. It implies
 \[
 |\mathcal F_N(-z_b)|\leq C\sqrt N.
 \tag{17}
 \]
-At the quota stop, the simultaneous $y\to0$, $a\to\infty$ part of (16) and its continuation version had not been assembled. Fixed-size $O(a^{-4})$ decay permits its coefficient to diverge as $y\to0$. Separate bounded-center and large-size bounds do not exclude that possibility. Equations (17) and (5) therefore remain conditional.
+The missing simultaneous corner at the earlier quota stop is now controlled by $E(y)\leq Cy^{-2}(1+|\log y|)$ at small $y$ and $E(y)\leq C(1+y)^{15}$ at large $y$. The small-size density is thus bounded by $Cy^3(1+|\log y|)$ and is integrable. The physical comparison bound (17) is established. Compact relative-boundary differentiation requires the additional analysis in the global cycle theorem.
 
-## Conditional conclusion and next passage
+## Gaussian conclusion and remaining transfer
 
-Once the full angular classification is completed and the uniform corner estimate permits the moduli limits and contour deformation to commute, they give (5): the reference has no period, the only moving finite root collision contributes (13), the actual paired endpoint is already integrable, and the controlled moduli boundaries supply no extra period. The polynomial term (17) then cannot cancel
+The global cycle theorem proves (5) with the zero-size term included. The reference has no period, the only moving finite root collision contributes (13), and the other controlled moduli boundaries supply no extra period. Both (17) and $\mathcal B_N=O(\sqrt N)$ are polynomial and cannot cancel
 \[
 \mathcal V_{N,+-}^{\rm pair,0}(z_b)
 =\mathcal D_*N^5e^{Nh_0}[1+O(N^{-1})],\qquad
@@ -186,6 +186,6 @@ Once the full angular classification is completed and the uniform corner estimat
 \]
 The coefficient is explicit in the inserted-cycle note.
 
-This would establish an asymptotic theorem for the specified **leading Gaussian weighted-reference coefficient**. Restoring the action changes its rate to $N[\operatorname{Re}h_0-8\pi^2/\lambda]$. It would still not provide a uniform remainder at increasing 't Hooft coupling, identify the screened correlator with the subtraction, or decide problem 117.
+This establishes an asymptotic theorem for the specified **leading Gaussian weighted-reference coefficient**, subject to separate review. Restoring the action changes its rate to $N[\operatorname{Re}h_0-8\pi^2/\lambda]$. It does not provide a uniform remainder at increasing 't Hooft coupling, identify the screened correlator with the subtraction, or decide problem 117.
 
-The next bounded tasks are the remaining mean-profile angular classification and the joint small-size/far-center estimate for the exact reference-subtracted kernel, followed by the global contour-limit argument. No repetition of the completed local residue or saddle certificate is needed.
+The remaining research task for this route is the screened, coupling-dependent thermal insertion and a controlled exact remainder. The known strong-coupling D-instanton potential changes the rank rate, so the completed Gaussian theorem cannot be extrapolated by substituting the target sequence.

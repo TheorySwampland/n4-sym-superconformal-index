@@ -2,6 +2,8 @@
 
 ## Result and scope
 
+The subsequent [global cycle theorem](caloron-global-cycle.md) completes the global passage left open in this note. It retains the physical comparison and an explicit zero-size boundary term, both $O(\sqrt N)$, so the paired-period asymptotic below is now also the asymptotic of the complete specified Gaussian weighted-reference germ. Transfer to the screened exact thermal correlator and the increasing-coupling remainder remain open.
+
 The highest pole of the actual saturated cubic insertion now fixes a nonzero integrated contribution on the inherited Harrington–Shepard paired-divisor cycle. Its small-size endpoint is integrable, and the axis saddle controls this entire cycle component. This calculation uses the insertion coefficient in [caloron-wick-pole.md](caloron-wick-pole.md), the physical one-caloron measure in [caloron-residue-weight.md](caloron-residue-weight.md), and the cycle geometry in [caloron-hs-contour.md](caloron-hs-contour.md). It does not replace the insertion by a simple-pole denominator model.
 
 The two profile divisors have maximal orders five at each insertion. Their unique highest bidegree $(5,5)$ produces a ninth-order center pole and an eighth normal derivative of the rank-dependent size weight. The actual lower Laurent and Wick coefficients have insufficient rank growth to cancel that leading derivative. Restoring the common measure and performing the three-dimensional radial saddle gives the algebraic rank power $N^5$.

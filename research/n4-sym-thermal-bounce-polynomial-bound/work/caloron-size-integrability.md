@@ -1,13 +1,13 @@
 # Caloron size integrability
 
-## Status at the quota stop
+## Current status
 
 Two parts of the size-integrability problem are established:
 
 * On a bounded center region, the complete four-Wick insertion has an integrable small-size envelope, including insertion cores in a regular ADHM patch.
 * The full center-integrated weighted-reference insertion has a polynomial large-size envelope. Together with the determinant estimate, its large-size integral is bounded by a fixed power of rank.
 
-The uniform estimate in the simultaneous small-size and far-center region has not been assembled. Consequently this note does **not** claim that the entire size-integrated weighted-reference germ has been proved to exist. The completed fixed-positive-size/radius angular classification covers the three-contraction channel; the proposed mean-field extension remains open in [caloron-angle-divisor.md](caloron-angle-divisor.md). Work stopped at Owner's quota threshold after saving the completed estimates.
+The resumed [joint-corner calculation](caloron-joint-corner.md) completes the uniform simultaneous small-size/far-center estimate and assembles these bounds into existence of the full weighted-reference physical germ, with an $O(\sqrt N)$ physical comparison value. The [angular classification](caloron-angle-divisor.md) now covers all four Wick channels. The global continuation still requires its relative boundary contribution; neither this size estimate nor the angular classification alone fixes that contribution.
 
 The fixed-size subtraction and notation are those of [caloron-infrared-difference.md](caloron-infrared-difference.md). Write $\mathcal D_N(\tau,\tau_\star;\rho)$ for its center-integrated weighted reference, with the insertion divided by $C(\tau)^2$ before subtracting the reference time. The measure is the one in [caloron-residue-weight.md](caloron-residue-weight.md). The bounds below concern the leading bare scalar-Gaussian caloron calculation, not an exact Gibbs correlator or a uniform expansion along $\lambda_N=\sqrt N$.
 
@@ -106,7 +106,7 @@ Combining (4)–(5), the rank grading, and the common measure gives the followin
 | $2$ | $C\sqrt N\,\rho^9d\rho$ |
 | $3$ | $C\sqrt N\,\rho^{11}d\rho$ |
 
-All are integrable at zero. The fixed $C^2$ reference weights are bounded on separated physical time sets and do not change these estimates. The determinant small-size envelope and the far-center bound still have to be assembled uniformly with this table before claiming the complete ultraviolet size integral.
+All are integrable at zero. The fixed $C^2$ reference weights are bounded on separated physical time sets and do not change these estimates. The [joint-corner estimate](caloron-joint-corner.md) now assembles the determinant small-size envelope and the uniform far-center bound with this table, completing the ultraviolet size integral on the stated physical contours.
 
 ## Polynomial large-size envelope
 
@@ -177,6 +177,6 @@ The comparison time $\tau_0=\beta(1-i)/2$ can use the explicitly continued cente
 
 Near an insertion core, the regular denominator $d=q_0\Pi=\rho^2+q_0(1+\rho^2S_{\rm reg})$ has the corresponding lower bound $|d|\geq c(\rho^2+r^2+u^2)$. The path has bounded length, and its integral of $da_0$ is still $\beta$, so the time-independent infrared counterterms cancel in the same way. These estimates transfer the completed patch and polynomial envelopes to this physical comparison contour. They do not justify substituting complex time into an undeformed real-center integral.
 
-## Remaining gap
+## Continuation scope
 
-The uncompleted estimate is a single uniform, rank-controlled bound for the far-center weighted-reference remainder as $\rho\to0$, combined with the small-size determinant envelope. Fixed-size infrared integrability and bounded-center ultraviolet integrability alone do not imply this joint bound. The center-angle classification must also be completed for the zero-, one-, and two-contraction channels and combined with the axis and size endpoints before an unconditioned global integral identity is asserted. These gaps remain open at the quota stop.
+The subsequent [joint-corner estimate](caloron-joint-corner.md) proves a complete center envelope $C\rho^{-4}(1+|\log\rho|)$ at small size, while the [angular note](caloron-angle-divisor.md) completes all four channels. These close the two gaps recorded at the earlier quota stop. A global continuation must additionally retain possible contributions from the zero-size relative boundary when higher-order center poles meet it. Existence and polynomial physical comparison do not by themselves remove those terms or give an exact finite-coupling remainder.
