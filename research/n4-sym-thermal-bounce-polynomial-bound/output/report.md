@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-15 UTC, including twenty-five exploration batches. **Active; the proposition is unresolved.** The [current handoff](../work/continuation.md) records the next concrete steps; the earlier quota-related pause is documented in [the checkpoint](../work/pause-checkpoint.md). This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The mathematical implications and model calculations below remain subject to separate review; incomplete transfers and provisional calculations are marked explicitly.
+Research date: 2026-11-15 UTC, including twenty-six exploration batches. **Active; the proposition is unresolved.** The [current handoff](../work/continuation.md) records the next concrete steps; the earlier quota-related pause is documented in [the checkpoint](../work/pause-checkpoint.md). This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The mathematical implications and model calculations below remain subject to separate review; incomplete transfers and provisional calculations are marked explicitly.
 
 ## Target and scope
 
@@ -251,6 +251,27 @@ This coefficient requires uniform full-radial matching and Fourier control; it i
 
 The [fixed-frequency ultraviolet theorem](../work/kk-fixed-frequency-uv.md), with [explicit horizon Bessel matching](../work/exterior-bessel-matching.md), now removes the spatial arc at every frequency in a compact subset of the upper half-plane. It proves $\partial_\omega^5G_R^{(0)}=O(k^{-4})$ and $\partial_\omega^5G_R^{(1)}=O(k^{-6})$ uniformly for $-\pi/4\leq\arg k\leq0$; the arc errors are $O(K^{-1})$ and $O(K^{-3})$. The source coefficient is shown nonzero, and the horizon contribution is exponentially small after source normalization. These bounds close fixed-frequency spatial rotation, not the joint large-frequency core limit or the symbol estimate at the reconstruction wall.
 
+The [large-index exterior construction](../work/exterior-large-order-matching.md) now controls the actual incoming source when $W=|\omega|\to\infty$ and $s=|k|/W\geq1$, including $s\to\infty$. After factoring its specified full phase and prefactor, its error is $O(W^{-1}+|k|^{-2/3})$, with frequency derivative estimates near the limiting coupled ray. The [local Airy theorem](../work/kk-compact-ratio-airy.md) separately controls a simple turning point uniformly on compact positive $s$ intervals. The [principal insertion](../work/kk-finite-ratio-insertion.md) gives explicit action derivatives whose $\Gamma=\gamma\omega^4$ normalization costs only a polynomial in $\kappa$. These are source, local-connection and principal-symbol results; an algebraically accurate full source does not determine an exponentially small selected bounce coefficient.
+
+The [global classical action gap](../work/kk-canonical-action-gap.md) is explicit:
+
+\[
+\mathcal D(s)=2\ell\int_0^s\frac{t^{1/2}}{(1+t^2)^{1/4}}dt,
+\qquad \ell=\frac{\sqrt\pi\Gamma(1/4)}{4\Gamma(3/4)},
+\qquad \mathcal D(s)\geq\frac{4\ell}{3\,2^{1/4}}\min(s^{3/2},s).
+\]
+
+The inherited [paired action classes](../work/kk-paired-bounce-period.md) have gaps $\mathcal D$ and $i\mathcal D$, including the required horizon period. Both give uniform suppression through the endpoint frequency wall, with envelope $\exp[-c\min(|\kappa|^{3/2},|\kappa|W^{1/3})]$. Their compact difference cycle has unit modulus there. The [actual transport analysis](../work/kk-wall-stokes-transport.md) shows why the two geometric weights cannot simply be added: one triangular factor cancels from the published retarded column, and the continuation still requires the appropriate mutation and boundary normalization.
+
+There is now an exact alternative to dividing by those intermediate compact-cycle factors. The [central-ray scalar problem](../work/kk-central-ray-source.md) is a positive Sturm operator with origin-regular boundary source
+
+\[
+a(W,K)\geq\frac{\sqrt\pi}{\Gamma(3/4)^2}>0.
+\]
+
+Its ratio to the zero-parameter source is a positive Fredholm determinant. An accretive complex pencil extends the zero-free bound to a neighborhood across the wall. In the central real basis, the [full incoming-column identity](../work/kk-central-ray-connection.md) is $B/A=b/a-\mathscr W(f_0,h)/(2aA)$, using only this source and the actual incoming-horizon source as denominators. Its reflection-odd part cancels the real central comparison exactly, with the resonant contact retained. The numerator and its separation into the chosen one-bounce component remain uncontrolled; the positive radial comparison is not a substitute thermal state or a finite-rank bound.
+
+
 The [direct ultraviolet insertion](../work/kk-ultraviolet-insertion.md) fixes the leading correction at fixed temperature:
 
 \[
@@ -432,6 +453,9 @@ Its bright expectation is $37k/16$. The massive-channel and background-collision
 The [new connection-mode calculation](../work/same-chirality-connection.md) identifies the omitted level-preserving operator $\alpha_1J_{-1}-\alpha_{-1}J_1$ on one chirality. Its [Ramond image](../work/rr-connection-mode.md) adds $k[(16/9)R+(\sqrt{70}/45)W]$ to the stated matter projection, changing the canonical RR diagonal to $3602k/567$. The old full-image and scalar-subtotal claims are therefore superseded, not merely awaiting a reinterpretation. The revised displayed radial-family number is $277999k/20736$, still not a physical mass. The isolated Ramond source has a nonzero $G_0$ defect, so its coefficient is not yet shown independent of the full picture representative.
 
 The [NS connection source](../work/ns-connection-descendant.md) has zero physical transverse projection but a rank-21 descendant image. Its [explicit matter-null completion](../work/ns-connection-null-completion.md) fixes the needed longitudinal and trace companions and passes the positive-supercurrent and zero-norm tests. The full inhomogeneous SFT equation has not yet been shown to supply those companions with the required coefficients. This gives a concrete next BRST reconstruction target while preserving the independently computed first-order flux, four-point, polar-frame and coordinate contributions.
+
+The [full NS ghost seeds](../work/ns-brst-ghost-seed.md) and [corrected type-II seed](../work/ns-typeii-brst-seed.md) now retain the required $-c_1\beta_{-1/2}^2\gamma_{-1/2}$ term and their off-shell remainders. The [actual metric Ward tests](../work/ns-mixed-ward-contact.md) cancel all twenty mixed matter residues and the relative-trace residue against definite ghost contacts. This closes those twenty-one cubic constraint tests, not every second-order field equation. In RR, [picture relocation](../work/rr-picture-relocation.md) gives the fixed Jordan component $\partial_\ell(Q_Bu)|_0=c_0u+\tfrac12c_1\gamma_0B$, while the leading TT relocation matrix element vanishes by ghost selection. The [restricted preimage lift](../work/rr-preimage-gauge-lift.md) proves an admissible BRST-exact change with zero full picture image under its stated positive-mode constraints. Its vanishing complete metric pairing supplies the next definite RR Ward test; that cancellation and the full shifted-field reconstruction remain open.
+
 
 
 The [complete radial-source kernel](../work/radial-source-kernel.md) now sums the invariant response exactly:
@@ -824,6 +848,17 @@ The [conditional midpoint reduction](../work/conditional-midpoint-response.md) n
 
 The same derivation keeps the common boundary source as a signed functional $\mathfrak C_q$ annihilating both the local algebra and its commutant. Thus every one-side local counterterm cancels before a norm estimate, including at a regulated gauge-invariant algebra without a Hilbert-space factorization assumption. The [actual marginal OPE analysis](../work/paired-boundary-ope.md) fixes its stress Wilson coefficient to $-4/(5\pi^2)$, finds zero homogeneous noncontact spatial integral of that ordinary stress term, and shows that the conformal marginal's Born Konishi coefficient vanishes. None controls a cluster straddling the cut. The signed boundary functional is time odd, so its future and past contributions add against the odd connection kernel. A weighted conditional-clustering estimate and a cross-cut modular bound remain the concrete thermal tasks; ordinary two-point subtraction proves neither.
 
+The [spatial-transfer theorem](../work/spatial-transfer-midpoint-bound.md) now turns a marginal-channel screening gap into an explicit all-space bound on $\Xi_B$, provided a positive heat-embedding inequality compares the channel's transfer vector to the local midpoint norm. The latter is an explicit generalized Gram-matrix condition and remains unproved in SYM. A proposed shortcut fails in the actual marginal channel: composing spatial reflection with a half-period thermal translation gives negative norm on odd Matsubara modes. The classical massless-dilaton benchmark has $\kappa_n^2\geq4n^2+48/5$ and static upper bound $12$, but it is not an exact thermal-theory gap theorem.
+
+The [small-ball Rényi calculation](../work/small-ball-renyi-response.md) also supplies actual selected above-one stress/marginal coefficients. Relative to their order-one quadratic coefficient, the sandwiched multiplier is
+
+\[
+F_4(q)=\frac{q(q+1)(3q^6+43q^4+337q^2+2497)}{5760},
+\]
+
+and the refined escort multiplier is $E_4(q)=q^3(q^6+10q^4+49q^2+180)/240\leq20$ on $1\leq q\leq2$. The general scalar tangent obeys $k_\Delta(2)=1$. These are coefficients of the state-OPE tangent, a stronger input than the problem's two-point OPE; they do not control its full nonlinear or rank-uniform remainder. The exact thermal embedding, unequal-state weights and signed cross-cut shells are still needed.
+
+
 
 The [small-ball response](../work/small-ball-marginal-response.md) also computes the selected stress/marginal quadratic contributions at escort order one in terms of the thermal pressure and its logarithmic-coupling derivatives. Their displayed leading strong-coupling responses scale as $N^{5/4}(R/\beta)^8$ and $N^{1/2}(R/\beta)^8$ on the target sequence. Other singlet sectors, the uniform small-ball remainder, and the above-one escort response remain unbounded; the selected coefficients are not a Rényi upper bound.
 
@@ -896,7 +931,7 @@ The caloron route now has the full global asymptotic of its specified Gaussian w
 
 The free collar route has a full massless three-dimensional fixed-order quantum Rényi theorem and quantitative widening convergence. The interacting transfer now has a gap-independent common connection and complete uniform-source vacuum tangent bounds, including an above-one interval and the specified finite-sphere residual limit. The next targets are the conditional thermal midpoint and near-boundary paired source at the unequal thermal-vacuum escort. The protected vacuum module does not determine these thermal data or a finite coupling displacement. The full cubic energy coefficient remains independent.
 
-For the actual dimension-three probe, the complete first-order core variation now has a convergent real momentum moment, a fixed resonant boundary prefactor and a finite-pole-free coupled cycle. The fixed-frequency noncompact spatial rotation is now proved. The concrete remaining exterior problem is a joint large-frequency weighted full-radial momentum error bound, including the region $k/\omega=O(1)$, and frequency derivatives uniform at the reconstruction-sector boundary approached by the prescribed arc. The moment has a stable negative numerical diagnostic, but certified nonvanishing remains separate. Even those estimates would leave the all-order continued remainder at finite effective coupling open. The massive string route now has the full scalar four-point matrix and common subtraction; the on-shell flux polar frame is also fixed. The new nonzero-current-mode correction must be retained in the second-order BRST, ghost and picture reconstruction. Its fixed NS companion fields and the Ramond constraint defect specify what must be combined before identifying a physical shifted scalar vertex, without fitting a known mass.
+For the actual dimension-three probe, the complete first-order core variation now has a convergent real momentum moment, a fixed resonant boundary prefactor and a finite-pole-free coupled cycle. The fixed-frequency noncompact spatial rotation is now proved. The concrete remaining exterior problem is the phase-normalized global numerator and its joint weighted momentum error. The incoming and central sources are now controlled in substantial joint regimes, and the bare classical actions remain suppressive at the wall; these facts do not estimate the selected exponentially small connection or its required frequency derivatives. The moment has a stable negative numerical diagnostic, but certified nonvanishing remains separate. Even those estimates would leave the all-order continued remainder at finite effective coupling open. The massive string route now has the full scalar four-point matrix and common subtraction; the on-shell flux polar frame is also fixed. The new nonzero-current-mode correction must be retained in the second-order BRST, ghost and picture reconstruction. The NS ghost Ward tests are now closed in the twenty-one identified channels. The compatible RR Jordan ghost term and restricted preimage gauge lift specify the remaining complete-source Ward test and shifted-field reconstruction, without fitting a known mass.
 
 The string route now has a full Kasner core asymptotic and its first surviving correction, but still needs an actual corrected response with the thermal external state, vertex, and complex cycle. The formal Milne relation does not bypass those tasks. The two-scale example also requires tracking the displaced center and Stokes sector at the original point; a polynomial width alone is insufficient. The simplest real D3 bubble ansatz supplies no alternative saddle. An arbitrarily chosen inner contour or an unquantified physical-strip expansion would not fill these gaps.
 

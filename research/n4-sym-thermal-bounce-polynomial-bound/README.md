@@ -1,6 +1,6 @@
 # Research status
 
-Status as of 2026-11-15 UTC: **active; proposition unresolved**. Twenty-five exploration batches are recorded. The latest proves fixed-frequency spatial contour control, computes the first effective correction to the dimension-eight logarithm, and derives a paired conditional thermal response. A stable core-moment diagnostic is recorded, and an omitted string connection mode corrects the earlier metric projection. The exact finite-rank bound remains unresolved. Owner's four recent papers are retained as references. Start a continuation with the [current handoff](work/continuation.md); the earlier quota stop is recorded in [the checkpoint](work/pause-checkpoint.md). There is no claimed proof or SYM counterexample.
+Status as of 2026-11-15 UTC: **active; proposition unresolved**. Twenty-six exploration batches are recorded. The latest derives joint source and action estimates, a positive central-ray source comparison, explicit above-one thermal coefficients, and the missing NS ghost Ward cancellations. The global bounce numerator, full interacting thermal comparison and finite-rank remainder remain uncontrolled. Owner's four recent papers are retained as references. Start a continuation with the [current handoff](work/continuation.md); the earlier quota stop is recorded in [the checkpoint](work/pause-checkpoint.md). There is no claimed proof or SYM counterexample.
 
 Start with the [report](output/report.md). The research objective and resource boundary remain in [ENTRY.md](ENTRY.md); the input authority is recorded in [input/README.md](input/README.md).
 
@@ -237,6 +237,21 @@ Start with the [report](output/report.md). The research objective and resource b
 | [RR connection mode](work/rr-connection-mode.md) | Nonzero displayed RR addition, constraint defect and [exact script](work/rr-connection-mode.py) |
 | [NS connection descendant](work/ns-connection-descendant.md) | Zero physical projection but rank-21 auxiliary source, with [script](work/ns-connection-descendant.py) |
 | [NS connection null completion](work/ns-connection-null-completion.md) | Fixed longitudinal/trace companions and [matter-constraint checks](work/ns-connection-null-completion.py) |
+| [Canonical action gap](work/kk-canonical-action-gap.md) | Global suppressive classical action and wall-uniform phase bounds, with [script](work/kk-canonical-action-gap.py) |
+| [Paired bounce period](work/kk-paired-bounce-period.md) | Inherited horizon period, compact unit-modulus cycle and origin-monodromy limitation |
+| [Wall Stokes transport](work/kk-wall-stokes-transport.md) | Actual retarded column and the missing mutation/normalization estimate |
+| [Central-ray source](work/kk-central-ray-source.md) | Positive Sturm comparison, Fredholm determinant and complex zero-free bound, with [script](work/kk-central-ray-source.py) |
+| [Central-ray connection](work/kk-central-ray-connection.md) | Exact full-column quotient, reflected horizon pair and contact conversion |
+| [Large-order exterior matching](work/exterior-large-order-matching.md) | Joint incoming-source estimate with wall-neighborhood frequency derivatives |
+| [Compact-ratio Airy connection](work/kk-compact-ratio-airy.md) | Exact local Airy estimate for the actual scalar and its first insertion |
+| [Finite-ratio insertion](work/kk-finite-ratio-insertion.md) | Explicit principal-action derivatives and normalized polynomial cost, with [script](work/kk-finite-ratio-insertion.py) |
+| [Spatial transfer midpoint bound](work/spatial-transfer-midpoint-bound.md) | Conditional-clustering theorem, required heat embedding and odd-mode obstruction |
+| [Small-ball Rényi response](work/small-ball-renyi-response.md) | Exact selected above-one and escort coefficients, with [script](work/small-ball-renyi-kernel.py) |
+| [NS BRST ghost seed](work/ns-brst-ghost-seed.md) | Full mixed seed and its off-shell ghost remainder |
+| [NS type-II BRST seed](work/ns-typeii-brst-seed.md) | Required cubic superghost term and [exact mode check](work/ns-typeii-brst-seed.py) |
+| [NS metric Ward contact](work/ns-mixed-ward-contact.md) | Cancellation in all twenty-one tested null channels, with [script](work/ns-mixed-ward-contact.py) |
+| [RR picture relocation](work/rr-picture-relocation.md) | Leading relocation selection rule and required Jordan ghost image |
+| [RR preimage gauge lift](work/rr-preimage-gauge-lift.md) | Admissible restricted BRST-exact preimage change and its vanishing full-picture image |
 
 ## Resume
 
@@ -244,6 +259,9 @@ Start with the [report](output/report.md). The research objective and resource b
 * Re-read the entry in full when resuming after an interruption, as it requests.
 * The actual cubic KK mode has a complete first eight-derivative kernel. Its formal core variation is entire in $\kappa^2$, decays on a specified complex sector, and has a finite real canonical momentum moment. The normalized local coefficient is conditional on the full exterior tail and a frequency-symbol remainder uniform at the reconstruction wall approached by the target arc. The noncompact spatial rotation is now proved at fixed frequency; it does not prove the joint high-frequency estimate or a finite-$\Gamma$ completion. The numerical moment is stable near $-4.7030094$, without a total-error certificate.
 * The uniform marginal vacuum source now has an exact local BKM integral and a fixed-interval above-one tangent bound of order $c_N$. Its specified finite-sphere residual converges with difference metric $O(c_N(\beta/\mathcal R)^4)$. The conditional thermal midpoint, near-boundary paired source, unequal thermal escort and finite-displacement transport remain open.
+* The canonical action has a positive global gap and the actual incoming source has a uniform large-index estimate. The central-ray origin source is a positive Fredholm determinant, zero-free also in a complex neighborhood of the wall. Exact Wronskian formulas remove intermediate compact-cycle denominators, but do not isolate or bound the exponentially small bounce numerator.
+* The spatial transfer route now isolates a positive marginal-channel heat embedding; screening alone does not prove it. Half-period-twisted reflection fails on actual odd Matsubara modes. Selected stress/marginal Rényi and escort coefficients are explicit, with escort multiplier at most 20 on $1\leq q\leq2$; the full state-OPE remainder remains open.
+* The missing NS source now has full BRST seeds and cancelling matter/ghost Ward contacts in all twenty-one tested channels. The RR Jordan picture term and restricted preimage gauge lift are fixed. The complete RR source Ward test and shifted physical vertex remain unconstructed.
 * The paired thermal derivative now retains a CP conditional midpoint source, its exact modular denominator and the centered thermal-side escort. The common boundary functional annihilates the local algebra and its commutant, so one-side contacts cancel exactly. Conditional clustering and the signed cross-cut modular estimate remain unproved.
 * The new effective-order resonance is $\pi^8[-1/280+(23775/308)\gamma]z^8\log z$. It includes the actual probe vertex and temperature conversion; one low-order coefficient does not bound the full thermal OPE.
 * Owner's four November/October papers remain references only. The inherited classical ray is fixed to $j=0$, and the target's integer resonance is retained; no reference is treated as a solution of problem 117.

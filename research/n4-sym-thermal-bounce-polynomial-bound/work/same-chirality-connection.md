@@ -1,5 +1,7 @@
 # Same-chirality connection mode
 
+**Subsequent ghost result:** the [full NS seeds](ns-brst-ghost-seed.md) now include their exact off-shell ghost remainders, and [the actual metric Ward contacts](ns-mixed-ward-contact.md) cancel all twenty mixed and the relative-trace tests. The Ramond [picture/Jordan lift](rr-picture-relocation.md) and [restricted preimage gauge lift](rr-preimage-gauge-lift.md) are also explicit. These complete specified constraint tests, not the full second-order interacting field or a scalar mass.
+
 The previous metric operator omitted a level-preserving contribution of the picture-zero connection term. The bosonic coordinate oscillator and a nonzero fermion-current mode can act on the **same** chiral factor, while the opposite derivative supplies its momentum zero mode. Their level changes cancel. This term is absent from the earlier reduction to current zero modes plus the tidal quadrupole.
 
 For the product TT background, its transverse RR coefficient projection in the specified canonical inverse-picture section is

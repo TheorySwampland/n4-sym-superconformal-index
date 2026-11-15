@@ -1,5 +1,7 @@
 # Matter-null completion of the NS connection source
 
+**Subsequent ghost reconstruction:** [ns-brst-ghost-seed.md](ns-brst-ghost-seed.md) now gives the full free-$Q_B$ lifts. The relative-trace candidate (11) requires an additional $-c_1\beta_{-1/2}^2\gamma_{-1/2}$ term in the fixed CCY convention; the exact off-shell remainders are retained. [The metric Ward test](ns-mixed-ward-contact.md) computes the actual ghost contacts cancelling all twenty mixed and the relative-trace null tests. This does not reconstruct the entire interacting quadratic field.
+
 The newly computed NS connection source admits explicit matter-null completions at the first massive shell. The required additional longitudinal and trace fields are fixed in a small finite ansatz; no physical transverse scalar or mass parameter is added. These are exact companion fields that would cancel the positive-supercurrent outputs of the isolated source.
 
 This does **not** establish that the other quadratic interaction terms already provide those fields, nor that the full BRST reconstruction has been completed. Candidate ghost gauge parameters are identified below, with their remaining full $Q_B$ expansion stated explicitly.
@@ -133,7 +135,7 @@ c_1\beta_{-1/2}\psi_{-1/2}^a\psi_{-1/2}^s|-1;p\rangle.
 
 Their levels, ghost numbers and pictures are those of chiral NS gauge parameters. The supercurrent term of $Q_B$ generates the descendants (6) and (10), up to the explicitly chosen BRST supercurrent normalization. The remaining $bc$ and $\beta\gamma$ terms generate additional ghost components. This note does not expand those terms or claim $Q_B\Lambda$ equals only $c_1e^{-\phi}N$.
 
-For a closed NSNS field, the appropriate chiral seed is tensored with the other physical chiral factor and the corresponding right-moving seed is added. Fixing the relative ghost signs, the compatible CCY picture normalization and the full second-order BRST equation remains necessary. Equations (11)–(12) are therefore concrete next inputs, not a completed gauge-equivalence proof.
+For a closed NSNS field, the appropriate chiral seed is tensored with the other physical chiral factor and the corresponding right-moving seed is added. Fixing the relative ghost signs, the compatible CCY picture normalization and the full second-order BRST equation remains necessary. The subsequent [full ghost calculation](ns-brst-ghost-seed.md) expands these inputs, corrects (11) by the needed cubic superghost monomial, and fixes their off-shell images. The actual tested metric Ward contacts are also now known; the entire interacting quadratic field is still not reconstructed.
 
 ## Reproduction
 

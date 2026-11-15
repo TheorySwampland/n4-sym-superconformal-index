@@ -1,5 +1,7 @@
 # NS connection descendant from the metric insertion
 
+**Subsequent Ward result:** the nonzero matter sources below are now accompanied by explicit [full BRST seeds](ns-brst-ghost-seed.md) and [metric ghost contacts](ns-mixed-ward-contact.md). Their complete tested null Ward matrix elements vanish; the separate matter source and its zero transverse projection remain as derived here.
+
 The same-chirality part of the quadratic metric connection produces a nonzero auxiliary NS source at the first massive level. It maps the physical $44$ into one time-like $\psi_{-3/2}$ component and twenty time-index three-fermion components. Its physical transverse projection vanishes, but its positive super-Virasoro images do not. Thus the earlier physical NSNS diagonal is not changed by this term alone, while the full BRST reconstruction must retain it.
 
 This note first computes the oscillator operator before its common metric-vertex coefficient and then restores that coefficient explicitly. None of the results below assign a mass shift.

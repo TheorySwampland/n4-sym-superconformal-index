@@ -1,5 +1,7 @@
 # Ramond same-chirality connection mode
 
+**Subsequent picture reconstruction:** [rr-picture-relocation.md](rr-picture-relocation.md) retains the nonzero Ramond radial/Jordan $\gamma_0B$ ghost term. [rr-preimage-gauge-lift.md](rr-preimage-gauge-lift.md) now constructs an allowed full BRST lift for the on-shell positive-mode-constrained subclass of preimage variations. The arbitrary matter shift considered below remains more general. The resulting restricted Ward identity is a test on the complete metric source; it does not make this isolated connection component a physical mass.
+
 The picture-zero metric connection has a level-preserving contribution that was omitted from the earlier zero-mode current reduction. In the canonical inverse-picture RR pairing, its full product-TT physical image is
 
 \[
@@ -200,7 +202,7 @@ Choosing the other Ramond spin branch changes the nonzero phase in (18)–(19), 
 
 Since the ambient matter pairing is nondegenerate, the nonzero defect (16) implies that some matter-level $\chi$ makes (19) nonzero. Thus this isolated source does not define a pairing on the quotient of preimages by the kernel of the matter image map. In particular, the number $16/9$ is the component in the specified inverse-picture representative, not a demonstrated cohomology-invariant interaction coefficient.
 
-There is an essential limitation to this conclusion. The full SFT map is $\mathcal X_0$ on each Ramond chirality, not the matter operator $G_0$ alone. Its ghost terms, picture assignment, small-Hilbert-space restriction and gauge constraints must be retained. The arbitrary shift $G_0\chi$ in (19) has not been shown to lift to an allowed preimage or gauge variation of that full complex. Equation (19) therefore diagnoses the matter-level representative dependence and the missing closure test; it does not assert a full-SFT gauge ambiguity of a completed observable. Establishing the latter requires the completed RR-squared/metric/ghost source and an admissible full-picture variation.
+There is an essential limitation to this conclusion. The full SFT map is $\mathcal X_0$ on each Ramond chirality, not the matter operator $G_0$ alone. Its ghost terms, picture assignment, small-Hilbert-space restriction and gauge constraints must be retained. The arbitrary shift $G_0\chi$ in (19) is not automatically an allowed variation of that full complex. The subsequent [restricted lift](rr-preimage-gauge-lift.md) proves such a lift for on-shell $\chi$ satisfying the stated positive-mode constraints, while retaining the picture, small-Hilbert, GSO and semi-relative conditions. Equation (19) therefore diagnoses the matter-level representative dependence and the missing closure test; it does not assert a full-SFT gauge ambiguity of a completed observable. Establishing the latter requires the completed RR-squared/metric/ghost source and an admissible full-picture variation.
 
 ## Reproduction and affected result
 
