@@ -1,5 +1,7 @@
 # Finite kernel for the RR polarization frame
 
+**Correction:** this kernel remains the kernel of the explicitly stated CM/spin frame terms. It does not include the [same-chirality connection mode](same-chirality-connection.md), which changes oscillator sectors and cannot be reduced by selecting the original RR ket BB sector before acting. Use [rr-connection-mode.md](rr-connection-mode.md) for that new contribution.
+
 The complete canonical RR center-of-mass frame calculation can be represented by finite matrix kernels at arbitrary timelike momentum. The construction below retains the fixed inverse-picture dual, radial weights, physical reflection and ambient Lorentz pairing. Its derivatives give the local scalar term and the component outside the chosen scalar packet without replacing the kinetic pairing by a raw ket norm.
 
 The result concerns the specified raw center-of-mass and spin-transport operator. It is an exact computational representation, not a simplification of the full string background operator or a physical mass extraction.

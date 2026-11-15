@@ -1,7 +1,9 @@
 # /// script
 # dependencies = ["sympy>=1.13"]
 # ///
-"""Full invariant raw-metric source and exact first-order-gap response."""
+"""Historical retained-subset calculation: excludes the connection mode in same-chirality-connection.md.
+
+Full invariant raw-metric source and exact first-order-gap response."""
 import json
 from pathlib import Path
 import sympy as s

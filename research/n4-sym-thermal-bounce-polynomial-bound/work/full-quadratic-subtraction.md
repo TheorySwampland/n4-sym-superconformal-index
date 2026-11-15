@@ -1,5 +1,7 @@
 # Full scalar four-point normalization and subtraction
 
+**Correction:** the four-point normalization, finite matrix and logarithmic cancellations below are unchanged. The constant-packet accounting matrix (11) omitted the [same-chirality connection mode](same-chirality-connection.md): add $16k/9$ to its RR diagonal. Its bright expectation becomes $69497k/4536$. This remains a displayed matter subtotal, not a physical mass.
+
 The full-source NSNS and RR scalar kernels now admit one common normalization and logarithmic subtraction dictionary. In the canonical on-shell $(B,D,R)$ packet, the computed round four-point mass-squared component is
 
 \[

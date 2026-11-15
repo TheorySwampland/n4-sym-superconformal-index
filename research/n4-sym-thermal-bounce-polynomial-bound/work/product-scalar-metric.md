@@ -1,5 +1,7 @@
 # Product-gauge scalar metric compression
 
+**Correction:** the NSNS physical entries below are unchanged, but the RR metric subtotal omitted the [same-chirality connection mode](same-chirality-connection.md). Its canonical/equation RR diagonals become $3602k/567$ and $1496k/567$, respectively. Each bright metric expectation increases by $8k/9$, and the prior complete-source response JSON must be supplemented by the new RR source. The new NSNS descendant output has zero physical projection but must be retained in BRST reconstruction.
+
 The product-invariant TT metric has a nonzero tidal trace. Retaining it gives the explicit NSNS scalar background entries
 
 \[

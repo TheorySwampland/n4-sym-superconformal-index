@@ -1,5 +1,7 @@
 # RR background on an AdS momentum slice
 
+**Correction:** the scalar tensor calculation below omits the [same-chirality connection mode](same-chirality-connection.md). Its separate current and frame formulas remain components, but the expression labelled the complete raw background is superseded. The added RR scalar term is $4R_{MN}p^Mp^N/(9q)$, equal to $16k/9$ on the product AdS momentum slice; see [the Ramond derivation](rr-connection-mode.md).
+
 The subsequent [product-gauge calculation](rr-product-gauge.md) removes the coordinate anisotropy responsible for the nonconstant scalar expression below by an explicit harmonic, divergence-free cubic diffeomorphism. In that representative the scalar raw metric coefficient is constant on $p_S=0$, but its [off-packet image](rr-offpacket.md) is nonzero. The split-coordinate formulas here remain valid in their stated frame; their momentum dependence is no longer the unresolved obstruction. The remaining dynamical task is the enlarged coupled scalar channel.
 
 The specified raw RR background operator can now be compressed beyond rest on the full timelike slice with vanishing sphere momentum. The intrinsic current part becomes independent of the AdS momentum after the mixed and two self-null backgrounds are added. The frame part retains explicit momentum dependence. This separates an actual cancellation from the remaining scalar-action identification.

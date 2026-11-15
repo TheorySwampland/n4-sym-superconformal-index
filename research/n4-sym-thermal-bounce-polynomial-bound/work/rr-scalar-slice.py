@@ -1,7 +1,9 @@
 # /// script
 # dependencies = ["sympy>=1.13"]
 # ///
-"""Exact non-rest RR frame compression on the p_S=0 AdS momentum slice."""
+"""Historical retained-subset calculation: excludes the connection mode in same-chirality-connection.md.
+
+Exact non-rest RR frame compression on the p_S=0 AdS momentum slice."""
 from itertools import product
 import sympy as s
 

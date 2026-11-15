@@ -1,5 +1,7 @@
 # RR off-packet background image
 
+**Correction:** the image called complete below is the previously retained current/frame/tidal subset. The [new connection mode](same-chirality-connection.md) adds $k[(16/9)R+(\sqrt{70}/45)W]$. The revised displayed product-gauge image is $k[(1496/567)R+(2951\sqrt{70}/2835)W]$. The current-only decomposition and first-order flux closure remain valid; the old full-image norm and source coefficients are no longer complete.
+
 The source calculated here is now resolved within the enlarged first-order block in [rr-coupled-resolvent.md](rr-coupled-resolvent.md). Its nonzero value requires a state correction, not cancellation at quadratic eigenvalue order. The full metric source is recorded in [product-scalar-metric.md](product-scalar-metric.md).
 
 The first concrete evaluation of the finite frame kernel gives a nonzero RR source outside the original scalar line. In the product-invariant TT representative, the complete raw metric image at rest is

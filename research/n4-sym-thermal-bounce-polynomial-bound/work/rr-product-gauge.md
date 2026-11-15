@@ -1,5 +1,7 @@
 # Product-invariant TT background
 
+**Correction:** the coordinate change and frame image below are unchanged. The subsequent complete-metric scalar value $488k/567$ omitted the [same-chirality connection mode](same-chirality-connection.md) and is replaced by $1496k/567$ in the revised displayed matter subtotal. The new term also adds $k\sqrt{70}W/45$ to the physical RR source.
+
 The preferred sphere direction in the null-split TT metric can be removed by an explicit residual TT diffeomorphism. In the resulting product-invariant TT representative, the computed RR frame image has no sphere $14$ component and its scalar compression is constant throughout $p_S=0$. The remaining off-packet scalar image is nonzero and is calculated separately in [rr-offpacket.md](rr-offpacket.md).
 
 This changes the coordinate representative of the same Freund–Rubin curvature. It does not add a fitted interaction or identify a physical mass.

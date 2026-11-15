@@ -1,5 +1,7 @@
 # Bright radial eigenframe
 
+**Correction:** the normal eigenframe and scalar-similarity terms below are unchanged. The metric subtotal used in (8) omitted the [same-chirality connection mode](same-chirality-connection.md), which adds $8k/9$ to the bright projection. The previous $259567k/20736$ radial accounting value is therefore superseded by $277999k/20736$. The new mode also supplies actual NSNS/RR auxiliary outputs for the still-uncompleted BRST reconstruction; neither number is a physical mass.
+
 Diagonalizing the first-order flux at each invariant energy introduces an additional calculable radial frame term. In the stated canonical rest family it is $-33k/256$. Removing the bright scalar's own first-derivative connection adds $-25k/14$ in the product TT representative. These operations are different from projecting the separately transformed RR equation with a momentum-independent bright vector.
 
 The calculation closes the normal-to-shell eigenframe contribution. The subsequent [charge-congruence result](flux-polar-frame.md) also closes the on-shell sphere-eigenframe difference described below. The remaining task is the full second-order BRST/action reconstruction in this explicit field frame, not another evaluation of that sphere jet.

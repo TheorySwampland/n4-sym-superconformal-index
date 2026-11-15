@@ -1,5 +1,7 @@
 # Covariant background and momentum-frame correction
 
+**Correction:** the boxed raw differential operator below omits the [same-chirality connection mode](same-chirality-connection.md), equation (4). Add that mode term before using the operator as a complete metric insertion. The recorded CM/frame computations retain their component meaning; the inherited complete metric subtotals are superseded.
+
 Keeping the center-of-mass terms gives an explicit differential background operator, rather than only the intrinsic scalar compression of the previous batch. Its canonical RR scalar-Gram conversion has now been calculated: the induced local term vanishes for the mixed background at rest, but each self-null background contributes $-8\mu^2$ on the RR component. The rotationless-boost calculation also gives zero for the local spatial-frame term on the two NSNS scalar states in the mixed background.
 
 These results do not complete the covariant Konishi mass. Subsequent work computes the [self-null RR frame](rr-self-null-frame.md), the [equation-frame derivative match](rr-equation-frame.md), and an [AdS momentum slice](rr-ads-momentum-slice.md). Retaining the full Lorentz currents in the raw operator below also exposes an omitted intrinsic boost term: [rr-intrinsic-boost.md](rr-intrinsic-boost.md) corrects the old RR intrinsic entry and its mixed subtotal. The multiplication function, off-packet image and local scalar-action identification remain open. No term is fitted to $20/L^2$.

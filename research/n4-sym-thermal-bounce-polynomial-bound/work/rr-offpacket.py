@@ -1,7 +1,9 @@
 # /// script
 # dependencies = ["numpy>=2.0"]
 # ///
-"""Factorized rest RR raw-background image and its Spin(5) 14 component.
+"""Historical retained-subset calculation: excludes the connection mode in same-chirality-connection.md.
+
+Factorized rest RR raw-background image and its Spin(5) 14 component.
 
 No closed-state 25600 x 25600 matrix is formed. Coefficients are 160 x160
 matrices; doubled chiral currents have Gaussian-integer entries.

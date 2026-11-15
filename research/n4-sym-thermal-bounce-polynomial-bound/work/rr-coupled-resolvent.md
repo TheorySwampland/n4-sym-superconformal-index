@@ -1,5 +1,7 @@
 # Reduced resolvent of the enlarged scalar block
 
+**Correction:** the flux spectrum, gap and resolvent formulas below are unchanged. The specific metric-source coefficient in (5) omitted the [same-chirality connection mode](same-chirality-connection.md); its updated value is $b=2951\sqrt{70}/2835$. The previously evaluated metric-source responses must include this addition. Their perturbative order and finite-level gap conclusion are unaffected.
+
 The computed off-packet metric source does not require cancellation to preserve the bright branch's quadratic eigenvalue. The exact constant-five-form map closes the normalized $W$ packet with a new NSNS state $C$, at half the original $B$–$R$ coupling. The original bright eigenvalues are simple in the entire fifteen-dimensional invariant scalar space and have a strictly positive first-order separation from every other invariant state.
 
 This resolves the finite-level coupled-source issue at quadratic order. It does not determine the complete diagonal quadratic operator, identify a final local scalar action, or supply a thermal remainder.
