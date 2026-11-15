@@ -1,5 +1,7 @@
 # RR off-packet background image
 
+The source calculated here is now resolved within the enlarged first-order block in [rr-coupled-resolvent.md](rr-coupled-resolvent.md). Its nonzero value requires a state correction, not cancellation at quadratic eigenvalue order. The full metric source is recorded in [product-scalar-metric.md](product-scalar-metric.md).
+
 The first concrete evaluation of the finite frame kernel gives a nonzero RR source outside the original scalar line. In the product-invariant TT representative, the complete raw metric image at rest is
 
 \[

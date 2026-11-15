@@ -1,6 +1,6 @@
 # Exploration report
 
-Research date: 2026-11-15 UTC, including twenty-two exploration batches. **Active; the proposition is unresolved.** The [current handoff](../work/continuation.md) records the next concrete steps; the earlier quota-related pause is documented in [the checkpoint](../work/pause-checkpoint.md). This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The mathematical implications and model calculations below remain subject to separate review; incomplete transfers and provisional calculations are marked explicitly.
+Research date: 2026-11-15 UTC, including twenty-three exploration batches. **Active; the proposition is unresolved.** The [current handoff](../work/continuation.md) records the next concrete steps; the earlier quota-related pause is documented in [the checkpoint](../work/pause-checkpoint.md). This exploration has neither proved a polynomial bound nor produced a counterexample in the specified SU(N) N=4 SYM sequence. The mathematical implications and model calculations below remain subject to separate review; incomplete transfers and provisional calculations are marked explicitly.
 
 ## Target and scope
 
@@ -198,9 +198,40 @@ The [complete principal vertex](../work/kk-principal-vertex.md) gives the actual
 \qquad \gamma=\frac{\mathfrak E_{3/2}}{16(4\pi N)^{3/2}}.
 \]
 
-The angular coefficient before canonical normalization is $5760$, split into $3744$ from curvature and $2016$ from the five-form. Thus a metric-only calculation would miss a nonzero part. The [background kernel](../work/kk-scalar-background.md) separately supplies the full frequency/momentum metric-shift contribution and the fixed-temperature dilation term $15(\hat\omega\partial_{\hat\omega}+\hat p\cdot\partial_{\hat p}-2)\mathcal G_0$. The complete same-frame correction still has four uncomputed lower-derivative radial functions. Its source-response formula retains the nonlinear leading solution, or equivalently the background shift, once rather than omitting or double-counting it.
+The angular coefficient before canonical normalization is $5760$, split into $3744$ from curvature and $2016$ from the five-form. Thus a metric-only calculation would miss a nonzero part. The [background kernel](../work/kk-scalar-background.md) separately supplies the full frequency/momentum metric-shift contribution and the fixed-temperature dilation term $15(\hat\omega\partial_{\hat\omega}+\hat p\cdot\partial_{\hat p}-2)\mathcal G_0$. The [complete lower kernel](../work/kk-lower-kernel.md) now supplies all four direct radial functions in a horizon-regular field convention, including the second curvature/volume jet and both nonlinear singlet field conversions. Its source-response formula retains the nonlinear leading solution, or equivalently the background shift, once rather than omitting or double-counting it.
 
-In the [correlated bounce variables](../work/kk-principal-bounce-scaling.md), $r=\omega^{-1/3}y$ and $k=\kappa\omega^{1/3}$, this known principal term gives $\delta V/\omega^2\sim48\gamma\kappa^4\omega^4y^{-14}$. Its tree coefficient is $6\zeta(3)\kappa^4(\omega/\lambda^{3/8})^4$, reproducing the candidate wave scale for the actual probe. Its radial-null zero removes only this principal class; lower-derivative curvature terms can contribute at the same scale even at zero spatial momentum. No cutoff, damping sign, or bound on the continued local momentum integral follows.
+The completed direct functions are
+
+\[
+\begin{aligned}
+d_r&=-90w^2+336w^3,&d_t&=54w^2+192w^3,\\
+d_x&=1014w^2-1600w^3,&d_0&=-4050w^2+3456w^3+\frac{135}{4}w^4.
+\end{aligned}
+\]
+
+Their regular reduction cancels the temporal quartic structures and gives $d_r(1)=d_t(1)=246$. Together with the background, they specify a finite one-dimensional insertion integral for the full first-order momentum-space response, with its source normalization and fixed-temperature dilation. This closes the stated quadratic-vertex calculation at one effective-action order; it does not close the continued remainder.
+
+The [radial normal form](../work/kk-radial-normal-form.md) then gives the actual correlated core perturbation. With $r=\omega^{-1/3}y$, $k=\kappa\omega^{1/3}$ and $\Gamma=\gamma\omega^4$,
+
+\[
+\xi=-\frac13(y^3+79\Gamma y^{-9}),\qquad
+\frac{V}{\omega^2}=-\frac9{4y^6}-\frac{\kappa^2}{y^4}
++\Gamma\left(\frac{48\kappa^4}{y^{14}}+\frac{1747\kappa^2}{y^{16}}+\frac{54567}{4y^{18}}\right)
+\]
+
+at the displayed formal order. The direct radial couplings change the fixed-temperature optical primitive's leading coefficient from the background-only $55/3$ to $79/3$, while preserving the cancellation of horizon residues. The full perturbation is nonzero at $\kappa=0$. Its tree scale remains $\omega\sim\lambda^{3/8}$, or $N^{3/16}$ along the target sequence. These are outer matching formulas for $|\Gamma|/|y|^{12}\ll1$, not a controlled finite-$\Gamma$ equation at the singular endpoint.
+
+Owner's four recent papers are retained as reference inputs without a broad re-audit. The [bounded continuation dictionary](../work/recent-continuation-reference.md) uses Jia–Rangamani's classical Stokes normalization: $q=y^2$ maps our equation to theirs, and the inherited contour fixes the label $j=0$, reproducing the saved $H_0^{(1)}+2H_0^{(2)}$ crossing at zero momentum. Grassi–Jia's reconstruction formula must also be continued through the target's integer $\nu=1$ resonance; the note retains its derivative and residue term. Neither reference supplies the finite-rank remainder.
+
+Using that fixed ray convention, the [first-variation calculation](../work/kk-core-first-variation.md) evaluates the actual zero-momentum formal connection coefficient:
+
+\[
+\mathfrak R_0^{\rm tr}(\Gamma,0)
+=-2+\frac{5905\pi^2}{3456}\Gamma+O_{\rm formal}(\Gamma^2).
+\]
+
+The Hankel contour moment is convergent with a fixed detour around the origin; analytic continuation combines the separately divergent radial pieces. An infinitesimal coordinate contribution cancels exactly, leaving the nonzero displayed coefficient. This is the derivative of the specified truncated ODE's canonical connection at zero coupling parameter. It neither selects an exact finite-$\Gamma$ interior completion nor fixes the sign of the full thermal amplitude.
+
 
 ### Resonant block
 
@@ -348,7 +379,9 @@ Y=k\left[\frac{488}{567}|R\rangle+
 \qquad \langle R,W\rangle=0,\quad\|W\|=1.
 \]
 
-The frame and intrinsic off-packet terms reinforce with ratio $11/350$. The [subgroup projectors](../work/rr-subgroup-decomposition.md) resolve six invariant closed RR channels. Thus the coordinate anisotropy is resolved, while scalar closure remains a concrete coupled-channel problem. The next missing interaction is the constant-flux map of the explicit state $W$ and its off-diagonal quadratic entries. This raw source calculation is not a physical mass extraction.
+The frame and intrinsic off-packet terms reinforce with ratio $11/350$. The [enlarged flux calculation](../work/rr-enlarged-flux.md) now evaluates the complete fifteen-dimensional invariant scalar block. Its spectrum is $\zeta_B\{+8,-8,+4^{[3]},-4^{[3]},0^{[7]}\}$, and $W$ closes with a normalized NSNS state $C$ through $V_0W=4\zeta_BC$, $V_0C=4\zeta_BW$. The original bright eigenvalues are simple. Their first-order gap is $mf$ in mass-squared units, so the [reduced resolvent](../work/rr-coupled-resolvent.md) absorbs the metric leakage into an explicit $O(f/m)$ state correction. This leakage alone affects an eigenvalue only at the next, cubic flux order; cancellation is not required at quadratic order.
+
+The [product-gauge metric calculation](../work/product-scalar-metric.md) also supplies all nine NSNS source multipliers, including $\langle C|U_h|B\rangle=2599k/(36\sqrt{70})$, and the full fifteen-dimensional metric response. The [full off-diagonal RR kernel](../work/rr-offdiagonal-four-point.md) is identically zero, as is the corresponding normal cubic-derivative entry. In contrast, the new [full-flux diagonal RR component](../work/rr-full-diagonal-four-point.md) has round finite part $-16\pi m^2$ and a background-collision logarithmic residue $32m^2$ in its specified reduced convention. The mixed-only zero cannot replace this result. The full NSNS diagonal modified four-point matrix, the common massless-background subtraction and the local-action dictionary remain necessary before claiming a physical mass.
 
 The [complete radial-source kernel](../work/radial-source-kernel.md) now sums the invariant response exactly:
 
@@ -705,6 +738,18 @@ The interacting route now has an explicit [thermal-scale marginal connection](..
 
 Causal decomposition removes the common interior commutator and the commuting exterior part, leaving a conditional thermal midpoint insertion and a causal boundary source. The connection itself has a divergent vacuum norm, so a continuum unitary equivalence is not inferred. The [separated-source estimate](../work/separated-marginal-connection.md) uses microcausality to remove its short-time jump at positive spatial distance, proving an ordinary vacuum response bound of order $\sqrt{c_N}$ with exponential distance decay and no spectator-volume factor. It does not control the near-boundary or inverse-modular weighted term.
 
+The [vacuum modular-score theorem](../work/vacuum-marginal-modular-score.md) upgrades the compact-source residual to the full local BKM tangent norm and the separated exterior response to an exponentially decaying BKM estimate. The [above-one tangent theorem](../work/vacuum-renyi-tangent.md) further proves, uniformly on every finite-dimensional ball restriction and the continuum variational tangent form,
+
+\[
+\sup_{1\leq q\leq q_0} I_q(\sigma;\delta_{r_\beta(w)})
+\leq\frac{6C_{a,q_0}S_5}{\pi^2}\frac{c_N}{\beta^3}\|w\|_2^2,
+\qquad S_5=15\zeta(4)+\frac{31}{2}\zeta(5).
+\]
+
+Here $a=\min\{1/4,\pi^{-1}\arctan[\beta/(4R)]\}$ and $1<q_0<(1-2a)^{-1}$. The exact sandwiched Hessian kernel and its dual operator-concavity control the actual finite restrictions. This is an all-coupling infinitesimal vacuum estimate, not a finite-displacement or unequal thermal-escort bound.
+
+For the uniform bulk source, the [mass-resolved local representative](../work/uniform-marginal-local-representative.md) gives the same real response on a ball with a finite vector norm and an ordinary local functional bound $O(\sqrt{c_N})$, without spectator volume. Its calculated light-cone endpoint excludes the modular-generator graph-domain estimate for this representative. The signed BKM spectral form remains open; the graph-domain failure does not prove that form diverges. Thus the compact-source tangent theorem cannot yet be substituted for the required global coupling transport.
+
 The [small-ball response](../work/small-ball-marginal-response.md) also computes the selected stress/marginal quadratic contributions at escort order one in terms of the thermal pressure and its logarithmic-coupling derivatives. Their displayed leading strong-coupling responses scale as $N^{5/4}(R/\beta)^8$ and $N^{1/2}(R/\beta)^8$ on the target sequence. Other singlet sectors, the uniform small-ball remainder, and the above-one escort response remain unbounded; the selected coefficients are not a Rényi upper bound.
 
 ### Classical midpoint kernel
@@ -774,9 +819,9 @@ The first massive-string dimensions already occur at $N^{1/8}$, before the candi
 
 The caloron route now has the full global asymptotic of its specified Gaussian weighted-reference coefficient, including the complete measure, the nonzero determinant, the integrated paired saddle, and the polynomial zero-size boundary correction. Its remaining task is the screened exact insertion, coupling-dependent continuation, and exact remainder. The strong-coupling probe potential changes the rank scaling substantially; the marginal-one-point matching requires the specified saturated-insertion Ward identity before becoming an all-coupling theorem. The weak Gaussian exponential cannot be extrapolated unchanged to the prescribed sequence.
 
-The free collar route has a full massless three-dimensional fixed-order quantum Rényi theorem and quantitative widening convergence. The interacting transfer now has a gap-independent common connection and polynomial protected vacuum residual; its next targets are the conditional thermal midpoint source, the near-boundary source in the paired modular norm, and the above-one escort interval. A separated ordinary vacuum response bound or the selected order-one small-ball coefficients do not supply those estimates. The full cubic energy coefficient remains independent.
+The free collar route has a full massless three-dimensional fixed-order quantum Rényi theorem and quantitative widening convergence. The interacting transfer now has a gap-independent common connection, actual compact-source vacuum BKM and above-one tangent bounds, and a finite-norm local representative for the uniform residual. Its next targets are the signed modular form of that uniform representative, the conditional thermal midpoint source, and the near-boundary paired source at the unequal thermal-vacuum escort. Infinitesimal vacuum control does not bound that pair or a finite coupling displacement. The full cubic energy coefficient remains independent.
 
-For the actual dimension-three probe, the linear KK lift, background-shift kernel, and complete principal eight-derivative symbol are now computed. The next bounded task is to evaluate the four lower-derivative radial functions in the same nonlinear field/source convention and assemble the fixed-temperature response. Even a complete fixed-order result still requires a controlled continued remainder to decide the proposition. For the massive string route, an explicit product-gauge diffeomorphism resolves the earlier anisotropy. The new source $W$ gives a concrete next interaction calculation: its constant-flux map and off-diagonal quadratic entries, followed by scalar-action identification without a fitted mass.
+For the actual dimension-three probe, the full first eight-derivative radial kernel, fixed-temperature response insertion, and formal core equation are now explicit. The inherited classical Stokes convention is fixed. The next dynamical step is to extract the continued response with its spatial-momentum dependence and to identify a controlled completion/remainder when the effective expansion ceases to be small. The massive string route has resolved the finite invariant coupled-state source through its exact first-order gap; its next concrete calculation is the full NSNS diagonal modified four-point matrix and common background/action subtraction. No coefficient is to be fitted to a known mass.
 
 The string route now has a full Kasner core asymptotic and its first surviving correction, but still needs an actual corrected response with the thermal external state, vertex, and complex cycle. The formal Milne relation does not bypass those tasks. The two-scale example also requires tracking the displaced center and Stokes sector at the original point; a polynomial width alone is insufficient. The simplest real D3 bubble ansatz supplies no alternative saddle. An arbitrarily chosen inner contour or an unquantified physical-strip expansion would not fill these gaps.
 

@@ -1,0 +1,224 @@
+{
+  "NS_channel": [
+    {
+      "sector": 44,
+      "name": "ads_tensor",
+      "dimension": 9,
+      "reflection": 1
+    },
+    {
+      "sector": 44,
+      "name": "sphere_tensor",
+      "dimension": 14,
+      "reflection": 1
+    },
+    {
+      "sector": 44,
+      "name": "mixed_tensor",
+      "dimension": 20,
+      "reflection": -1
+    },
+    {
+      "sector": 44,
+      "name": "relative_trace",
+      "dimension": 1,
+      "reflection": 1
+    },
+    {
+      "sector": 84,
+      "name": "ads_three_form",
+      "dimension": 4,
+      "reflection": -1
+    },
+    {
+      "sector": 84,
+      "name": "ads_selfdual_sphere",
+      "dimension": 15,
+      "reflection": 1
+    },
+    {
+      "sector": 84,
+      "name": "ads_antiselfdual_sphere",
+      "dimension": 15,
+      "reflection": 1
+    },
+    {
+      "sector": 84,
+      "name": "ads_sphere_two_form",
+      "dimension": 40,
+      "reflection": -1
+    },
+    {
+      "sector": 84,
+      "name": "sphere_three_form",
+      "dimension": 10,
+      "reflection": 1
+    }
+  ],
+  "RR_channel": [
+    {
+      "name": "A",
+      "sign": -1,
+      "dimension": 24
+    },
+    {
+      "name": "A",
+      "sign": 1,
+      "dimension": 24
+    },
+    {
+      "name": "S",
+      "sign": -1,
+      "dimension": 32
+    },
+    {
+      "name": "S",
+      "sign": 1,
+      "dimension": 32
+    },
+    {
+      "name": "0",
+      "sign": -1,
+      "dimension": 8
+    },
+    {
+      "name": "0",
+      "sign": 1,
+      "dimension": 8
+    }
+  ],
+  "coupling_numerator_L": [
+    [
+      "36",
+      "36",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "56",
+      "56",
+      "0",
+      "0"
+    ],
+    [
+      "30",
+      "30",
+      "32",
+      "32",
+      "18",
+      "18"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "4",
+      "4"
+    ],
+    [
+      "6",
+      "6",
+      "0",
+      "0",
+      "10",
+      "10"
+    ],
+    [
+      "0",
+      "60",
+      "48",
+      "0",
+      "12",
+      "0"
+    ],
+    [
+      "60",
+      "0",
+      "0",
+      "48",
+      "0",
+      "12"
+    ],
+    [
+      "60",
+      "60",
+      "96",
+      "96",
+      "4",
+      "4"
+    ],
+    [
+      "0",
+      "0",
+      "24",
+      "24",
+      "16",
+      "16"
+    ]
+  ],
+  "normalization": "M_ja=L_ja/sqrt(dNS_j*dRR_a); common zeta stripped",
+  "W70_RR_multiplier": [
+    "10",
+    "10",
+    "-8",
+    "-8",
+    "2",
+    "2"
+  ],
+  "V_W70_NS_multiplier": [
+    "80",
+    "-64",
+    "8",
+    "16",
+    "40",
+    "16",
+    "16",
+    "-8",
+    "-32"
+  ],
+  "V2_W70_RR_multiplier": [
+    "160",
+    "160",
+    "-128",
+    "-128",
+    "32",
+    "32"
+  ],
+  "norm_squared_VW_divided_by_zeta_squared": "16",
+  "C70_NS_multiplier": [
+    "20",
+    "-16",
+    "2",
+    "4",
+    "10",
+    "4",
+    "4",
+    "-2",
+    "-8"
+  ],
+  "C_sector_probability": {
+    "44": "13/16",
+    "84": "3/16"
+  },
+  "radial_derivative_W_B": "0",
+  "kinematic_state_correction_W_R": "0",
+  "RR_squared_flux_eigenvalue": {
+    "64": 1,
+    "16": 3,
+    "0": 2
+  },
+  "W_squared_flux_Krylov_dimension": 1,
+  "W_squared_flux_minimal_polynomial": "x - 16",
+  "full_invariant_flux_eigenvalue": {
+    "8": 1,
+    "-8": 1,
+    "4": 3,
+    "-4": 3,
+    "0": 7
+  }
+}

@@ -1,5 +1,7 @@
 # KK principal correction in the bounce scaling region
 
+The previously missing lower-derivative functions are now computed in [kk-lower-kernel.md](kk-lower-kernel.md). Their complete core reduction in [kk-radial-normal-form.md](kk-radial-normal-form.md) confirms a nonzero zero-momentum correction at the same scale. The principal-only calculation below is retained as a separate contribution.
+
 The computed four-derivative principal class for the actual dimension-three KK mode reproduces the candidate $\lambda^{3/8}$ wave scale with an explicit coefficient and spatial-momentum dependence. Its radial-null zero is compatible with the earlier flat radial Penrose limit, but does not remove the full core correction: the uncomputed lower-derivative terms can contribute at the same scale.
 
 This is a matching statement for one known effective-action term on the uncorrected geometry, not a damping envelope, a resummed core equation, or a bound on the exact continued correlator. The source inputs are the [KK principal vertex](kk-principal-vertex.md), its [canonical radial kernel](kk-scalar-background.md), and the classical wave scaling in [bounce-scaling.md](bounce-scaling.md).

@@ -1,5 +1,7 @@
 # Dimension-three scalar on the corrected background
 
+The four direct functions left open in this background-only calculation are now completed in [kk-lower-kernel.md](kk-lower-kernel.md). The resulting radial and core equation is in [kk-radial-normal-form.md](kk-radial-normal-form.md).
+
 ## Result
 
 The metric-background contribution to the eight-derivative correction of the actual dimension-three KK scalar has an explicit all-frequency radial kernel. It is a computable part of the requested quadratic variation, with the remaining direct superinvariant Hessian kept separate.
