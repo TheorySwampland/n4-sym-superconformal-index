@@ -4,6 +4,8 @@ The flat cubic estimate in [the oscillator calculation](stubbed-cubic-vertex-bou
 
 These are flat free-worldsheet statements. They do not identify the thermal IIB source, sum arbitrary background multiplicity, control a massive RR output, or supply a derivative norm at the black-brane horizon. The proposition remains undecided.
 
+The subsequent [Ramond output theorem](ramond-output-source.md) addresses the missing mixed NSNS–RR output in a specified restricted flat string-field formulation. It leaves the thermal background, horizon, and physical source comparison separate.
+
 ## Convention
 
 Use the cyclic Möbius coordinates of [Erler–Konopka–Sachs, section 3.1](https://arxiv.org/html/1704.01210#S3.SS1), with stub parameter \(q\), and the fixed-picture NSNS prescription described in [Cho–Collier–Yin, section 2.1](https://arxiv.org/html/1811.00032#S2.SS1). The coordinate and ghost formulas needed below are displayed in the preceding local note. The free-boson normalization is

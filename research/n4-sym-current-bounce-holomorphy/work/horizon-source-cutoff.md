@@ -6,6 +6,8 @@ For a scalar-type source behaving as \(\rho^{n-1}\), where \(\rho\) is horizon p
 
 The result does not establish the full IIB source bound or the target continuation. In particular, a differentiated tensor component need not have a scalar massive operator or its form domain. The physical current source and the complete gauge and RR system must still be put in an admissible common form. A fractional power in this deliberately broad source class is not a prediction of a fractional string correction in SYM.
 
+The subsequent [covariant vector calculation](horizon-vector-source.md) exhibits this distinction explicitly: a Proca source with the same component power law has an integer-power massive expansion after a scalar-curl reduction, while assigning independent component Friedrichs domains would change the selected branch.
+
 ## A common-form massive pencil
 
 Let \(H\) be a Hilbert space, and let \(a,b\) be nonnegative symmetric forms with dense common closed form domain \(V\). Use
