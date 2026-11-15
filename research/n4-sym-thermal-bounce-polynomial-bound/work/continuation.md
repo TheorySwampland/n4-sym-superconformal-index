@@ -1,8 +1,72 @@
 # Current research handoff
 
-Owner resumed the goal on 2026-11-15. Twenty-six natural batches are recorded; problem 117 remains unresolved and the goal remains active. Re-read [ENTRY.md](../ENTRY.md) in full after an interruption. Preserve the exact finite-rank sphere-to-flat prescription, unit-vacuum cubic probe and specified upper arc. No supersymmetric ensemble, zero-momentum replacement or pure-gravity limit is the target. Batch 25 was committed and pushed as `9f78cd5`; this handoff records the subsequent work.
+Owner resumed the goal on 2026-11-15. Twenty-seven natural batches are recorded; problem 117 remains unresolved and the goal remains active. Re-read [ENTRY.md](../ENTRY.md) in full after an interruption. Preserve the exact finite-rank sphere-to-flat prescription, unit-vacuum cubic probe and specified upper arc. No supersymmetric ensemble, zero-momentum replacement or pure-gravity limit is the target. Batch 26 was committed and pushed as `7253b81`; this handoff records the subsequent work. Owner's four recent papers remain references only and were not broadly re-audited.
 
 ## Current advance
+
+* **Exact classical open connection now controlled:** [kk-open-horizon-quotient.md](kk-open-horizon-quotient.md) identifies an actual clockwise loop around the single physical horizon. At the wall, let $(a,b)$ be the positive central regular coefficients, $(a_-,b_-)$ their negative-pencil counterparts, $q_h=e^{-\pi\Omega/2}$, $Q^2=W^2+K^2$, and $m_+=b/a$. Then
+
+    \[
+    m_{\rm in}=\frac{b-q_hb_g}{a-iq_ha_-},
+    \qquad b_g=-ib_--\frac{\pi Q^2}{4}a_-.
+    \]
+
+    The actual vector $f_+-q_hg$ cancels the outgoing horizon component. This is not a root of origin monodromy. The determinant identity gives $|a_-|\leq a$ and $|a-iq_ha_-|\geq a(1-|q_h|)$. [kk-negative-central-response.md](kk-negative-central-response.md) proves $|a_-|\leq e^{\pi/(4\sqrt2Q)}$ and polynomial $b_-,m_+$, including $K=0$. Hence for $W\geq1$, all $K\geq0$,
+
+    \[
+    |m_{\rm in}-m_+|\leq CL^6(1+\log L)
+    e^{-\pi W/\sqrt2-W\mathcal D(K/W)/\sqrt2},
+    \qquad L=1+Q.
+    \]
+
+    Fixed frequency/momentum derivatives retain that exponential with conservative $L^{10}(1+\log L)$ loss on fixed Cartesian complex neighborhoods for $W\geq W_0$. This is not a fixed angular wedge at unbounded frequency. The reflection-odd response is bounded because $m_+$ is real. Its leading oscillatory content is not yet identified with the pure future-bounce coefficient.
+
+* **Uniform source action and exact resonant coefficient extraction:** [kk-central-source-action-bound.md](kk-central-source-action-bound.md) proves
+
+    \[
+    \frac{e^{-2}}{2\sqrt2}L^{-4}e^{\mathcal S}
+    \leq a(W,K)\leq e^{\pi/4}e^{\mathcal S},
+    \quad \mathcal S=\frac{W[\pi/2+\mathcal D(K/W)]}{\sqrt2}.
+    \]
+
+    The positive first-order system uses increasing $Z^2=x^4/(1+x^4)+K^2x^2+W^2x^6/(1+x^4)$; no uniform WKB assumption is needed. The normalized inverse source $a(W,0)/a(W,K)$ and every fixed derivative have the gap $e^{-W\mathcal D/\sqrt2}$ with polynomial loss. A fixed-polydisc determinant proof retains small negative real squared parameters by the $H_0$ gap. [kk-boundary-frobenius-bound.md](kk-boundary-frobenius-bound.md) constructs the actual resonant boundary pair by a contracting Volterra operator, fixes the zero finite source coefficient, and proves a uniform connection determinant. These are actual source/response bounds, not merely identities of actions.
+
+* **Independent frequency-uniform classical momentum tail:** [kk-horizon-passive-impedance.md](kk-horizon-passive-impedance.md) proves $\operatorname{Re}z_d>0$ for the actual incoming column on the central ray, with $d\geq r_t=(K^2/Q^2)^{1/4}$. The proof is an exact dissipative contour identity. [kk-horizon-current-bound.md](kk-horizon-current-bound.md) gives $|\mathcal G_{\rm odd}|\leq\pi^2/(8a_db_d)$ for the positive outer transfer. [kk-passive-tail-envelope.md](kk-passive-tail-envelope.md) then gives, for $K=W^{1/3}t$, $W\geq1$, $t\geq2$,
+
+    \[
+    \frac{|\mathcal G_{\rm odd}|}{W^2e^{-\pi W/\sqrt2}}
+    \leq C(1+t^2)e^{-c\min(t^{3/2},tW^{1/3})}.
+    \]
+
+    This has no extra positive frequency power and is an actual whole-response tail estimate. Choosing $d=2W^{-1/3}$ also gives compact-$t$ domination for $W\geq8$, hence an integrable majorant on the entire momentum ray. The identification of its weighted limit with the known core moment still requires the exponentially normalized actual fixed-core comparison in equation (30) of the passive-tail note. An algebraic whole-solution error is insufficient. If that comparison holds, the canonical spatial integral has coefficient $(i\pi/8)\omega^3XM_0$ with the stated phases. [kk-reflection-odd-sector.md](kk-reflection-odd-sector.md) shows that all repeated bounce powers survive reflection; within the known rational core channel their momentum-integrated repetition error has an additional $e^{-\pi W/\sqrt2}$, including the formal first-order insertion. No full-radial effective-order transfer follows from that algebra.
+
+* **Conserved thermal response removed by a canonical path:** [isentropic-marginal-transport.md](isentropic-marginal-transport.md) proves at a finite canonical regulator
+
+    \[
+    \alpha_E=\frac{\operatorname{Cov}(V,H)}{\operatorname{Var}(H)},
+    \quad V_\perp^c=V^c-\alpha_EH^c,
+    \quad \frac{d\log\beta}{ds}=-\alpha_E,
+    \quad \frac{dR}{ds}+i[\mathcal A_\beta,R]
+    =-\beta R^{1/2}V_\perp^cR^{1/2}.
+    \]
+
+    This path keeps canonical entropy fixed and preserves the known vacuum residual. In a differentiable flat conformal plasma, $\alpha_E=-a_N'/(3a_N)=\langle M\rangle/\varepsilon$ and $\beta\propto a_N^{1/3}$. The retained strong-coupling value is $15\zeta(3)\lambda^{-3/2}/16$. No local norm decrease or exact pressure monotonicity is inferred. The remaining source is $M-\alpha_ET_{00}$; actual protected sphere states show that it still has diagonal matrix elements and cannot be removed by a commutator filter. Its conditional embedding, unequal-state gradients and cross-cut bounds remain open.
+
+* **Unequal-gradient scalar criterion:** [unequal-gradient-moment.md](unequal-gradient-moment.md) bounds both centered gradients by actual local Petz moments $M_{2q-1},M_{2q}$ and retains the exact reference modular filter for $1<q\leq2$. Its entropy-pressure corollary is more useful for rank growth: a centered local Petz cumulant $\psi_P(2\epsilon)\leq b c_N\epsilon^2$ and conditional source pressure $\Psi_\rho(\pm t;W)\leq a c_Nt^2/2$ at $t=\epsilon\sqrt{2b/a}$ imply $|\mathcal J_q^{\rm mid}|\leq\beta q c_N\sqrt{2ab}$. This applies to $\mathcal E_B(V_\perp^c)$ on the isentropic path. The required local scalar estimates are unproved; an extensive global pressure cannot replace the conditional pressure. The higher reference Petz moment does not have a general restriction monotonicity at its order.
+
+* **Restricted off-shell RR Ward test closed:** [rr-analytic-preimage-ward.md](rr-analytic-preimage-ward.md) retains
+
+    \[
+    Q\Lambda=\delta b+2\ell c_0\beta_0b,\qquad
+    X_0\delta b=\frac\ell2a_\chi,\qquad
+    X_0(c_0\beta_0b)=-\frac14a_\chi.
+    \]
+
+    The last coefficient is the sum of the actual $-1/2$ and $+1/4$ PCO ghost allocations. The full picture image cancels before shell restriction and quadratic-metric momentum differentiation, closing the allowed positive-mode-constrained preimage family against the leading physical ket. [rr-intrinsic-preimage-defect.md](rr-intrinsic-preimage-defect.md) keeps the nonzero partial matter image $k[-2228R/567+5\sqrt{70}W/567]$ as a diagnostic, not a Ward violation or mass. [rr-closed-jordan-image.md](rr-closed-jordan-image.md) and [rr-preimage-source-block.md](rr-preimage-source-block.md) specify both chiral ghost companions and the unresolved full quadratic reconstruction $S_{R,2}=-\ell_2J_0-\ell_1(D_aJ_0+J_1)-Q\rho_2$. [flux-threeform-ghost.md](flux-threeform-ghost.md) finds an actual nonzero $-\partial\phi/2$ companion canceling an NS84 $L_1$ defect; it survives the reflected scalar contraction. The full source and physical mass remain uncomputed.
+
+## Previous batch context
+
+The following batch-26 record is retained for the ingredients used above. Its then-open classical numerator and restricted RR Ward test are advanced by the current results; the wider effective-order and finite-rank gaps remain.
 
 * **Global action gap with its exact limitation:** [kk-canonical-action-gap.md](kk-canonical-action-gap.md) derives
 
@@ -57,10 +121,10 @@ The earlier exact uniform-source vacuum tangent bound and its specified finite-s
 
 ## Next concrete task
 
-The sharp classical/global target is now the genuine open-connection numerator in the central Wronskian formulation, with its separation from the real comparison and its high-frequency derivatives. The physical and central denominators, local Airy maps and suppressive action scale are available. Do not infer an exponentially small bounce estimate from an algebraic relative error of the whole incoming source. A proof must preserve cancellation of the unit-modulus compact-cycle factors or work directly with the exact Wronskians. Then establish the weighted momentum transfer through $k/\omega=O(1)$ and the reconstruction wall. Even completing this first-order problem leaves the exact all-order finite-rank remainder open.
+The actual classical open quotient and its exponentially small remainder are now controlled. The next sharp classical task is an exponentially accurate compact-core comparison of that exact normalized remainder/reflection-odd response with the known $\mathfrak R_0(e^{-i\pi/3}t)$, with its sector and boundary normalization fixed. The passive all-ratio tail can then give weighted momentum transfer. Distinguish the first horizon-monodromy iteration from the pure future-bounce exponential. For the first effective correction, derive an actual full-radial insertion formula compatible with the singular origin and the chosen detour; the positive classical argument cannot simply be differentiated at finite correction. The desired $M_1$ transfer and reconstruction-wall control remain open. Even completing them leaves the exact all-order finite-rank remainder open.
 
-For interacting comparison, the spatial-transfer theorem isolates the precise positive marginal-channel heat embedding and source/gap estimates needed for the conditional midpoint term. The full paired derivative remains equation (29) of [conditional-midpoint-response.md](conditional-midpoint-response.md). Its unequal-state gradient factors and signed cross-cut shells still need control. Use the selected above-one coefficients as data, not a uniform remainder theorem. The positive-coupling anchor and full cubic energy coefficient remain independent.
+For interacting comparison, apply the paired formula to the actual energy-compensated source $M-\alpha_ET_{00}$ on the isentropic canonical path. The spatial-transfer theorem isolates its required positive heat embedding and source/gap estimates; the new entropy-pressure criterion gives a different scalar route to the thermal term without an exponential gradient-norm loss. The full original paired derivative is equation (29) of [conditional-midpoint-response.md](conditional-midpoint-response.md), and its compensated version is equation (17) of the isentropic note. The local centered Petz cumulant, conditional pressure, reference escort and signed cross-cut shells still need actual SYM estimates. Use selected above-one coefficients as data, not a uniform remainder theorem. Thermodynamic differentiation and the local sphere-to-flat derivative are separate limits. The positive-coupling anchor and full cubic energy coefficient remain independent.
 
-For the string route, use the derived NS ghost seeds and actual Ward cancellations instead of repeating the matter-null check. The next concrete test is the complete RR metric/preimage Ward amplitude with the allowed gauge lift and Jordan ghost image retained, followed by the quadratic RR source and shifted-state reconstruction in the same CCY field/PCO convention. Do not promote a matter subtotal to a physical mass.
+For the string route, the restricted analytic metric/preimage Ward cancellation is now done. Compute the actual quadratic RR source in the enumerated $bc$ and superghost block, then solve the closed shifted-state reconstruction with both Jordan ghost companions retained. Include the actual NS84 $\partial\phi$ source companion. Do not repeat the unchanged matter-null or newly completed gauge test, and do not promote a matter subtotal to a physical mass.
 
-Do not repeat unchanged checks or replace the target with a toy model or a single Fourier mode. Preserve failed routes and genuine scope restrictions. Before ending a batch, inspect the entire descendant tree. All nineteen descendants were checked terminal. New exact scripts passed, all 614 changed-document local links resolve and `git diff --check` passes. No research process remains running by this team.
+Do not repeat unchanged checks or replace the target with a toy model or a single Fourier mode. Preserve failed routes and genuine scope restrictions. The entire descendant tree was inspected: all twenty-one descendants are terminal and no research process remains running by this team. All five new exact scripts passed; all 669 local links in the twenty-three changed Markdown documents resolve. The batch contains twenty-eight changed files. Whitespace validation is clean; unchanged earlier calculations were not rerun. The research proposition and goal remain open.

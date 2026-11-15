@@ -1,5 +1,7 @@
 # Central-ray connection identity
 
+The subsequent [open horizon quotient](kk-open-horizon-quotient.md) controls the actual classical incoming remainder and its fixed derivatives. The [passive tail estimate](kk-passive-tail-envelope.md) gives frequency-uniform integrability of the exact reflection-odd response. The identities below are their starting normalization; their then-open numerator estimate is advanced by those notes, while selected-core identification and effective-order transfer remain open.
+
 ## Result
 
 At the exact canonical wall

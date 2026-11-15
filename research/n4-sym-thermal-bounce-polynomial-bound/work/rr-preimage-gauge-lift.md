@@ -1,5 +1,7 @@
 # Restricted Ramond preimage gauge lift
 
+**Analytic completion:** [rr-analytic-preimage-ward.md](rr-analytic-preimage-ward.md) now retains the off-shell $2\ell c_0\beta_0b$ term, computes its PCO ghost image and closes the restricted full metric Ward test before momentum differentiation. The second-order interaction-source reconstruction remains open.
+
 A concrete class of the matter preimage shifts in [rr-connection-mode.md](rr-connection-mode.md) does lift to an allowed full BRST-exact state. For the states specified below,
 
 \[

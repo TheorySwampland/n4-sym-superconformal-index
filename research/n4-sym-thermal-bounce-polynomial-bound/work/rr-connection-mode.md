@@ -1,5 +1,7 @@
 # Ramond same-chirality connection mode
 
+**Completed restricted Ward test:** [rr-analytic-preimage-ward.md](rr-analytic-preimage-ward.md) computes the analytic ghost cancellation in the full metric/preimage pairing. This closes that specific test while preserving the nonzero isolated matter defect below. The actual quadratic-source/shifted-field reconstruction is still required.
+
 **Subsequent picture reconstruction:** [rr-picture-relocation.md](rr-picture-relocation.md) retains the nonzero Ramond radial/Jordan $\gamma_0B$ ghost term. [rr-preimage-gauge-lift.md](rr-preimage-gauge-lift.md) now constructs an allowed full BRST lift for the on-shell positive-mode-constrained subclass of preimage variations. The arbitrary matter shift considered below remains more general. The resulting restricted Ward identity is a test on the complete metric source; it does not make this isolated connection component a physical mass.
 
 The picture-zero metric connection has a level-preserving contribution that was omitted from the earlier zero-mode current reduction. In the canonical inverse-picture RR pairing, its full product-TT physical image is

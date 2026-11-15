@@ -1,5 +1,7 @@
 # Ramond picture relocation and the required ghost image
 
+**Completed gauge test:** [rr-analytic-preimage-ward.md](rr-analytic-preimage-ward.md) extends the relocation rule to the full analytic restricted gauge variation and computes its cancelling ghost contact. The closed second-order Jordan/source equation is given in [rr-closed-jordan-image.md](rr-closed-jordan-image.md); it retains the still-uncomputed source components.
+
 For the leading physical RR bra and ket and the TT metric source, relocating the two PCOs from the output/preimage puncture to the metric puncture has **zero matrix element**, even though the metric background is not BRST closed. The exact Ward identity contains its nonzero BRST source, but the resulting correlator vanishes by superghost selection.
 
 A different effect survives in the radial/Jordan extension. The positive-picture image $U=G_0B$ has $G_0U=\ell B$ off shell. Its BRST variation and the picture map acting on $c_0B$ contain a fixed nonzero $\gamma_0B$ component. This supplies an explicit ghost term required by compatible picture reconstruction; it cannot be replaced by a bare matter $G_0$ map.

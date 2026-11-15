@@ -26,7 +26,7 @@ Writing $\psi(x)=\phi(e^{-i\pi/4}x)$ gives exactly
 \[
 \boxed{\mathcal L_{W,K}\psi
 =-[x(1+x^4)\psi']'
-\left[K^2x+\frac{W^2x^5}{1+x^4}-3x^3\right]\psi=0,
++\left[K^2x+\frac{W^2x^5}{1+x^4}-3x^3\right]\psi=0,
 \quad 0<x<\infty.}
 \tag{2}
 \]
@@ -73,7 +73,7 @@ For the normalized regular solution, the same transform gives
 U_{W,K}=\frac{x^3}{(1+x^4)^{3/2}}
 +\frac{K^2x}{\sqrt{1+x^4}}
 +\frac{W^2x^5}{(1+x^4)^{3/2}}\geq0,
-\qquad g(0)=1,quad (pg')(0)=0.
+\qquad g(0)=1,\quad (pg')(0)=0.
 \tag{6}
 \]
 
@@ -253,7 +253,7 @@ Together with [the canonical action gap](kk-canonical-action-gap.md), this prove
 \tag{17}
 \]
 
-Thus the positive central action contains precisely the same suppressive gap as the two candidate bounce actions. The central spectral length at $W=0$ is $\int_0^\infty dx/\sqrt{1+x^4}=\sqrt2\ell$. Equation (17) is an exact integral identity. Uniform semiclassical asymptotics of the determinant in all correlated limits require a further estimate; the identity itself does not supply them.
+Thus the positive central action contains precisely the same suppressive gap as the two candidate bounce actions. The central spectral length at $W=0$ is $\int_0^\infty dx/\sqrt{1+x^4}=\sqrt2\ell$. Equation (17) is an exact integral identity. The subsequent [uniform action estimate](kk-central-source-action-bound.md) proves two-sided bounds with this exact exponential and a polynomial loss, for all correlated limits. It also controls fixed derivatives of the normalized inverse source. A precise asymptotic prefactor and the physical connection numerator remain separate.
 
 ## Remaining connection problem
 
