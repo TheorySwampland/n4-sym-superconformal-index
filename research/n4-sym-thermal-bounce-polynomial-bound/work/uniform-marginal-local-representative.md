@@ -1,5 +1,7 @@
 # A local representative for the uniform vacuum residual
 
+The projected local BKM and above-one tangent forms left open here are now bounded in [auxiliary-ads-uniform-score.md](auxiliary-ads-uniform-score.md) and [uniform-marginal-renyi-score.md](uniform-marginal-renyi-score.md). The graph-domain failure below remains valid for this particular representative. [sphere-marginal-vacuum-limit.md](sphere-marginal-vacuum-limit.md) also proves convergence of the specified protected finite-sphere residual.
+
 The spatially uniform marginal vacuum residual is not a global Hilbert vector. It nevertheless has an explicit finite-norm representative for its real response on a fixed ball, constructed inside the actual protected primary module. This gives an ordinary local normal functional with polynomial rank cost and no spectator volume.
 
 The representative does not satisfy the modular-generator graph-domain estimate used in [vacuum-marginal-modular-score.md](vacuum-marginal-modular-score.md). Its light-cone spectral endpoint produces a calculated divergence. The signed BKM modular form remains unevaluated; the construction is not a uniform-source BKM or above-one Rényi theorem.
