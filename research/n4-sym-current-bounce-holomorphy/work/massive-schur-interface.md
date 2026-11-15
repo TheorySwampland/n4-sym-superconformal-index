@@ -6,6 +6,8 @@ The criterion below controls the nonlocal Schur complement and retains the curre
 
 A second, weaker criterion only matches the action on the reference current solution. It can remain useful when derivative mixing prevents uniform local matching on the full energy space. Neither criterion has yet been verified for the complete physical type-IIB string field system on the RR black-brane background.
 
+Two subsequent results sharpen the interface. [A horizon cutoff argument](horizon-source-cutoff.md) replaces the full source form-domain condition by a positive cutoff regularity exponent for a common positive scalar-form pencil. [The physical pole norm](invariant-current-source.md) obtains the expected mass-reduced norm from full flat-string residues, while showing that a formal equation-of-motion map to such reduced sources can be unbounded over the tower. Neither addition supplies the complete curved IIB source map assumed here.
+
 ## The geometric mass form survives horizon redshift
 
 For an explicit scalar channel, use \(L=r_h=1\),

@@ -1,5 +1,20 @@
 # Pause checkpoint
 
+This historical quota pause was superseded by Owner's resumption on 2026-11-15. The goal is active and the proposition remains undecided. The current synthesis is [research status](../output/research-status.md); the continuation record below supersedes the unfinished cubic handoff as a statement of current progress.
+
+## Continuation on 2026-11-15
+
+The entry and authoritative problem were read in full again. The continuation produced these new results:
+
+* [Cubic momentum and source bound](cubic-momentum-source-bound.md) completes the analytic Sobolev convolution theorem, including all output levels and complex momentum shifts. A source with two fixed massless inputs and arbitrary NSNS output also has an unstubbed bound. The earlier PCO-disk number was a squared norm; its strict contraction conclusion is unchanged.
+* [Physical pole norm](invariant-current-source.md) identifies the finite mass-reduced source norm from full flat-string residues, including polarization and angular data. It also gives a concrete divergent tower norm for a formal equation-of-motion field shift; a bounded off-shell thermal source map remains essential.
+* [Horizon source cutoff](horizon-source-cutoff.md) proves a scalar-form exchange remainder for sources with only a positive cutoff regularity exponent. A derivative of the actual classical Maxwell profile gives a polynomial complex-frequency bound in a specified scalar-source model. A sharp Bessel example prevents silently assigning an extra full derivative to that source class.
+* [Mixed spin cluster](finite-coupling-spin-domain.md) extends the logarithmic-spin moment calculus to noncommuting twist matrices and trace-class source functionals. Individual trajectory collisions can be removable in the complete weighted cluster. Exact thermal cluster norms are still missing.
+
+The most useful continuation is the covariant curved source/operator comparison, with tensor horizon domains, RR output, background multiplicity, source normalization, and local terms retained together. Repeating flat degeneracy or momentum sums already controlled in these notes would not address that gap. On the OPE route, the new target is a grouped thermal source norm rather than separate analyticity of every QSC eigenvalue.
+
+## Historical pause
+
 Owner requested continued work until weekly quota reached approximately 1%, followed by completion of the current natural batch, a goal pause, and a check of subagent activity. The session record reached 1% at 2026-11-02 00:25:34 UTC; the subsequent closure record showed 0% at 00:26:28 UTC. No new research route was opened after the trigger.
 
 The proposition remains undecided. The authoritative synthesis is [research status](../output/research-status.md). The preceding substantial batch was committed and synchronized as `32a60d5`; this checkpoint accompanies the final closure batch.

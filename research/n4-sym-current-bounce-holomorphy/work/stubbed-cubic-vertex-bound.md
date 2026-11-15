@@ -2,7 +2,7 @@
 
 Published three-string local coordinates give an explicit weighted oscillator bound for a flat Type-II NSNS cubic surface vertex. The matter Gaussian, the native superghost Gaussian, and the finite picture-changing insertions can all be bounded. The estimate includes every oscillator occupation and massive level, and yields the weighted column sum needed in [the nonlinear massive-field theorem](nonlinear-massive-response.md). A second calculation bounds two fixed massless RR inputs with an arbitrary NSNS output, without a general Ramond zero-mode estimate.
 
-These are oscillator bounds at fixed momentum data, uniform on compact sets of those data. They do not yet establish a target-space derivative norm, a resummed finite RR background, or the physical source map on the black brane. In particular they are not an exterior IIB interaction bound inferred from a flat-space mass gap.
+These are oscillator bounds at fixed momentum data, uniform on compact sets of those data. The subsequent [momentum and source theorem](cubic-momentum-source-bound.md) completes the flat analytic Sobolev convolution estimate and gives an unstubbed bound for two fixed inputs into NSNS output. A resummed finite RR background and the physical source map on the black brane remain separate. In particular these results are not an exterior IIB interaction bound inferred from a flat-space mass gap.
 
 ## Actual cubic local coordinates
 
