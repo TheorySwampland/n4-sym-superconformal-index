@@ -1,5 +1,7 @@
 # Ramond preimage ghost block at the first massive level
 
+**Actual cubic coefficient:** [rr-cubic-preimage-source.md](rr-cubic-preimage-source.md) evaluates these five blocks for the constant-RR/NS84 cubic in the CCY symmetric section. Both ground-level blocks vanish there; the two mixed lower-level blocks are fixed translation descendants. The quadratic source requires its own coefficients.
+
 At picture $(-3/2,-3/2)$, ghost number three, and the first massive shell, the constraints $b_0^-S=L_0^-S=0$ permit five independent blocks with only $bc$ excitations. Four of them have a lower non-ghost excitation level on at least one side. Thus the coefficient of the usual $c_0^+c_1\widetilde c_1$ block cannot determine the complete preimage source by physical pairing alone.
 
 This is an enumeration of allowed blocks, not a calculation of their actual interaction coefficients. The level-one $\partial\phi$ descendant must also be retained. The absence of a PCO in a defining bracket does not by itself prove that its complete output contains only $bc$ descendants.

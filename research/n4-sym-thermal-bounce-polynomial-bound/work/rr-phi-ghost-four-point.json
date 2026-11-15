@@ -1,0 +1,64 @@
+{
+  "basis": [
+    "1",
+    "1/z",
+    "1/z^2",
+    "1/(z-1)"
+  ],
+  "specified_test": "Both chiral dphi ghost descendants; bra ground bispinor -Cdag iGamma01234/4",
+  "incoming_state": "Canonical BMP R, TM9/(9sqrt128)",
+  "unitGamma0_source_matrix_with_common_1_over_sqrt2": [
+    [
+      "-16",
+      "-12",
+      "2",
+      "-4"
+    ],
+    [
+      "-12",
+      "-44",
+      "-16",
+      "32"
+    ],
+    [
+      "2",
+      "-16",
+      "-16",
+      "4"
+    ],
+    [
+      "-4",
+      "32",
+      "4",
+      "-64"
+    ]
+  ],
+  "Ksum_source_matrix_with_common_1_over_sqrt2": [
+    [
+      "-32",
+      "-24",
+      "4",
+      "-8"
+    ],
+    [
+      "-24",
+      "-88",
+      "-32",
+      "64"
+    ],
+    [
+      "4",
+      "-32",
+      "-32",
+      "8"
+    ],
+    [
+      "-8",
+      "64",
+      "8",
+      "-128"
+    ]
+  ],
+  "round_finite_divided_by_pi_over_sqrt2": "64",
+  "scope": "Raw specified ghost-test correlator; no external physical RR pairing conversion or modified-source dictionary assumed"
+}

@@ -1,5 +1,7 @@
 # Three-form flux image with its superghost descendant
 
+**Completed picture conversion:** [flux-threeform-picture.md](flux-threeform-picture.md) now computes the full PCO image and its explicit on-shell canonical gauge transformation, with the required off-shell correction. [rr-cubic-preimage-source.md](rr-cubic-preimage-source.md) fixes the actual CCY cubic preimage coefficients; the image of its lower $bc$ blocks remains to be combined.
+
 The constant-flux supercharge representative of the first-massive NS three-form has a nonzero first-level $\partial\phi$ companion in Ramond picture $-3/2$. Its coefficient is fixed by the charge OPE. It cancels an explicit $L_1$ defect of the matter part, and its left-right product survives the reflected scalar contraction. Thus the absence of PCOs in the defining cubic correlator does **not** imply that its Ramond preimage can be reconstructed using only matter oscillators and $bc$ ghosts.
 
 This supplies a concrete field representative and constraint cancellation. It does not replace the canonical physical flux map, change any previous four-point result, or determine the second-order mass. The map from this charge representative to the complete CCY bracket in the chosen local-coordinate section still has to retain its ghost descendants.

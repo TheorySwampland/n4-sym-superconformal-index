@@ -1,6 +1,6 @@
 # Research status
 
-Status as of 2026-11-15 UTC: **active; proposition unresolved**. Twenty-seven exploration batches are recorded. The latest bounds the actual classical reflected-horizon response using an exact open connection and a separate passive-flux argument, removes the conserved-energy component from thermal coupling transport, and closes the restricted off-shell RR preimage Ward test. The selected first-order bounce transfer, full interacting thermal comparison and finite-rank remainder remain open. Owner's four recent papers are retained as references. Start a continuation with the [current handoff](work/continuation.md); the earlier quota stop is recorded in [the checkpoint](work/pause-checkpoint.md). There is no claimed proof or SYM counterexample.
+Status as of 2026-11-15 UTC: **paused at Owner's batch compute limit; proposition unresolved**. Twenty-eight exploration batches are recorded. The latest fixes the positive core source normalization, advances the actual reflected-wall matching with a factor-two correction to its former conditional coefficient, and records first-order insertion and string-source calculations. The exact finite-rank bound remains open. Resume only on Owner's instruction, starting with the [current handoff](work/continuation.md) and [pause checkpoint](work/pause-checkpoint.md). Owner's four recent papers remain references; there is no claimed proof or SYM counterexample.
 
 Start with the [report](output/report.md). The research objective and resource boundary remain in [ENTRY.md](ENTRY.md); the input authority is recorded in [input/README.md](input/README.md).
 
@@ -243,6 +243,13 @@ Start with the [report](output/report.md). The research objective and resource b
 | [Central-ray source](work/kk-central-ray-source.md) | Positive Sturm comparison, Fredholm determinant and complex zero-free bound, with [script](work/kk-central-ray-source.py) |
 | [Central-ray connection](work/kk-central-ray-connection.md) | Exact full-column quotient, reflected horizon pair and contact conversion |
 | [Central source action bound](work/kk-central-source-action-bound.md) | Exact all-ratio exponential bounds with polynomial loss and inverse-source derivative control, with [script](work/kk-central-source-action-bound.py) |
+| [Central core trace limit](work/kk-central-core-trace-limit.md) | Uniform spectral comparison and trace-norm convergence to the radial quartic inverse |
+| [Positive core normalization](work/kk-positive-core-normalization.md) | Absolute endpoint normalization and actual determinant source limit, with [script](work/kk-positive-core-normalization.py) |
+| [Negative core matching](work/kk-negative-core-matching.md) | Actual oscillatory core-to-boundary coefficients and positive response subtraction |
+| [Actual core wall limit](work/kk-actual-core-wall-limit.md) | Corrected half coefficient and proved weighted momentum limit of the exact wall projection, with [diagnostic](work/kk-open-core-diagnostic.py) |
+| [Paired horizon Born insertion](work/kk-paired-horizon-born.md) | Complete first-order contour formula, endpoint terms and fixed-temperature conversion |
+| [Outer insertion transfer](work/kk-outer-insertion-transfer.md) | Polynomial cost for the actual outer first-order transfer, with [script](work/kk-outer-insertion-transfer.py) |
+| [Horizon Robin variation](work/kk-horizon-robin-variation.md) | Inner first-order estimate closing the exact-wall effective-order momentum tail |
 | [Central boundary coefficient](work/kk-boundary-frobenius-bound.md) | Uniform actual resonant Frobenius map and polynomial response extraction |
 | [Negative central response](work/kk-negative-central-response.md) | Oscillatory-pencil energy bound for its source and renormalized response |
 | [Open horizon quotient](work/kk-open-horizon-quotient.md) | Exact single-horizon monodromy construction and exponentially controlled full incoming remainder |
@@ -257,6 +264,8 @@ Start with the [report](output/report.md). The research objective and resource b
 | [Small-ball Rényi response](work/small-ball-renyi-response.md) | Exact selected above-one and escort coefficients, with [script](work/small-ball-renyi-kernel.py) |
 | [Isentropic marginal transport](work/isentropic-marginal-transport.md) | Exact conserved-energy projection and canonical temperature compensation |
 | [Unequal gradient moment](work/unequal-gradient-moment.md) | Dimension-independent finite Petz-moment bounds and conditional linear-rank entropy-pressure theorem |
+| [Conditional pressure contraction](work/conditional-pressure-contraction.md) | Exact Petz/Gibbs pressure comparison and its ultraviolet limitation |
+| [Affine source pressure](work/affine-source-pressure.md) | Actual protected global curvature obstruction and filtered BKM pairing alternative |
 | [NS BRST ghost seed](work/ns-brst-ghost-seed.md) | Full mixed seed and its off-shell ghost remainder |
 | [NS type-II BRST seed](work/ns-typeii-brst-seed.md) | Required cubic superghost term and [exact mode check](work/ns-typeii-brst-seed.py) |
 | [NS metric Ward contact](work/ns-mixed-ward-contact.md) | Cancellation in all twenty-one tested null channels, with [script](work/ns-mixed-ward-contact.py) |
@@ -266,6 +275,11 @@ Start with the [report](output/report.md). The research objective and resource b
 | [Closed RR Jordan image](work/rr-closed-jordan-image.md) | Both chiral ghost companions and polarization derivatives, with [script](work/rr-closed-jordan-image.py) |
 | [RR preimage source block](work/rr-preimage-source-block.md) | Exact second-order shifted-field reconstruction criterion and remaining source block |
 | [Flux three-form ghost](work/flux-threeform-ghost.md) | Nonzero actual supercharge ghost companion and constraint cancellation, with [script](work/flux-threeform-ghost.py) |
+| [Cubic RR preimage source](work/rr-cubic-preimage-source.md) | Actual five-block cubic coefficients and nonprimary test, with [script](work/rr-cubic-preimage-source.py) |
+| [Flux three-form picture](work/flux-threeform-picture.md) | Full ghost picture image and canonical gauge conversion, with [script](work/flux-threeform-picture.py) |
+| [RR ghost four-point source](work/rr-phi-ghost-four-point.md) | Actual ordered unphysical-test kernel and raw round finite part, with [script](work/rr-phi-ghost-four-point.py) |
+| [RR superghost descendant bra](work/rr-superghost-descendant-bra.md) | Lower-test matrix and exact puncture transformation |
+| [RR ghost section dependence](work/rr-ghost-section-dependence.md) | Explicit finite interior-section variation and its shifted-field implication |
 | [RR preimage gauge lift](work/rr-preimage-gauge-lift.md) | Admissible restricted BRST-exact preimage change and its vanishing full-picture image |
 
 ## Resume

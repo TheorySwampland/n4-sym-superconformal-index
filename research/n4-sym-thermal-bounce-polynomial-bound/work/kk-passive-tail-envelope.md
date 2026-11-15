@@ -1,5 +1,7 @@
 # An exact passive envelope for the paired-horizon tail
 
+The subsequent [actual wall matching](kk-actual-core-wall-limit.md) proves that the conditional candidate in equation (30) below has twice the correct coefficient for this exact reflection-odd projection. The corrected coefficient is $-\pi^3\mathfrak R_0/8$, the weighted limit is $\pi^3M_0/8$, and the spatial coefficient is $(i\pi/16)\Omega^3XM_0$. Equations (30)–(32) are retained as the historical conditional candidate, superseded by that result. All unconditional bounds and uniform-integrability arguments in this note are unchanged.
+
 ## Result
 
 The actual reflection-odd classical response has a uniform momentum envelope at the canonical frequency wall. This conclusion uses the physical incoming horizon condition, an exact passive Robin identity, and positive transfer through the outer central ray. It does not estimate an unknown numerator by dividing an algebraic whole-source error by an exponential.
