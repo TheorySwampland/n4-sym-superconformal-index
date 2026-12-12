@@ -26,9 +26,9 @@ These bounds control the vacuum part of the [finite-rank norm comparison](https:
 
 Here $z,\bar z$ are independent four-point cross-ratio variables, $u=z\bar z$, $v=(1-z)(1-\bar z)$. They are unrelated to the thermal time of #117. We use the following published representation-theoretic inputs.
 
-* [Dolan–Osborn, hep-th/0412335v4](https://arxiv.org/abs/hep-th/0412335v4), ``2–3 and Appendix A, give the superconformal expansion, null-multiplet cancellation, threshold recombination and the $p=3$ free data. We use their conventions for $Y_{nm}$, $b_{n,\ell}$ and the coefficient $A_{nm,t\ell}$ of an exchanged superprimary of dimension $\ell+2t$.
-* [Alday–Bissi, 1404.5864v1](https://arxiv.org/abs/1404.5864v1), `2 and the color factors, and [Bissi–Manenti–Vichi, 2010.15126v1](https://arxiv.org/abs/2010.15126v1), ``2–4 and the chiral algebra appendix, provide the three-component crossing problem, protected data and finite-rank normalization. Only their analytic inputs are used. No numerical spectrum, uniqueness of a dynamically protected operator, or truncation enters.
-* The vacuum radial series is the positive one in [Hogervorst–Rychkov, 1303.1111v2](https://arxiv.org/abs/1303.1111v2), `3, with the Dolan–Osborn spin sign taken out explicitly. It also follows by projecting the reflected pair onto conformal energy and $SO(4)$ spin.
+* [Dolan–Osborn, hep-th/0412335v4](https://arxiv.org/abs/hep-th/0412335v4), §§2–3 and Appendix A, give the superconformal expansion, null-multiplet cancellation, threshold recombination and the $p=3$ free data. We use their conventions for $Y_{nm}$, $b_{n,\ell}$ and the coefficient $A_{nm,t\ell}$ of an exchanged superprimary of dimension $\ell+2t$.
+* [Alday–Bissi, 1404.5864v1](https://arxiv.org/abs/1404.5864v1), §2 and the color factors, and [Bissi–Manenti–Vichi, 2010.15126v1](https://arxiv.org/abs/2010.15126v1), §§2–4 and the chiral algebra appendix, provide the three-component crossing problem, protected data and finite-rank normalization. Only their analytic inputs are used. No numerical spectrum, uniqueness of a dynamically protected operator, or truncation enters.
+* The vacuum radial series is the positive one in [Hogervorst–Rychkov, 1303.1111v2](https://arxiv.org/abs/1303.1111v2), §3, with the Dolan–Osborn spin sign taken out explicitly. It also follows by projecting the reflected pair onto conformal energy and $SO(4)$ spin.
 
 For null $SO(6)$ polarizations let $\mathcal G$ denote the $3333$ correlator stripped of the $12,34$ two-point factors. Its Ward form is
 $$
@@ -67,7 +67,7 @@ $$
 $$
 Accordingly the coefficient of $\mathcal C_{00,\ell}$ is $A_{00,1\ell}+b_{0,\ell+1}/4$. The coefficient of $\mathcal C_{20,\ell-1}$ for odd $\ell$ is $3A_{10,2\ell}/20$, and that of $\mathcal C_{21,\ell-1}$ for even $\ell$ is $3A_{11,2\ell}/20$. For $\ell=0$ in the last formula, $\mathcal C_{21,-1}$ is a positive multiple of $\mathcal B_{31}$. The indicated multiplets receive no other source in this expansion. Their physical squared coefficients are nonnegative. This avoids making any inference about whether a semishort recombines as the coupling changes.
 
-Call the terms set aside in $\mathcal H$ here $\mathcal H_{\rm fix}$. They and their derivatives of fixed finite order are bounded uniformly in $N$ near $z=\bar z=1/2$. Indeed each $b_{n,\ell}$ in the $p=3$ formulas of Dolan–Osborn `3 is bounded by $C(1+\ell)^k 2^{-\ell}$ for fixed $k$, by (2) and the central binomial coefficient. For their blocks of fixed twist, the hypergeometric formula in Appendix A has a factor $(-z/2)^\ell$ times $\vphantom{F}{}_2F_1(h,h;2h;z)$ with $h=\ell+O(1)$. The Euler integral on $|z|\le 3/5$ bounds the latter by $(1-|z|)^{-h}$. The other hypergeometric factor has fixed parameters. The divided difference at $z=\bar z$ is removable, so Cauchy estimates on a smaller bidisk prove normal convergence including the needed derivatives. The protected rational solution has the same uniformity, with the apparent diagonal poles canceled. Equivalently one can compare with the free theory at the same $N$, whose $\mathcal H$ itself is a fixed linear combination of three rational functions with coefficients (2).
+Call the terms set aside in $\mathcal H$ here $\mathcal H_{\rm fix}$. They and their derivatives of fixed finite order are bounded uniformly in $N$ near $z=\bar z=1/2$. Indeed each $b_{n,\ell}$ in the $p=3$ formulas of Dolan–Osborn §3 is bounded by $C(1+\ell)^k 2^{-\ell}$ for fixed $k$, by (2) and the central binomial coefficient. For their blocks of fixed twist, the hypergeometric formula in Appendix A has a factor $(-z/2)^\ell$ times $\vphantom{F}{}_2F_1(h,h;2h;z)$ with $h=\ell+O(1)$. The Euler integral on $|z|\le 3/5$ bounds the latter by $(1-|z|)^{-h}$. The other hypergeometric factor has fixed parameters. The divided difference at $z=\bar z$ is removable, so Cauchy estimates on a smaller bidisk prove normal convergence including the needed derivatives. The protected rational solution has the same uniformity, with the apparent diagonal poles canceled. Equivalently one can compare with the free theory at the same $N$, whose $\mathcal H$ itself is a fixed linear combination of three rational functions with coefficients (2).
 
 ## A positive crossing functional
 
@@ -160,7 +160,7 @@ $$
 $$
 Bounded $L$ is covered by any fixed radius in (1). This argument applies to the positive vacuum weights only.
 
-For the thermal cut of diameter $r_0\in(r_b,1)$ and in the notation of Komargodski `4, the consequence is
+For the thermal cut of diameter $r_0\in(r_b,1)$ and in the notation of Komargodski §4, the consequence is
 $$
 |H_N^\gamma(z_b)-1|
 \le C\big[1-(r_b/r_0)^2\big]^{-6}\sqrt{F_N(r_0)-1}.
