@@ -170,7 +170,7 @@ $$
  \le C_g'\limsup_{r\downarrow0}r^{-3}\mu_Y(B_r\cap\{\omega\ne0\}).
  \tag{8}
 $$
-In fact if the first density is bounded by $M$ at all sufficiently small radii, the ball of radius $1/\Lambda$ contributes at most $M\|\widehat g\|_\infty^2$, and the successive doubled shells are bounded by $C M\,2^{5j}(1+2^j)^{-8}$. The remaining tail vanishes at fixed rank and cutoff. The last inequality uses $\omega(1-e^{-\omega})\le C\omega^2$ near zero. Formula (8) is useful when no differentiable spectral density exists.
+In fact if the first density is bounded by $M$ at all sufficiently small radii, the ball of radius $1/\Lambda$ contributes at most $M\|\widehat g\|_\infty^2$, and the successive doubled shells are bounded by $C M\,2^{5j}(1+2^j)^{-8}$. The remaining tail vanishes at fixed rank and cutoff. The last inequality uses $\omega(1-e^{-\omega})\le C\omega^2$ near zero. The first comparison also reverses up to a constant. Indeed $|\widehat g|\ge1/2$ on some fixed ball of radius $b>0$ by unit normalization, so $\mathcal J_{\Lambda,g}(Y)\ge\Lambda^5\nu_Y(B_{b/\Lambda})/4$. Thus its upper limit tests precisely the upper density with power five in (8), without requiring a differentiable spectral density.
 
 There is also a version with a **limit inferior** and an explicit logarithmic cost. For $w>0$,
 $$
@@ -266,7 +266,7 @@ $$
             \mathcal J_{\Lambda,g}(Y_{N,L}).
  \tag{12}
 $$
-Equations (8), (9) or the independent estimate (10) can replace the last seminorm by the corresponding spectral condition. The order of limits is essential. All energies that are exactly equal are combined in the source, and the low transfer refers to *thermal* energy differences, independently of the radial energies used to prepare $Y_{N,L}$. It is permissible to change the smooth unit-integral smearing of each tested primary, since only its mean dilation response is used on the left. The [vacuum control of the tests](source.md#main-construction) does not bound their thermal response in (12).
+Equations (8), (9) or the independent estimate (10) can replace the last seminorm by the corresponding spectral condition. The order of limits is essential. All energies that are exactly equal are combined in the source, and the low transfer refers to *thermal* energy differences, independently of the radial energies used to prepare $Y_{N,L}$. It is permissible to change the smooth unit-integral smearing of each tested primary, since only its mean dilation response is used on the left. One may also minimize the right-hand tests after adding any fixed local total derivatives with compact smearing at each $N,L$. Their mean dilation response vanishes by translation invariance and the commutator of dilations with translations. The [vacuum control of the tests](source.md#main-construction) does not bound their thermal response in (12).
 
 For the branch difference $\mathcal D_N$ the same estimate applies to $\sqrt{c_N}\,Y_L(z_b^E-u^E)$ with $w_N$ replaced by $w_N/c_N$. This version concerns only the difference. Equation (12) acts directly on the original local observable without a separate physical midpoint assumption.
 
