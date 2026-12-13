@@ -68,3 +68,7 @@ Atlas #116，[Uniform bounce-neighborhood holomorphy for the planar N=4 R-curren
 * 以上为纸面推导，部分分支、旋度、真空与光程论证经内部定向检查，真空求值有符号核算。新模型与无限塔未独立复核，无 Lean 核验。
 
 暂停前最后的**未证候选**是从条带芽直接做 [Krein 变换](https://arxiv.org/abs/0903.4778)。取 $r(t)=6t^m\int_0^t(t-s)C_\lambda(1/2+is)\,ds/\pi^3$，在 $[0,T]$ 上用核 $K(x,y)=r(|x-y|)$，记 $A(T)=[K(I+K)^{-1}](T,0)$。拟检验共同延拓是否等价于 $A$ 在同一管内亚纯，极点均为简单整数留数 $n$ 且正则部偶次系数至 $2|n|-2$ 消失。逆向思路是用 Volterra 对偶翻转 $A$ 的符号，再给 $r$ 加常数使正留数 $n$ 降为 $1-n$。经典首项给 $r(t)\sim[2\pi(1-t)]^{-1}$，预期 $(1-T)A(T)\to1/6$。此处仅留恢复线索，未完成证明或有限耦合检验。
+
+## 旧路径
+
+`input/` 保留读取时的原样，不随路径迁移改写；其中 research-discussion 的 `zoo/atlas/`、`zoo/lean/` 已撤销，现为 research-task 的 `task/research-swarm/atlas/`、`task/research-swarm/lean/`。
