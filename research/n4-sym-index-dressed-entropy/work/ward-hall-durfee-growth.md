@@ -55,7 +55,7 @@ $$
 \tag{6}
 $$
 
-When $r=0$, the transition is the deterministic $B_0$ step, which preserves Durfee size by [the zero-run formula](ward-hall-fermionic-zero-run.md#zero-valuation-block). Hence (6) also covers valuation zero.
+When $r=0$, the transition is the deterministic $B_0$ step, which preserves Durfee size by [the zero-run formula](ward-hall-fermionic-zero-run.md). Hence (6) also covers valuation zero.
 
 There is a shorter proof of monotonicity alone. If $D(\beta)<D(\alpha)=D$, row $D$ loses a cell, so $q\geq D$. But $\beta_q\geq\beta_{q+1}=q+r\geq q$ gives $D(\beta)\geq q$, a contradiction.
 
@@ -139,7 +139,7 @@ D_0j\leq2(\delta+V).
 \tag{10}
 $$
 
-This complements the [deterministic suffix bound](ward-hall-fermionic-zero-run.md#total-suffix-length): it pays for a long path at high initial Durfee rank using endpoint loss or positive valuation.
+This complements the [deterministic suffix bound](ward-hall-fermionic-zero-run.md): it pays for a long path at high initial Durfee rank using endpoint loss or positive valuation.
 
 ## Remaining gap
 
