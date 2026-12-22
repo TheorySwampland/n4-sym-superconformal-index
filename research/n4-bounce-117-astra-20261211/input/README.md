@@ -2,7 +2,7 @@
 
 ## 原题
 
-2026-12-12 UTC 核对 [Atlas 官方 #117][atlas]。[题面](problem.md)保留英文原文，仅将六处相对链接指向同版官方文件。官方 `main` 的 HEAD 为 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`（2026-11-16 UTC），由 `git ls-remote`、GitHub tree API 和本机 `TopicRef/theoretical-physics-research-atlas` 的 Git 对象交叉核对。题面 Git blob 为 `c26b091c908e776fba2a4761d463ecff34274c44`，原文件 SHA-256 为 `6dcfea3876c8335fae382b0c31b065f4834108f9a645fc2b8ec06ebadb9ac3c7`。
+2026-12-12 UTC 核对 [Atlas 官方 #117][atlas]。[题面](problem.md)保留英文原文，仅将六处相对链接指向同版官方文件。官方 `main` 的 HEAD 为 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`（2026-11-16 UTC），由 `git ls-remote`、GitHub tree API 和本机 `TopicRef/theoretical-physics--problem-atlas--chimingchang` 的 Git 对象交叉核对。题面 Git blob 为 `c26b091c908e776fba2a4761d463ecff34274c44`，原文件 SHA-256 为 `6dcfea3876c8335fae382b0c31b065f4834108f9a645fc2b8ec06ebadb9ac3c7`。
 
 * 同路径旧提交 `c239c9dc470205da00724fa3d3b5600855714993` 的 blob 相同。[Comparator 的题面][local]与[旧单元原题][old]逐字相同，SHA-256 为 `698158fdc484c222c21e940baef749462fc202d4b398c8776857c2aa826ca6e8`。将官方原文链接转成旧账号和旧提交的绝对地址后与二者字节一致。没有数学差异。
 * [准入审计][audit]的条件命题、[11 月 15 日文献审计][update]的 #116、#117 行和官方 issue/PR 1–5 未给 #117 新增条件或勘误。官方最后一次合并修改 #109。题面所称 v2 最新限于原审计日期。

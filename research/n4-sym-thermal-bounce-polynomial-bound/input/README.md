@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #117](117-finite-n-thermal-bounce-polynomial-bound.md) | [theoretical-physics-research-atlas](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/117-finite-n-thermal-bounce-polynomial-bound.md)，提交 `c239c9d` | 本次研究目标的依据 |
+| [Physics Atlas #117](117-finite-n-thermal-bounce-polynomial-bound.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/117-finite-n-thermal-bounce-polynomial-bound.md)，提交 `c239c9d` | 本次研究目标的依据 |
 | [*Fate of Bouncing Singularities at Finite $G_N$*](arxiv-2609.31309v2/source/Mainv2.tex) | [arXiv:2609.31309v2](https://arxiv.org/abs/2609.31309v2) | 参考；题面的有限 N 解析延拓与振幅上界基线 |
 | [*Bouncing geodesics, black hole singularities, and singularities of thermal correlators*](arxiv-2603.15598v3/source/draft.tex) | [arXiv:2603.15598v3](https://arxiv.org/abs/2603.15598v3) | 参考；题面的经典引力 bounce 基线 |
 | [*Analytic thermal bootstrap meets holography*](arxiv-2510.20894v2/source/Draftv2.tex) | [arXiv:2510.20894v2](https://arxiv.org/abs/2510.20894v2) | 参考；整数维数的共振对数项 |
