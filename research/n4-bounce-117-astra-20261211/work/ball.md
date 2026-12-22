@@ -114,6 +114,6 @@ $$
 |H_N^\gamma(z_b)-1|
 \le C\,[1-(r_b/(2R))^2]^{-6}\sqrt{\mathcal R_N(R)-1}.
 $$
-For example $2R=r_b e^{1/N}$ loses only $O(N^6)$ in this inequality. The unitary radial phase is inserted at each finite $N$. This sufficient bound still drops inter-energy cancellations. It is the unfiltered projection of the [earlier mixed norm](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/monodromy-operator.md), now with the vacuum factor controlled.
+For example $2R=r_b e^{1/N}$ loses only $O(N^6)$ in this inequality. The unitary radial phase is inserted at each finite $N$. This sufficient bound still drops inter-energy cancellations. It is the unfiltered projection of the [earlier mixed norm](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/monodromy-operator.md), now with the vacuum factor controlled.
 
 Neither (3) nor (7) bounds (8) polynomially. In particular (3) uses two vacuum regions, while (7) compares the thermal state to the vacuum on one region. The density and ordering conditions in the two calculations cannot be exchanged by identifying their Rényi orders.

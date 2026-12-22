@@ -6,7 +6,7 @@ The local core problem is different from the radial Penrose limit. The latter is
 
 ## Classical current equation
 
-Use the classical AdS5 planar black-brane geometry underlying the supplied [thermal product benchmark](../input/arxiv-2304.12339v2/source/submission.tex), with its AdS and horizon scales restored:
+Use the classical AdS5 planar black-brane geometry underlying the supplied [thermal product benchmark](../input/arxiv-2304.12339v2/README.md), with its AdS and horizon scales restored:
 
 \[
 ds_5^2=-F(r)dt^2+\frac{dr^2}{F(r)}
@@ -176,7 +176,7 @@ At finite \(\widehat r=O(1)\), omitted string corrections are order one. This di
 
 There are proposed nonsingular Kasner completions in the string-cosmology literature. For example, [Revisiting Schwarzschild black hole singularity through string theory, arXiv:2402.05870v3](https://arxiv.org/html/2402.05870v3) uses the anisotropic Hohm–Zwiebach action, with a bosonic-string example. Its discussion after equation (6) states that the higher coefficients beyond those displayed are unknown; equations (22)–(24) leave resummation parameters free after matching the known coefficients. Such a construction does not determine the exact type-IIB completion or the current response in this problem. Regularity of a selected metric also would not by itself prove the required complex-frequency estimate.
 
-The exact cigar result in the supplied [stringy-resolution source](../input/arxiv-2610.12311v1/source/paper-draft.tex) has an independently known reflection coefficient, which is precisely the additional ingredient absent here. Its nonlinear frequency phase and contour estimate cannot be inferred merely from the existence of a small core or copied to the radial AdS current.
+The exact cigar result in the supplied [stringy-resolution source](../input/arxiv-2610.12311v1/README.md) has an independently known reflection coefficient, which is precisely the additional ingredient absent here. Its nonlinear frequency phase and contour estimate cannot be inferred merely from the existence of a small core or copied to the radial AdS current.
 
 ## Consequence for the continuation problem
 

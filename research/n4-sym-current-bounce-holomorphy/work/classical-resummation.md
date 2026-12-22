@@ -13,7 +13,7 @@ R(t)=-i\theta(t)\int d^3x\,
 G_R(\nu)=\int_0^\infty dt\,e^{i\nu t}R(t).
 \]
 
-Consequently \(\rho(\nu)=-2\operatorname{Im}G_R(\nu+i0)\) and the separated vacuum response is \(R_{\rm vac}(t)=4A/(\pi t^3)\) for \(t>0\). With the positive Euclidean spatial-current convention, \(G_R(iq)=-G_E(q)\), modulo contact terms. These signs are the opposite of the retarded convention in [A thermal product formula, section 9.2](../input/arxiv-2304.12339v2/source/submission.tex); the spectral response and two-sided function are unchanged.
+Consequently \(\rho(\nu)=-2\operatorname{Im}G_R(\nu+i0)\) and the separated vacuum response is \(R_{\rm vac}(t)=4A/(\pi t^3)\) for \(t>0\). With the positive Euclidean spatial-current convention, \(G_R(iq)=-G_E(q)\), modulo contact terms. These signs are the opposite of the retarded convention in [A thermal product formula, section 9.2](../input/arxiv-2304.12339v2/README.md); the spectral response and two-sided function are unchanged.
 
 The exact retarded frequency function in these conventions is
 

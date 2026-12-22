@@ -4,7 +4,7 @@ The supplied infinite-coupling spectral response has a normally convergent merom
 
 ## Source and convention
 
-The authoritative observable, current normalization, and domain are fixed in the [problem statement](../input/116-planar-n4-current-bounce-holomorphy.md). The classical spectral formula is [A thermal product formula, section 9.2](../input/arxiv-2304.12339v2/source/submission.tex), equation labelled `rcurrentswightman` (Eq. (111) in the cited version). Its dimensional convention is \(\beta=2\pi\). The exact time-domain representation in [Bouncing off a stringy singularity, section 2.1](../input/arxiv-2511.09616v1/source/draft.tex), equations labelled `cspecial` and `eq:geng12k` (Eqs. (18)–(19)), uses \(\beta=2\sqrt{2}\pi\). The derivation below instead uses the problem's dimensionless variables \(z=t/\beta\) and \(\nu=\beta\omega\), retaining an explicit Fourier normalization:
+The authoritative observable, current normalization, and domain are fixed in the [problem statement](../input/116-planar-n4-current-bounce-holomorphy.md). The classical spectral formula is [A thermal product formula, section 9.2](../input/arxiv-2304.12339v2/README.md), equation labelled `rcurrentswightman` (Eq. (111) in the cited version). Its dimensional convention is \(\beta=2\pi\). The exact time-domain representation in [Bouncing off a stringy singularity, section 2.1](../input/arxiv-2511.09616v1/README.md), equations labelled `cspecial` and `eq:geng12k` (Eqs. (18)–(19)), uses \(\beta=2\sqrt{2}\pi\). The derivation below instead uses the problem's dimensionless variables \(z=t/\beta\) and \(\nu=\beta\omega\), retaining an explicit Fourier normalization:
 
 \[
 C_\infty(z)=\int_{\mathbb R}\frac{d\nu}{2\pi}\,e^{-i\nu z}f_\infty(\nu),

@@ -112,7 +112,7 @@ R symmetry further restricts the thermal one-point function to singlet operators
 
 ## Probe-specific norm route
 
-The radial-state representation in [Komargodski's supplied source](../input/arxiv-2609.31309v2/source/Mainv2.tex), equations labeled `eq:Fdefinition` through `eq:bound`, gives
+The radial-state representation in [Komargodski's supplied source](../input/arxiv-2609.31309v2/README.md), equations labeled `eq:Fdefinition` through `eq:bound`, gives
 
 $$
 H_N(re^{i\theta})=\langle\Psi_N|e^{i\theta D_N}|u_N\rangle,
@@ -213,7 +213,7 @@ The two spectral coefficients are $(2+c+c^{-1})/2$ and $(2-c-c^{-1})/2$, so they
 For the actual external dimension three, the assumptions cannot be promoted to a theorem merely by invoking a formal $[T^n]$ label.
 
 * In the Gaussian theory, $O_3\times O_3$ has at most six elementary letters. Its overlap with a jointly normal-ordered pure $n$-stress product in the $2n$-letter sector is exactly zero for $n>3$. Derivatives and free conformal-primary projection preserve letter number. This observation does not apply to interacting mixed eigenoperators, but it rules out a proof based only on the protected external dimension or a fixed number of elementary fields.
-* The supplied [integer-dimension calculation](../input/arxiv-2510.20894v2/source/sections/blackbranev2.tex), equations labeled `eq:a84` through `eq:a80`, gives $a_{8,4}(\Delta_\phi=3)=17\tilde f_0^2/13440\ne0$, while the spin-two and scalar coefficients have resonance poles. Its later regularized infinite tower supports the plausibility of arbitrarily high multistress contributions in the classical approximation, but does not identify exact isolated finite-$N$ eigenstates with the required alignment.
+* The supplied [integer-dimension calculation](../input/arxiv-2510.20894v2/README.md), equations labeled `eq:a84` through `eq:a80`, gives $a_{8,4}(\Delta_\phi=3)=17\tilde f_0^2/13440\ne0$, while the spin-two and scalar coefficients have resonance poles. Its later regularized infinite tower supports the plausibility of arbitrarily high multistress contributions in the classical approximation, but does not identify exact isolated finite-$N$ eigenstates with the required alignment.
 * At $\Delta_\phi=3$, multistress dimensions $4n$ overlap double-trace dimensions $6+2m+J$. For every $n\geq3$, even the leading-twist spin-$2n$ component is degenerate in the classical limit with $[OO]_{n-3,2n}$, since $6+2(n-3)+2n=4n$. Mixing can change the naive $c_N^{-n}$ vacuum weight even at fixed $n$. The conditional argument is deliberately expressed through exact spectral projectors and alignment rather than through an unqualified factorization formula for a formal composite.
 
 Under the stated fixed-$n$ assumptions, therefore, a polynomial bound on $F_{u,N}$ is impossible even though a polynomial bound on the requested endpoint may hold. Establishing or evading those assumptions is a test of the norm route, not a test of the original proposition. The signed or spectrally clustered estimate remains the more flexible candidate because it can retain the cancellation displayed in the model.

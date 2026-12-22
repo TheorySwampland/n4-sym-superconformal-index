@@ -6,7 +6,7 @@ The strictly derived Maxwell/five-form equations of Waeber–Schäfer admit an e
 
 ## Strict coupled equation
 
-Start from [1804.01912v3, equations labelled `finaleq1` and `finaleq2`](../input/arxiv-1804.01912v3/source/paperv3.tex), derived by varying the corrected Maxwell/five-form system. The single equation labelled `eq:eomfinal` will be recovered below from this strict system, rather than assumed on the strength of its separately qualified derivation in the source.
+Start from [1804.01912v3, equations labelled `finaleq1` and `finaleq2`](../input/arxiv-1804.01912v3/README.md), derived by varying the corrected Maxwell/five-form system. The single equation labelled `eq:eomfinal` will be recovered below from this strict system, rather than assumed on the strength of its separately qualified derivation in the source.
 
 Set spatial momentum to zero and write
 

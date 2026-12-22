@@ -27,7 +27,7 @@ The starting identities and coefficient bounds are [the projected assembly](gian
 
 For \(r\ge2\), \(I_r\) is the complete original \(SU(r)\) index. The algebraic endpoint conventions are \(I_0=(1-x)e^{-G}\) and \(I_1=1\). Every fixed scalar/transverse coefficient in the formulas below involves only finitely many terms.
 
-The stable-index coefficient bound used below is imported at its recorded evidence status from [the pinned Fredholm normalization estimate](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/cumulative-fredholm-upper-41.md), equations (6)–(7), and its linked stable-factor proof. No numerical certificate or old proof was rerun.
+The stable-index coefficient bound used below is imported at its recorded evidence status from [the pinned Fredholm normalization estimate](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/cumulative-fredholm-upper-41.md), equations (6)–(7), and its linked stable-factor proof. No numerical certificate or old proof was rerun.
 
 The earlier [stable-transform note](projected-wrapping-transform.md) remains valid with its stated cumulative localization; it is not promoted to a local lower bound here.
 

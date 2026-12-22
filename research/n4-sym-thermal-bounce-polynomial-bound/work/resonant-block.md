@@ -140,7 +140,7 @@ This reasoning uses fixed-order thermal factorization and the leading strong-cou
 
 ## Classical logarithmic datum
 
-The supplied [integer-dimension source](../input/arxiv-2510.20894v2/source/sections/blackbranev2.tex), equations `eq:a84`, `eq:a82`, `eq:a80`, gives
+The supplied [integer-dimension source](../input/arxiv-2510.20894v2/README.md), equations `eq:a84`, `eq:a82`, `eq:a80`, gives
 
 $$
 \operatorname*{Res}_{\Delta_\phi=3}a_{8,4}=0,

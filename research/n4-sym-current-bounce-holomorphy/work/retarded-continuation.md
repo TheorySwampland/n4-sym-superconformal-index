@@ -26,7 +26,7 @@ C_\lambda(x+i/2-i0)-C_\lambda(x-i/2+i0)
 
 The first boundary value is the spatial integral of \(\langle j_1(x)j_1(0)\rangle\); the second is that of \(\langle j_1(0)j_1(x)\rangle\). Thus (1) fixes the sign without a Fourier convention ambiguity. The boundary values must have the usual distributional, locally polynomial growth needed for analytic gluing. Holomorphy on the open strip alone, as an abstract assumption about a function, does not include this boundary regularity.
 
-These conventions agree with the definitions and commutator discontinuity in [OPE = QNM, section 2](../input/arxiv-2607.24909v1/source/draft.tex), source lines 272–301, equations labelled `GRdisc`, `discdef`, and `GRGE`. The application here is to the exact planar current, whereas the paper's displayed general derivation starts with a scalar.
+These conventions agree with the definitions and commutator discontinuity in [OPE = QNM, section 2](../input/arxiv-2607.24909v1/README.md), source lines 272–301, equations labelled `GRdisc`, `discdef`, and `GRGE`. The application here is to the exact planar current, whereas the paper's displayed general derivation starts with a scalar.
 
 ## Common domain criterion
 
@@ -167,13 +167,13 @@ would establish the entire allowed width \(\epsilon=1/8\), because
 \tag{12}
 \]
 
-The Abel-summation mechanism is the one used for the local scalar thermal OPE in [Fate of Bouncing Singularities at Finite \(G_N\), section 2](../input/arxiv-2609.31309v1/source/main.tex), source lines 309–357, equations labelled `eq:abel-finite`, `eq:abel`, and `eq:abel-error`. Applying it to (7) is valid once the stated hypotheses hold. The source does not establish those hypotheses for the planar current.
+The Abel-summation mechanism is the one used for the local scalar thermal OPE in [Fate of Bouncing Singularities at Finite \(G_N\), section 2](../input/arxiv-2609.31309v1/README.md), source lines 309–357, equations labelled `eq:abel-finite`, `eq:abel`, and `eq:abel-error`. Applying it to (7) is valid once the stated hypotheses hold. The source does not establish those hypotheses for the planar current.
 
 ## Spatial integration gap
 
 The local-scalar theorem starts at zero spatial separation with a Euclidean series that converges for real separation \(0<r<\beta\). It does not directly control an integral over all spatial separations. The required tensor derivation is now supplied in [the conserved-current projection](current-tensor.md): the complete zero-momentum spatial-current retarded germ is one third of the retarded Euclidean trace. This gives a scalar harmonic expansion for inversion, conditional on its angular analyticity and growth assumptions. It does not provide the missing planar limit or sum-integral bounds.
 
-Microcausality offers a useful change of observable: on the real positive-time axis the commutator vanishes for \(|\mathbf x|>u\), so the retarded spatial integral is restricted to the causal ball. This is the representation in [OPE = QNM](../input/arxiv-2607.24909v1/source/draft.tex), source lines 291–340. It still requires control of the lightcone boundary \(|\mathbf x|=u\), including distributional terms, in order to interchange the OPE sum, the discontinuity, and the spatial integral. The spin-dependent angular factors and their sum also have to be controlled. Convergence of the local Euclidean series at \(\mathbf x=0\) proves none of these interchanges.
+Microcausality offers a useful change of observable: on the real positive-time axis the commutator vanishes for \(|\mathbf x|>u\), so the retarded spatial integral is restricted to the causal ball. This is the representation in [OPE = QNM](../input/arxiv-2607.24909v1/README.md), source lines 291–340. It still requires control of the lightcone boundary \(|\mathbf x|=u\), including distributional terms, in order to interchange the OPE sum, the discontinuity, and the spatial integral. The spin-dependent angular factors and their sum also have to be controlled. Convergence of the local Euclidean series at \(\mathbf x=0\) proves none of these interchanges.
 
 [Causal integration and the high spin convergence cost](causal-integration.md) computes this issue explicitly: a dimension-three scalar harmonic has an integration weight with exponential rate approaching \(2^\Delta\) when angular degree approaches dimension. It gives an absolute weighted criterion for an ordinarily integrable sector and distinguishes the required current tensor projection and resonance terms. This prevents a direct inference from the local Euclidean radius \(\beta\) to the integrated radius greater than \(\beta/\sqrt2\). A disk-radius obstruction can lie on the imaginary axis, so failure of that sufficient criterion still leaves the requested corridor continuation possible.
 
@@ -194,7 +194,7 @@ M_{N,r_0}=\sup_L\left|
 
 Convergence makes this finite for each fixed \(N\). Passing to a planar continuation by a normal-family argument would require suitable bounds uniform in \(N\) on compact subsets of the extended domain. The physical-input assumption in the problem supplies locally uniform convergence only on \(S\). It supplies no bound on (13).
 
-Spectral positivity does not turn (13) into a positive sum. Thermal OPE coefficients contain a vacuum OPE coefficient multiplied by a thermal one-point function and can have either sign. The usual KMS estimate controls the complete correlator, whereas (13) controls a dimension projection of its OPE. The source explicitly distinguishes these quantities: [Fate of Bouncing Singularities at Finite \(G_N\)](../input/arxiv-2609.31309v1/source/main.tex), source lines 193–216 and 349–362. It also explains that the classical limit can have a regular physical-sheet correlator while its dimension-ordered OPE fails beyond the bounce radius; source lines 224–239 and 412.
+Spectral positivity does not turn (13) into a positive sum. Thermal OPE coefficients contain a vacuum OPE coefficient multiplied by a thermal one-point function and can have either sign. The usual KMS estimate controls the complete correlator, whereas (13) controls a dimension projection of its OPE. The source explicitly distinguishes these quantities: [Fate of Bouncing Singularities at Finite \(G_N\)](../input/arxiv-2609.31309v1/README.md), source lines 193–216 and 349–362. It also explains that the classical limit can have a regular physical-sheet correlator while its dimension-ordered OPE fails beyond the bounce radius; source lines 224–239 and 412.
 
 A simple mathematical example shows why a bound on the complete function cannot by itself bound its dimension-ordered partial sums. Fix \(a>0\) and a branch of \(\log r\), and let
 
@@ -233,8 +233,8 @@ a ratio on a manifold made by gluing two thermal exteriors. The source expects \
 
 ## Limitation of QNM reconstruction
 
-The QNM representation in [OPE = QNM](../input/arxiv-2607.24909v1/source/draft.tex), source lines 358–372, assumes meromorphy with a complete pole sum. Its large-overtone discussion then assumes an asymptotic line of poles and obtains the associated wedge and bounce locations; see source lines 733–779. Those are conditional asymptotic tools, not a determination of the exact finite-coupling current spectrum.
+The QNM representation in [OPE = QNM](../input/arxiv-2607.24909v1/README.md), source lines 358–372, assumes meromorphy with a complete pole sum. Its large-overtone discussion then assumes an asymptotic line of poles and obtains the associated wedge and bounce locations; see source lines 733–779. Those are conditional asymptotic tools, not a determination of the exact finite-coupling current spectrum.
 
-[Analytic thermal bootstrap in momentum space](../input/arxiv-2607.24919v1/source/sections/Section_4.tex) likewise assumes a meromorphic retarded response in its first subsection, imposes asymptotic QNM data at source lines 307–335, and discusses unknown branch-cut discontinuities at lines 488–547. Its R-current application at lines 552 onward uses the classical digamma benchmark. It does not prove convergence of the exact finite-coupling OPE at \(r_0=7/8\), nor a common extension domain by another argument.
+[Analytic thermal bootstrap in momentum space](../input/arxiv-2607.24919v1/README.md) likewise assumes a meromorphic retarded response in its first subsection, imposes asymptotic QNM data at source lines 307–335, and discusses unknown branch-cut discontinuities at lines 488–547. Its R-current application at lines 552 onward uses the classical digamma benchmark. It does not prove convergence of the exact finite-coupling OPE at \(r_0=7/8\), nor a common extension domain by another argument.
 
 The most direct next target for this route is a bound on the exact integrated retarded OPE after summing the complete finite-coupling spectrum, or an exact retarded representation with controlled continuation through \(u_b=(1+i)/2\). Finite-order coefficients and low-lying QNMs do not supply that bound.

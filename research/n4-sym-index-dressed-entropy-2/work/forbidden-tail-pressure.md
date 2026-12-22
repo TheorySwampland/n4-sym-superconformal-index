@@ -129,7 +129,7 @@ The exact two-scalar unitary integral is
 \tag{11}
 \]
 
-This is an imported exact identity, recorded with its source in the pinned cache's [two-scalar pole note](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/two-scalar-pole-persistence.md). The SU index multiplies (11) by the rational prefactor in (8). The stable unitary gas on the same coefficient specialization is
+This is an imported exact identity, recorded with its source in the pinned cache's [two-scalar pole note](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/two-scalar-pole-persistence.md). The SU index multiplies (11) by the rational prefactor in (8). The stable unitary gas on the same coefficient specialization is
 
 \[
 \sigma\mathcal Z_\infty=

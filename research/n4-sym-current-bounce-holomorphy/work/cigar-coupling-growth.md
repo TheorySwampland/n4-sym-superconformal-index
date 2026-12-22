@@ -17,7 +17,7 @@ Thus no neighborhood of the old bounce can have a locally polynomial bound in \(
 
 ## Exact kernel and normalization
 
-Use the physical sheet and frequency convention of [Stringy resolution of bouncing singularities, sections 3.2–3.4](../input/arxiv-2610.12311v1/source/paper-draft.tex). Write \(w=\hat\omega\), choose \(\nu(k)=1\), and put
+Use the physical sheet and frequency convention of [Stringy resolution of bouncing singularities, sections 3.2–3.4](../input/arxiv-2610.12311v1/README.md). Write \(w=\hat\omega\), choose \(\nu(k)=1\), and put
 
 \[
 q(w)=\sqrt{w^2-1}\sim w

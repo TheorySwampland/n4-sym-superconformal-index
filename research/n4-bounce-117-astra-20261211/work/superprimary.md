@@ -109,4 +109,4 @@ For any fixed small $\eta$, the auxiliary subset is eventually contained in the 
 Equations (1)–(2) isolate exactly the **long–long–BPS** three-point data to be estimated in the ordinary sphere prescription. The shortening conditions of the external multiplet are compatible with the result. They do not determine these heavy matrix elements. The [older homotopy calculation][homotopy] illustrates the independent long-sector coefficient. Neither the dimension of the fermionic factor nor the canonical count controls the phases of the continued test. No rank bound on [#117](../input/problem.md) follows here.
 
 [algebra]: https://arxiv.org/abs/hep-th/0609179
-[homotopy]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/supercharge-homotopy.md
+[homotopy]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/supercharge-homotopy.md

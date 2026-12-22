@@ -8,7 +8,7 @@ The root [ENTRY.md](../ENTRY.md) was read in full before work began. The researc
 
 The previous unit is read-only evidence at commit fa83ee2114784bf15feb4deebdc192b9a7d71d37. Its [report](../../n4-sym-index-dressed-entropy/output/report.md) was inspected selectively: current status, local coefficient theorem, geometric result, exact index result, benchmark, and relevant linked derivations. Its full cumulative report is much larger than the present batch's dependency set.
 
-The research-atlas-cache attempt is pinned at 3849a09b2b61bb6bf30c028093dedc8b27f6e213. Its [entry](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/ATTEMPT.md) and needed linked notes were read through the git show command in the local read-only clone. Its current worktree was not used in place of the pinned material.
+The research-atlas-cache attempt is pinned at 3849a09b2b61bb6bf30c028093dedc8b27f6e213. Its [entry](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/ATTEMPT.md) and needed linked notes were read through the git show command in the local read-only clone. Its current worktree was not used in place of the pinned material.
 
 The previous unit's resource pauses, route commitments, and additional restrictions were not imported as requirements. The present task follows its own entry.
 

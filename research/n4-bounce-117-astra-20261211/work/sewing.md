@@ -258,6 +258,6 @@ Indeed for any complex orthogonal matrix $Q$, $\Re(QF)$ is a local diffeomorphis
 
 In particular the squared separation cannot follow the required lift through the negative real axis. Equation (11) does not exclude Weyl-rescaled radial contours, deformations outside this class, or an intrinsically signed analytic continuation. The positive result of (5) and the norm loss of (1) concern a different, conformal sewing construction.
 
-[heavy]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/heavy-state-bound.md
+[heavy]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/heavy-state-bound.md
 [schur]: https://arxiv.org/pdf/1312.5344v3#page=53
 [ks]: https://arxiv.org/abs/2105.10161v1

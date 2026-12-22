@@ -230,7 +230,7 @@ Unitarity then yields the exact bound
 \tag{17}
 \]
 
-This is the thermal-exterior bound in the supplied [finite-central-charge analysis](../input/arxiv-2609.31309v1/source/main.tex), equations labelled \(eq:intro\text{-}bound\) and \(eq:intro\text{-}F\). Its exterior norm is a glued-manifold partition-function ratio. It is not \(\operatorname{Tr}\rho_{\beta,R}=1\).
+This is the thermal-exterior bound in the supplied [finite-central-charge analysis](../input/arxiv-2609.31309v1/README.md), equations labelled \(eq:intro\text{-}bound\) and \(eq:intro\text{-}F\). Its exterior norm is a glued-manifold partition-function ratio. It is not \(\operatorname{Tr}\rho_{\beta,R}=1\).
 
 An operator comparison makes the additional requirement explicit. At finite cutoff, with the local insertions suitably separated or smeared, let \(\Lambda\) map a radial state to its physical operator representative and set
 

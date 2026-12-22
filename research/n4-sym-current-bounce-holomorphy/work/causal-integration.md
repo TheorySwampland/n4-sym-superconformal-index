@@ -106,7 +106,7 @@ I_{\Delta,0}
 \tag{8}
 \]
 
-Equation (6) is a simplification, in this dimension and at \(k=0\), of the finite Gegenbauer sum in [OPE = QNM, appendix on the Fourier transform of thermal blocks](../input/arxiv-2607.24909v1/source/draft.tex), source lines 2086–2129, equation label **IDeltaJell**. The derivation above establishes it directly in the ordinarily integrable range (5).
+Equation (6) is a simplification, in this dimension and at \(k=0\), of the finite Gegenbauer sum in [OPE = QNM, appendix on the Fourier transform of thermal blocks](../input/arxiv-2607.24909v1/README.md), source lines 2086–2129, equation label **IDeltaJell**. The derivation above establishes it directly in the ordinarily integrable range (5).
 
 As a numerical check on this simplification, 40-digit quadrature of (4) at \((\Delta,J)=(5.5,0),(8.5,2),(16.25,8)\) agreed with (6) to relative error below \(1.4\times10^{-33}\). This check concerns the integration identity, not any SYM OPE data.
 

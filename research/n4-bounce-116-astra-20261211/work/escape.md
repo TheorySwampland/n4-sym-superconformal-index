@@ -14,7 +14,7 @@ Let $G^0$ be the free current reference of [the matrix comparison](comparison.md
    \qquad z=1/2+i(1-\delta),\qquad \delta\downarrow0 .
    \tag{1}
   $$
-  In particular the limiting function cannot extend to any of the requested neighborhoods. The negative powers agree with [the classical benchmark](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/classical-benchmark.md). No meromorphicity of the residual term is asserted. The zero perturbation gives the regular alternative.
+  In particular the limiting function cannot extend to any of the requested neighborhoods. The negative powers agree with [the classical benchmark](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/classical-benchmark.md). No meromorphicity of the residual term is asserted. The zero perturbation gives the regular alternative.
 
 This strengthens a methodological warning from [the scalar construction for #117](../../n4-bounce-117-astra-20261211/work/locality.md), commit `567aa2daf0cf4b1bc30bfc61e94f55f675535190`. Here the obstruction is a singularity of the **strip limit** of the spatially integrated current. Blowup of a sequence of continued point values alone would not imply it. The construction uses a flat function of the radial separation, a product over thermal images, and simultaneous current matrix comparisons.
 

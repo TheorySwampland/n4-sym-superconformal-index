@@ -106,7 +106,7 @@ Sum, use (5), then (3) to obtain (2).
 
 Such local smooth vectors are dense in the form domain of $D$ in form norm. Choose a smaller diamond compactly contained in $M$ and smear its bounded operators with smooth probability densities on the conformal group supported sufficiently near the identity. The smeared operators belong to $M$ and the vectors are group-smooth. For a fixed smearing the map from arbitrary vectors to smoothed vectors is continuous into the graph norm of $D$, by differentiating the smearing. Use cyclicity on the smaller diamond, followed by smooth approximate identities acting on smooth vectors. Smooth vectors are a core here, for instance by the finite-energy core of the usual positive-energy representation. Lower semicontinuity of relative entropy now extends (2).
 
-[fusion]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/88d0dfa62a965d7a83dbfff5098c73639ff7fa62/research/n4-bounce-116-astra-20261211/work/fusion.md
+[fusion]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/88d0dfa62a965d7a83dbfff5098c73639ff7fa62/research/n4-bounce-116-astra-20261211/work/fusion.md
 [BL]: https://arxiv.org/abs/1909.02383
 [Araki]: https://doi.org/10.2977/prims/1195192744
 [Petz]: https://math.bme.hu/~petz/pdf/35variational.pdf

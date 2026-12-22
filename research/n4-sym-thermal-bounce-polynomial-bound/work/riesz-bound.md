@@ -47,7 +47,7 @@ and consequently
 \tag{2}
 \]
 
-The case $k=0$ is the supplied Abel bound from [Komargodski, section 3, equations labelled `eq:abel` and `eq:boundedpartials`](../input/arxiv-2609.31309v2/source/Mainv2.tex). The extension follows by integrating the partial sum before applying its Laplace transform.
+The case $k=0$ is the supplied Abel bound from [Komargodski, section 3, equations labelled `eq:abel` and `eq:boundedpartials`](../input/arxiv-2609.31309v2/README.md). The extension follows by integrating the partial sum before applying its Laplace transform.
 
 ### Proof
 

@@ -108,4 +108,4 @@ with $\mathcal D_N$ the signed branch change in [the strip identity](strip.md).
 
 A polynomial bound on $\Xi_\alpha$, on $p$ and on $R^{-1}$, and $L_q(R)=O(p\log c_N)$ at just this $q$ suffice for the physical comparison and a polynomial bound on every polynomial real-frequency interval. In the [finite contour theorem](sector.md) this would control the **mass** hypothesis for a polynomial cutoff. It would leave the complex-measure approximation and its variation. There is no argument here that replaces those hypotheses by positivity of the real measure.
 
-[localization]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/shrinking-ball-midpoint.md
+[localization]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/shrinking-ball-midpoint.md

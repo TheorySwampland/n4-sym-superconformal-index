@@ -23,7 +23,7 @@ $$
 | [正色散和式](../work/dispersion.md) | 对平移了维数的三个通道，非负矩之和为 $\frac{42\pi^2}{5}(124a+9b)$，$a=9/(N^2-1)$，$b=18(N^2-12)/[(N^2-4)(N^2-1)]$。有限部保留自由理论移位能量 6、8 的贡献。 |
 | [共振窗](../work/window.md) | 对角真空四点与同秩自由四点在紧集之差为 $O(1/c_N)$。按最近偶整数分窗，窗质量变化和带符号一阶位移均有 $C(1+n)^k/c_N$ 的估计。 |
 
-利用 [#116 的正迭代](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/2332fa7fc73b9b00d709e742b31339e074333890/research/n4-bounce-116-astra-20261211/work/positive.md)，[三次场欧氏符号定理](../work/sign.md)给出
+利用 [#116 的正迭代](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/2332fa7fc73b9b00d709e742b31339e074333890/research/n4-bounce-116-astra-20261211/work/positive.md)，[三次场欧氏符号定理](../work/sign.md)给出
 $$
  \mathcal G_O(z,\bar z)\le \mathcal G_O^0(z,\bar z),\qquad
  \|\mathcal G_O-\mathcal G_O^0\|_{C^k(K)}\le C_{k,K}/c_N
@@ -114,7 +114,7 @@ $$
 
 可以进一步把物理幅度问题拆成两次比较。取球区域真空的对称 $L_p$ 范数，$\Xi_\alpha$ 为同一半球内三个分离小球的真空正算符乘积期望除以各自对称 $L_2$ 范数之积的上确界。它只要求乘积测试。这里需要标准共形局域代数、模作用及场的相容性输入。
 
-* [熵不等式](../work/entropy.md)在紧致共形能量 $D$ 有限时给任意单位向量 $D_M(\psi\Vert\omega)\le 6\pi\cot\alpha\,\langle D\rangle_\psi+2\log\Xi_\alpha$。不要求向量在球外与真空一致。用在热外态时给出小半径微分不等式。另有只用球面配分函数的任意态双球互信息界。若已有原初场的绝对三点和，可直接用 [#116 的融合估计](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/88d0dfa62a965d7a83dbfff5098c73639ff7fa62/research/n4-bounce-116-astra-20261211/work/fusion.md)。
+* [熵不等式](../work/entropy.md)在紧致共形能量 $D$ 有限时给任意单位向量 $D_M(\psi\Vert\omega)\le 6\pi\cot\alpha\,\langle D\rangle_\psi+2\log\Xi_\alpha$。不要求向量在球外与真空一致。用在热外态时给出小半径微分不等式。另有只用球面配分函数的任意态双球互信息界。若已有原初场的绝对三点和，可直接用 [#116 的融合估计](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/88d0dfa62a965d7a83dbfff5098c73639ff7fa62/research/n4-bounce-116-astra-20261211/work/fusion.md)。
 * [对称矩界](../work/contract.md)把 [Wang 的有限维结果](https://arxiv.org/abs/2611.21411)中的条带方法用于一般局域代数。元场维数 $d$ 固定时，对称 $L_p$ 范数至多为 $\Xi_\alpha^{1-2/p}(\cot(\pi/(2p)))^{6d\cot\alpha}$ 倍对称 $L_2$ 范数。
 * [单侧场估计](../work/transfer.md)按模频率带先提高矩阶，再去掉左权。设 $p>1$ 且 $L_q(R)$ 为半径 $R\le1$ 内普通热态相对真空的 sandwiched Rényi 散度，$q=p/(p-1)$。真实局域三次场谱满足
   $$

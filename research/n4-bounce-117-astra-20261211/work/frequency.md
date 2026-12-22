@@ -105,7 +105,7 @@ $$
 $$
 whenever finite, omitting zero weights. This last step loses signed cancellations and is optional. With $D_0=0$ and [spatial transfer](midpoint.md) the $\mathcal J_r$ term in (5) may also be omitted.
 
-[current]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/711abc6e9b26d050af23c197563142a3692b24b7/research/n4-bounce-116-astra-20261211/work/window.md
+[current]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/711abc6e9b26d050af23c197563142a3692b24b7/research/n4-bounce-116-astra-20261211/work/window.md
 
 ## Size of the positive weight for the actual probe
 

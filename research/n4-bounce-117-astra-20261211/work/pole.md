@@ -78,5 +78,5 @@ Thus there are at least two good integers uniformly in $q_0$. This proves the re
 
 For [#117](../input/problem.md) this specifies a concrete family of excluded neighborhoods in a **positive** test of the exact plasma. If the measured weight on compact subsets of their complement is polynomial at each fixed label, the test does not charge the weights in sufficiently small fixed neighborhoods of any of the classical poles. The classical spectrum itself supplies no bound on the exact off-pole measure. In particular the order of limits in the proof of [mode (2)](mode.md) takes bounded spectral windows and subsequences of the actual normalized correlators first, and only then compares the integer labels of the limiting data. No WKB interchange involving the rank or the coupling has been made.
 
-[old]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/geometric-midpoint.md
-[screen]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/charged-screening.md
+[old]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/geometric-midpoint.md
+[screen]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/charged-screening.md

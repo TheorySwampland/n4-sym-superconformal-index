@@ -202,4 +202,4 @@ Now apply (3), the removal of the two unselected sectors by (4), and the uniform
 
 No matrix element of the form $\langle a|O(t)O(0)|a\rangle$ has been continued out of its physical domain. Large heavy-state prefactors in the [earlier mixed-channel comparison][old] therefore do not enter (2). Conversely (2) by itself supplies neither a polynomial bound on the physical amplitude in rank nor the required cancellation after the frequency test. In particular, total variation is used before the finite test and the flat limit. Its error has no stated rate uniform in rank or in a test length tending to infinity along that limit.
 
-[old]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/heavy-state-bound.md
+[old]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/heavy-state-bound.md

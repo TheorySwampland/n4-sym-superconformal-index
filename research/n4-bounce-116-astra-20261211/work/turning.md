@@ -34,7 +34,7 @@ Thus this model is regular at the old point itself for every sufficiently small 
 
 ## Liouville coordinate and normalization
 
-Use $u=q^2$ and the integrating factors $a_\gamma(u),b_\gamma(u)$ of [the exterior model, (3)–(4)](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/exterior-resolvent-bound.md#a-fixed-temperature-operator-family). In this paragraph only these two letters with an argument denote Sturm–Liouville coefficients. Define
+Use $u=q^2$ and the integrating factors $a_\gamma(u),b_\gamma(u)$ of [the exterior model, (3)–(4)](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/exterior-resolvent-bound.md#a-fixed-temperature-operator-family). In this paragraph only these two letters with an argument denote Sturm–Liouville coefficients. Define
 $$
  x=\frac1\pi\int_0^q \frac{\sqrt{1+\gamma c(s^2)}}{1-s^4}\,ds,\qquad
  p=(a_\gamma b_\gamma)^{1/4}
@@ -53,7 +53,7 @@ $$
              =-\frac{\pi^2}{3}\mathcal R^{\rm w}_\gamma(t).
  \tag{4}
 $$
-Indeed the Fourier transform of the bracket with $-i$ is $-2i\sinh(\nu_{\rm freq}/2) f_\gamma(\nu_{\rm freq})$. The causal wave response minus its time reverse has transform $2i$ times the imaginary part of the frequency solution. The incoming real-frequency solution is the boundary value of the retarded one by the positive exterior operator, including at zero by the regular source there. The wave response is tempered, for example by the polynomial exterior resolvent bound with inverse powers of the imaginary shift in [the exterior analysis](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/exterior-resolvent-bound.md). Equivalently the retarded inverse of the nonnegative spatial operator with the two fixed source lifts has at most polynomial growth on translates of compact tests, by the $L^2$ sine bound. No zero-frequency subtraction affects (4).
+Indeed the Fourier transform of the bracket with $-i$ is $-2i\sinh(\nu_{\rm freq}/2) f_\gamma(\nu_{\rm freq})$. The causal wave response minus its time reverse has transform $2i$ times the imaginary part of the frequency solution. The incoming real-frequency solution is the boundary value of the retarded one by the positive exterior operator, including at zero by the regular source there. The wave response is tempered, for example by the polynomial exterior resolvent bound with inverse powers of the imaginary shift in [the exterior analysis](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/exterior-resolvent-bound.md). Equivalently the retarded inverse of the nonnegative spatial operator with the two fixed source lifts has at most polynomial growth on translates of compact tests, by the $L^2$ sine bound. No zero-frequency subtraction affects (4).
 
 Thus at positive real $t$ the holomorphic wave germ from [the separated response theorem](front.md#analyticity-of-a-separated-wave-response) carries the physical strip across its upper edge. Explicitly in $0<\Im t<1$ one uses
 $$

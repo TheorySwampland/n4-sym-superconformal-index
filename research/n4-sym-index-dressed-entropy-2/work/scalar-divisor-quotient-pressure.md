@@ -50,7 +50,7 @@ For any finite-dimensional coefficient representation \(R\), the total multiplic
 
 Indeed, on the semisimple part the harmonic multiplicity of an irreducible is its zero-weight multiplicity, and the central invariant condition only reduces the result. All harmonic scalar degrees are nonnegative. Consequently their weighted sum at \(0<r<1\) is at most the total in (4).
 
-These are the Kostant separation and multiplicity inputs already recorded in [scalar-module.md at the input-pinned commit](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-module.md). The present application uses only the total harmonic multiplicity, not that note's degree bound. The latter can be cubic in the macroscopic regime and is not shortened here.
+These are the Kostant separation and multiplicity inputs already recorded in [scalar-module.md at the input-pinned commit](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-module.md). The present application uses only the total harmonic multiplicity, not that note's degree bound. The latter can be cubic in the macroscopic regime and is not shortened here.
 
 Every block Levi in \(\mathfrak{sl}_N\) has rank \(N-1\). Its scalar invariant Hilbert factor is therefore bounded by
 

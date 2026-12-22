@@ -2,7 +2,7 @@
 
 ## Statement
 
-There is a way to remove an independent physical-strip amplitude hypothesis in the older [phase-difference test](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/monodromy-bound.md). It costs two low-dimensional **signed sums** and, if spatial clustering is unavailable, the spatial constant mode. It needs no bound for the analytic even part starting at dimension six, no spatial OPE coefficient estimate, and no gap in the screening spectrum.
+There is a way to remove an independent physical-strip amplitude hypothesis in the older [phase-difference test](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/monodromy-bound.md). It costs two low-dimensional **signed sums** and, if spatial clustering is unavailable, the spatial constant mode. It needs no bound for the analytic even part starting at dimension six, no spatial OPE coefficient estimate, and no gap in the screening spectrum.
 
 Write $g(z,r)=\beta^6\langle O(\beta z,\beta\mathbf x)O(0)\rangle_\beta$ for $r=|\mathbf x|$. All quantities refer to one finite rank after the flat limit, and $H(z)=z^6 g(z,0)$. Suppress the rank. Put
 $$
@@ -23,7 +23,7 @@ $$
 $$
 The absolute sum in (1) may be replaced by a **single ordered linear test** specified below. The midpoint bound is an implication for the actual local scalar whenever the stated spectral inputs hold. The rank growth of the right hand side has not been established.
 
-The use of spatial transfer was motivated in part by the [current-channel calculation for #116](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/d119386/research/n4-bounce-116-astra-20261211/work/screening.md). The scalar transfer measure has a different threshold law. Here the starting data are only at zero spatial separation in the original time quantization. We use the two quantizations successively.
+The use of spatial transfer was motivated in part by the [current-channel calculation for #116](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/d119386/research/n4-bounce-116-astra-20261211/work/screening.md). The scalar transfer measure has a different threshold law. Here the starting data are only at zero spatial separation in the original time quantization. We use the two quantizations successively.
 
 ## Space-time input
 

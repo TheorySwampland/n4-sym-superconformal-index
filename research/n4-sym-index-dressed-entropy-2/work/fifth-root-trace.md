@@ -62,7 +62,7 @@ P_N(w)=e^{-wG}
 \tag{4}
 \]
 
-Its normalization follows from Hall–Littlewood Cauchy and finite-variable orthogonality, as stated in [Huang, Section 2.2–2.3](https://arxiv.org/html/2610.18452v1#S2.SS2). The identification of the complete length trace with the marked Newton kernel is the pinned [joint rank and insertion reduction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/joint-rank-source-reduction.md), used with its recorded evidence status. Formula (4) is a signed trace at complex $x$, not a positive sum.
+Its normalization follows from Hall–Littlewood Cauchy and finite-variable orthogonality, as stated in [Huang, Section 2.2–2.3](https://arxiv.org/html/2610.18452v1#S2.SS2). The identification of the complete length trace with the marked Newton kernel is the pinned [joint rank and insertion reduction](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/joint-rank-source-reduction.md), used with its recorded evidence status. Formula (4) is a signed trace at complex $x$, not a positive sum.
 
 All formulas can first be read at a fixed original transverse grading $H=b+c+d$. Every $h_m$ starts at transverse degree $m$, so only $|\lambda|\le H$ occurs. Each calculation is consequently finite before the complete formal series is restored.
 

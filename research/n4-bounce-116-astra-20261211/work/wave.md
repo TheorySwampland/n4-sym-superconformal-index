@@ -11,7 +11,7 @@ $$
  \mathcal R_j(t)=-i[C_j(t+i/2)-C_j(t-i/2)]
  \tag{1}
 $$
-is given by the boundary response of the following causal problem, up to a fixed nonzero multiplier. The brackets in (1) use the physical boundary values. It suffices to have the identification in distributions for $t$ close to $1/2$. We use the zero-spatial-momentum response **after** the limits of [#116](../input/problem.md). If the postulated extensions exist with one positive width, the right side of (1) is holomorphic in a common neighborhood of $[1/2,2a]$. Near the lower endpoint the lower strip edge is obtained by conjugating the continuation at the upper edge, using the real time symmetry. Farther up, the second term is already in the physical strip. The classical kernel has principal part $\pi^2/[6(t-2a)^3]$ and is regular along the rest of the segment, by [the fixed-normalization benchmark](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/classical-benchmark.md).
+is given by the boundary response of the following causal problem, up to a fixed nonzero multiplier. The brackets in (1) use the physical boundary values. It suffices to have the identification in distributions for $t$ close to $1/2$. We use the zero-spatial-momentum response **after** the limits of [#116](../input/problem.md). If the postulated extensions exist with one positive width, the right side of (1) is holomorphic in a common neighborhood of $[1/2,2a]$. Near the lower endpoint the lower strip edge is obtained by conjugating the continuation at the upper edge, using the real time symmetry. Farther up, the second term is already in the physical strip. The classical kernel has principal part $\pi^2/[6(t-2a)^3]$ and is regular along the rest of the segment, by [the fixed-normalization benchmark](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/classical-benchmark.md).
 
 Assume the response is the first channel of
 $$
@@ -31,7 +31,7 @@ $$
  V_*(x)=\pi^2\left(\frac3{4q^2}+\frac{q^2}{2}-\frac{5q^6}4\right).
  \tag{3}
 $$
-This is [the classical current potential](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/current-string-scale.md#classical-current-equation) in the indicated units. Near zero $V_*=3/(4x^2)+O(x^2)$. At $x=a\xi$ put $q=e^{i\pi/4}v$. Then
+This is [the classical current potential](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/current-string-scale.md#classical-current-equation) in the indicated units. Near zero $V_*=3/(4x^2)+O(x^2)$. At $x=a\xi$ put $q=e^{i\pi/4}v$. Then
 $$
  \frac{dv}{d\xi}=\frac{\pi}{2\sqrt2}(1+v^4),\qquad v(0)=0 .
 $$

@@ -100,7 +100,7 @@ Thus the tail is one shifted original coefficient array. It is not bounded by a 
 
 ## Explicit signed facet tube
 
-The only imported coefficient-norm estimate is the complete rank-uniform dual tube from [normalized-pieri.md at the input-pinned commit \(\mathtt{fa83ee2}\)](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/normalized-pieri.md#transposed-macdonald-insertion). It is used at that note's recorded evidence status. Its operator and heap proof is not rerun here. The following choice and constants are new elementary deductions from its explicit radius formula.
+The only imported coefficient-norm estimate is the complete rank-uniform dual tube from [normalized-pieri.md at the input-pinned commit \(\mathtt{fa83ee2}\)](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/normalized-pieri.md#transposed-macdonald-insertion). It is used at that note's recorded evidence status. Its operator and heap proof is not rerun here. The following choice and constants are new elementary deductions from its explicit radius formula.
 
 For every fixed \(0<\eta\le1\), use the original physical radii
 

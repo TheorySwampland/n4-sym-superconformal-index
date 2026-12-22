@@ -4,9 +4,9 @@ This route studies what a controlled resolution of the classical bounce would im
 
 ## Classical input
 
-The arbitrary-mass result in [2603.15598v3](../input/arxiv-2603.15598v3/source/draft.tex), Section 2 and Section 3, supplies the existence and location of the classical retarded bounce. It does not by itself determine its precise pole order. The boundary-limit discussion in Section 3.2 explicitly distinguishes the location of a singularity from the power after holographic renormalization.
+The arbitrary-mass result in [2603.15598v3](../input/arxiv-2603.15598v3/README.md), Section 2 and Section 3, supplies the existence and location of the classical retarded bounce. It does not by itself determine its precise pole order. The boundary-limit discussion in Section 3.2 explicitly distinguishes the location of a singularity from the power after holographic renormalization.
 
-For the pole order, the corrected integer-dimension analysis in [2510.20894v2, Section 2.3](../input/arxiv-2510.20894v2/source/sections/blackbranev2.tex) is the relevant additional input. The source's `eq:asymptoticformula` gives
+For the pole order, the corrected integer-dimension analysis in [2510.20894v2, Section 2.3](../input/arxiv-2510.20894v2/README.md) is the relevant additional input. The source's `eq:asymptoticformula` gives
 
 \[
 a_{4n}(\Delta)=\frac{\pi}{20}(-4)^n n^{2\Delta-3}

@@ -104,5 +104,5 @@ and its first derivative in $M$ are bounded uniformly in the mode $n$. The densi
 
 The planned replacement for a coefficient $c$ at $(d,J)$ adds $c(V_{d+\xi,J}-V_{d,J})$ with $K>d$, choosing $a$ small and $b$ large for the central image, then $\xi>0$ tiny for the other images and (3). Still to establish are the triangular tail estimates in (2), convergence of all successive replacements, and the seed and endpoint estimates for (1). No conclusion from the proposed iteration has been used elsewhere.
 
-[escape]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/0c9a474b2f340a8d198c03e664d781db86fa2b76/research/n4-bounce-116-astra-20261211/work/escape.md
-[comparison]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/0c9a474b2f340a8d198c03e664d781db86fa2b76/research/n4-bounce-116-astra-20261211/work/comparison.md
+[escape]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/0c9a474b2f340a8d198c03e664d781db86fa2b76/research/n4-bounce-116-astra-20261211/work/escape.md
+[comparison]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/0c9a474b2f340a8d198c03e664d781db86fa2b76/research/n4-bounce-116-astra-20261211/work/comparison.md

@@ -1,6 +1,6 @@
 # The first string correction as a compact frequency transform
 
-Use the temperature and source conventions of [the earlier exact first variation](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/current-monodromy-variation.md), based on [Waeber and Schäfer v3](https://arxiv.org/abs/1804.01912v3). In this note the input is the **formal** coupled-equation correction and its source-preserving reduction in that work. No claim of a convergent expansion in the physical strip is made.
+Use the temperature and source conventions of [the earlier exact first variation](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/current-monodromy-variation.md), based on [Waeber and Schäfer v3](https://arxiv.org/abs/1804.01912v3). In this note the input is the **formal** coupled-equation correction and its source-preserving reduction in that work. No claim of a convergent expansion in the physical strip is made.
 
 Write $A=\pi^3/12$, $\nu=2\pi w$ and $\gamma=\zeta(3)/(8\lambda^{3/2})$. For the two-sided response with Fourier measure $f(\nu)d\nu/(2\pi)$ expand the reciprocal formally as
 $$
@@ -32,7 +32,7 @@ $$
 $$
 The trace coefficient is entire in $w^2$: compute the fundamental matrix along a fixed compact contour avoiding the singular points, in initial data coordinates, using analytic dependence for the linear equation. At $w=0$ the reduced equation consists of the second and first derivatives only. It has the constant solution and determinant-one monodromy around the pair of points through first order, hence $T_1(0)=0$. Thus (2) is removable. Both traces have finite exponential type in $w$. For $|w|\ge1$ rescale the derivative coordinate by $1/w$ on the compact contour. The first-order system matrix and its variation are bounded by $C|w|$. The triangular system for the flow and its variation gives the assertion by Gronwall. The trace is unchanged by the constant basis rescaling.
 
-The first asymptotic in (1) follows from $E_1=-f_1/f_0^2$ and Eq. (9) of [the earlier variation](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/current-monodromy-variation.md#singular-first-perturbative-coefficient). Real-axis asymptotics by themselves cannot be substituted at imaginary frequency.
+The first asymptotic in (1) follows from $E_1=-f_1/f_0^2$ and Eq. (9) of [the earlier variation](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/current-monodromy-variation.md#singular-first-perturbative-coefficient). Real-axis asymptotics by themselves cannot be substituted at imaginary frequency.
 
 ## A complementary pair of loops
 
@@ -53,7 +53,7 @@ $$
  T_1(iw)=2\pi i\operatorname{tr}(K(w)M_+^{(0)}(w)).
 $$
 
-Use the below-horizon classical data $(a,b)$ of [Eqs. (5)–(7) there](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/current-monodromy-variation.md#explicit-classical-connection-data). The two eigendirections of $M_+^{(0)}$ are the columns $(a,b)^t$ and $(\bar a,\bar b)^t$ with eigenvalues $e^{\pi w},e^{-\pi w}$. Their determinant is $-2i e^{\pi w}I_0$. If $K_{11}=k,K_{12}=l,K_{21}=m$, set
+Use the below-horizon classical data $(a,b)$ of [Eqs. (5)–(7) there](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/current-monodromy-variation.md#explicit-classical-connection-data). The two eigendirections of $M_+^{(0)}$ are the columns $(a,b)^t$ and $(\bar a,\bar b)^t$ with eigenvalues $e^{\pi w},e^{-\pi w}$. Their determinant is $-2i e^{\pi w}I_0$. If $K_{11}=k,K_{12}=l,K_{21}=m$, set
 $$
  Q=l|b|^2-m|a|^2+2k\Re(a\bar b).
 $$

@@ -4,7 +4,7 @@ The rank estimate in [the branch application](residue.md) can be weakened substa
 
 ## The sufficient estimate
 
-Use the component, lift and fixed-rank conventions of [the branch application](residue.md), including its real angular expansion (3). Assume the usual positive spectral decomposition of a local spatial vector under quantization along a noncompact axis, with three-dimensional Euclidean rotation covariance. This is the spin decomposition used in the [earlier screening calculation](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/spatial-screening-tensor.md). We give the density argument below, since the comparison of two scales is essential.
+Use the component, lift and fixed-rank conventions of [the branch application](residue.md), including its real angular expansion (3). Assume the usual positive spectral decomposition of a local spatial vector under quantization along a noncompact axis, with three-dimensional Euclidean rotation covariance. This is the spin decomposition used in the [earlier screening calculation](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/spatial-screening-tensor.md). We give the density argument below, since the comparison of two scales is essential.
 
 Fix \(R=5/6\). The following is sufficient at each coupling, with all suprema along the same unbounded sequence of ranks at that coupling.
 \[

@@ -137,8 +137,8 @@ $$
 $$
 This proves (1), with strict inequality if either positive row in (3) has any weight of nonzero phase defect. The assertion for complex charged four-point components with two charges of each sign follows separately for each of the three terms. Reinstating the same external normalization in both theories is essential.
 
-[positive]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/2332fa7fc73b9b00d709e742b31339e074333890/research/n4-bounce-116-astra-20261211/work/positive.md
-[principal]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/2332fa7fc73b9b00d709e742b31339e074333890/research/n4-bounce-116-astra-20261211/work/principal.md
+[positive]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/2332fa7fc73b9b00d709e742b31339e074333890/research/n4-bounce-116-astra-20261211/work/positive.md
+[principal]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/2332fa7fc73b9b00d709e742b31339e074333890/research/n4-bounce-116-astra-20261211/work/principal.md
 [FvR]: https://arxiv.org/abs/2609.20924
 [DO]: https://arxiv.org/abs/hep-th/0412335v4
 

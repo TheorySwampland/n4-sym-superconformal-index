@@ -17,7 +17,7 @@
 
 从 INSPIRE 上的[有限中心荷](https://inspirehep.net/literature/3208067)与[有限弦长](https://inspirehep.net/literature/3212991)两项追查直接引用，合并查询得到 19 条记录。补查热关联和有关作者的近期条目。以下区分正文范围与摘要判断。
 
-* [Bozkurt–Knop–Pomoni v1](https://arxiv.org/pdf/2612.13596v1#page=59)，2026-12-08。已核对 §3.4 与 §7.3。式 (7.40) 明取平面且无限耦合，(7.45)–(7.47) 的 Borel 极点与轮廓留数解释耗散贡献。§3.4.3 明确保留大维数及弧积分问题。与旧稿的[经典求和](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/classical-resummation.md)相容，不能将脚注 13 的有限中心荷说法外推到平面极限。
+* [Bozkurt–Knop–Pomoni v1](https://arxiv.org/pdf/2612.13596v1#page=59)，2026-12-08。已核对 §3.4 与 §7.3。式 (7.40) 明取平面且无限耦合，(7.45)–(7.47) 的 Borel 极点与轮廓留数解释耗散贡献。§3.4.3 明确保留大维数及弧积分问题。与旧稿的[经典求和](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/classical-resummation.md)相容，不能将脚注 13 的有限中心荷说法外推到平面极限。
 * [Komargodski v3](https://arxiv.org/pdf/2609.31309v3#page=5)，替代旧稿 v1 作为参考。式 (10) 的常数依赖固定理论的 OPE 部分和。式 (11)–(12) 使用热外态范数。正文对象为零空间分离的标量。空间积分与大秩均需另做论证。
 * [Burić 等 v1](https://arxiv.org/html/2610.12311v1#S4)。精确的陪集反射与 SYM 是两个模型。该文把 SYM 的非微扰有限弦长问题保留为开放方向，提及的微扰工作不足以判定本题。
 * 仅作范围筛选的有 [2611.18520](https://arxiv.org/abs/2611.18520) 的高频动量标度、[2611.21127](https://arxiv.org/abs/2611.21127) 的近光锥 DIS、[2611.34824](https://arxiv.org/abs/2611.34824) 的极端黑膜标量与 [2610.10861](https://arxiv.org/abs/2610.10861) 的量子弦近似。未见给出所选耦合尾的完整电流。这些摘要筛选不替代证明复核。

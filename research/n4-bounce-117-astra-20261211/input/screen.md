@@ -42,7 +42,7 @@
 [th]: https://hexagonmath.org/search?q=thermal+correlators
 [op]: https://hexagonmath.org/search?q=thermal+OPE
 [si]: https://hexagonmath.org/search?q=black+hole+singularity
-[old]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/monodromy-bound.md
+[old]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/monodromy-bound.md
 [in]: https://inspirehep.net/literature/3208067
 [k]: https://arxiv.org/abs/2609.31309v3
 [adk]: https://arxiv.org/abs/2610.31610v1

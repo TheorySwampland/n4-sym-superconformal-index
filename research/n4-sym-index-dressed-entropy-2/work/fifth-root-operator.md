@@ -158,7 +158,7 @@ F_{N,\Lambda}(w)
 \tag{14}
 \]
 
-The full set gives $I_N(w)$. These are the exact algebraic identities used by the pinned [joint rank and insertion reduction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/joint-rank-source-reduction.md), with its recorded evidence status. They remain valid for the present mode-dependent marker because they hold for the complete independent-mode source before specialization.
+The full set gives $I_N(w)$. These are the exact algebraic identities used by the pinned [joint rank and insertion reduction](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/joint-rank-source-reduction.md), with its recorded evidence status. They remain valid for the present mode-dependent marker because they hold for the complete independent-mode source before specialization.
 
 Every denominator obeys $|1-x^a|\ge1-r_N^a\ge1-r_N$. Also $|(x;x)_j|\le2^j$. Apply (8)–(10) to each $P_j$, then the finite linear maps (13)–(14). This gives the uniform estimate
 

@@ -134,5 +134,5 @@ Take these as limits of inequalities at finite $L$, with the zero-stress case fo
 
 For comparison the normalized stress source $K/\sqrt{c_N}$ has rank-independent vacuum fluctuation by the protected stress two-point normalization $C_T=40c_N/\pi^4$ and the fixed smooth compact test. See [the normalization of the stress tensor][stress]. Equation (4) has the corresponding vacuum scale in (8). A polynomial bound on the first right hand side of (8) would prove the whole proposition. It still requires **thermal** control of the nonzero transitions. Vacuum vector convergence, even with the energy weights in (4), does not prove a bound in this thermal seminorm.
 
-[ward]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/82f6441f5b6ac8367e445781603a415f4cf77dce/research/n4-bounce-116-astra-20261211/work/ward.md
-[stress]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/small-ball-marginal-response.md#physical-marginal-normalization
+[ward]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/82f6441f5b6ac8367e445781603a415f4cf77dce/research/n4-bounce-116-astra-20261211/work/ward.md
+[stress]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/small-ball-marginal-response.md#physical-marginal-normalization

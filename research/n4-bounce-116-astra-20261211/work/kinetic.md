@@ -1,6 +1,6 @@
 # Mixing in the coefficient of frequency squared
 
-A coupling of a probe to other string levels can multiply the **highest time derivative**. For illustration see (4)–(6) in [the earlier stationary model](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/radial-string-stationary.md#bounded-stationary-embedding). This changes the characteristic speeds. It cannot be treated as an ordinary small potential in the energy estimate of [the wave obstruction](wave.md). Here is a way to recover that obstruction for small analytic mixing, without a simultaneous diagonalization condition or a frequency cutoff.
+A coupling of a probe to other string levels can multiply the **highest time derivative**. For illustration see (4)–(6) in [the earlier stationary model](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/radial-string-stationary.md#bounded-stationary-embedding). This changes the characteristic speeds. It cannot be treated as an ordinary small potential in the energy estimate of [the wave obstruction](wave.md). Here is a way to recover that obstruction for small analytic mixing, without a simultaneous diagonalization condition or a frequency cutoff.
 
 ## Result
 

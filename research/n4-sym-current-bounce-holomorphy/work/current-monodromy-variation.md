@@ -11,7 +11,7 @@ Here \(I_\gamma=I_0+\gamma I_1+O(\gamma^2)\) refers to the formal response of th
 
 ## Parameter and boundary normalization
 
-Use the strict coupled equations and their exact first-order reduction \(B=A+(2\gamma/3)C\) from [1804.01912v3](../input/arxiv-1804.01912v3/source/paperv3.tex), as derived in [the preceding calculation](current-core-perturbation.md). In this note, \(w=\omega/(2\pi T)=\nu/(2\pi)\) is held fixed. The source's horizon-radius frequency is \(\widetilde w=w(1+265\gamma/16)+O(\gamma^2)\).
+Use the strict coupled equations and their exact first-order reduction \(B=A+(2\gamma/3)C\) from [1804.01912v3](../input/arxiv-1804.01912v3/README.md), as derived in [the preceding calculation](current-core-perturbation.md). In this note, \(w=\omega/(2\pi T)=\nu/(2\pi)\) is held fixed. The source's horizon-radius frequency is \(\widetilde w=w(1+265\gamma/16)+O(\gamma^2)\).
 
 At the AdS boundary the source solution has logarithmic coefficient
 

@@ -53,7 +53,7 @@ on one compact \(K\subset\Omega_{1/8}\) specified below, with \(p\ge0\). A polyn
 \]
 An empty list is allowed. If \(s>2000p\) with \(s>0\), the planar response extends on a tube of width \(1/1000\). The inequality is a convenient sufficient constant. The exponents and order may vary with the coupling. Here all large ranks are used.
 
-The argument adapts the [older coupling extrapolation](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/polynomial-growth-obstruction.md) to rank and supplies an explicit retained width. Choose a polynomial \(P(X)=\sum_{i=0}^l w_i X^i\) equal to one at \(1\) and zero at every \(2^{-\gamma_j}\). Then
+The argument adapts the [older coupling extrapolation](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/polynomial-growth-obstruction.md) to rank and supplies an explicit retained width. Choose a polynomial \(P(X)=\sum_{i=0}^l w_i X^i\) equal to one at \(1\) and zero at every \(2^{-\gamma_j}\). Then
 \[
  Y_k=\sum_{i=0}^l w_i F_{2^{k+i}}
 \]

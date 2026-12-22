@@ -28,7 +28,7 @@ For any \(A\ge3\), the established step range is
  \tag{2}
 \]
 
-The inherited [common-moment obstruction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/common-moment-obstruction.md), linked by the pinned attempt report, supplies the positive density
+The inherited [common-moment obstruction](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/work/common-moment-obstruction.md), linked by the pinned attempt report, supplies the positive density
 
 \[
  d\rho_4(\varphi)=\frac{|1+e^{i\varphi}|^8}{70}\frac{d\varphi}{2\pi},

@@ -105,7 +105,7 @@ Together with the negative-frequency radius this proves that the exponent of the
 
 ## Calibration and limitation
 
-The [classical benchmark](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/classical-benchmark.md) has principal part \(i\pi^2/[6(z-1/2-i)^3]\). For \(m\ge4\), \(|\Im L_m|<\pi/(2m)<1/2\) and \(\Re L_m>-\log 2/m\). The pole lattice therefore leaves only this pole on the first circle of convergence, at \(r=r_m(1)\). The next possible pole on the same vertical line has strictly greater height. Since \(1-L_m(w)\sim (e^m-1)(1-w/r)/m\), principal-part subtraction gives
+The [classical benchmark](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/deff057db34e1879e423103848639d32b9135b94/research/n4-sym-current-bounce-holomorphy/work/classical-benchmark.md) has principal part \(i\pi^2/[6(z-1/2-i)^3]\). For \(m\ge4\), \(|\Im L_m|<\pi/(2m)<1/2\) and \(\Re L_m>-\log 2/m\). The pole lattice therefore leaves only this pole on the first circle of convergence, at \(r=r_m(1)\). The next possible pole on the same vertical line has strictly greater height. Since \(1-L_m(w)\sim (e^m-1)(1-w/r)/m\), principal-part subtraction gives
 \[
  b_{m,n}(\infty)=\frac{\pi^2m^3}{6(e^m-1)^3}\binom{n+2}{2}r^{-n}
  +O_m(n r^{-n}).

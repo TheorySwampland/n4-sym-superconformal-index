@@ -161,5 +161,5 @@ The source can be projected to the $R$ and spatial singlet and modified by any f
 
 One possible remaining target in the exact interacting theory is a polynomial upper bound on $Q(T)Q(X_L)$ at **one** $L=L_N\ge\log B/\log\mathfrak r$ per rank. No cutoff-uniform limit of the thermal field norms is necessary. For example a bound polynomial in $c_N,L$ and a bound polynomial in $c_N$ on $\log B$ would suffice. A second option is the same estimate for the difference source together with a physical bound. These estimates are not obtained by analytic continuation of (7) in the coupling. The thermal four-point kernel contains data beyond the protected vacuum normalization, and can itself have nontrivial monodromy.
 
-[free]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/sym-control.md
-[ward]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/82f6441f5b6ac8367e445781603a415f4cf77dce/research/n4-bounce-116-astra-20261211/work/ward.md
+[free]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/work/sym-control.md
+[ward]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/82f6441f5b6ac8367e445781603a415f4cf77dce/research/n4-bounce-116-astra-20261211/work/ward.md

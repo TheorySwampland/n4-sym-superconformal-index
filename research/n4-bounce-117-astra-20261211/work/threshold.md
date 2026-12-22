@@ -214,6 +214,6 @@ In this paragraph $g$ again includes the static term. In applying normality one 
 
 The data hypotheses alone allow adding an arbitrary positive multiple of this massless image covariance. Its changed local powers begin at $E=4$ and are all exactly even. It explains the need for a threshold test in (4) without a separate low-window estimate. The normalized limit is not asserted to occur in SYM.
 
-[local]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/c26907f559bce93f2b1299706534fd0de1b2d2f0/research/n4-bounce-116-astra-20261211/work/local.md
-[signed]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/13c9b7c616c32827023d772886dd912975974eb5/research/n4-bounce-116-astra-20261211/work/signed.md
-[edge]: https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/d119386d95d170de8f9c94a75fd938b7bfd47689/research/n4-bounce-116-astra-20261211/work/branch.md
+[local]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/c26907f559bce93f2b1299706534fd0de1b2d2f0/research/n4-bounce-116-astra-20261211/work/local.md
+[signed]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/13c9b7c616c32827023d772886dd912975974eb5/research/n4-bounce-116-astra-20261211/work/signed.md
+[edge]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/d119386d95d170de8f9c94a75fd938b7bfd47689/research/n4-bounce-116-astra-20261211/work/branch.md
