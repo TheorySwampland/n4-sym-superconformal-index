@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #81](81-n4-sym-index-dressed-entropy.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/d38e858fb68056ed712263d6cab1f0763a585568/research/problems/81-n4-sym-index-dressed-entropy.md)，提交 `d38e858` | 最高权威 |
+| [Physics Atlas #81](81-n4-sym-index-dressed-entropy.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/d38e858fb68056ed712263d6cab1f0763a585568/research/problems/81-n4-sym-index-dressed-entropy.md)，提交 `d38e858` | 最高权威 |
 | 本仓库旧单元的成果入口：[n4-sym-index-dressed-entropy](../../n4-sym-index-dressed-entropy/output/report.md) | 本仓库，提交 `fa83ee2` | 研究记录，按其标注的证据状态采用 |
 | research-atlas-cache 中接续旧单元的尝试的成果入口：[20261027-common-moment-obstruction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/ATTEMPT.md) | [ACACIA0047/research-atlas-cache](https://github.com/ACACIA0047/research-atlas-cache/tree/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction)，提交 `3849a09` | 研究记录，按其标注的证据状态采用 |
 | [*Dressed AdS$_4$ black holes in M-theory from the 3d superconformal index*](https://arxiv.org/abs/2611.08618v1) | [arXiv:2611.08618v1](https://arxiv.org/abs/2611.08618v1)，Evan Deddo et al.，2026-11-05 | 参考；近期相关文献，不是本题的解答 |

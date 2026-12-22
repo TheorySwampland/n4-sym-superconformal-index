@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #116](116-planar-n4-current-bounce-holomorphy.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/116-planar-n4-current-bounce-holomorphy.md)，提交 `c239c9d` | 本次研究目标的依据 |
+| [Physics Atlas #116](116-planar-n4-current-bounce-holomorphy.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/116-planar-n4-current-bounce-holomorphy.md)，提交 `c239c9d` | 本次研究目标的依据 |
 | [*A thermal product formula*](arxiv-2304.12339v2/source/submission.tex) | [arXiv:2304.12339v2](https://arxiv.org/abs/2304.12339v2) | 参考；题面无限耦合电流基准的来源 |
 | [*Bouncing off a stringy singularity*](arxiv-2511.09616v1/source/draft.tex) | [arXiv:2511.09616v1](https://arxiv.org/abs/2511.09616v1) | 参考；题面用以核对延拓的精确时间表示 |
 | [*Studying a charged quark gluon plasma via holography and higher derivative corrections*](arxiv-1804.01912v3/source/paperv3.tex) | [arXiv:1804.01912v3](https://arxiv.org/abs/1804.01912v3) | 参考；有限耦合的输运、谱与 QNM 修正 |
