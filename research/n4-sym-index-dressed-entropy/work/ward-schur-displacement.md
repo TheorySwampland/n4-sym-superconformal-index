@@ -126,4 +126,4 @@ the number of runs of ones in the binary vector. It can be as large as \(\lceil(
 
 Thus an actual tail-one character coupling encloses intermediate shapes at distance of order \(\sqrt d\), and a generic triangular functional-calculus expansion can contain paths of that length. The endpoint restriction in (3) cannot justify charging each internal triangular edge to one of the \(b\) marked boxes. The counts in (10) are an obstruction to that argument, not a lower bound on the Ward matrix entry: the complete path sum can cancel.
 
-The [Hall finite-shape commutator](../tmp/hall_finite_shape_commutator.md) gives a different grouping on \(q=0\): it retains the full Ward spectral difference while reducing each finite Schur source to a finite determinant of current blocks. It does not estimate the internal paths separately.
+The Hall finite-shape commutator (`tmp/hall_finite_shape_commutator.md`, not kept in this repository) gives a different grouping on \(q=0\): it retains the full Ward spectral difference while reducing each finite Schur source to a finite determinant of current blocks. It does not estimate the internal paths separately.
