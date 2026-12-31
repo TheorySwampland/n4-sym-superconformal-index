@@ -4,7 +4,7 @@
 
 ## 本机与上游
 
-已读本机 `research-discussion/zoo/atlas/STATUS.state.md`、`zoo/lean/review/partial-spectral.md` 和 `zoo/lean/screen/spectral-b.md`，最后一份在启动后补齐，读取时 SHA-256 为 `82974f4189a199c5339cb4ac3669c6e0d2a3353b5418d68261ecac08fac54c6d`。谱组放行 #116。以下复用该组按目录、题名和 arXiv 编号做的比对，另查了下表四个 Git 仓默认分支与 Hexagon 检索页。
+已读 research-task 的 [task/research-swarm/atlas/STATUS.state.md](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/atlas/STATUS.state.md)、[task/research-swarm/lean/review/partial-spectral.md](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/lean/review/partial-spectral.md) 和 [task/research-swarm/lean/screen/spectral-b.md](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/lean/screen/spectral-b.md)，最后一份在启动后补齐，读取时 SHA-256 为 `82974f4189a199c5339cb4ac3669c6e0d2a3353b5418d68261ecac08fac54c6d`。谱组放行 #116。以下复用该组按目录、题名和 arXiv 编号做的比对，另查了下表四个 Git 仓默认分支与 Hexagon 检索页。
 
 | 来源 | 所见范围 |
 | --- | --- |

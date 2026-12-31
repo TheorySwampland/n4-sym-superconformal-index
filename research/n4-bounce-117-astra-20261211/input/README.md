@@ -12,7 +12,7 @@
 
 [任务登记][task]只载名称、种类与编号。[11 月 16 日评估][assessment]读到 `d796708`，明示没有复核证明。[旧单元报告][report]最终提交为 `f94b4ebd44939461591aad7d4e1e8514ba9c7a06`。其中的相位差、Riesz 平均、输运代价是充分判据，尚无满足它们的精确 SYM 估计。一般正谱模型可有超多项式延拓，不能当作本题的反例。经典引力、有限阶弦修正、caloron 近似和自由场均须保留各自适用范围。旧路线及停止条件不继承。
 
-查重入口为本机 `research-discussion/zoo/atlas/STATUS.state.md`，#117 属于 spectral-b，分配给 t154。另见 `zoo/lean/review/partial-spectral.md`，旧相位差判据只在两项跨秩控制下成立。[查重与复用](screen.md)记录分组稿、公开仓版本及有关论文的适用范围。
+查重入口为 research-task 的 [task/research-swarm/atlas/STATUS.state.md][swarm]，#117 属于 spectral-b，分配给 t154。另见 [task/research-swarm/lean/review/partial-spectral.md][partial]，旧相位差判据只在两项跨秩控制下成立。[查重与复用](screen.md)记录分组稿、公开仓版本及有关论文的适用范围。
 
 [atlas]: https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/117-finite-n-thermal-bounce-polynomial-bound.md
 [local]: https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0117-finite-n-thermal-bounce-polynomial-bound/source/entry.md
@@ -23,3 +23,5 @@
 [task]: https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/n4-bounce-117/status.toml
 [assessment]: https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/n4-bounce-117/review.md
 [report]: https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/f94b4ebd44939461591aad7d4e1e8514ba9c7a06/research/n4-sym-thermal-bounce-polynomial-bound/output/report.md
+[swarm]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/atlas/STATUS.state.md
+[partial]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/lean/review/partial-spectral.md

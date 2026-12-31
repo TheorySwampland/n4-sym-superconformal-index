@@ -4,7 +4,7 @@
 
 ## 本机与上游
 
-核对本机 `research-discussion/zoo/atlas/STATUS.state.md` 及 `zoo/lean/screen/spectral-b.md` 的 #117 与 Search Record。分组稿为工作区文件，读取时 SHA-256 为 `82974f4189a199c5339cb4ac3669c6e0d2a3353b5418d68261ecac08fac54c6d`。组内放行，指出尚无该分支端点跨秩估计。交叉核对的公开仓 HEAD 与组内记录一致。
+核对 research-task 的 [task/research-swarm/atlas/STATUS.state.md][swarm] 及 [task/research-swarm/lean/screen/spectral-b.md][group] 的 #117 与 Search Record。分组稿为工作区文件，读取时 SHA-256 为 `82974f4189a199c5339cb4ac3669c6e0d2a3353b5418d68261ecac08fac54c6d`。组内放行，指出尚无该分支端点跨秩估计。交叉核对的公开仓 HEAD 与组内记录一致。
 
 * [OpenAI/math][oa]、[Anthropic/formal-math][am]、[DeepMind/PaperLib][dm]、[Formal Conjectures][fc]、[Superhuman][sh] 依次为 `231fff3d`、`6bb031d7`、`6fbdced1`、`9c07ad10`、`cec5818b`。复用分组稿对目录、年度论文仓和主声明的筛查，未另做 Lean 编译。OpenAI 的[纯 Yang–Mills][ym]、[大质量 QCD][qcd]、[手征模型][ch]未给出指定超共形场论的热振幅。
 * [Anthropic 公告][ant]和 [Hexagon 2611.00175v1][hp]涉及弱耦合球面热跃迁，所算自由能项不能替代局部标量两点函数。Hexagon 站内检索 [Bouncing singularities][bh]、[thermal correlators][th]、[thermal OPE][op]、[black hole singularity][si] 当时均显示 0 项。
@@ -57,3 +57,5 @@
 [ba]: https://arxiv.org/abs/2510.20894v2
 [gj]: https://arxiv.org/abs/2610.37554v1
 [mmp]: https://arxiv.org/abs/2312.13030v2
+[swarm]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/atlas/STATUS.state.md
+[group]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/lean/screen/spectral-b.md
